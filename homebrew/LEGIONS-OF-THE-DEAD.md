@@ -19,8 +19,9 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 
 ## Keywords
 
-- Faction keyword: LEGIONS OF THE DEAD.
-- Sub-faction keyword: OSSIARCH (on every Ossiarch datasheet).
+- Faction keywords: LEGIONS OF THE DEAD on every datasheet; OSSIARCH as a second faction keyword on every Ossiarch
+  datasheet (shown in New Recruit as "Faction: Legions of the Dead" and "Faction: Ossiarch", as Space Marine chapters
+  are). The Army Faction stays LEGIONS OF THE DEAD.
 - Plus the usual keywords (INFANTRY, BATTLELINE, CHARACTER...) and the datasheet name. No GRENADES.
 
 ## Army rules
@@ -162,7 +163,7 @@ Wargear options:
 - The Mortek Hekatos is equipped with an Ossiarch Aegis, a Soulshard Sidearm and one of: Soulrender Glaive, Twin
   Soulcleavers or Nadirite Warmaul.
 
-Keywords: INFANTRY, BATTLELINE, OSSIARCH, MORTEK WARDENS. Faction: LEGIONS OF THE DEAD.
+Keywords: INFANTRY, BATTLELINE, MORTEK WARDENS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Mortek Sentinels (Battleline) — 190 pts
 
@@ -193,7 +194,7 @@ Wargear options:
 - The Mortek Hekatos is equipped with an Ossiarch Aegis and one of: Twin Soulcasters, Hekatos Boltspitter or Nadirite
   Annihilator.
 
-Keywords: INFANTRY, BATTLELINE, OSSIARCH, MORTEK SENTINELS. Faction: LEGIONS OF THE DEAD.
+Keywords: INFANTRY, BATTLELINE, MORTEK SENTINELS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Immortis Guard — 330 pts
 
@@ -215,9 +216,9 @@ Unit composition: 3 Immortis Guard.
 
 Wargear: each model is equipped with a Nadirite Dread Halberd (no Ossiarch Aegis).
 
-Keywords: INFANTRY, OSSIARCH, IMMORTIS GUARD. Faction: LEGIONS OF THE DEAD.
+Keywords: INFANTRY, IMMORTIS GUARD. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
-## Necropolis Stalkers — points TBD
+## Necropolis Stalkers — 280 pts
 
 Unit composition: 1 Necropolis Hekatos and 3 Necropolis Stalkers.
 
@@ -243,9 +244,9 @@ Unit composition: 1 Necropolis Hekatos and 3 Necropolis Stalkers.
 Wargear options: each model is equipped with Nadirite Stalker Blades; any model can replace them with Nadirite Dread
 Falchions or Nadirite Daggers. The Necropolis Hekatos uses the same profile and weapons.
 
-Keywords: INFANTRY, OSSIARCH, NECROPOLIS STALKERS. Faction: LEGIONS OF THE DEAD.
+Keywords: INFANTRY, NECROPOLIS STALKERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
-## Mortis Reapers — points TBD
+## Mortis Reapers — 200 pts
 
 Unit composition: 1 Mortis Hekatos and 4 Mortis Reapers.
 
@@ -268,16 +269,88 @@ Unit composition: 1 Mortis Hekatos and 4 Mortis Reapers.
 Wargear options: every model in this unit is equipped with Reaper Blades, or every model with Soulshard Rifles. The
 Mortis Hekatos uses the same profile and weapons.
 
-Keywords: INFANTRY, OSSIARCH, MORTIS REAPERS. Faction: LEGIONS OF THE DEAD.
+Keywords: INFANTRY, MORTIS REAPERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Kavalos Deathriders — 240 pts (3 models), 310 pts (4 models)
+
+Unit composition: 1 Kavalos Hekatos and 2–3 Kavalos Deathriders.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 10" | 6 | 2+ | 3 | 6+ | 2 | 4+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Relentless Pursuit:** This unit is eligible to declare a charge in a turn in which it made an advance move.
+- **Crushing Charge:** Each time this unit ends a charge move, select one enemy unit engaged with it and roll one D6
+  for each model in this unit. For each 4+, that enemy unit suffers D3 mortal wounds.
+- **Deathrider Assault:** If this unit made a charge move this turn, add 1 to the S characteristic and improve the AP
+  characteristic by 1 of melee weapons equipped by models in this unit.
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Twin-linked Soulshard Repeaters | 18" | 4 | 3+ | 5 | -1 | 1 | [ASSAULT], [TWIN-LINKED] |
+| Twin-linked Nadirite Carbines | 24" | 2 | 3+ | 7 | -2 | 2 | [ASSAULT], [TWIN-LINKED] |
+| Twin-linked Deathspitters | 12" | 6 | 3+ | 4 | 0 | 1 | [ASSAULT], [TWIN-LINKED] |
+| Nadirite Blades | Melee | 4 | 3+ | 6 | -2 | 2 | [SUSTAINED HITS 1] |
+| Nadirite Lances | Melee | 3 | 3+ | 9 | -3 | 3 | [LANCE] |
+
+Wargear options:
+
+- Each model is equipped with either Nadirite Blades or Nadirite Lances.
+- Each model is equipped with one bike-mounted weapon: Twin-linked Soulshard Repeaters (default), Twin-linked Nadirite
+  Carbines or Twin-linked Deathspitters. (The datasheet leaves the final selection open; see open points.)
+
+Keywords: MOUNTED, KAVALOS DEATHRIDERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Morghast Archai — points TBD
+
+Unit composition: 2–4 Morghast Archai. (The Morghast datasheet has two configurations, all models in a unit the same;
+they are two datasheets here because each has its own keywords and abilities.)
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 10" | 8 | 2+ | 6 | 6+ | 2 | 4+ |
+
+- **Indomitable** (Ossiarch universal ability). Core: Feel No Pain 5+.
+- **Ebon-Wrought Armour:** Each time an attack is allocated to a model in this unit, subtract 1 from the D
+  characteristic of that attack (to a minimum of 1).
+- **Guardian Constructs (Aura):** While a friendly OSSIARCH INFANTRY unit is within 6" of this unit, models in that
+  unit have Feel No Pain 5+.
+
+| Melee weapon | Range | A | WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Spirit Halberds | Melee | 4 | 3+ | 10 | -2 | 3 | [LANCE] |
+
+Keywords: MONSTER, FLY, MORGHAST, MORGHAST ARCHAI. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Morghast Harbingers — points TBD
+
+Unit composition: 2–4 Morghast Harbingers.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 10" | 8 | 2+ | 6 | 6+ | 2 | 4+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Harbingers of Death:** Each time this unit declares a charge, roll 3D6 for its charge roll and discard the lowest
+  result.
+
+| Melee weapon | Range | A | WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Paired Spirit Blades | Melee | 7 | 3+ | 8 | -2 | 2 | [SUSTAINED HITS 1] |
+
+Keywords: MONSTER, FLY, MORGHAST, MORGHAST HARBINGERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Open points
 
 - Psychic Level 8 (Nagash): the 11e core only says a psychic ability with a psychic level cannot be used twice in a
   phase. It does nothing yet; when the army's spells arrive it gets a rule (as the Skaven Psyker Level), otherwise
   it is dropped.
-- Unit sizes are fixed so far (Wardens 5, Sentinels 3, Immortis Guard 3, Necropolis Stalkers 4, Mortis Reapers 5);
-  say if any can be larger.
-- Points for the Necropolis Stalkers and Mortis Reapers.
+- Unit sizes: Wardens 5, Sentinels 3, Immortis Guard 3, Necropolis Stalkers 4, Mortis Reapers 5, Kavalos
+  Deathriders 3–4, Morghasts 2–4; say if any others can be larger.
+- Points for the Morghast Archai and Harbingers (2–4 models each).
+- Kavalos Deathriders' bike-mounted weapon: built as a choice of the three profiles for each model (default
+  Soulshard Repeaters) until you settle it.
 - Which characters can lead the Immortis Guard (and the Mortek units) comes with the characters.
 - Sentinels can field two Nadirite Annihilators (one Sentinel and the Hekatos); the Hekatos' Annihilator is BS 3+ as
   printed, not 2+ like his other weapons. Kept as written.
@@ -296,6 +369,8 @@ Keywords: INFANTRY, OSSIARCH, MORTIS REAPERS. Faction: LEGIONS OF THE DEAD.
   different rules cannot share a name in New Recruit).
 - Reaping tokens are capped at 3 per unit: uncapped, a unit near a big kill (or Nagash's 18" Dominion) gained a
   token per model destroyed, friendly or enemy, and added that many attacks to every model.
+- Morghasts are two datasheets (Archai, Harbingers); their FLY comes from the keyword, so the "Fly" ability line is not
+  repeated.
 - Necropolis Stalkers start with Nadirite Stalker Blades (the datasheet gave three choices but no default).
 - Edict of the Grave's Passive (re-roll Unbinding Hazard rolls of 1) adds nothing for OSSIARCH units, which re-roll
   them anyway; it matters for the other Legions.
