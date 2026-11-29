@@ -13,7 +13,8 @@ Ossiarch units play like 10th-edition Custodes: few, elite, very durable models.
 - Melee weapons carry an integrated 12" [ASSAULT] shot, so melee squads still shoot.
 - The Mortek Hekatos leads each squad: a better WS/BS (2+) and an upgraded version of the squad's weapons.
 - The Ossiarch Aegis is the Mortek's defensive signature; every Mortek model carries one.
-- Every OSSIARCH unit has Indomitable (re-roll Unbinding Hazard rolls), so A State of Undeath rarely hurts them.
+- Every OSSIARCH unit has Indomitable (re-roll Unbinding Hazard rolls), so A State of Undeath rarely hurts them, and
+  Bone Constructs (heals at most 3 wounds a phase): they come back from death, but slowly.
 
 Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 
@@ -77,10 +78,14 @@ that unit. These are Unbinding Hazard rolls.
 (11e hazard roll: on a 1–2 it fails and the unit suffers 1 mortal wound, or 3 if every model in it is a
 MONSTER/VEHICLE.)
 
-### Ossiarch universal ability
+### Ossiarch universal abilities
 
-**Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit. Every OSSIARCH datasheet has it
-(built as one shared rule, linked on each Ossiarch unit).
+Every OSSIARCH datasheet has both (built as shared rules, linked on each Ossiarch unit):
+
+**Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
+
+**Bone Constructs:** This unit can heal no more than 3 wounds in each phase; any further healing in that phase has no
+effect on it.
 
 ## Nagash (Epic Hero) — 500 pts
 
@@ -627,6 +632,9 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 
 ## Decisions
 
+- **Bone Constructs:** OSSIARCH units heal at most 3 wounds a phase, from every source together (Death's Harvest,
+  The Dead Shall Rise, Invocation of Life, Gothizzar tokens...). Death's Harvest itself stays uncapped, so Legions
+  with 1-wound models get a model back per death.
 - **Death's Harvest:** death is death. Every model destroyed within your Dominion counts once, whatever it is, and each
   Death's Harvest ability triggers once per death; the deaths are counted during the phase and resolved together at
   its end. Ossiarchs gain less from it because they are bigger: healing 1 per death is a third of a Mortek, where
