@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 76
+REVISION = 77
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -423,7 +423,7 @@ class Builder:
 
     def link_weapon_rules(self, node):
         weapon_rules(node, self.system)
-        pistol = self.sys_rules["pistol"]
+        close_quarters = self.sys_rules["close-quarters"]
         for sub in list(walk(node)):
             if not isinstance(sub, dict):
                 continue
@@ -431,8 +431,8 @@ class Builder:
             if not weapons:
                 continue
             text = ", ".join(p["characteristics"][-1]["$text"] for p in weapons)
-            if re.search(r"(^|, )Pistol(,|$)", text):
-                rule_link(sub, pistol)
+            if re.search(r"(^|, )Close-Quarters(,|$)", text):
+                rule_link(sub, close_quarters)
             for name, pattern in WEAPON_RULES.items():
                 if re.search(pattern, text):
                     rule_link(sub, self.rules[name])
