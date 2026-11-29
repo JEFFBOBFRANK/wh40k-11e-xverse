@@ -23,8 +23,8 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
   datasheet (shown in New Recruit as "Faction: Legions of the Dead" and "Faction: Ossiarch", as Space Marine chapters
   are). The Army Faction stays LEGIONS OF THE DEAD.
 - Plus the usual keywords (INFANTRY, BATTLELINE, CHARACTER...) and the datasheet name. No GRENADES.
-- Family keywords, so rules can target a whole family: MORTEK (Wardens, Sentinels, Crawler), KAVALOS (Deathriders,
-  Assault Carrier, Liege-Kavalos), MORTIS (Reapers, Vulture), MORGHAST (Archai, Harbingers), MORTISAN (Boneshaper,
+- Family keywords, so rules can target a whole family: MORTEK (Wardens, Sentinels, Crawler, Mortek Liege), KAVALOS
+  (Deathriders, Assault Carrier), MORTIS (Reapers, Vulture), MORGHAST (Archai, Harbingers), MORTISAN (Boneshaper,
   Soulmason, Soulreaper, Ossifector).
 
 ## Army rules
@@ -41,6 +41,11 @@ an area of Dominion. The area extends 6" from its source unless a rule says othe
 **Death's Harvest:** Each time a model is destroyed while it is within one or more areas of your Dominion, that model
 has been destroyed within your Dominion.
 
+**The Harvest:** Abilities marked (Harvest) are not resolved for each death. At the end of each phase, resolve each
+Harvest ability from your army once, if one or more models were destroyed within its range this phase (as its text
+says). If three or more models, or one CHARACTER, MONSTER or VEHICLE model, were destroyed within its range this phase,
+resolve its Bountiful effect instead.
+
 ### II. The Edicts of Nagash
 
 Each Edict is either Active or Suspended, and each has a Passive and a Burning effect. At the start of the battle,
@@ -53,9 +58,8 @@ At the start of each battle round, you can burn one Active Edict. Its Burning ef
 battle round, and that Edict becomes Suspended.
 
 **Edict of Resurrection**
-- *Passive — The Dead Shall Rise:* Once per phase, when an enemy model is destroyed within your Dominion, select one
-  friendly unit within your Dominion that is within 12" of that model. That unit heals a number of wounds equal to
-  that enemy model's W characteristic (maximum 3).
+- *Passive — The Dead Shall Rise (Harvest; enemy models destroyed within your Dominion):* Select one friendly unit
+  within your Dominion; that unit heals 1. Bountiful: it heals 3 instead.
 - *Burning — Legion Reborn:* Select up to three friendly units that were destroyed within your Dominion, excluding
   CHARACTER, MONSTER and VEHICLE units. For each of those units, add a new unit to your army that is identical to it,
   at its starting strength and with the same wargear, excluding any attached CHARACTER models. Place those new units
@@ -128,9 +132,9 @@ Nagash has no Damaged X ability (decided: kept off).
 
 Keywords: MONSTER, CHARACTER, EPIC HERO, FLY, PSYKER, NAGASH. Faction: LEGIONS OF THE DEAD.
 
-## Liege-Kavalos (Character) — 160 pts
+## Mortek Liege (Character) — 160 pts
 
-Unit composition: 1 Liege-Kavalos.
+Unit composition: 1 Mortek Liege.
 
 | M | T | Sv | W | Ld | OC | InSv |
 |---|---|---|---|---|---|---|
@@ -153,7 +157,7 @@ that attack by 1.
 Wargear options: this model is equipped with a Nadirite Command Blade and an Ossiarch Aegis; it can replace the
 Nadirite Command Blade with a Nadirite War Glaive or Twin Nadirite Blades.
 
-Keywords: INFANTRY, CHARACTER, KAVALOS, LIEGE-KAVALOS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+Keywords: INFANTRY, CHARACTER, MORTEK, MORTEK LIEGE. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Ossiarch Herald (Character) — 65 pts
 
@@ -190,8 +194,8 @@ Unit composition: 1 Bone-tithe Collector.
 | 6" | 5 | 4+ | 3 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Collection of the Tithe:** Up to three times per phase, when a model is destroyed within your Dominion (Death's
-  Harvest) within 6" of this model, the unit this model is leading heals 1.
+- **Collection of the Tithe (Harvest; models destroyed within your Dominion within 6" of this model):** The unit this
+  model is leading heals 1. Bountiful: it heals 2 instead.
 - **Unpaid Tithe:** While this model is leading a unit, add 1 to the OC characteristic of models in that unit.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS
 
@@ -211,9 +215,8 @@ Unit composition: 1 Mortisan Boneshaper.
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Reconstitution:** Up to three times per phase, when a model is destroyed within your Dominion (Death's
-  Harvest) within 6" of this model, select one friendly OSSIARCH INFANTRY unit within 6" of this model; that unit
-  heals 1.
+- **Reconstitution (Harvest; models destroyed within your Dominion within 6" of this model):** Select one
+  friendly OSSIARCH INFANTRY unit within 6" of this model; that unit heals 1. Bountiful: it heals D3 instead.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ IMMORTIS GUARD ■ MORTIS REAPERS
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -253,9 +256,8 @@ Unit composition: 1 Mortisan Soulreaper.
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Soul Rend:** Each time a model is destroyed within your Dominion (Death's Harvest) within 6" of this model,
-  select one enemy unit within 12" of this model; that unit suffers 1 mortal wound. At most 6 mortal wounds can be
-  inflicted by this ability each battle round.
+- **Soul Rend (Harvest; models destroyed within your Dominion within 6" of this model):** Select one enemy unit
+  within 12" of this model; that unit suffers 1 mortal wound. Bountiful: it suffers D3 mortal wounds instead.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS ■ IMMORTIS GUARD
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -417,8 +419,8 @@ Unit composition: 1 Mortis Hekatos and 4 Mortis Reapers.
 | 8" | 5 | 3+ | 2 | 6+ | 1 | 4+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Reapers of the Dominion:** Each time a model is destroyed within your Dominion (Death's Harvest) within 12" of this
-  unit, this unit gains 1 Reaping token. It can hold at most 3 Reaping tokens; any more are lost. At the start of your
+- **Reapers of the Dominion (Harvest; models destroyed within your Dominion within 12" of this unit):** This unit gains
+  1 Reaping token. Bountiful: it gains 2 instead. It can hold at most 3 Reaping tokens; any more are lost. At the start of your
   Shooting phase or of the Fight phase, you can spend any number of this unit's Reaping tokens. For each one, add 1 to
   the A characteristic of the ranged weapons (Shooting phase) or melee weapons (Fight phase) equipped by models in this
   unit until the end of the phase.
@@ -512,8 +514,8 @@ Unit composition: 1 Gothizzar Harvester.
 | 8" | 9 | 2+ | 12 | 6+ | 3 | 4+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Bone Harvest:** Each time an enemy model is destroyed within 12" of this unit, this unit gains 1 Bone token. It can
-  hold at most 6 Bone tokens; any more are lost.
+- **Bone Harvest (Harvest; enemy models destroyed within 12" of this unit):** This unit gains 1 Bone token. Bountiful:
+  it gains 3 instead. It can hold at most 6 Bone tokens; any more are lost.
 - **Reconstitute the Legion:** At the end of your Command phase, you can spend Bone tokens. For each one, select one
   friendly OSSIARCH INFANTRY unit within 12" of this unit; that unit heals 1.
 - **Endless Reconstruction:** At the end of your Command phase, if this model has lost wounds, you can spend 3 Bone
@@ -614,9 +616,9 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 - Kavalos Deathriders' bike-mounted weapon: built as a choice of the three profiles for each model (default
   Soulshard Repeaters) until you settle it.
 - Leaders so far (one per unit):
-  - Mortek Wardens: Liege-Kavalos, Ossiarch Herald, Bone-tithe Collector, all four Mortisans.
+  - Mortek Wardens: Mortek Liege, Ossiarch Herald, Bone-tithe Collector, all four Mortisans.
   - Mortek Sentinels: Ossiarch Herald, Mortisan Ossifector.
-  - Immortis Guard: Liege-Kavalos, Mortisan Boneshaper, Soulreaper, Ossifector.
+  - Immortis Guard: Mortek Liege, Mortisan Boneshaper, Soulreaper, Ossifector.
   - Mortis Reapers: Bone-tithe Collector, Mortisan Boneshaper, Soulmason, Soulreaper.
   - Necropolis Stalkers: Mortisan Soulmason.
 - The Mortisan Soulmason (+1 S to melee weapons) leads Mortis Reapers instead of Mortek Sentinels, which have no melee
@@ -630,6 +632,15 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   printed, not 2+ like his other weapons. Kept as written.
 
 ## Decisions
+
+- **The Harvest (end-of-phase checks):** healing, token and mortal-wound abilities that fed on each death resolve once
+  at the end of each phase, with a Bountiful effect on 3+ deaths or a CHARACTER, MONSTER or VEHICLE kill. Buffs that
+  must act during the phase stay "the first time each phase" (Mortek Liege, Soulmason, Ossifector). The Dead Shall Rise
+  no longer needs the healed unit within 12" of the kill, only within your Dominion.
+- Held until play testing: one Harvest heal per unit per phase; Legion Reborn returning up to three units; a mounted
+  leader for the Kavalos Deathriders.
+- The Liege-Kavalos is renamed Mortek Liege (MORTEK, not KAVALOS: an infantry lord at M6" who leads Mortek Wardens
+  and Immortis Guard).
 
 - The Dead Shall Rise: once per phase, heal at most 3 (11e healing also revives destroyed models, so uncapped it
   brought back several models per kill).
@@ -654,7 +665,7 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 - Mortisan Boneshaper, Reconstitution: up to three heals per phase, like the Bone-tithe Collector.
 - Bone-tithe Collector, Collection of the Tithe: up to three heals per phase ("regains 1 lost wound" is "heals 1" in
   11e, which revives models), like the other healing caps.
-- Immortis Guard's Soulbound Guardians gives Feel No Pain 5+ to a CHARACTER unit within 3"; with a Liege-Kavalos
+- Immortis Guard's Soulbound Guardians gives Feel No Pain 5+ to a CHARACTER unit within 3"; with a Mortek Liege
   attached, the whole attached unit is a CHARACTER unit, so the Immortis Guard themselves get it too (on top of -1
   Damage, T8, 2+/4+). Kept as written.
 - Mortis Vulture, Grav-chute Assault: written as "after it has made a Normal move", but an 11e AIRCRAFT can only make
