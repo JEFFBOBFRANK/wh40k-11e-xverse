@@ -37,8 +37,7 @@ within one or more of these areas is destroyed within your Dominion.
 
 **Death's Harvest:** Abilities marked (Death's Harvest) feed on deaths; each says which deaths it counts. They are not
 resolved as models are destroyed. At the end of each phase, resolve each one once if one or more of the deaths it
-counts happened in that phase. If three or more did, or one of them was a CHARACTER, MONSTER or VEHICLE model, resolve
-its Bountiful effect instead.
+counts happened in that phase.
 
 ### II. The Edicts of Nagash
 
@@ -53,7 +52,7 @@ battle round, and that Edict becomes Suspended.
 
 **Edict of Resurrection**
 - *Passive — The Dead Shall Rise (Death's Harvest: enemy models destroyed within your Dominion):* Select one friendly unit
-  within your Dominion; that unit heals 1. Bountiful: it heals 3 instead.
+  within your Dominion; that unit heals 1.
 - *Burning — Legion Reborn:* Select up to three friendly units that were destroyed within your Dominion, excluding
   CHARACTER, MONSTER and VEHICLE units. For each of those units, add a new unit to your army that is identical to it,
   at its starting strength and with the same wargear, excluding any attached CHARACTER models. Place those new units
@@ -189,7 +188,7 @@ Unit composition: 1 Bone-tithe Collector.
 
 - **Indomitable** (Ossiarch universal ability).
 - **Collection of the Tithe (Death's Harvest: models destroyed within your Dominion within 6" of this model):** The unit this
-  model is leading heals 1. Bountiful: it heals 2 instead.
+  model is leading heals 1.
 - **Unpaid Tithe:** While this model is leading a unit, add 1 to the OC characteristic of models in that unit.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS
 
@@ -210,7 +209,7 @@ Unit composition: 1 Mortisan Boneshaper.
 
 - **Indomitable** (Ossiarch universal ability).
 - **Reconstitution (Death's Harvest: models destroyed within your Dominion within 6" of this model):** Select one
-  friendly OSSIARCH INFANTRY unit within 6" of this model; that unit heals 1. Bountiful: it heals D3 instead.
+  friendly OSSIARCH INFANTRY unit within 6" of this model; that unit heals 1.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ IMMORTIS GUARD ■ MORTIS REAPERS
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -251,7 +250,7 @@ Unit composition: 1 Mortisan Soulreaper.
 
 - **Indomitable** (Ossiarch universal ability).
 - **Soul Rend (Death's Harvest: models destroyed within your Dominion within 6" of this model):** Select one enemy unit
-  within 12" of this model; that unit suffers 1 mortal wound. Bountiful: it suffers D3 mortal wounds instead.
+  within 12" of this model; that unit suffers 1 mortal wound.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS ■ IMMORTIS GUARD
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -414,7 +413,7 @@ Unit composition: 1 Mortis Hekatos and 4 Mortis Reapers.
 
 - **Indomitable** (Ossiarch universal ability).
 - **Reapers of the Dominion (Death's Harvest: models destroyed within your Dominion within 12" of this unit):** This unit gains
-  1 Reaping token. Bountiful: it gains 2 instead. It can hold at most 3 Reaping tokens; any more are lost. At the start of your
+  1 Reaping token. It can hold at most 3 Reaping tokens; any more are lost. At the start of your
   Shooting phase or of the Fight phase, you can spend any number of this unit's Reaping tokens. For each one, add 1 to
   the A characteristic of the ranged weapons (Shooting phase) or melee weapons (Fight phase) equipped by models in this
   unit until the end of the phase.
@@ -508,8 +507,8 @@ Unit composition: 1 Gothizzar Harvester.
 | 8" | 9 | 2+ | 12 | 6+ | 3 | 4+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Bone Harvest (Death's Harvest: enemy models destroyed within 12" of this unit):** This unit gains 1 Bone token. Bountiful:
-  it gains 3 instead. It can hold at most 6 Bone tokens; any more are lost.
+- **Bone Harvest (Death's Harvest: enemy models destroyed within 12" of this unit):** This unit gains 1 Bone token.
+  It can hold at most 6 Bone tokens; any more are lost.
 - **Reconstitute the Legion:** At the end of your Command phase, you can spend Bone tokens. For each one, select one
   friendly OSSIARCH INFANTRY unit within 12" of this unit; that unit heals 1.
 - **Endless Reconstruction:** At the end of your Command phase, if this model has lost wounds, you can spend 3 Bone
@@ -628,7 +627,7 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 ## Decisions
 
 - **Death's Harvest (end-of-phase checks):** healing, token and mortal-wound abilities that fed on each death resolve once
-  at the end of each phase, with a Bountiful effect on 3+ deaths or a CHARACTER, MONSTER or VEHICLE kill. Buffs that
+  at the end of each phase if any death they count happened, the same however many died. Buffs that
   must act during the phase stay "the first time each phase" (Mortek Liege, Soulmason, Ossifector). The Dead Shall Rise
   no longer needs the healed unit within 12" of the kill, only within your Dominion.
 - Held until play testing: one Harvest heal per unit per phase; Legion Reborn returning up to three units; a mounted
