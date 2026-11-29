@@ -23,6 +23,8 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
   datasheet (shown in New Recruit as "Faction: Legions of the Dead" and "Faction: Ossiarch", as Space Marine chapters
   are). The Army Faction stays LEGIONS OF THE DEAD.
 - Plus the usual keywords (INFANTRY, BATTLELINE, CHARACTER...) and the datasheet name. No GRENADES.
+- Family keywords, so rules can target a whole family: MORTEK (Wardens, Sentinels, Crawler), KAVALOS (Deathriders,
+  Assault Carrier, Liege-Kavalos), MORTIS (Reapers, Vulture), MORGHAST (Archai, Harbingers).
 
 ## Army rules
 
@@ -124,6 +126,33 @@ Nagash has no Damaged X ability (decided: kept off).
 
 Keywords: MONSTER, CHARACTER, EPIC HERO, FLY, PSYKER, NAGASH. Faction: LEGIONS OF THE DEAD.
 
+## Liege-Kavalos (Character) — 160 pts
+
+Unit composition: 1 Liege-Kavalos.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 7 | 2+ | 6 | 6+ | 2 | 4+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Lord of the Harvest:** The first time in each phase that a model is destroyed within your Dominion (Death's
+  Harvest) while this model is leading a unit, models in that unit have Feel No Pain 5+ until the end of that phase.
+- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ IMMORTIS GUARD
+
+**Wargear ability — Ossiarch Aegis:** Each time an attack is allocated to the bearer, worsen the AP characteristic of
+that attack by 1.
+
+| Melee weapon | Range | A | WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Nadirite Command Blade | Melee | 6 | 2+ | 8 | -2 | 2 | [LETHAL HITS] |
+| Nadirite War Glaive | Melee | 5 | 2+ | 10 | -3 | 3 | [DEVASTATING WOUNDS] |
+| Twin Nadirite Blades | Melee | 9 | 2+ | 6 | -2 | 1 | [SUSTAINED HITS 1] |
+
+Wargear options: this model is equipped with a Nadirite Command Blade and an Ossiarch Aegis; it can replace the
+Nadirite Command Blade with a Nadirite War Glaive or Twin Nadirite Blades.
+
+Keywords: INFANTRY, CHARACTER, KAVALOS, LIEGE-KAVALOS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
 ## Mortek Wardens (Battleline) — 250 pts
 
 Unit composition: 4 Mortek Wardens and 1 Mortek Hekatos.
@@ -163,7 +192,7 @@ Wargear options:
 - The Mortek Hekatos is equipped with an Ossiarch Aegis, a Soulshard Sidearm and one of: Soulrender Glaive, Twin
   Soulcleavers or Nadirite Warmaul.
 
-Keywords: INFANTRY, BATTLELINE, MORTEK WARDENS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+Keywords: INFANTRY, BATTLELINE, MORTEK, MORTEK WARDENS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Mortek Sentinels (Battleline) — 190 pts
 
@@ -194,7 +223,7 @@ Wargear options:
 - The Mortek Hekatos is equipped with an Ossiarch Aegis and one of: Twin Soulcasters, Hekatos Boltspitter or Nadirite
   Annihilator.
 
-Keywords: INFANTRY, BATTLELINE, MORTEK SENTINELS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+Keywords: INFANTRY, BATTLELINE, MORTEK, MORTEK SENTINELS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Immortis Guard — 330 pts
 
@@ -269,7 +298,7 @@ Unit composition: 1 Mortis Hekatos and 4 Mortis Reapers.
 Wargear options: every model in this unit is equipped with Reaper Blades, or every model with Soulshard Rifles. The
 Mortis Hekatos uses the same profile and weapons.
 
-Keywords: INFANTRY, MORTIS REAPERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+Keywords: INFANTRY, MORTIS, MORTIS REAPERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Kavalos Deathriders — 240 pts (3 models), 310 pts (4 models)
 
@@ -300,7 +329,7 @@ Wargear options:
 - Each model is equipped with one bike-mounted weapon: Twin-linked Soulshard Repeaters (default), Twin-linked Nadirite
   Carbines or Twin-linked Deathspitters. (The datasheet leaves the final selection open; see open points.)
 
-Keywords: MOUNTED, KAVALOS DEATHRIDERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+Keywords: MOUNTED, KAVALOS, KAVALOS DEATHRIDERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Morghast Archai — 340 pts (2 models), 680 pts (4 models)
 
@@ -387,7 +416,7 @@ Unit composition: 1 Mortek Crawler.
 | Twin-linked Soulshard Cannons | 30" | 6 | 3+ | 8 | -2 | 2 | [TWIN-LINKED] |
 | Crushing Treads | Melee | 6 | 4+ | 8 | -1 | 2 | [EXTRA ATTACKS] |
 
-Keywords: VEHICLE, TANK, MORTEK CRAWLER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+Keywords: VEHICLE, TANK, MORTEK, MORTEK CRAWLER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Mortis Vulture — 270 pts
 
@@ -413,7 +442,7 @@ Transport: this model has a transport capacity of 10 OSSIARCH INFANTRY models.
 | Nadirite Rotary Cannon | 24" | 12 | 3+ | 6 | -1 | 1 | [SUSTAINED HITS 1] |
 | Nadirite Hunter Missiles | 48" | 2 | 3+ | 12 | -3 | D3+3 | [ONE SHOT] |
 
-Keywords: VEHICLE, AIRCRAFT, FLY, TRANSPORT, MORTIS VULTURE. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+Keywords: VEHICLE, AIRCRAFT, FLY, TRANSPORT, MORTIS, MORTIS VULTURE. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 (11e AIRCRAFT: it starts in strategic reserves, can only make ingress moves, and returns to strategic reserves at
 the end of your opponent's turn, taking any embarked units with it.)
@@ -439,7 +468,7 @@ Transport: this model has a transport capacity of 10 OSSIARCH INFANTRY models.
 | Nadirite Defence Repeaters | 24" | 8 | 3+ | 5 | -1 | 1 | [RAPID FIRE 4] |
 | Armoured Hull | Melee | 4 | 4+ | 8 | -1 | 2 | - |
 
-Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS ASSAULT CARRIER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT CARRIER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 (As a Dedicated Transport it must start the battle with a unit embarked.)
 
 ## Open points
@@ -451,7 +480,10 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS ASSAULT CARRIER.
   Deathriders 3–4, Morghasts 2 or 4, Gothizzar Harvester 1; say if any others can be larger.
 - Kavalos Deathriders' bike-mounted weapon: built as a choice of the three profiles for each model (default
   Soulshard Repeaters) until you settle it.
-- Which characters can lead the Immortis Guard (and the Mortek units) comes with the characters.
+- Leaders so far: the Liege-Kavalos leads Mortek Wardens or Immortis Guard.
+- Only Nagash has Necromantic Dominion so far, so Death's Harvest (and Lord of the Harvest, Reaping tokens) works
+  near Nagash, around objectives you control and around Crawler markers. Say if characters such as the Liege-Kavalos
+  should also be sources.
 - Sentinels can field two Nadirite Annihilators (one Sentinel and the Hekatos); the Hekatos' Annihilator is BS 3+ as
   printed, not 2+ like his other weapons. Kept as written.
 
@@ -469,6 +501,9 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS ASSAULT CARRIER.
   different rules cannot share a name in New Recruit).
 - Reaping tokens are capped at 3 per unit: uncapped, a unit near a big kill (or Nagash's 18" Dominion) gained a
   token per model destroyed, friendly or enemy, and added that many attacks to every model.
+- Immortis Guard's Soulbound Guardians gives Feel No Pain 5+ to a CHARACTER unit within 3"; with a Liege-Kavalos
+  attached, the whole attached unit is a CHARACTER unit, so the Immortis Guard themselves get it too (on top of -1
+  Damage, T8, 2+/4+). Kept as written.
 - Mortis Vulture, Grav-chute Assault: written as "after it has made a Normal move", but an 11e AIRCRAFT can only make
   ingress moves, so it could never trigger. It now triggers after its ingress move: the unit makes an assault
   disembark (3" of the Vulture, which itself arrives more than 8" from enemies) and can still charge, instead of the
