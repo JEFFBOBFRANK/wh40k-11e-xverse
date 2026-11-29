@@ -1,7 +1,9 @@
 # Needler overhaul (built in revision 73)
 
 Built in revision 73 with option C, the model's own BS, an 18" Needler and the 36" Needle Rifle (the answers to
-Part 3). The rest of this page is the proposal as it was written.
+Part 3). Revision 74 keeps [ANTI-INFANTRY 2+] on every needle weapon and moves Supercombine to critical hits (each
+critical hit adds 1 mortal wound, whether or not it wounds). One Needler at BS 3+ then averages 1.77 damage on 5
+Marines (Plasma Rifle 0.90) and 1.03 on a T10 vehicle (0.44); with [ANTI-INFANTRY 4+] it would be 1.37 and 1.01. The rest of this page is the proposal as it was written.
 
 Status before revision 73: Supercombine was dropped in revision 60. Every Needler-family weapon still has its codex profile: S1, AP0,
 [ANTI-INFANTRY 2+] and [SUSTAINED HITS 3-4]. That profile is about 1.7 times a Plasma Rifle against infantry and does

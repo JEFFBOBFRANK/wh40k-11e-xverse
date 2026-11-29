@@ -92,7 +92,7 @@ Each Sergeant's entry shows the Caste Doctrines it can issue. The Doctrines of e
 
 ## Supercombine
 
-Each time an attack made with a Supercombine weapon scores a critical wound, the target suffers 1 mortal wound in addition to that attack's normal damage. These mortal wounds are inflicted after the normal damage of those attacks.
+Each time an attack made with a Supercombine weapon scores a critical hit, the target suffers 1 mortal wound, whether or not that attack wounds. These mortal wounds are inflicted after the normal damage of those attacks.
 
 ## Plasma
 
