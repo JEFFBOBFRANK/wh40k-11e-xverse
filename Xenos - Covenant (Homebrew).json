@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 47,
+    "revision": 48,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -57859,7 +57859,21 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "After this model makes an ingress move, it can make a normal move of up to 8\", but cannot end that move within 6\" of any enemy model."
+                "$text": "After this model makes an ingress move, it can make a normal move of up to 8\", even though it is an AIRCRAFT, but it cannot end that move within 6\" of any enemy model."
+              }
+            ]
+          },
+          {
+            "id": "3650-2551-4046-51ca",
+            "name": "Dropship Assault",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can make ingress moves from the first battle round. It counts toward your strategic reserves points limit, but units embarked within it do not. Each time a unit disembarks from this model, it makes an assault disembark move, it must be set up more than 6\" horizontally from all enemy units, and it is still eligible to declare a charge this turn."
               }
             ]
           },
@@ -57901,7 +57915,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Keywords: Vehicle, Fly, Frame, Transport, Dedicated Transport, Spirit. Faction: Covenant."
+                "$text": "Keywords: Vehicle, Aircraft, Fly, Frame, Transport, Dedicated Transport, Spirit. Faction: Covenant."
               }
             ]
           }
@@ -58082,6 +58096,13 @@
             "name": "Vehicle",
             "id": "eae1-d1f1-59f4-9a6b",
             "targetId": "dbd4-63-af05-998",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Aircraft",
+            "id": "2858-4163-15b5-813a",
+            "targetId": "63f1-e6e8-f6f6-a4f0",
             "primary": false,
             "hidden": false
           },
@@ -61599,7 +61620,21 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "After this model makes an ingress move, it can make a normal move of up to 8\", but cannot end that move within 6\" of any enemy model."
+                "$text": "After this model makes an ingress move, it can make a normal move of up to 8\", even though it is an AIRCRAFT, but it cannot end that move within 6\" of any enemy model."
+              }
+            ]
+          },
+          {
+            "id": "9b1b-9e55-e7c5-4a60",
+            "name": "Dropship Assault",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can make ingress moves from the first battle round. It counts toward your strategic reserves points limit, but units embarked within it do not. Each time a unit disembarks from this model, it makes an assault disembark move, it must be set up more than 6\" horizontally from all enemy units, and it is still eligible to declare a charge this turn."
               }
             ]
           },
@@ -61655,7 +61690,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Keywords: Vehicle, Fly, Frame, Transport, Phantom. Faction: Covenant."
+                "$text": "Keywords: Vehicle, Aircraft, Fly, Frame, Transport, Phantom. Faction: Covenant."
               }
             ]
           }
@@ -61830,6 +61865,13 @@
             "id": "6c80-6249-51c5-6841",
             "targetId": "dbd4-63-af05-998",
             "primary": true,
+            "hidden": false
+          },
+          {
+            "name": "Aircraft",
+            "id": "0f45-e278-abe8-2eb7",
+            "targetId": "63f1-e6e8-f6f6-a4f0",
+            "primary": false,
             "hidden": false
           },
           {

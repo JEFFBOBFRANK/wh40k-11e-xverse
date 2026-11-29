@@ -238,6 +238,21 @@ Each keeps its own weapons and abilities (Phantom: 3x Medium Plasma Cannon, Supp
 Cannon, Gravity-Lift Screen). Revision 46: the Spirit is the Dedicated Transport (it must start the battle with a
 unit embarked) and the Phantom is an ordinary VEHICLE.
 
+## Dropships as aircraft (revision 48)
+
+The Phantom and the Spirit are AIRCRAFT (VEHICLE, AIRCRAFT, FLY, TRANSPORT; the Spirit is still the Dedicated
+Transport). They stay aircraft for the whole battle: they start in strategic reserves with their passengers, arrive by
+ingress move, and go back to strategic reserves at the end of your opponent's turn, taking anyone still aboard.
+
+- **Dropship Assault:** they can make ingress moves from the first battle round. The ship counts toward the strategic
+  reserves points limit; its passengers do not. Each unit that disembarks makes an assault disembark move, must be set
+  up more than 6" from all enemy units, and can still charge that turn.
+- **Rapid Aerial Insertion:** after its ingress move, the ship can make a normal move of up to 8", even though it is an
+  AIRCRAFT, but not end it within 6" of an enemy model.
+- Because they start in strategic reserves, a Phantom can no longer start the battle inside a Lich or Kraken.
+- Fleetborne Invasion's Drop Assault and Hot Drop add nothing for these two any more (Dropship Assault already gives
+  the assault disembark and the charge); they still matter for the Lich.
+
 ## Counted weapons (revision 41)
 
 A model with several identical weapons now has that many of one weapon, as on the official Land Raider ("2x
