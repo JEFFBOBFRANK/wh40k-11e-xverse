@@ -168,8 +168,8 @@ Unit composition: 1 Ossiarch Herald.
   unit.
 - **The Conquered Serve:** While this model is leading a unit, each time a model in that unit makes an attack that
   targets an enemy unit within 12" of this model, you can re-roll the hit roll if it is a 1.
-- **Imperial Decree:** Once per battle round, when you use a Stratagem, if this model is on the battlefield, reduce the
-  CP cost of that Stratagem by 1CP.
+- **Imperial Decree:** Once per battle round for your army (however many Heralds it has), when you use a Stratagem, if
+  this model is on the battlefield, reduce the CP cost of that Stratagem by 1CP.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTEK SENTINELS
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -531,7 +531,7 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   Bone-tithe Collector (Mortek Wardens, Mortis Reapers). One Leader per unit.
 - Dominion sources: every LEGIONS OF THE DEAD CHARACTER (6"; Nagash 18", Ossiarch Herald 8"), objectives you control
   (6") and Mortek Crawler markers (12").
-- Imperial Decree works once per battle round for each Herald, so two Heralds give two 1CP discounts a round.
+- Imperial Decree is once per battle round for the whole army; extra Heralds do not give extra discounts.
 - Sentinels can field two Nadirite Annihilators (one Sentinel and the Hekatos); the Hekatos' Annihilator is BS 3+ as
   printed, not 2+ like his other weapons. Kept as written.
 
