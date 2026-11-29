@@ -231,11 +231,12 @@ The two dropships' stat lines were the wrong way round for their models: the Pha
 
 | | M | T | Sv | W | Ld | OC | SP (regen) | Transport Space | Pts |
 |---|---|---|---|---|---|---|---|---|---|
-| Phantom (Dedicated Transport) | 14" | 11 | 3+ | 16 | 7+ | 5 | 6 (D3+2, Phantom Shield) | 30, at most 2 VEHICLE | 160 |
-| Spirit | 16" | 9 | 3+ | 10 | 7+ | 4 | 4 (D3+1) | 24, at most 1 VEHICLE and 2 MOUNTED | 120 |
+| Phantom | 14" | 11 | 3+ | 16 | 7+ | 5 | 6 (D3+2, Phantom Shield) | 30, at most 2 VEHICLE | 160 |
+| Spirit (Dedicated Transport, revision 46) | 16" | 9 | 3+ | 10 | 7+ | 4 | 4 (D3+1) | 24, at most 1 VEHICLE and 2 MOUNTED | 120 |
 
 Each keeps its own weapons and abilities (Phantom: 3x Medium Plasma Cannon, Suppressive Barrage; Spirit: Heavy Plasma
-Cannon, Gravity-Lift Screen), and the Phantom stays the Dedicated Transport.
+Cannon, Gravity-Lift Screen). Revision 46: the Spirit is the Dedicated Transport (it must start the battle with a
+unit embarked) and the Phantom is an ordinary VEHICLE.
 
 ## Counted weapons (revision 41)
 

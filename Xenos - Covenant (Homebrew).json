@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 45,
+    "revision": 46,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -57901,7 +57901,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Keywords: Vehicle, Fly, Frame, Transport, Spirit. Faction: Covenant."
+                "$text": "Keywords: Vehicle, Fly, Frame, Transport, Dedicated Transport, Spirit. Faction: Covenant."
               }
             ]
           }
@@ -58072,10 +58072,17 @@
         ],
         "categoryLinks": [
           {
+            "name": "Dedicated Transport",
+            "id": "fe24-6af6-8cf7-3aaa",
+            "targetId": "ba07-411c-2832-1f79",
+            "primary": true,
+            "hidden": false
+          },
+          {
             "name": "Vehicle",
             "id": "eae1-d1f1-59f4-9a6b",
             "targetId": "dbd4-63-af05-998",
-            "primary": true,
+            "primary": false,
             "hidden": false
           },
           {
@@ -61648,7 +61655,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Keywords: Vehicle, Fly, Frame, Transport, Dedicated Transport, Phantom. Faction: Covenant."
+                "$text": "Keywords: Vehicle, Fly, Frame, Transport, Phantom. Faction: Covenant."
               }
             ]
           }
@@ -61819,17 +61826,10 @@
         ],
         "categoryLinks": [
           {
-            "name": "Dedicated Transport",
-            "id": "cc83-546a-6da0-2f53",
-            "targetId": "ba07-411c-2832-1f79",
-            "primary": true,
-            "hidden": false
-          },
-          {
             "name": "Vehicle",
             "id": "6c80-6249-51c5-6841",
             "targetId": "dbd4-63-af05-998",
-            "primary": false,
+            "primary": true,
             "hidden": false
           },
           {
