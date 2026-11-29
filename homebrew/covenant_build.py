@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 58
+REVISION = 59
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -405,7 +405,8 @@ class Builder:
                     "■ " + t.strip().upper() for t in re.split(r",\s*", m.group(1)) if t.strip())
                 if m.group(2).strip():
                     body += "\n\n" + m.group(2).strip()
-                add_ability(node, self.system, "Leader", body)
+                support = any(a["name"] == "Core" and re.search(r"\bSupport\b", a["text"]) for a in ds["abilities"])
+                add_ability(node, self.system, "Support" if support else "Leader", body)
         if ds["rules_notes"]:
             add_ability(node, self.system, "Rules Notes", " ".join(ds["rules_notes"]))
         if ds["transport"]:
@@ -625,10 +626,15 @@ class Builder:
                 ve["selectionEntryGroups"] = [self.choice_group(vid, v["choice"], ds)]
             limit_max = high
             if v["per"]:
-                limit_max = v["count"] * (high // v["per"])
+                limit_max = 0  # raised by `count` for every `per` models in the unit (below)
             elif v["count"] is not None:
                 limit_max = v["count"]
             ve["constraints"] = [constraint(nid(vid + ":max"), "max", limit_max)]
+            if v["per"]:  # only what the current size allows is offered, as the Auxiliary slots
+                ve["modifiers"] = [dict(field=ve["constraints"][0]["id"], type="increment", value=v["count"],
+                                        repeats=[dict(childId=cat_id, field="selections", scope=unit_id, shared=True,
+                                                      includeChildSelections=True, value=v["per"], repeats=1,
+                                                      roundUp=False)])]
             variants.append(ve)
             if v["count"] is not None:
                 keys.setdefault(v["key"], dict(per=v["per"], count=v["count"], ids=[], names=[]))
@@ -681,8 +687,10 @@ class Builder:
         opt["id"] = oid
         cap = opt["constraints"][0]
         cap["id"] = nid(oid + ":max")
-        cap["value"] = high
-        opt["modifiers"] = []
+        cap["value"] = 0  # one per model in the unit, as the size allows
+        opt["modifiers"] = [dict(field=cap["id"], type="increment", value=1, repeats=[
+            dict(childId=family_cat, field="selections", scope=node["id"], shared=True, includeChildSelections=True,
+                 value=1, repeats=1, roundUp=False)])]
         for v in variants:
             if v["name"] in spec["exclude"]:
                 opt["modifiers"].append(dict(field=cap["id"], type="increment", value=-1, repeats=[
@@ -939,9 +947,11 @@ class Builder:
             targets = [t.strip() for t in re.split(r",\s*", m.group(1)) if t.strip()]
             missing = [t for t in targets if t not in by_name]
             assert not missing, (unit["name"], missing)
+            support = any(a["name"] == "Core" and re.search(r"\bSupport\b", a["text"]) for a in ds["abilities"])
+            name, label = ("Supporting", "Supported by") if support else ("Leading", "Leader")
             unit["associations"] = [dict(
-                name="Leading", id=nid(unit["id"] + ":Leader"), action="group", childId="unit", childName="unit",
-                includeChildSelections=True, label="Leader", max=1, min=0, scope="force",
+                name=name, id=nid(unit["id"] + ":Leader"), action="group", childId="unit", childName="unit",
+                includeChildSelections=True, label=label, max=1, min=0, scope="force",
                 conditionGroups=[dict(type="or", conditions=[
                     dict(childId=by_name[t]["id"], field="selections", scope="self", type="instanceOf", value=1,
                          shared=True, includeChildSelections=True) for t in targets])])]

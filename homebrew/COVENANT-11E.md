@@ -54,7 +54,9 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
 - **Shields**: a "Shields" table shows SP on the wargear that gives it (e.g. "Sangheili Personal Shield: 2",
   "Wrist Shield: 6") or on the model when no wargear does (vehicles).
 - Wargear that gives an invulnerable save (Combat Shield, Layered Colony Armour) sets it on the stat line.
-- Leaders attach with New Recruit's Leading links, from each datasheet's LEADER list. The Sangheili Honor Guard and Jiralhanae
+- Leaders attach with New Recruit's Leading links, from each datasheet's LEADER list. The Unggoy Deacon and San'Shyuum
+  Advisor are SUPPORT characters (revision 59): they attach with a Supporting link, so a unit can have one Leader and
+  one of them (e.g. a Grunt Cadre led by a Shipmaster and supported by a Deacon). The Sangheili Honor Guard and Jiralhanae
   Entourage are neither Leaders nor Supports (revision 54): their Honor Guard Retinue / Entourage ability joins them to a
   COVENANT CHARACTER unit, or the unit it leads, before the battle (one per unit). In New Recruit this is a "Retinue
   of" link to every Covenant character. The characters are model entries, so since revision 55 the link targets
@@ -242,7 +244,9 @@ Back to the layout before revision 13, with the Sergeant on top of every unit:
    Sangheili Warrior Cadre (revision 54): Sangheili Minors (Storm Rifle and Plasma Pistol) and Minors with Plasma
    Rifles are counters; a Sangheili Minor (Covenant Carbine or Needler) and a Sangheili Major (Plasma Repeater, or Fuel
    Rod +10) are added with "+" and their weapon picked on the model. 1 per 3 models for each special type. Entry IDs
-   follow revisions 38-39, so saved lists keep what they can.
+   follow revisions 38-39, so saved lists keep what they can. Since revision 59 each "1 for every N models" type, and
+   the Marauders' Wrist Shields (1 per model), offers only what the current unit size allows, as the Auxiliary slots
+   do: a 3-model Cadre shows "Sangheili Major (0/1)", a 6-model Cadre "(0/2)".
 3. **Auxiliary**: add an Auxiliary model ("+"), then choose its weapons (Ranged weapon, Sidearm, Melee weapon,
    Wargear) and its Specialist ability on that model. The Auxiliary Slots total still applies.
 
