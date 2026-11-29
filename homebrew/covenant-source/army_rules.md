@@ -38,7 +38,7 @@ At the start of each battle round, if your WARLORD has this ability, gain 1CP.
 
 ## Caste Doctrines
 
-Once per battle round, at the start of any phase, each Sergeant model from your army can issue one Caste Doctrine from its entry to its unit. Unless otherwise stated, a unit can be affected by only one Caste Doctrine at a time.
+Each battle round, each Sergeant model from your army can issue Caste Doctrines from its entry: up to 3 if it is a SANGHEILI Sergeant, up to 2 if it is a JIRALHANAE Sergeant, and 1 otherwise. Each Caste Doctrine is issued at the start of any phase, to the Sergeant model's own unit or to one other friendly COVENANT INFANTRY unit within 6" of it. That unit is affected by that Doctrine as though it contained that Sergeant model. Unless otherwise stated, a unit can be affected by only one Caste Doctrine at a time.
 
 Each Sergeant's entry shows the Caste Doctrines it can issue. The Doctrines of each species follow.
 
