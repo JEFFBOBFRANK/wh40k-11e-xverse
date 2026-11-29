@@ -28,9 +28,9 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   | Auxiliary | Pts | Specialist abilities |
   |---|---|---|
   | Sangheili | 20 | Forward Operative +10, Vengeful Pursuit +10, Remote Destructive Device +10 |
-  | Jiralhanae | 20 | Pack Enforcer free, Sworn Protector (with Personal Shield Generator, SP 3) +15, Stalking Predator +10 |
+  | Jiralhanae | 20 | Pack Enforcer free, Sworn Protector (with Personal Shield Generator, SP 3) +15, Stalking Predator (re-roll charge rolls; was Scouts 6" before revision 82) +10 |
   | Yig-Yar | 10 | Mark the Target +10, Spotter's Nest +15, Trailblazer +10 |
-  | T'vaoan | 20 | Trailblazer +10, Break from the Pack +10 |
+  | T'vaoan | 20 | Hunter's Pounce (charge after falling back; replaced Trailblazer in revision 82) +10, Break from the Pack +10 |
   | Unggoy | 15 | Ammunition Runner free, Forward Infiltration +10, Proximity Detonation +5 |
   | Huragok | 25 | Biological Restoration free, Shield Maintenance +5 |
   | Yanme'e | 5 (revision 80) | Targeting Relay free, Forward Swarm (its unit has Scouts 8") +10 (revision 58), Harrying Swarm (-1 to charge rolls against its unit) free (revision 80) |

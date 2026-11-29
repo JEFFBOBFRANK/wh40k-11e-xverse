@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 81,
+    "revision": 82,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -76491,7 +76491,7 @@
                       {
                         "name": "Description",
                         "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "Models in this model's unit have Scouts 6\"."
+                        "$text": "You can re-roll charge rolls made for this model's unit."
                       }
                     ]
                   }
@@ -80042,15 +80042,15 @@
             "hidden": false,
             "selectionEntries": [
               {
-                "name": "Trailblazer",
-                "id": "baf8-701b-cac3-27ac",
+                "name": "Hunter's Pounce",
+                "id": "ba71-8f6c-a67f-1457",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "0075-699e-6bb8-59a0",
-                    "name": "Trailblazer",
+                    "id": "93b2-caa5-e0ca-ed2d",
+                    "name": "Hunter's Pounce",
                     "hidden": false,
                     "typeId": "703f-1e32-e9bc-f54f",
                     "typeName": "Auxiliary",
@@ -80058,14 +80058,14 @@
                       {
                         "name": "Description",
                         "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "Models in this model's unit have Scouts 6\"."
+                        "$text": "This model's unit is eligible to declare a charge in a turn in which it fell back."
                       }
                     ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "880a-fc2f-44c0-b3d4",
+                    "id": "950c-593d-46cf-c7ba",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
