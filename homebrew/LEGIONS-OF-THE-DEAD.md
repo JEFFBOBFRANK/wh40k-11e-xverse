@@ -235,7 +235,7 @@ Unit composition: 1 Mortisan Soulmason.
 - **Soul Empowerment:** The first time in each phase that a model is destroyed within your Dominion (Death's
   Harvest) while this model is leading a unit, add 1 to the S characteristic of melee weapons equipped by models in
   that unit until the end of the phase.
-- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTEK SENTINELS ■ NECROPOLIS STALKERS
+- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS ■ NECROPOLIS STALKERS
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
@@ -615,12 +615,13 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   Soulshard Repeaters) until you settle it.
 - Leaders so far (one per unit):
   - Mortek Wardens: Liege-Kavalos, Ossiarch Herald, Bone-tithe Collector, all four Mortisans.
-  - Mortek Sentinels: Ossiarch Herald, Mortisan Soulmason, Mortisan Ossifector.
+  - Mortek Sentinels: Ossiarch Herald, Mortisan Ossifector.
   - Immortis Guard: Liege-Kavalos, Mortisan Boneshaper, Soulreaper, Ossifector.
-  - Mortis Reapers: Bone-tithe Collector, Mortisan Boneshaper, Soulreaper.
+  - Mortis Reapers: Bone-tithe Collector, Mortisan Boneshaper, Soulmason, Soulreaper.
   - Necropolis Stalkers: Mortisan Soulmason.
-- Mortek Sentinels have no melee weapon, so a Soulmason leading them adds nothing (and they cannot fight). Give them
-  a melee profile (e.g. a close combat weapon)?
+- The Mortisan Soulmason (+1 S to melee weapons) leads Mortis Reapers instead of Mortek Sentinels, which have no melee
+  weapons. Each leader's ability now does something for every unit it can lead.
+- Mortek Sentinels still have no melee weapon, so they cannot fight; say if they should get one.
 - Dominion sources: every LEGIONS OF THE DEAD CHARACTER (6"; Nagash 18", Ossiarch Herald 8"), objectives you control
   (6") and Mortek Crawler markers (12").
 - Imperial Decree follows the Captain's Rites of Battle: once per battle round for the whole army, and only for a
