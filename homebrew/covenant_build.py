@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 53
+REVISION = 54
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -629,7 +629,7 @@ class Builder:
             if v["count"] is not None:
                 keys.setdefault(v["key"], dict(per=v["per"], count=v["count"], ids=[], names=[]))
                 keys[v["key"]]["ids"].append(vid)
-                keys[v["key"]]["names"].append(v["name"])
+                keys[v["key"]]["names"].append(" or ".join(v["choice"]["options"]) if v.get("choice") else v["name"])
             # each special model replaces a plain one
             for limit_id in ((mins["id"], maxs["id"]) if low != high else (maxs["id"],)):
                 base.setdefault("modifiers", []).append(dict(field=limit_id, type="increment", value=-1, repeats=[
@@ -934,14 +934,14 @@ class Builder:
                 conditionGroups=[dict(type="or", conditions=[
                     dict(childId=by_name[t]["id"], field="selections", scope="self", type="instanceOf", value=1,
                          shared=True, includeChildSelections=True) for t in targets])])]
-        # Retinues join a COVENANT CHARACTER before the battle (Honor Guard Retinue, Entourage Bodyguard): New Recruit's
-        # Supporting link to every Character datasheet, as the Skaven Supports, optional
+        # Retinues join a COVENANT CHARACTER (or the unit it leads) before the battle; not a Leader or Support. A custom
+        # New Recruit link, like the Astra Militarum's Loyal Protector (Nork Deddog), optional
         characters = [u for u in units if "Character" in self.data[u["name"]]["keywords"]]
         for name in RETINUES:
             unit = by_name[name]
             unit.setdefault("associations", []).append(dict(
-                name="Supporting", id=nid(unit["id"] + ":Support"), action="group", childId="unit", childName="unit",
-                includeChildSelections=True, label="Support", max=1, min=0, scope="force",
+                name="Retinue", id=nid(unit["id"] + ":Retinue"), action="group", childId="unit", childName="unit",
+                includeChildSelections=True, label="Retinue of", max=1, min=0, scope="force",
                 defaultSelectionEntryId="none",
                 conditionGroups=[dict(type="or", conditions=[
                     dict(childId=c["id"], field="selections", scope="self", type="instanceOf", value=1, shared=True,

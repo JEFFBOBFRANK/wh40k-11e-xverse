@@ -46,8 +46,9 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   "Wrist Shield: 6") or on the model when no wargear does (vehicles).
 - Wargear that gives an invulnerable save (Combat Shield, Layered Colony Armour) sets it on the stat line.
 - Leaders attach with New Recruit's Leading links, from each datasheet's LEADER list. The Sangheili Honor Guard and Jiralhanae
-  Entourage attach to any COVENANT CHARACTER with a Supporting link (revision 50), as their Honor Guard Retinue and
-  Bodyguard abilities say; it is optional. Shipmaster and
+  Entourage are neither Leaders nor Supports (revision 54): their Honor Guard Retinue / Entourage ability joins them to a
+  COVENANT CHARACTER unit, or the unit it leads, before the battle (one per unit). In New Recruit this is a "Retinue"
+  link to every Covenant character, like the Astra Militarum's Loyal Protector. Shipmaster and
   Fieldmaster can add their Ultra, up to 3 Sangheili Warriors and up to 2 Unggoy Auxiliaries.
 - Copy limits: Epic Heroes 1, Battleline 6, others 3. Every CHARACTER has a Warlord option.
 - Chosen of the Hierarchs (army rule, as EC's Sublime Strategist): +1CP at the start of each battle round if your
@@ -215,10 +216,10 @@ Back to the layout before revision 13, with the Sergeant on top of every unit:
 
 1. **Sergeant**: one optional choice; its weapon choices open underneath.
 2. **Models**: the unit's model counter, plus model types with other weapons (up to 1 for every 3 models). The
-   Sangheili Warrior Cadre uses two ranks (revision 53), each with a plain counter and a "+" entry whose weapon is
-   picked on the model: Sangheili Minor (Storm Rifle and Plasma Pistol) and Minor (Carbine or Needler); Sangheili
-   Major (2 Plasma Rifles) and Major (Plasma Repeater, or Fuel Rod +10). 1 per 3 models for each special type. Entry
-   IDs follow revisions 38-39, so saved lists keep what they can.
+   Sangheili Warrior Cadre (revision 54): Sangheili Minors (Storm Rifle and Plasma Pistol) and Minors with Plasma
+   Rifles are counters; a Sangheili Minor (Covenant Carbine or Needler) and a Sangheili Major (Plasma Repeater, or Fuel
+   Rod +10) are added with "+" and their weapon picked on the model. 1 per 3 models for each special type. Entry IDs
+   follow revisions 38-39, so saved lists keep what they can.
 3. **Auxiliary**: add an Auxiliary model ("+"), then choose its weapons (Ranged weapon, Sidearm, Melee weapon,
    Wargear) and its Specialist ability on that model. The Auxiliary Slots total still applies.
 

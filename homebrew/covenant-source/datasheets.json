@@ -2930,7 +2930,7 @@
    },
    {
     "name": "Honor Guard Retinue",
-    "text": "Before the battle, this unit can be attached to one COVENANT CHARACTER model. That model becomes part of this unit. This does not count as that Character having joined a unit; it can still be attached to an eligible bodyguard unit, in which case this Honor Guard also joins that unit."
+    "text": "At the start of the Declare Battle Formations step, this unit can join one friendly COVENANT CHARACTER unit from your army. If that CHARACTER is leading a unit, this unit joins that attached unit instead. This unit then counts as part of that unit for the rest of the battle, and that unit's starting strength increases accordingly. This is not a Leader or Support ability: it does not use up that unit's Leader or Support. A unit can have only one Sangheili Honor Guard or Jiralhanae Entourage unit joined to it."
    }
   ],
   "keywords": [
@@ -3255,8 +3255,12 @@
     "text": "Feel No Pain 6+"
    },
    {
+    "name": "Entourage",
+    "text": "At the start of the Declare Battle Formations step, this unit can join one friendly COVENANT CHARACTER unit from your army. If that CHARACTER is leading a unit, this unit joins that attached unit instead. This unit then counts as part of that unit for the rest of the battle, and that unit's starting strength increases accordingly. This is not a Leader or Support ability: it does not use up that unit's Leader or Support. A unit can have only one Sangheili Honor Guard or Jiralhanae Entourage unit joined to it."
+   },
+   {
     "name": "Bodyguard",
-    "text": "Before the battle, this unit can be attached to one friendly COVENANT CHARACTER unit. While that unit contains a CHARACTER model, subtract 1 from wound rolls for attacks that target it. These models are not Leaders and do not prevent the CHARACTER from joining another eligible unit."
+    "text": "While this unit contains a CHARACTER model, subtract 1 from wound rolls for attacks that target it."
    }
   ],
   "keywords": [

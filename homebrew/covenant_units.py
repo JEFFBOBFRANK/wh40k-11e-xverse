@@ -134,17 +134,17 @@ UNITS = {
 
     # Infantry
     "Sangheili Warrior Cadre": U(
-        # Classes (revision 53): each rank has a plain counter and a "+" entry whose weapon is picked on the model.
-        # Sangheili Minor (Storm Rifle) and Minor (Carbine or Needler); Sangheili Major (2 Plasma Rifles) and Major
-        # (Repeater or Fuel Rod). Entry IDs follow the earlier names so saved lists keep their models.
+        # Classes (revision 54): Sangheili Minors (Storm Rifle) and Minors with Plasma Rifles are counters; a Sangheili
+        # Minor (Carbine or Needler) and a Sangheili Major (Repeater or Fuel Rod) are added with "+" and their weapon
+        # picked on the model. Entry IDs follow the earlier names so saved lists keep their models.
         [M("Sangheili Minor", (3, 6), ["Plasma Pistol", "Storm Rifle", SANG_CCW], gear=["Sangheili Personal Shield"],
            id_name="Sangheili Warrior", plural="Sangheili Warriors", variants=[
-               V("Sangheili Minor (Carbine or Needler)", ["Plasma Pistol", SANG_CCW], per=3, count=1, key="carbine",
+               V("Sangheili Minor with Plasma Rifles", ["2 Plasma Rifles", SANG_CCW], per=3, count=1, key="rifles",
+                 id_name="Sangheili Warrior with Plasma Rifles"),
+               V("Sangheili Minor", ["Plasma Pistol", SANG_CCW], per=3, count=1, key="carbine",
                  choice=C("Ranged weapon", ["Covenant Carbine", "Needler"]),
                  id_name="Sangheili Warrior with Carbine or Needler"),
-               V("Sangheili Major", ["2 Plasma Rifles", SANG_CCW], per=3, count=1, key="rifles",
-                 id_name="Sangheili Warrior with Plasma Rifles"),
-               V("Sangheili Major (Repeater or Fuel Rod)", ["Plasma Pistol", SANG_CCW], per=3, count=1, key="heavy",
+               V("Sangheili Major", ["Plasma Pistol", SANG_CCW], per=3, count=1, key="heavy",
                  choice=C("Ranged weapon", ["Plasma Repeater", "Fuel Rod"], costs={"Fuel Rod": 10}),
                  id_name="Sangheili Warrior with Repeater or Fuel Rod")])],
         sizes=[3, 6], prices=[50, 100], exact=False, sergeants=["Sangheili Ultra"],

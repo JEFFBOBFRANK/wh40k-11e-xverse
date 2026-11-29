@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 53,
+    "revision": 54,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -300,13 +300,13 @@
         "hidden": true
       },
       {
-        "name": "Count: Sangheili Warrior Cadre - carbine",
-        "id": "cf82-a176-bdc3-a30c",
+        "name": "Count: Sangheili Warrior Cadre - rifles",
+        "id": "211d-265d-fbaf-aa27",
         "hidden": true
       },
       {
-        "name": "Count: Sangheili Warrior Cadre - rifles",
-        "id": "211d-265d-fbaf-aa27",
+        "name": "Count: Sangheili Warrior Cadre - carbine",
+        "id": "cf82-a176-bdc3-a30c",
         "hidden": true
       },
       {
@@ -25743,7 +25743,7 @@
                     "value": -1,
                     "repeats": [
                       {
-                        "childId": "a5d8-4299-b504-2cc9",
+                        "childId": "1907-f4ce-2453-62bf",
                         "field": "selections",
                         "scope": "34a6-ed21-1b15-55ed",
                         "shared": true,
@@ -25760,7 +25760,7 @@
                     "value": -1,
                     "repeats": [
                       {
-                        "childId": "a5d8-4299-b504-2cc9",
+                        "childId": "1907-f4ce-2453-62bf",
                         "field": "selections",
                         "scope": "34a6-ed21-1b15-55ed",
                         "shared": true,
@@ -25777,7 +25777,7 @@
                     "value": -1,
                     "repeats": [
                       {
-                        "childId": "1907-f4ce-2453-62bf",
+                        "childId": "a5d8-4299-b504-2cc9",
                         "field": "selections",
                         "scope": "34a6-ed21-1b15-55ed",
                         "shared": true,
@@ -25794,7 +25794,7 @@
                     "value": -1,
                     "repeats": [
                       {
-                        "childId": "1907-f4ce-2453-62bf",
+                        "childId": "a5d8-4299-b504-2cc9",
                         "field": "selections",
                         "scope": "34a6-ed21-1b15-55ed",
                         "shared": true,
@@ -25842,7 +25842,315 @@
                 ]
               },
               {
-                "name": "Sangheili Minor (Carbine or Needler)",
+                "name": "Sangheili Minor with Plasma Rifles",
+                "id": "1907-f4ce-2453-62bf",
+                "type": "model",
+                "hidden": false,
+                "import": true,
+                "selectionEntries": [
+                  {
+                    "name": "Plasma Rifle",
+                    "id": "8fa8-1b9a-bfc7-6a9a",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "3856-a187-f746-4f89",
+                        "name": "Plasma Rifle",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc",
+                            "$text": "15\""
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Assault, Pistol, Plasma (AP1)"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "e95b-6cb9-2716-c052",
+                        "type": "min",
+                        "value": 2,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "d9de-4ecc-1271-b70b",
+                        "type": "max",
+                        "value": 2,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "id": "1ce9-2920-c8bc-b4de",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "5573-8ea2-0428-cb3c",
+                        "name": "Pistol",
+                        "targetId": "8bf7-8812-923d-29e4",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "b061-95e4-b927-4a43",
+                        "name": "Plasma",
+                        "targetId": "96fc-ca3e-b5fb-a002",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sangheili Close Combat Weapon",
+                    "id": "5741-5acd-4525-2063",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "5759-5254-8928-2aef",
+                        "name": "Sangheili Close Combat Weapon",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "aa65-eeaa-6b73-2888",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "3cf6-0bdf-c08a-f31d",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Sangheili Personal Shield",
+                    "id": "7b44-a36d-1695-933e",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "f4f8-2dfc-5376-271c",
+                        "name": "Sangheili Personal Shield",
+                        "hidden": false,
+                        "typeId": "9cc3-6d83-4dd3-9b64",
+                        "typeName": "Abilities",
+                        "characteristics": [
+                          {
+                            "name": "Description",
+                            "typeId": "9b8f-694b-e5e-b573",
+                            "$text": "The bearer has a starting SP value of 2."
+                          }
+                        ]
+                      },
+                      {
+                        "id": "d205-9b01-55e1-6dde",
+                        "name": "Sangheili Personal Shield",
+                        "hidden": false,
+                        "typeId": "6f69-e28a-7643-db6f",
+                        "typeName": "Shields",
+                        "characteristics": [
+                          {
+                            "name": "SP",
+                            "typeId": "de31-d72e-cbc6-9c6e",
+                            "$text": "2"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "7723-0ad4-e81c-6ad5",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "d94b-f7af-7857-28b1",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "id": "4313-b841-eb88-b6e3",
+                    "name": "Sangheili Minor with Plasma Rifles",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "typeId": "e703-ecb6-5ce7-aec1",
+                        "$text": "7\""
+                      },
+                      {
+                        "name": "T",
+                        "typeId": "d29d-cf75-fc2d-34a4",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "Sv",
+                        "typeId": "450-a17e-9d5e-29da",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "W",
+                        "typeId": "750a-a2ec-90d3-21fe",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "LD",
+                        "typeId": "58d2-b879-49c7-43bc",
+                        "$text": "6+"
+                      },
+                      {
+                        "name": "OC",
+                        "typeId": "bef7-942a-1a23-59f8",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "InSv",
+                        "typeId": "55a7-5b54-c60d-11dc",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "count",
+                    "id": "ca34-460a-608d-1e75",
+                    "targetId": "6b96-01ba-d300-b708",
+                    "primary": false,
+                    "hidden": false
+                  },
+                  {
+                    "name": "count",
+                    "id": "88ae-bdff-6968-2963",
+                    "targetId": "211d-265d-fbaf-aa27",
+                    "primary": false,
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "e386-f68d-2fb4-6ae3",
+                    "type": "max",
+                    "value": 2,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "name": "Sangheili Minor",
                 "id": "a5d8-4299-b504-2cc9",
                 "type": "model",
                 "hidden": false,
@@ -26071,7 +26379,7 @@
                 "profiles": [
                   {
                     "id": "a173-45c8-ec4f-ddee",
-                    "name": "Sangheili Minor (Carbine or Needler)",
+                    "name": "Sangheili Minor",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
@@ -26341,314 +26649,6 @@
               },
               {
                 "name": "Sangheili Major",
-                "id": "1907-f4ce-2453-62bf",
-                "type": "model",
-                "hidden": false,
-                "import": true,
-                "selectionEntries": [
-                  {
-                    "name": "Plasma Rifle",
-                    "id": "8fa8-1b9a-bfc7-6a9a",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "3856-a187-f746-4f89",
-                        "name": "Plasma Rifle",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc",
-                            "$text": "15\""
-                          },
-                          {
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "3"
-                          },
-                          {
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e",
-                            "$text": "3+"
-                          },
-                          {
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3",
-                            "$text": "6"
-                          },
-                          {
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15",
-                            "$text": "-2"
-                          },
-                          {
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3",
-                            "$text": "1"
-                          },
-                          {
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Assault, Pistol, Plasma (AP1)"
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "e95b-6cb9-2716-c052",
-                        "type": "min",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "d9de-4ecc-1271-b70b",
-                        "type": "max",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "id": "1ce9-2920-c8bc-b4de",
-                        "name": "Assault",
-                        "targetId": "fc8a-8c24-bae9-cc1c",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "5573-8ea2-0428-cb3c",
-                        "name": "Pistol",
-                        "targetId": "8bf7-8812-923d-29e4",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "b061-95e4-b927-4a43",
-                        "name": "Plasma",
-                        "targetId": "96fc-ca3e-b5fb-a002",
-                        "type": "rule",
-                        "hidden": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Sangheili Close Combat Weapon",
-                    "id": "5741-5acd-4525-2063",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "5759-5254-8928-2aef",
-                        "name": "Sangheili Close Combat Weapon",
-                        "hidden": false,
-                        "typeId": "8a40-4aaa-c780-9046",
-                        "typeName": "Melee Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "typeId": "914c-b413-91e3-a132",
-                            "$text": "Melee"
-                          },
-                          {
-                            "name": "A",
-                            "typeId": "2337-daa1-6682-b110",
-                            "$text": "3"
-                          },
-                          {
-                            "name": "WS",
-                            "typeId": "95d1-95f-45b4-11d6",
-                            "$text": "3+"
-                          },
-                          {
-                            "name": "S",
-                            "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
-                          },
-                          {
-                            "name": "AP",
-                            "typeId": "41a0-1301-112a-e2f2",
-                            "$text": "-1"
-                          },
-                          {
-                            "name": "D",
-                            "typeId": "3254-9fe6-d824-513e",
-                            "$text": "1"
-                          },
-                          {
-                            "name": "Keywords",
-                            "typeId": "893f-9000-ccf7-648e",
-                            "$text": "-"
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "aa65-eeaa-6b73-2888",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "3cf6-0bdf-c08a-f31d",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Sangheili Personal Shield",
-                    "id": "7b44-a36d-1695-933e",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "f4f8-2dfc-5376-271c",
-                        "name": "Sangheili Personal Shield",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has a starting SP value of 2."
-                          }
-                        ]
-                      },
-                      {
-                        "id": "d205-9b01-55e1-6dde",
-                        "name": "Sangheili Personal Shield",
-                        "hidden": false,
-                        "typeId": "6f69-e28a-7643-db6f",
-                        "typeName": "Shields",
-                        "characteristics": [
-                          {
-                            "name": "SP",
-                            "typeId": "de31-d72e-cbc6-9c6e",
-                            "$text": "2"
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "7723-0ad4-e81c-6ad5",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "d94b-f7af-7857-28b1",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  }
-                ],
-                "profiles": [
-                  {
-                    "id": "4313-b841-eb88-b6e3",
-                    "name": "Sangheili Major",
-                    "hidden": false,
-                    "typeId": "c547-1836-d8a-ff4f",
-                    "typeName": "Unit",
-                    "characteristics": [
-                      {
-                        "name": "M",
-                        "typeId": "e703-ecb6-5ce7-aec1",
-                        "$text": "7\""
-                      },
-                      {
-                        "name": "T",
-                        "typeId": "d29d-cf75-fc2d-34a4",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "Sv",
-                        "typeId": "450-a17e-9d5e-29da",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "W",
-                        "typeId": "750a-a2ec-90d3-21fe",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "LD",
-                        "typeId": "58d2-b879-49c7-43bc",
-                        "$text": "6+"
-                      },
-                      {
-                        "name": "OC",
-                        "typeId": "bef7-942a-1a23-59f8",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "InSv",
-                        "typeId": "55a7-5b54-c60d-11dc",
-                        "$text": "-"
-                      }
-                    ]
-                  }
-                ],
-                "categoryLinks": [
-                  {
-                    "name": "count",
-                    "id": "ca34-460a-608d-1e75",
-                    "targetId": "6b96-01ba-d300-b708",
-                    "primary": false,
-                    "hidden": false
-                  },
-                  {
-                    "name": "count",
-                    "id": "88ae-bdff-6968-2963",
-                    "targetId": "211d-265d-fbaf-aa27",
-                    "primary": false,
-                    "hidden": false
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "e386-f68d-2fb4-6ae3",
-                    "type": "max",
-                    "value": 2,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ]
-              },
-              {
-                "name": "Sangheili Major (Repeater or Fuel Rod)",
                 "id": "147b-0f60-dc3e-4725",
                 "type": "model",
                 "hidden": false,
@@ -26877,7 +26877,7 @@
                 "profiles": [
                   {
                     "id": "d24a-84dc-08fa-4aca",
-                    "name": "Sangheili Major (Repeater or Fuel Rod)",
+                    "name": "Sangheili Major",
                     "hidden": false,
                     "typeId": "c547-1836-d8a-ff4f",
                     "typeName": "Unit",
@@ -27269,111 +27269,7 @@
           {
             "type": "add",
             "field": "error",
-            "value": "At most 1 Sangheili Minor (Carbine or Needler) for every 3 models.",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "6b96-01ba-d300-b708",
-                        "field": "selections",
-                        "scope": "34a6-ed21-1b15-55ed",
-                        "type": "equalTo",
-                        "value": 3,
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "childId": "cf82-a176-bdc3-a30c",
-                        "field": "selections",
-                        "scope": "34a6-ed21-1b15-55ed",
-                        "type": "atLeast",
-                        "value": 2,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "6b96-01ba-d300-b708",
-                        "field": "selections",
-                        "scope": "34a6-ed21-1b15-55ed",
-                        "type": "equalTo",
-                        "value": 4,
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "childId": "cf82-a176-bdc3-a30c",
-                        "field": "selections",
-                        "scope": "34a6-ed21-1b15-55ed",
-                        "type": "atLeast",
-                        "value": 2,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "6b96-01ba-d300-b708",
-                        "field": "selections",
-                        "scope": "34a6-ed21-1b15-55ed",
-                        "type": "equalTo",
-                        "value": 5,
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "childId": "cf82-a176-bdc3-a30c",
-                        "field": "selections",
-                        "scope": "34a6-ed21-1b15-55ed",
-                        "type": "atLeast",
-                        "value": 2,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "6b96-01ba-d300-b708",
-                        "field": "selections",
-                        "scope": "34a6-ed21-1b15-55ed",
-                        "type": "equalTo",
-                        "value": 6,
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "childId": "cf82-a176-bdc3-a30c",
-                        "field": "selections",
-                        "scope": "34a6-ed21-1b15-55ed",
-                        "type": "atLeast",
-                        "value": 3,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "add",
-            "field": "error",
-            "value": "At most 1 Sangheili Major for every 3 models.",
+            "value": "At most 1 Plasma Rifles for every 3 models.",
             "conditionGroups": [
               {
                 "type": "or",
@@ -27477,7 +27373,111 @@
           {
             "type": "add",
             "field": "error",
-            "value": "At most 1 Sangheili Major (Repeater or Fuel Rod) for every 3 models.",
+            "value": "At most 1 Covenant Carbine or Needler for every 3 models.",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "6b96-01ba-d300-b708",
+                        "field": "selections",
+                        "scope": "34a6-ed21-1b15-55ed",
+                        "type": "equalTo",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "cf82-a176-bdc3-a30c",
+                        "field": "selections",
+                        "scope": "34a6-ed21-1b15-55ed",
+                        "type": "atLeast",
+                        "value": 2,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "6b96-01ba-d300-b708",
+                        "field": "selections",
+                        "scope": "34a6-ed21-1b15-55ed",
+                        "type": "equalTo",
+                        "value": 4,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "cf82-a176-bdc3-a30c",
+                        "field": "selections",
+                        "scope": "34a6-ed21-1b15-55ed",
+                        "type": "atLeast",
+                        "value": 2,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "6b96-01ba-d300-b708",
+                        "field": "selections",
+                        "scope": "34a6-ed21-1b15-55ed",
+                        "type": "equalTo",
+                        "value": 5,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "cf82-a176-bdc3-a30c",
+                        "field": "selections",
+                        "scope": "34a6-ed21-1b15-55ed",
+                        "type": "atLeast",
+                        "value": 2,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "6b96-01ba-d300-b708",
+                        "field": "selections",
+                        "scope": "34a6-ed21-1b15-55ed",
+                        "type": "equalTo",
+                        "value": 6,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "cf82-a176-bdc3-a30c",
+                        "field": "selections",
+                        "scope": "34a6-ed21-1b15-55ed",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "At most 1 Plasma Repeater or Fuel Rod for every 3 models.",
             "conditionGroups": [
               {
                 "type": "or",
@@ -34388,7 +34388,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Before the battle, this unit can be attached to one COVENANT CHARACTER model. That model becomes part of this unit. This does not count as that Character having joined a unit; it can still be attached to an eligible bodyguard unit, in which case this Honor Guard also joins that unit."
+                "$text": "At the start of the Declare Battle Formations step, this unit can join one friendly COVENANT CHARACTER unit from your army. If that CHARACTER is leading a unit, this unit joins that attached unit instead. This unit then counts as part of that unit for the rest of the battle, and that unit's starting strength increases accordingly. This is not a Leader or Support ability: it does not use up that unit's Leader or Support. A unit can have only one Sangheili Honor Guard or Jiralhanae Entourage unit joined to it."
               }
             ]
           },
@@ -34838,13 +34838,13 @@
         ],
         "associations": [
           {
-            "name": "Supporting",
-            "id": "b4ee-3d6e-f72c-c15a",
+            "name": "Retinue",
+            "id": "c303-63fb-7528-eacf",
             "action": "group",
             "childId": "unit",
             "childName": "unit",
             "includeChildSelections": true,
-            "label": "Support",
+            "label": "Retinue of",
             "max": 1,
             "min": 0,
             "scope": "force",
@@ -37005,6 +37005,20 @@
         "import": true,
         "profiles": [
           {
+            "id": "7a5e-bcc8-4183-c077",
+            "name": "Entourage",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the start of the Declare Battle Formations step, this unit can join one friendly COVENANT CHARACTER unit from your army. If that CHARACTER is leading a unit, this unit joins that attached unit instead. This unit then counts as part of that unit for the rest of the battle, and that unit's starting strength increases accordingly. This is not a Leader or Support ability: it does not use up that unit's Leader or Support. A unit can have only one Sangheili Honor Guard or Jiralhanae Entourage unit joined to it."
+              }
+            ]
+          },
+          {
             "id": "cc7c-46be-2f28-3173",
             "name": "Bodyguard",
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -37014,7 +37028,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Before the battle, this unit can be attached to one friendly COVENANT CHARACTER unit. While that unit contains a CHARACTER model, subtract 1 from wound rolls for attacks that target it. These models are not Leaders and do not prevent the CHARACTER from joining another eligible unit."
+                "$text": "While this unit contains a CHARACTER model, subtract 1 from wound rolls for attacks that target it."
               }
             ]
           },
@@ -37484,13 +37498,13 @@
         ],
         "associations": [
           {
-            "name": "Supporting",
-            "id": "d483-6a0a-b492-e00e",
+            "name": "Retinue",
+            "id": "f21a-6781-37b8-3182",
             "action": "group",
             "childId": "unit",
             "childName": "unit",
             "includeChildSelections": true,
-            "label": "Support",
+            "label": "Retinue of",
             "max": 1,
             "min": 0,
             "scope": "force",
