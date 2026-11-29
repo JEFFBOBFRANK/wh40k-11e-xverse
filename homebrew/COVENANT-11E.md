@@ -33,7 +33,7 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   | T'vaoan | 20 | Hunter's Pounce (charge after falling back; replaced Trailblazer in revision 82) +10, Break from the Pack +10 |
   | Unggoy | 15 | Ammunition Runner free, Forward Infiltration +10, Proximity Detonation +5 |
   | Huragok | 25 | Biological Restoration free, Shield Maintenance +5 |
-  | Yanme'e | 5 (revision 80) | Targeting Relay free, Harrying Swarm (-1 to charge rolls against its unit) free (revision 80), Hive Engineer (a COVENANT VEHICLE within 3" regains 1 SP or heals 1 at the end of your Movement phase; replaced Forward Swarm in revision 83) +5 |
+  | Yanme'e | 5 (revision 80) | Targeting Relay free, Harrying Swarm (-1 to charge rolls against its unit) free (revision 80), Hive Engineer (at the end of every phase, one model in its unit regains 1 lost SP; revision 84, replaced Forward Swarm in revision 83) +5 |
 
   The Unggoy Auxiliary's ranged weapon is a Plasma Pistol, Plasma Rifle, Needler or Fuel Rod (+10); the Storm Rifle
   is no longer an option (revision 55).
