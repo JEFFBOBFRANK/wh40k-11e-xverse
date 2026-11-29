@@ -199,7 +199,7 @@ def main():
               f"{n}: Chosen of the Hierarchs missing")
     army = entries["Army Rules and References"]
     army_names = {rules[l["targetId"]]["name"] for l in army["infoLinks"]}
-    for n in ("Caste Hierarchy", "Shielding Trait", "Caste Doctrines", *DOCTRINE_RULES, "Supercombine", "Plasma",
+    for n in ("Caste Hierarchy", "Shielding Trait", "Caste Doctrines", *DOCTRINE_RULES, "Plasma",
               "Conversion", "Gravity Slam", "Siegebreaker", "Transport Space"):
         check(n in army_names, f"army rule {n} missing")
     text = json.dumps(cat)

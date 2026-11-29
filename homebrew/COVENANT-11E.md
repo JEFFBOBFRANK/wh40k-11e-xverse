@@ -54,6 +54,10 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
 - **Shields**: a "Shields" table shows SP on the wargear that gives it (e.g. "Sangheili Personal Shield: 2",
   "Wrist Shield: 6") or on the model when no wargear does (vehicles).
 - Wargear that gives an invulnerable save (Combat Shield, Layered Colony Armour) sets it on the stat line.
+- **Stealth Projector** (revision 60): "Each model in the bearer's unit has Stealth. In addition, enemy models more
+  than 12" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks." Sangheili Rangers,
+  Swordmasters, Special Operations Team and Yig-Yar Marksmen carry one Stealth Projector for the unit (not one per
+  model); Thel 'Vadam, the Headtaker and a Sangheili Auxiliary (+5) carry their own and share it with their unit.
 - Leaders attach with New Recruit's Leading links, from each datasheet's LEADER list. The Unggoy Deacon and San'Shyuum
   Advisor are SUPPORT characters (revision 59): they attach with a Supporting link, so a unit can have one Leader and
   one of them (e.g. a Grunt Cadre led by a Shipmaster and supported by a Deacon). The Sangheili Honor Guard and Jiralhanae
@@ -75,8 +79,9 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   PNG or SVG) to use another image.
 - Army Rules and References: Caste Hierarchy, Shielding Trait, Chosen of the Hierarchs, Caste Doctrines (how they
   are issued), then one rule per species: Sangheili, Sangheili Special Operations, Jiralhanae, Yig-Yar, Unggoy and
-  Yanme'e Doctrines (revision 40), then Supercombine, Plasma, Conversion, Gravity Slam, Siegebreaker, Wargear Costs
-  and Transport Space. Weapons link Supercombine, Plasma and Siegebreaker, and the core rules.
+  Yanme'e Doctrines (revision 40), then Plasma, Conversion, Gravity Slam, Siegebreaker, Wargear Costs and Transport
+  Space. Weapons link Plasma and Siegebreaker, and the core rules. Supercombine is dropped for now (revision 60): the
+  rule and the [SUPERCOMBINE] tag are gone, and the Needler-family profiles are otherwise unchanged.
 - 18 detachments with their DP and Force Disposition (see the detachments below). None is Unique.
   Enhancements appear only on eligible units of the chosen detachment; Upgrades that up to three units can
   take share one Enhancement selection. An attached unit can have only one Enhancement or Upgrade.

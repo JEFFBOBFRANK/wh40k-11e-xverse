@@ -90,10 +90,6 @@ Each Sergeant's entry shows the Caste Doctrines it can issue. The Doctrines of e
 
 **Fade Into Shadow:** At the start of your opponent's Shooting phase, until the end of the phase, this unit has the Stealth ability.
 
-## Supercombine
-
-After this unit has made its hit rolls, for every three hits scored against the same target with [SUPERCOMBINE] weapons, that target suffers 1 mortal wound. Extra hits from [SUSTAINED HITS] count.
-
 ## Plasma
 
 Each time an attack made with a Plasma weapon scores a critical hit, add X to that attack's D characteristic if the weapon has Plasma (DX), or improve that attack's AP characteristic by X if it has Plasma (APX). For example, a critical hit with a Plasma (AP1) weapon improves that attack's AP by 1. Extra hits from [SUSTAINED HITS] do not benefit.

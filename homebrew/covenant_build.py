@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 59
+REVISION = 60
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -34,13 +34,13 @@ ROLE = {"EPIC HERO": "Epic Hero", "CHARACTER": "Character", "BATTLELINE": "Battl
 DOCTRINE_RULES = ["Sangheili Doctrines", "Sangheili Special Operations Doctrines", "Jiralhanae Doctrines",
                   "Yig-Yar Doctrines", "Unggoy Doctrines", "Yanme'e Doctrines"]
 ARMY_RULES = ["Caste Hierarchy", "Shielding Trait", "Chosen of the Hierarchs", "Caste Doctrines", *DOCTRINE_RULES,
-              "Supercombine", "Plasma", "Conversion", "Gravity Slam", "Siegebreaker", "Wargear Costs", "Transport Space"]
+              "Plasma", "Conversion", "Gravity Slam", "Siegebreaker", "Wargear Costs", "Transport Space"]
 # The Doctrines each Sergeant can issue, shown in a "Caste Doctrines" box on the Sergeant model.
 SERGEANT_DOCTRINES = {"Sangheili Ultra": ["Sangheili Doctrines"],
                       "Sangheili Shadowmaster": ["Sangheili Doctrines", "Sangheili Special Operations Doctrines"],
                       "Jiralhanae Pack Alpha": ["Jiralhanae Doctrines"], "Yig-Yar Talon": ["Yig-Yar Doctrines"],
                       "Unggoy Ultra": ["Unggoy Doctrines"], "Yanme'e Major": ["Yanme'e Doctrines"]}
-WEAPON_RULES = {"Supercombine": r"\bSupercombine\b", "Plasma": r"\bPlasma \((?:D|AP)[\dD+]+\)",
+WEAPON_RULES = {"Plasma": r"\bPlasma \((?:D|AP)[\dD+]+\)",
                 "Conversion": r"\bConversion\b", "Gravity Slam": r"\bGravity Slam\b", "Siegebreaker": r"\bSiegebreaker\b"}
 # Commanders with Chosen of the Hierarchs (+1CP each battle round while your Warlord), as EC's Sublime Strategist.
 WARLORD_CP = {"Prophet of Truth", "Prophet of Regret", "Prophet of Mercy", "Thel 'Vadam", "Rtas 'Vadum", "Tartarus",
@@ -570,6 +570,10 @@ class Builder:
         for m in spec["models"]:
             families.append(self.family(node, ds, spec, m))
         main = families[0]
+        for item in spec.get("unit_gear", []):  # one model carries it for the whole unit (Stealth Projector)
+            gear = self.gear_entry(unit_id + ":unit-gear", item, ds, fixed=True)
+            gear["sortIndex"] = 50
+            node["selectionEntries"].append(gear)
         if spec.get("per_model"):
             pass
         elif len(spec["sizes"]) > 1:

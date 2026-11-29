@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 59,
+    "revision": 60,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -1943,13 +1943,6 @@
             "id": "19ed-2a9e-189b-d096",
             "name": "Yanme'e Doctrines",
             "targetId": "dd52-86b6-c681-d569",
-            "type": "rule",
-            "hidden": false
-          },
-          {
-            "id": "e988-69b7-234b-e459",
-            "name": "Supercombine",
-            "targetId": "0b56-995d-14f8-c61c",
             "type": "rule",
             "hidden": false
           },
@@ -5741,7 +5734,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "The bearer has Stealth. In addition, an enemy model more than 12\" from the bearer cannot select it as the target of a [PRECISION] ranged attack."
+                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
                   }
                 ]
               }
@@ -14699,7 +14692,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                    "$text": "Anti-Infantry 2+, Sustained Hits 4"
                   }
                 ]
               }
@@ -14736,13 +14729,6 @@
                 "id": "7746-0fb5-1ce9-5095",
                 "name": "Sustained Hits",
                 "targetId": "1897-c22c-9597-12b1",
-                "type": "rule",
-                "hidden": false
-              },
-              {
-                "id": "1146-ebad-159b-3660",
-                "name": "Supercombine",
-                "targetId": "0b56-995d-14f8-c61c",
                 "type": "rule",
                 "hidden": false
               }
@@ -15800,7 +15786,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "The bearer has Stealth. In addition, unless it is within 12\" of an enemy model, it cannot be selected as the target of ranged attacks."
+                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
                   }
                 ]
               }
@@ -15960,7 +15946,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Supercombine, Sustained Hits 3"
+                        "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
                       }
                     ]
                   }
@@ -15995,13 +15981,6 @@
                     "id": "8a61-3fe2-02c4-50dd",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "ac0d-c25d-2a64-9d2e",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -21963,7 +21942,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
                           }
                         ]
                       }
@@ -22000,13 +21979,6 @@
                         "id": "15aa-a862-ca62-7265",
                         "name": "Sustained Hits",
                         "targetId": "1897-c22c-9597-12b1",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "ce1f-5186-5d0e-d7f8",
-                        "name": "Supercombine",
-                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -23887,7 +23859,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
                           }
                         ]
                       }
@@ -23924,13 +23896,6 @@
                         "id": "3a0f-4f64-2cfd-c058",
                         "name": "Sustained Hits",
                         "targetId": "1897-c22c-9597-12b1",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "5f16-6a50-8ac1-17bd",
-                        "name": "Supercombine",
-                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -26811,7 +26776,7 @@
                               {
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c",
-                                "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                                "$text": "Anti-Infantry 2+, Sustained Hits 4"
                               }
                             ]
                           }
@@ -26839,13 +26804,6 @@
                             "id": "6df4-a2a2-3725-8c76",
                             "name": "Sustained Hits",
                             "targetId": "1897-c22c-9597-12b1",
-                            "type": "rule",
-                            "hidden": false
-                          },
-                          {
-                            "id": "fb2f-a36a-b7c8-ec2b",
-                            "name": "Supercombine",
-                            "targetId": "0b56-995d-14f8-c61c",
                             "type": "rule",
                             "hidden": false
                           }
@@ -28086,6 +28044,52 @@
             ]
           }
         ],
+        "selectionEntries": [
+          {
+            "name": "Stealth Projector",
+            "id": "138e-e013-c4fc-e26b",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "7c8d-f034-ebd8-a14b",
+                "name": "Stealth Projector",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "9b8f-694b-e5e-b573",
+                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "8235-311e-83dd-b95f",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "8b15-a48c-a739-ff55",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "sortIndex": 50
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "2 Sangheili Rangers",
@@ -28399,49 +28403,6 @@
                       },
                       {
                         "id": "3fb7-af57-c1ef-278d",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "494c-5f9e-8c93-fd61",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "367a-5046-e19b-e880",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "c7ca-6909-bda4-aaf2",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "910a-898b-1363-bde6",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -28787,6 +28748,52 @@
             ]
           }
         ],
+        "selectionEntries": [
+          {
+            "name": "Stealth Projector",
+            "id": "1ab7-7bd4-810c-b39d",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "ff31-2672-6a6e-cb2e",
+                "name": "Stealth Projector",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "9b8f-694b-e5e-b573",
+                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "d9ea-bd54-7434-a9f1",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "dfa4-5de8-6ed4-4593",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "sortIndex": 50
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "2-4 Sangheili Swordmasters",
@@ -29011,49 +29018,6 @@
                       },
                       {
                         "id": "3e02-9295-15b8-4207",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "dbbb-842e-6159-2cac",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "cc9a-c120-19f6-286d",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "97ec-145b-af17-06ca",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "659f-389b-d954-5d10",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -29394,6 +29358,52 @@
             ]
           }
         ],
+        "selectionEntries": [
+          {
+            "name": "Stealth Projector",
+            "id": "c1d2-58c1-c333-172b",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "0398-e605-89a8-9b32",
+                "name": "Stealth Projector",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "9b8f-694b-e5e-b573",
+                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "b50e-4e92-14a0-b67c",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "4440-5c50-3372-e6cb",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "sortIndex": 50
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "3 Sangheili Special Operations Warriors",
@@ -29625,49 +29635,6 @@
                       },
                       {
                         "id": "7694-fbe4-6c75-ae71",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "1c17-729e-fe06-150f",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "84f1-f08c-0ef9-4652",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "5525-f97b-1861-da17",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "442d-d982-0b90-5087",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -30057,49 +30024,6 @@
                         "includeChildSelections": false
                       }
                     ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "e24d-a782-7c00-2685",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "ef50-d9c2-d067-287b",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "693d-e3e3-f42c-5058",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "d9bf-911b-ac8b-78c5",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
                   }
                 ],
                 "profiles": [
@@ -30386,49 +30310,6 @@
                       },
                       {
                         "id": "b852-e8fc-d62c-5577",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "96d5-33a4-f298-52ce",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "0a43-473c-0f0b-826e",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "a5b9-d443-04e7-df29",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "719a-3185-7c3f-b340",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -30737,49 +30618,6 @@
                       },
                       {
                         "id": "3b5d-edce-30f6-6bc2",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "8181-9d5e-fbd7-8613",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "237a-dfc5-352e-bdfb",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "0ecc-774e-f885-7d6d",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "b124-112f-238e-4c09",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -31177,49 +31015,6 @@
                       },
                       {
                         "id": "603d-b1b9-7f59-41ca",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "39fe-d86e-44bf-a393",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "6356-cf0b-5437-4720",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "c8d1-8b68-b416-b1d3",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "a20c-0a3c-e2f6-d120",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -38423,7 +38218,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
                           }
                         ]
                       }
@@ -38460,13 +38255,6 @@
                         "id": "fc90-f126-0962-cb78",
                         "name": "Sustained Hits",
                         "targetId": "1897-c22c-9597-12b1",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "c0ef-6665-4c14-6bf3",
-                        "name": "Supercombine",
-                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -39160,6 +38948,52 @@
             ]
           }
         ],
+        "selectionEntries": [
+          {
+            "name": "Stealth Projector",
+            "id": "0097-2dca-4933-e8d1",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "8865-fe7c-7c7d-755d",
+                "name": "Stealth Projector",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "9b8f-694b-e5e-b573",
+                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "51b6-3ffa-5bf3-6c2b",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "d624-98dc-fed5-3fb6",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "sortIndex": 50
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "3-6 Yig-Yar Marksmans",
@@ -39424,49 +39258,6 @@
                         "includeChildSelections": false
                       }
                     ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "50b1-25ad-34b8-6e36",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "505d-72b1-8a50-cb29",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "e27f-b393-0fc7-48a1",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "b298-b449-01c1-43d8",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
                   }
                 ],
                 "profiles": [
@@ -39704,7 +39495,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Precision, Supercombine, Sustained Hits 3"
+                            "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
                           }
                         ]
                       }
@@ -39748,13 +39539,6 @@
                         "id": "15bd-52b8-464e-82b6",
                         "name": "Precision",
                         "targetId": "9143-31ae-e0a6-6007",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "df71-a5ab-5f67-b51b",
-                        "name": "Supercombine",
-                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -39913,49 +39697,6 @@
                       },
                       {
                         "id": "6970-c6ed-7045-be2f",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "b96f-05bd-b64a-b090",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "21bd-339e-2a8f-c09f",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "5f84-950f-e532-5cdd",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "fd9c-5dd1-7d61-06b9",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -40297,49 +40038,6 @@
                         "includeChildSelections": false
                       }
                     ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "e518-1236-661f-8729",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "2858-f9cc-55fc-25f0",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "1139-b872-669b-b757",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "3f7c-bc78-d650-c04e",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
                   }
                 ],
                 "profiles": [
@@ -40651,49 +40349,6 @@
                       },
                       {
                         "id": "f19d-d41f-dd7f-6039",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Stealth Projector",
-                    "id": "e910-a8c9-73ce-065c",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "cb04-7e48-49df-55f8",
-                        "name": "Stealth Projector",
-                        "hidden": false,
-                        "typeId": "9cc3-6d83-4dd3-9b64",
-                        "typeName": "Abilities",
-                        "characteristics": [
-                          {
-                            "name": "Description",
-                            "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has Stealth."
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "9b74-097a-7679-3b0b",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "63fd-a391-9f5e-2d23",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -45144,7 +44799,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
                           }
                         ]
                       }
@@ -45181,13 +44836,6 @@
                         "id": "8cf4-74c7-0660-5ddd",
                         "name": "Sustained Hits",
                         "targetId": "1897-c22c-9597-12b1",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "79b3-520b-9f25-ee13",
-                        "name": "Supercombine",
-                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -54426,7 +54074,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
                       }
                     ]
                   }
@@ -54454,13 +54102,6 @@
                     "id": "95ef-e665-0524-b333",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "10e7-e735-ab43-4bc6",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -60439,7 +60080,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
                       }
                     ]
                   }
@@ -60467,13 +60108,6 @@
                     "id": "0654-17ab-5ccb-9d69",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "1439-3a14-1d42-4849",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -66855,7 +66489,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Supercombine, Sustained Hits 3"
+                        "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
                       }
                     ]
                   }
@@ -66890,13 +66524,6 @@
                     "id": "13d8-fd73-b378-315a",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "9ecf-862f-768f-0106",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -67424,7 +67051,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
                           }
                         ]
                       }
@@ -67461,13 +67088,6 @@
                         "id": "45af-35ca-6c93-d6f5",
                         "name": "Sustained Hits",
                         "targetId": "1897-c22c-9597-12b1",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "c975-69a8-09a2-8dbd",
-                        "name": "Supercombine",
-                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -68524,7 +68144,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
                       }
                     ]
                   }
@@ -68552,13 +68172,6 @@
                     "id": "377c-2ced-143b-7323",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "3e06-afee-d0b1-a898",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -69283,7 +68896,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
                       }
                     ]
                   }
@@ -69311,13 +68924,6 @@
                     "id": "391b-728e-ad01-559f",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "a838-5118-7ce0-2939",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -69450,7 +69056,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Supercombine, Sustained Hits 3"
+                        "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
                       }
                     ]
                   }
@@ -69485,13 +69091,6 @@
                     "id": "be4e-12b3-5802-e041",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "63c2-faec-02bf-e390",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -70704,7 +70303,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
                       }
                     ]
                   }
@@ -70732,13 +70331,6 @@
                     "id": "95c2-eb2a-5b0f-2229",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "d23f-f765-06d8-a1bd",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -71535,7 +71127,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
                       }
                     ]
                   }
@@ -71563,13 +71155,6 @@
                     "id": "c813-f0b9-189d-bdf8",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "551b-acad-a385-3601",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -72293,7 +71878,7 @@
                       {
                         "name": "Description",
                         "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "The bearer has Stealth."
+                        "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
                       }
                     ]
                   }
@@ -74443,7 +74028,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
                       }
                     ]
                   }
@@ -74471,13 +74056,6 @@
                     "id": "0be4-d594-1a2f-db22",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "dcba-0690-8ae0-918b",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -74610,7 +74188,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Supercombine, Sustained Hits 3"
+                        "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
                       }
                     ]
                   }
@@ -74652,13 +74230,6 @@
                     "id": "7e41-a28f-1529-9ee7",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "86e1-78e6-6a72-f00e",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -75982,7 +75553,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
                           }
                         ]
                       }
@@ -76019,13 +75590,6 @@
                         "id": "0bc6-0ca6-6f3a-a98d",
                         "name": "Sustained Hits",
                         "targetId": "1897-c22c-9597-12b1",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "063d-63f8-c6ef-8fe9",
-                        "name": "Supercombine",
-                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -78731,7 +78295,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
                       }
                     ]
                   }
@@ -78759,13 +78323,6 @@
                     "id": "b056-0986-73d6-fb8c",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "c095-3a12-570e-b1b2",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -84086,12 +83643,6 @@
         "id": "dd52-86b6-c681-d569",
         "hidden": false,
         "description": "​<br><br>**Swarm Convergence:**<br>At the start of your Shooting or Fight phase, until the end of the phase, add 1 to hit rolls for attacks made by models in this unit while it contains 5 or more models.\n\n**Predatory Descent:**<br>At the start of your Charge or Fight phase, until the end of the phase, add 1 to charge rolls made for this unit and melee weapons equipped by its models have [SUSTAINED HITS 1].\n\n**Fade Into Shadow:**<br>At the start of your opponent's Shooting phase, until the end of the phase, this unit has the Stealth ability."
-      },
-      {
-        "name": "Supercombine",
-        "id": "0b56-995d-14f8-c61c",
-        "hidden": false,
-        "description": "\n\nAfter this unit has made its hit rolls, for every three hits scored against the same target with [SUPERCOMBINE] weapons, that target suffers 1 mortal wound. Extra hits from [SUSTAINED HITS] count."
       },
       {
         "name": "Plasma",

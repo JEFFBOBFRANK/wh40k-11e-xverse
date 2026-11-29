@@ -29,9 +29,11 @@ def S(weapons=None, gear=None, choices=(), sergeants=(), aux=(), extra_models=()
                 aux=list(aux), extra_models=list(extra_models), exclude=list(exclude), empties=list(empties))
 
 
-def U(models, sizes, prices=None, exact=True, per_model=None, sergeants=(), aux=(), counted=()):
+def U(models, sizes, prices=None, exact=True, per_model=None, sergeants=(), aux=(), counted=(), unit_gear=()):
+    """unit_gear: wargear one model in the unit carries for the whole unit (a Stealth Projector)."""
     return dict(single=False, models=list(models), sizes=list(sizes), prices=list(prices or []), exact=exact,
-                per_model=per_model, sergeants=list(sergeants), aux=list(aux), counted=list(counted))
+                per_model=per_model, sergeants=list(sergeants), aux=list(aux), counted=list(counted),
+                unit_gear=list(unit_gear))
 
 
 def M(name, count, weapons, gear=(), variants=(), cost=0, id_name=None, plural=None):
@@ -152,15 +154,15 @@ UNITS = {
         aux=[Pool(lists=["Unggoy", "Yig-Yar", "Jiralhanae"], per=3, slots=2, weights={"Jiralhanae": 2})]),
     "Sangheili Rangers": U(
         [M("Sangheili Ranger", (2, 2), ["Covenant Carbine", "Plasma Pistol", SANG_CCW],
-           gear=["Sangheili Personal Shield", "Stealth Projector"])],
-        sizes=[2], prices=[45], sergeants=["Sangheili Ultra", "Sangheili Shadowmaster"]),
+           gear=["Sangheili Personal Shield"])],
+        sizes=[2], prices=[45], sergeants=["Sangheili Ultra", "Sangheili Shadowmaster"], unit_gear=["Stealth Projector"]),
     "Sangheili Swordmasters": U(
         [M("Sangheili Swordmaster", (2, 4), ["Energy Sword", "Plasma Pistol"],
-           gear=["Sangheili Personal Shield", "Stealth Projector"])],
-        sizes=[2, 4], prices=[55, 110], sergeants=["Sangheili Ultra"]),
+           gear=["Sangheili Personal Shield"])],
+        sizes=[2, 4], prices=[55, 110], sergeants=["Sangheili Ultra"], unit_gear=["Stealth Projector"]),
     "Sangheili Special Operations Team": U(
         [M("Sangheili Special Operations Warrior", (3, 3), ["2 Plasma Rifles", SANG_CCW],
-           gear=["Sangheili Personal Shield", "Stealth Projector"], variants=[
+           gear=["Sangheili Personal Shield"], variants=[
                V("Special Operations Warrior with Particle Beam Rifle", ["Particle Beam Rifle", SANG_CCW], count=1,
                  key="long"),
                V("Special Operations Warrior with Stalker Rifle", ["Stalker Rifle", SANG_CCW], count=1, key="long"),
@@ -168,7 +170,7 @@ UNITS = {
                V("Special Operations Warrior with Satchel Charge", ["Plasma Rifle", "Satchel Charge", SANG_CCW],
                  count=1)])],
         sizes=[3], prices=[110], sergeants=["Sangheili Ultra", "Sangheili Shadowmaster"],
-        aux=[Pool(entries=["Sangheili Auxiliary"], fixed=5)]),  # the exception: Sangheili Auxiliaries in an ELITE unit
+        aux=[Pool(entries=["Sangheili Auxiliary"], fixed=5)], unit_gear=["Stealth Projector"]),  # the exception: Sangheili Auxiliaries in an ELITE unit
     "Sangheili Assassins": U(
         [M("Sangheili Assassin", (3, 6), ["Covenant Carbine", "Plasma Pistol", SANG_CCW],
            gear=["Sangheili Personal Shield"], variants=[
@@ -204,11 +206,12 @@ UNITS = {
         sizes=[5, 10], prices=[65, 130], sergeants=["Sangheili Ultra", "Yig-Yar Talon"],
         aux=[Pool(entries=["Yanme'e Auxiliary"], per=5, slots=1)]),
     "Yig-Yar Marksmen": U(
-        [M("Yig-Yar Marksman", (3, 6), ["Covenant Carbine", "Plasma Pistol", YY_CCW], gear=["Stealth Projector"],
+        [M("Yig-Yar Marksman", (3, 6), ["Covenant Carbine", "Plasma Pistol", YY_CCW],
            variants=[V("Yig-Yar Marksman with Needle Rifle", ["Needle Rifle", "Plasma Pistol", YY_CCW]),
                      V("Yig-Yar Marksman with Particle Beam Rifle", ["Particle Beam Rifle", "Plasma Pistol", YY_CCW]),
                      V("Yig-Yar Marksman with Stalker Rifle", ["Stalker Rifle", "Plasma Pistol", YY_CCW])])],
-        sizes=[3, 6], prices=[90, 170], exact=False, sergeants=["Yig-Yar Talon", "Sangheili Shadowmaster"]),
+        sizes=[3, 6], prices=[90, 170], exact=False, sergeants=["Yig-Yar Talon", "Sangheili Shadowmaster"],
+        unit_gear=["Stealth Projector"]),
     "T'vaoan Butchers": U(
         [M("T'vaoan Butcher", (5, 10), ["Plasma Pistol", "T'vaoan Plasma Sabres"], variants=[
             V("T'vaoan Butcher with Heavy Plasma Melee Weapon", ["Plasma Pistol", "Heavy Plasma Melee Weapon"],
