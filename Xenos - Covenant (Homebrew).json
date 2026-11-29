@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 70,
+    "revision": 71,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -5757,7 +5757,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                    "$text": "The bearer has the Lone Operative ability."
                   }
                 ]
               }
@@ -15809,7 +15809,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                    "$text": "The bearer has the Lone Operative ability."
                   }
                 ]
               }
@@ -30528,7 +30528,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                    "$text": "Models in the bearer's unit have the Lone Operative ability."
                   }
                 ]
               }
@@ -31233,7 +31233,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                    "$text": "Models in the bearer's unit have the Lone Operative ability."
                   }
                 ]
               }
@@ -31844,7 +31844,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                    "$text": "Models in the bearer's unit have the Lone Operative ability."
                   }
                 ]
               }
@@ -41454,7 +41454,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                    "$text": "Models in the bearer's unit have the Lone Operative ability."
                   }
                 ]
               }
@@ -48185,102 +48185,6 @@
                 "hidden": false,
                 "import": true,
                 "selectionEntries": [
-                  {
-                    "name": "Plasma Rifle",
-                    "id": "37ec-7283-dbfe-47f2",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "c559-5bcd-f30f-be28",
-                        "name": "Plasma Rifle",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc",
-                            "$text": "15\""
-                          },
-                          {
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "3"
-                          },
-                          {
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e",
-                            "$text": "3+"
-                          },
-                          {
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3",
-                            "$text": "6"
-                          },
-                          {
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15",
-                            "$text": "-2"
-                          },
-                          {
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3",
-                            "$text": "1"
-                          },
-                          {
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Assault, Pistol, Plasma (AP1)"
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "b49d-708c-187c-7862",
-                        "type": "min",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "7028-07bc-3c0e-e6f8",
-                        "type": "max",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "id": "d736-36d6-7f22-3ed9",
-                        "name": "Assault",
-                        "targetId": "fc8a-8c24-bae9-cc1c",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "7712-55c3-6513-8fc3",
-                        "name": "Pistol",
-                        "targetId": "8bf7-8812-923d-29e4",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "163a-66fc-e172-03d9",
-                        "name": "Plasma",
-                        "targetId": "96fc-ca3e-b5fb-a002",
-                        "type": "rule",
-                        "hidden": false
-                      }
-                    ]
-                  },
                   {
                     "name": "Twin-linked Energy Swords",
                     "id": "53dd-f67c-ed26-be49",
@@ -74196,7 +74100,7 @@
                       {
                         "name": "Description",
                         "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "Each model in the bearer's unit has Stealth. In addition, enemy models more than 12\" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks."
+                        "$text": "Models in the bearer's unit have the Stealth ability."
                       }
                     ]
                   }
@@ -78114,7 +78018,41 @@
                 "includeChildSelections": false
               }
             ],
-            "defaultSelectionEntryId": "9af5-ef34-c006-8b35"
+            "defaultSelectionEntryId": "9af5-ef34-c006-8b35",
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "400b-a8d6-2cd4-6564",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "7a65-4891-a760-2f62",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "246b-314f-2e6f-ecb3",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "7a65-4891-a760-2f62",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Sidearm",
@@ -78495,6 +78433,38 @@
                 "conditions": [
                   {
                     "childId": "be2c-4847-5892-68ff",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e4e2-af99-d03b-ccf8",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "7a65-4891-a760-2f62",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "2bef-2c41-9e12-5555",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "7a65-4891-a760-2f62",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -79788,106 +79758,6 @@
           {
             "type": "add",
             "field": "error",
-            "value": "Twin-linked Energy Swords can only be taken with 2 Plasma Rifles.",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "7a65-4891-a760-2f62",
-                    "field": "selections",
-                    "scope": "self",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ],
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "1be4-5e01-67cd-1e20",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "d247-d0c1-f8dd-2162",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "e78a-2955-cd0e-137f",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "bb50-34ad-beb4-6e38",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "6bfa-5541-fb61-2666",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "be2c-4847-5892-68ff",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "9ad6-0f04-e294-db34",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "35d7-c1e6-5406-496e",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "add",
-            "field": "error",
             "value": "A Yig-Yar Plasma Sabre can only be taken with a Storm Rifle and Plasma Pistol.",
             "conditionGroups": [
               {
@@ -80378,6 +80248,170 @@
                 "conditions": [
                   {
                     "childId": "be2c-4847-5892-68ff",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "bb55-beaf-ee1b-62c9",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Twin-linked Energy Swords replaces the ranged weapon: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7a65-4891-a760-2f62",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9af5-ef34-c006-8b35",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1be4-5e01-67cd-1e20",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d247-d0c1-f8dd-2162",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e78a-2955-cd0e-137f",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bb50-34ad-beb4-6e38",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6bfa-5541-fb61-2666",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be2c-4847-5892-68ff",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9ad6-0f04-e294-db34",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35d7-c1e6-5406-496e",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Twin-linked Energy Swords replaces the sidearm: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7a65-4891-a760-2f62",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,

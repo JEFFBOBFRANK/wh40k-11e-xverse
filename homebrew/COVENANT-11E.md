@@ -47,17 +47,20 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   Rod or Skewer +10), Sidearm (Plasma Pistol, Bolt Spiker, Spiker), Melee weapon (T'vaoan Plasma Sabres; Energy Sword,
   Heavy Plasma or Brute Heavy Melee Weapon, Twin-linked Energy Swords +10, only with 2 Plasma Rifles; Yig-Yar Plasma
   Sabre, only with a Storm Rifle and Plasma Pistol) and Wargear (Satchel Charge with a Brute Shot; Wrist Shield +5
-  with a single Plasma Rifle). The codex's package pairings are New Recruit errors. Two small loosenings: a sidearm
+  with a single Plasma Rifle). The codex's package pairings are New Recruit errors. Since revision 71, Twin-linked
+  Energy Swords (+10) replace all of its weapons (they clear the Ranged weapon and Sidearm slots), as on the Sangheili
+  Ultra and Auxiliary; the T'vaoan Skirmishers' Twin-Blade is Twin-linked Energy Swords alone too. Two small loosenings: a sidearm
   can be left off, and a Storm Rifle and Plasma Pistol can keep the T'vaoan Plasma Sabres.
 - **Auxiliary table** (revision 40): an Auxiliary model's abilities, its Specialist ability and its keywords show
   in their own "Auxiliary" table on the unit, apart from the unit's Abilities (as the Shields table).
 - **Shields**: a "Shields" table shows SP on the wargear that gives it (e.g. "Sangheili Personal Shield: 2",
   "Wrist Shield: 6") or on the model when no wargear does (vehicles).
 - Wargear that gives an invulnerable save (Combat Shield, Layered Colony Armour) sets it on the stat line.
-- **Stealth Projector** (revision 60): "Each model in the bearer's unit has Stealth. In addition, enemy models more
-  than 12" from the bearer's unit cannot select it as the target of [PRECISION] ranged attacks." Sangheili Rangers,
-  Swordmasters, Special Operations Team and Yig-Yar Marksmen carry one Stealth Projector for the unit (not one per
-  model); Thel 'Vadam, the Headtaker and a Sangheili Auxiliary (+5) carry their own and share it with their unit.
+- **Stealth Projector** (revision 71): Lone Operative (12"). Sangheili Rangers, Swordmasters, Special Operations Team
+  and Yig-Yar Marksmen carry one Stealth Projector for the unit (revision 60), and it gives every model in the unit
+  Lone Operative, so the unit (and an attached unit it is part of) benefits. Thel 'Vadam's and the Headtaker's give
+  Lone Operative to the bearer only, so Thel does not hide the unit he leads. A Sangheili Auxiliary's Stealth Projector
+  (+5) gives every model in its unit Stealth only.
 - Leaders attach with New Recruit's Leading links, from each datasheet's LEADER list. The Unggoy Deacon and San'Shyuum
   Advisor are SUPPORT characters (revision 59): they attach with a Supporting link, so a unit can have one Leader and
   one of them (e.g. a Grunt Cadre led by a Shipmaster and supported by a Deacon). The Sangheili Honor Guard and Jiralhanae
