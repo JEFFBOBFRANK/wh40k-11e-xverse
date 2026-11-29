@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 49
+REVISION = 50
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -52,6 +52,8 @@ TORMENTOR_STYLE = set()
 # Species keyword -> unit keyword (designation). A unit never takes Auxiliaries of its own species.
 UNIT_KEYWORD = {"Sangheili": "Elite", "Unggoy": "Grunt", "Jiralhanae": "Brute", "Yig-Yar": "Jackal",
                 "T'vaoan": "Jackal", "Yanme'e": "Drone", "Huragok": "Engineer", "Mgalekgolo": "Hunter"}
+# Units that join a COVENANT CHARACTER before the battle (attached with a Supporting link in New Recruit)
+RETINUES = ["Sangheili Honor Guard", "Jiralhanae Entourage"]
 OWN_SPECIES_ALLOWED = {"Sangheili Special Operations Team"}  # the exception: up to 5 Sangheili Auxiliaries
 # Species keywords a unit gains from its Sergeant and Auxiliary models (core rules: a unit has the keywords of all its
 # models). The unit keywords (GRUNT, ELITE, BRUTE, JACKAL, DRONE, HUNTER, ENGINEER) are on datasheets only.
@@ -932,6 +934,18 @@ class Builder:
                 conditionGroups=[dict(type="or", conditions=[
                     dict(childId=by_name[t]["id"], field="selections", scope="self", type="instanceOf", value=1,
                          shared=True, includeChildSelections=True) for t in targets])])]
+        # Retinues join a COVENANT CHARACTER before the battle (Honor Guard Retinue, Entourage Bodyguard): New Recruit's
+        # Supporting link to every Character datasheet, as the Skaven Supports, optional
+        characters = [u for u in units if "Character" in self.data[u["name"]]["keywords"]]
+        for name in RETINUES:
+            unit = by_name[name]
+            unit.setdefault("associations", []).append(dict(
+                name="Supporting", id=nid(unit["id"] + ":Support"), action="group", childId="unit", childName="unit",
+                includeChildSelections=True, label="Support", max=1, min=0, scope="force",
+                defaultSelectionEntryId="none",
+                conditionGroups=[dict(type="or", conditions=[
+                    dict(childId=c["id"], field="selections", scope="self", type="instanceOf", value=1, shared=True,
+                         includeChildSelections=True) for c in characters])]))
 
     # ------------------------------------------------------------ detachments
     def plain_keywords(self, text):

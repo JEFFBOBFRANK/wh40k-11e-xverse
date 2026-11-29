@@ -45,7 +45,9 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
 - **Shields**: a "Shields" table shows SP on the wargear that gives it (e.g. "Sangheili Personal Shield: 2",
   "Wrist Shield: 6") or on the model when no wargear does (vehicles).
 - Wargear that gives an invulnerable save (Combat Shield, Layered Colony Armour) sets it on the stat line.
-- Leaders attach with New Recruit's Leading links, from each datasheet's LEADER list. Shipmaster and
+- Leaders attach with New Recruit's Leading links, from each datasheet's LEADER list. The Sangheili Honor Guard and Jiralhanae
+  Entourage attach to any COVENANT CHARACTER with a Supporting link (revision 50), as their Honor Guard Retinue and
+  Bodyguard abilities say; it is optional. Shipmaster and
   Fieldmaster can add their Ultra, up to 3 Sangheili Warriors and up to 2 Unggoy Auxiliaries.
 - Copy limits: Epic Heroes 1, Battleline 6, others 3. Every CHARACTER has a Warlord option.
 - Chosen of the Hierarchs (army rule, as EC's Sublime Strategist): +1CP at the start of each battle round if your
