@@ -33,7 +33,7 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   | T'vaoan | 20 | Trailblazer +10, Break from the Pack +10 |
   | Unggoy | 15 | Ammunition Runner free, Forward Infiltration +10, Proximity Detonation +5 |
   | Huragok | 25 | Biological Restoration free, Shield Maintenance +5 |
-  | Yanme'e | 10 | Targeting Relay free, Forward Swarm (its unit has Scouts 8") +10 (revision 58), Harrying Swarm (-1 to charge rolls against its unit) +5 (revision 69) |
+  | Yanme'e | 5 (revision 80) | Targeting Relay free, Forward Swarm (its unit has Scouts 8") +10 (revision 58), Harrying Swarm (-1 to charge rolls against its unit) free (revision 80) |
 
   The Unggoy Auxiliary's ranged weapon is a Plasma Pistol, Plasma Rifle, Needler or Fuel Rod (+10); the Storm Rifle
   is no longer an option (revision 55).
@@ -368,7 +368,7 @@ paid, but cheap.
 | Group | Prices |
 |---|---|
 | Sergeants | Sangheili Ultra 15, Shadowmaster 20, Yig-Yar Talon 10, Pack Alpha 10, Unggoy Ultra 5, Yanme'e Major 5 |
-| Auxiliaries | Unggoy 5, Yig-Yar 5, T'vaoan 15, Sangheili 15, Jiralhanae 20, Yanme'e 10, Huragok 15 (revision 36: every price is a multiple of 5) |
+| Auxiliaries | Unggoy 5, Yig-Yar 5, T'vaoan 15, Sangheili 15, Jiralhanae 20, Yanme'e 5 (revision 80), Huragok 15 (revision 36: every price is a multiple of 5) |
 | Sangheili infantry | Warrior Cadre 50/100, Swordmasters 55/110, Zealots 125/250, Honor Guard 100, Rangers 45, Assassins 75/150, Special Operations Team 110 |
 | Other infantry | Drone Swarm 40/80, Raider Swarm 55/110 and Strike Swarm 55/110 (revision 69), Marauders 55, Shock Pack 90/180, Entourage 80, Butchers 65/120, Skirmishers 150, Corsairs 65/130, Marksmen 90/170, Unggoy Heavy Weapons Team 75/150; Grunt Cadre, Assault Pack, Heavy Weapons Pack, Linebreakers, Unggoy Zealots, Suicide Grunts unchanged |
 | Mgalekgolo | Bond-Brother Pair 200, Assault Pair 180, Artillery Pair 190, Goliath 300 |
@@ -400,7 +400,7 @@ Doctrines cover them.
   "Yanme'e Drone" models, so it missed the new swarms).
 - The Hive Leader shows its Yanme'e Doctrines in a Caste Doctrines box, as Sergeants do.
 - Yanme'e Auxiliary: Ranged weapon Plasma Rifle, 2 Plasma Pistols or Needler (free); Specialist ability Targeting
-  Relay (free), Forward Swarm (+10) or Harrying Swarm (+5: each time an enemy unit declares a charge that targets
+  Relay (free), Forward Swarm (+10) or Harrying Swarm (free since revision 80, 5pts base: each time an enemy unit declares a charge that targets
   this model's unit, subtract 1 from that charge roll).
 - New Needlers use today's profile without [SUPERCOMBINE]; they follow whatever the Needler rework decides.
 
