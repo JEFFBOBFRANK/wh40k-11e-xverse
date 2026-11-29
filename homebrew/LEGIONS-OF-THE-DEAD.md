@@ -418,6 +418,30 @@ Keywords: VEHICLE, AIRCRAFT, FLY, TRANSPORT, MORTIS VULTURE. Faction: LEGIONS OF
 (11e AIRCRAFT: it starts in strategic reserves, can only make ingress moves, and returns to strategic reserves at
 the end of your opponent's turn, taking any embarked units with it.)
 
+## Kavalos Assault Carrier (Dedicated Transport) — 175 pts
+
+Unit composition: 1 Kavalos Assault Carrier.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 12" | 9 | 2+ | 12 | 6+ | 0 | - |
+
+Transport: this model has a transport capacity of 10 OSSIARCH INFANTRY models.
+
+- **Indomitable** (Ossiarch universal ability).
+- **Reinforced Ossifex Plating:** Each time an attack targets this unit, subtract 1 from the wound roll.
+- **Rapid Deployment:** Each time this model makes an advance move, units embarked within it can disembark in that
+  phase by making a shock disembark move (core rules 18.07): set up within 3", and they cannot charge that turn.
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Twin-linked Soulshard Cannons | 30" | 6 | 3+ | 8 | -2 | 2 | [TWIN-LINKED] |
+| Nadirite Defence Repeaters | 24" | 8 | 3+ | 5 | -1 | 1 | [RAPID FIRE 4] |
+| Armoured Hull | Melee | 4 | 4+ | 8 | -1 | 2 | - |
+
+Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS ASSAULT CARRIER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+(As a Dedicated Transport it must start the battle with a unit embarked.)
+
 ## Open points
 
 - Psychic Level 8 (Nagash): the 11e core only says a psychic ability with a psychic level cannot be used twice in a
@@ -457,8 +481,8 @@ the end of your opponent's turn, taking any embarked units with it.)
   in 11e.
 - [EXTRA ATTACKS] on the Harbingers' only weapon has no effect (it only adds a weapon on top of another); kept as
   written.
-- Like Nagash, the Gothizzar Harvester, Mortek Crawler and Mortis Vulture have no Damaged X, and the vehicles have no
-  Deadly Demise.
+- Like Nagash, the Gothizzar Harvester, Mortek Crawler, Mortis Vulture and Kavalos Assault Carrier have no Damaged X,
+  and the vehicles have no Deadly Demise.
 - Morghasts are two datasheets (Archai, Harbingers); their FLY comes from the keyword, so the "Fly" ability line is not
   repeated.
 - Necropolis Stalkers start with Nadirite Stalker Blades (the datasheet gave three choices but no default).
