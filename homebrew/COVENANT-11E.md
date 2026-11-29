@@ -482,9 +482,11 @@ D3+X and random attacks become fixed, with [BLAST 1] or [BLAST 2].
 
 ## Open points in the codex text
 
-- **Gravity Slam** (undefined in v5.5.0) is defined in the army rules (revision 29): once per phase, when a unit with
-  one or more Gravity Slam weapons is selected to fight, roll a D6 for each enemy unit within 3" of those models; on
-  a 3+ it suffers D3 mortal wounds and must make a battle-shock roll. On every Gravity Hammer and the Fist of Rukt.
+- **Gravity Slam** (undefined in v5.5.0) is defined in the army rules (revision 29, 11e wording in revision 62): each
+  time a unit fights, if it selected one or more Gravity Slam weapons, roll a D6 for each enemy unit engaged with the
+  models using them, before resolving attacks; on a 3+ it suffers D3 mortal wounds and must make a battle-shock roll.
+  Each unit slams each time it fights (no army-wide once per phase), and only when the hammer is the weapon used. On
+  every Gravity Hammer and the Fist of Rukt.
 - **Conversion Beam 30"** (undefined) is Conversion (revision 40): against a unit that is not within half range of
   the weapon, an unmodified hit roll of 4+ is a critical hit (the reverse of Rapid Fire). Revision 30 used 12" from
   the bearer instead. In the army rules and linked on every Particle Beam Rifle.

@@ -100,7 +100,7 @@ Each time an attack made with this weapon targets a unit that is not within half
 
 ## Gravity Slam
 
-Once per phase, when a unit containing one or more models equipped with this weapon is selected to fight, before it makes its attacks, roll one D6 for each enemy unit within 3" of one or more of those models. On a 3+, that enemy unit suffers D3 mortal wounds and must make a battle-shock roll.
+Each time a unit fights, if you selected one or more Gravity Slam weapons for it in the Select Weapons step, roll one D6 for each enemy unit engaged with one or more of the models making attacks with those weapons, before resolving any attacks. On a 3+, that enemy unit suffers D3 mortal wounds and must make a battle-shock roll.
 
 ## Siegebreaker
 
