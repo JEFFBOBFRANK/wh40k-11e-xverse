@@ -165,7 +165,7 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Bonded Colony | Priority Assets | HUNTER models regain D3 wounds each Command phase; MGALEKGOLO re-roll wound rolls of 1 against VEHICLES and MONSTERS |
 | 1 | Engineer Reclamation Detail | Take and Hold | Repair and Refit restores infantry shields; +1 SP regeneration within 3" of a HURAGOK |
 | 1 | Grunt Levy | Take and Hold | +1 A for GRUNT units of 10+ models; Unggoy Sergeants' Doctrines reach GRUNT units within 6" |
-| 1 | Siege Engines | Disruption | WALKERS shoot and charge after advancing, cross terrain up to 4", [IGNORES COVER] |
+| 1 | Siege Engines | Disruption | WALKERS shoot after advancing (no charge since revision 70), cross terrain up to 4", [IGNORES COVER] |
 | 1 | Engines of Purification | Purge the Foe | TITANIC models ignore the Damaged penalty and re-roll hit rolls of 1; +D3 SP regeneration |
 | 1 | Special Operations | Disruption | Spec Ops units have Stealth and issue Special Operations Doctrines to themselves |
 | 1 | Hierarchs' Court | Priority Assets | +3" to SAN'SHYUUM abilities; HONOR GUARD and ENTOURAGE with a CHARACTER get +1 A and Feel No Pain 5+ |
