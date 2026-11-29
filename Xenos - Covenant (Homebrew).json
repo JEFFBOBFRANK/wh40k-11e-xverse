@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 67,
+    "revision": 68,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -978,7 +978,7 @@
                     "name": "Chain of Command",
                     "id": "7f23-9138-e461-2bdc",
                     "hidden": false,
-                    "description": "\n\nSergeant models from your army can issue Caste Doctrines to friendly COVENANT VEHICLE and MOUNTED units within 6\" of them, as well as INFANTRY units."
+                    "description": "\n\nSergeant models from your army can issue Caste Doctrines to friendly COVENANT VEHICLE and MOUNTED units (excluding TITANIC units) within 6\" of them, as well as INFANTRY units."
                   },
                   {
                     "name": "Combined Arms",
@@ -9078,7 +9078,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Once per turn, at the start of any phase, select one friendly COVENANT unit within 6\" of this model and one Sangheili Caste Doctrine that can be used in that phase. Until the end of the phase, that unit is affected by the Doctrine. It need not contain a SANGHEILI Sergeant. This use does not count as the unit using a Caste Doctrine."
+                "$text": "Once per turn, at the start of any phase, select one friendly COVENANT unit (excluding TITANIC units) within 6\" of this model and one Sangheili Caste Doctrine that can be used in that phase. Until the end of the phase, that unit is affected by the Doctrine. It need not contain a SANGHEILI Sergeant. This use does not count as the unit using a Caste Doctrine."
               }
             ]
           },
@@ -37604,9 +37604,9 @@
         ],
         "infoLinks": [
           {
-            "id": "173c-4e47-ab36-0255",
-            "name": "Feel No Pain 5+",
-            "targetId": "5e10-6d62-2624-80a8",
+            "id": "1142-3972-e833-9e34",
+            "name": "Feel No Pain 4+",
+            "targetId": "eed0-ef83-b6cf-dddf",
             "type": "rule",
             "hidden": false
           }
@@ -80297,7 +80297,7 @@
             "name": "Flagship Command Throne",
             "id": "4d22-0b30-4c48-5ce4",
             "hidden": false,
-            "description": "Sangheili Shipmaster model only.\n\nEach time the bearer uses Shipmaster's Command, select one more friendly COVENANT unit within 6\" of the bearer. That unit is also affected by that Doctrine."
+            "description": "Sangheili Shipmaster model only.\n\nEach time the bearer uses Shipmaster's Command, select one more friendly COVENANT unit (excluding TITANIC units) within 6\" of the bearer. That unit is also affected by that Doctrine."
           }
         ]
       },
@@ -83919,7 +83919,7 @@
         "name": "Hierarchs' Court — Holy Decree / 1 CP",
         "id": "d716-a9af-6b56-5b42",
         "hidden": false,
-        "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Start of any phase.\n\n**Target**<br>One SAN'SHYUUM model from your army.\n\n**Effect**<br>Select one friendly COVENANT unit within 12\" of that model and one Caste Doctrine that can be used in that phase. Until the end of the phase, that unit is affected by that Doctrine."
+        "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Start of any phase.\n\n**Target**<br>One SAN'SHYUUM model from your army.\n\n**Effect**<br>Select one friendly COVENANT unit (excluding TITANIC units) within 12\" of that model and one Caste Doctrine that can be used in that phase. Until the end of the phase, that unit is affected by that Doctrine."
       },
       {
         "name": "Hierarchs' Court — Divine Retribution / 1 CP",
