@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 82,
+    "revision": 83,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -83219,15 +83219,15 @@
                 ]
               },
               {
-                "name": "Forward Swarm",
-                "id": "3eda-8e3e-4e4d-4481",
+                "name": "Hive Engineer",
+                "id": "40e3-a92d-8a4b-e22a",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "8e88-6d7b-e507-7bc1",
-                    "name": "Forward Swarm",
+                    "id": "2506-ad74-5449-d30d",
+                    "name": "Hive Engineer",
                     "hidden": false,
                     "typeId": "703f-1e32-e9bc-f54f",
                     "typeName": "Auxiliary",
@@ -83235,14 +83235,14 @@
                       {
                         "name": "Description",
                         "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "Models in this model's unit have Scouts 8\"."
+                        "$text": "At the end of your Movement phase, select one friendly COVENANT VEHICLE model within 3\" of this model. That model regains 1 lost SP or heals 1 wound."
                       }
                     ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "f809-3229-0ed0-f900",
+                    "id": "6a68-5295-2551-5516",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -83255,7 +83255,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 5
                   }
                 ]
               },

@@ -33,7 +33,7 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   | T'vaoan | 20 | Hunter's Pounce (charge after falling back; replaced Trailblazer in revision 82) +10, Break from the Pack +10 |
   | Unggoy | 15 | Ammunition Runner free, Forward Infiltration +10, Proximity Detonation +5 |
   | Huragok | 25 | Biological Restoration free, Shield Maintenance +5 |
-  | Yanme'e | 5 (revision 80) | Targeting Relay free, Forward Swarm (its unit has Scouts 8") +10 (revision 58), Harrying Swarm (-1 to charge rolls against its unit) free (revision 80) |
+  | Yanme'e | 5 (revision 80) | Targeting Relay free, Harrying Swarm (-1 to charge rolls against its unit) free (revision 80), Hive Engineer (a COVENANT VEHICLE within 3" regains 1 SP or heals 1 at the end of your Movement phase; replaced Forward Swarm in revision 83) +5 |
 
   The Unggoy Auxiliary's ranged weapon is a Plasma Pistol, Plasma Rifle, Needler or Fuel Rod (+10); the Storm Rifle
   is no longer an option (revision 55).
@@ -413,7 +413,7 @@ Doctrines cover them.
   "Yanme'e Drone" models, so it missed the new swarms).
 - The Hive Leader shows its Yanme'e Doctrines in a Caste Doctrines box, as Sergeants do.
 - Yanme'e Auxiliary: Ranged weapon Plasma Rifle, 2 Plasma Pistols or Needler (free); Specialist ability Targeting
-  Relay (free), Forward Swarm (+10) or Harrying Swarm (free since revision 80, 5pts base: each time an enemy unit declares a charge that targets
+  Relay (free), Hive Engineer (+5, revision 83; was Forward Swarm) or Harrying Swarm (free since revision 80, 5pts base: each time an enemy unit declares a charge that targets
   this model's unit, subtract 1 from that charge roll).
 - New Needlers use today's profile without [SUPERCOMBINE]; they follow whatever the Needler rework decides.
 
