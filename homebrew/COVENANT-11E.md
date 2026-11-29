@@ -85,6 +85,7 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   unit within 6" (affected as though it contained that Sergeant); one Doctrine per unit at a time. Alpha's Roar
   (Jiralhanae Warpack) now lets JIRALHANAE Sergeants issue their Doctrines each player's turn, and Opportunists (Yig-Yar
   Hunting Talon) affects the unit the Doctrines are issued to.
+- **Yig-Yar Auxiliary Covenant Carbine** (revision 76): BS 3+ (was 2+), as the Marauders'.
 - **Shipmaster and Fieldmaster** (revision 75) no longer do the same thing with Doctrines. The Shipmaster's Fleet
   Command (replacing Shipmaster's Command): once per turn, one friendly COVENANT VEHICLE or MOUNTED unit (excluding
   TITANIC units) within 12" is affected by a Sangheili Caste Doctrine for the phase; Flagship Command Throne adds a
