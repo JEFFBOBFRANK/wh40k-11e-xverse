@@ -366,6 +366,58 @@ It fights with both weapons each time (Bone-Reaping Blades are [EXTRA ATTACKS]).
 
 Keywords: MONSTER, GOTHIZZAR HARVESTER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
+## Mortek Crawler — 230 pts
+
+Unit composition: 1 Mortek Crawler.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 10" | 11 | 2+ | 14 | 6+ | 4 | - |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Dominion of Conquest:** Each time an enemy MONSTER or VEHICLE model is destroyed by an attack made by this model,
+  place a Dominion marker where that model was. Until the end of the battle, that marker is a source of an area of
+  Dominion that extends 12" from it.
+- **Siege Engine:** Each time this model makes a ranged attack that targets a unit within range of an objective marker,
+  you can re-roll the hit roll if it is a 1.
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Nadirite Siege Cannon | 60" | 3 | 3+ | 12 | -4 | D3+3 | [HEAVY], [LETHAL HITS] |
+| Twin-linked Soulshard Cannons | 30" | 6 | 3+ | 8 | -2 | 2 | [TWIN-LINKED] |
+| Crushing Treads | Melee | 6 | 4+ | 8 | -1 | 2 | [EXTRA ATTACKS] |
+
+Keywords: VEHICLE, TANK, MORTEK CRAWLER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Mortis Vulture — 270 pts
+
+Unit composition: 1 Mortis Vulture.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 16" | 10 | 2+ | 16 | 6+ | 0 | - |
+
+Transport: this model has a transport capacity of 10 OSSIARCH INFANTRY models.
+
+- **Indomitable** (Ossiarch universal ability).
+- **Grav-chute Assault:** Each time a unit disembarks from this model in a phase in which this model made an ingress
+  move, that unit makes an assault disembark move (core rules 18.06) instead of a rapid disembark.
+- **Aerial Assault:** Each time this model makes a ranged attack that targets an enemy unit within 12", add 1 to the hit
+  roll.
+- **Hunter-Killer Protocols:** Each time this model makes a ranged attack that targets an enemy MONSTER or VEHICLE unit,
+  you can re-roll the hit roll if it is a 1.
+
+| Ranged weapon | Range | A | BS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Twin Nadirite Soulshard Cannons | 36" | 6 | 3+ | 8 | -2 | 2 | [TWIN-LINKED] |
+| Nadirite Rotary Cannon | 24" | 12 | 3+ | 6 | -1 | 1 | [SUSTAINED HITS 1] |
+| Nadirite Hunter Missiles | 48" | 2 | 3+ | 12 | -3 | D3+3 | [ONE SHOT] |
+
+Keywords: VEHICLE, AIRCRAFT, FLY, TRANSPORT, MORTIS VULTURE. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+(11e AIRCRAFT: it starts in strategic reserves, can only make ingress moves, and returns to strategic reserves at
+the end of your opponent's turn, taking any embarked units with it.)
+
 ## Open points
 
 - Psychic Level 8 (Nagash): the 11e core only says a psychic ability with a psychic level cannot be used twice in a
@@ -393,12 +445,20 @@ Keywords: MONSTER, GOTHIZZAR HARVESTER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
   different rules cannot share a name in New Recruit).
 - Reaping tokens are capped at 3 per unit: uncapped, a unit near a big kill (or Nagash's 18" Dominion) gained a
   token per model destroyed, friendly or enemy, and added that many attacks to every model.
+- Mortis Vulture, Grav-chute Assault: written as "after it has made a Normal move", but an 11e AIRCRAFT can only make
+  ingress moves, so it could never trigger. It now triggers after its ingress move: the unit makes an assault
+  disembark (3" of the Vulture, which itself arrives more than 8" from enemies) and can still charge, instead of the
+  usual rapid disembark that follows the ingress restrictions and forbids charging.
+- Mortek Crawler, Dominion of Conquest: its markers last until the end of the battle and are a third source of
+  Dominion, beside Necromantic and Territorial.
+- Crushing Treads' [EXTRA ATTACKS] has no effect on the Crawler's only melee weapon; kept as written.
 - Bone tokens are capped at 6: each one heals 1 (and 11e healing revives models), so uncapped, wiping a horde
   near the Harvester brought back a whole squad. "Regains 1 lost wound" is written "heals 1", which is the same thing
   in 11e.
 - [EXTRA ATTACKS] on the Harbingers' only weapon has no effect (it only adds a weapon on top of another); kept as
   written.
-- Like Nagash, the Gothizzar Harvester has no Damaged X.
+- Like Nagash, the Gothizzar Harvester, Mortek Crawler and Mortis Vulture have no Damaged X, and the vehicles have no
+  Deadly Demise.
 - Morghasts are two datasheets (Archai, Harbingers); their FLY comes from the keyword, so the "Fly" ability line is not
   repeated.
 - Necropolis Stalkers start with Nadirite Stalker Blades (the datasheet gave three choices but no default).
