@@ -35,6 +35,8 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   | Huragok | 25 | Biological Restoration free, Shield Maintenance +5 |
   | Yanme'e | 20 | none to choose: Targeting Relay and Scouts 8" are built in |
 
+  The Unggoy Auxiliary's ranged weapon is a Plasma Pistol, Plasma Rifle, Needler or Fuel Rod (+10); the Storm Rifle
+  is no longer an option (revision 55).
   Proximity Detonation replaces all of the Unggoy's weapons with Unstable Plasma Charges: taking it empties the
   Weapons group, and New Recruit shows an error until the other weapon is removed. A Yig-Yar with a Covenant
   Carbine, Needle Rifle, Particle Beam Rifle or Stalker Rifle cannot take a Wrist Shield (New Recruit shows an
@@ -47,8 +49,9 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
 - Wargear that gives an invulnerable save (Combat Shield, Layered Colony Armour) sets it on the stat line.
 - Leaders attach with New Recruit's Leading links, from each datasheet's LEADER list. The Sangheili Honor Guard and Jiralhanae
   Entourage are neither Leaders nor Supports (revision 54): their Honor Guard Retinue / Entourage ability joins them to a
-  COVENANT CHARACTER unit, or the unit it leads, before the battle (one per unit). In New Recruit this is a "Retinue"
-  link to every Covenant character, like the Astra Militarum's Loyal Protector. Shipmaster and
+  COVENANT CHARACTER unit, or the unit it leads, before the battle (one per unit). In New Recruit this is a "Retinue
+  of" link to every Covenant character. The characters are model entries, so since revision 55 the link targets
+  "model-or-unit", as the Necron Cryptothralls' Cryptek Retinue does; the revision 54 "unit" link offered nothing. Shipmaster and
   Fieldmaster can add their Ultra, up to 3 Sangheili Warriors and up to 2 Unggoy Auxiliaries.
 - Copy limits: Epic Heroes 1, Battleline 6, others 3. Every CHARACTER has a Warlord option.
 - Chosen of the Hierarchs (army rule, as EC's Sublime Strategist): +1CP at the start of each battle round if your

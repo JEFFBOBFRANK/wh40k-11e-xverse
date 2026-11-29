@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 54,
+    "revision": 55,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -34841,8 +34841,8 @@
             "name": "Retinue",
             "id": "c303-63fb-7528-eacf",
             "action": "group",
-            "childId": "unit",
-            "childName": "unit",
+            "childId": "model-or-unit",
+            "childName": "model-or-unit",
             "includeChildSelections": true,
             "label": "Retinue of",
             "max": 1,
@@ -34855,156 +34855,156 @@
                 "conditions": [
                   {
                     "childId": "c82b-343c-daea-d100",
+                    "childName": "Prophet of Truth",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "802d-29ad-63f8-6d8d",
+                    "childName": "Prophet of Regret",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "e7a6-b834-c67b-73db",
+                    "childName": "Prophet of Mercy",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "7f4f-6d3f-6853-d2c3",
+                    "childName": "Thel 'Vadam",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "6861-e915-3415-ce2c",
+                    "childName": "Rtas 'Vadum",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "df6a-fd61-df74-91c9",
+                    "childName": "Champions of the Arbiter",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "5b3f-43d2-d938-5b95",
+                    "childName": "Tartarus",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "1e0e-490b-9d06-3ba8",
+                    "childName": "San'Shyuum Advisor",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "a654-55fb-e663-c87f",
+                    "childName": "Sangheili Shipmaster",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "4d66-a95e-2bf0-ca09",
+                    "childName": "Sangheili Fieldmaster",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "b31b-1dca-640f-b688",
+                    "childName": "Sangheili Blademaster",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "2c3e-2822-2c5b-8127",
+                    "childName": "Jiralhanae Chieftain",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "1796-d318-b971-212b",
+                    "childName": "Yig-Yar Corsair-Talon",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "9feb-a60c-0fba-fd62",
+                    "childName": "Yig-Yar Headtaker",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "5877-9114-a196-ec3d",
+                    "childName": "T'vaoan Raider",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "11a3-ea9f-f697-e036",
+                    "childName": "Unggoy Deacon",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "f521-c268-7286-a22b",
+                    "childName": "Huragok Engineer",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   }
                 ]
               }
@@ -37501,8 +37501,8 @@
             "name": "Retinue",
             "id": "f21a-6781-37b8-3182",
             "action": "group",
-            "childId": "unit",
-            "childName": "unit",
+            "childId": "model-or-unit",
+            "childName": "model-or-unit",
             "includeChildSelections": true,
             "label": "Retinue of",
             "max": 1,
@@ -37515,156 +37515,156 @@
                 "conditions": [
                   {
                     "childId": "c82b-343c-daea-d100",
+                    "childName": "Prophet of Truth",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "802d-29ad-63f8-6d8d",
+                    "childName": "Prophet of Regret",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "e7a6-b834-c67b-73db",
+                    "childName": "Prophet of Mercy",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "7f4f-6d3f-6853-d2c3",
+                    "childName": "Thel 'Vadam",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "6861-e915-3415-ce2c",
+                    "childName": "Rtas 'Vadum",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "df6a-fd61-df74-91c9",
+                    "childName": "Champions of the Arbiter",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "5b3f-43d2-d938-5b95",
+                    "childName": "Tartarus",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "1e0e-490b-9d06-3ba8",
+                    "childName": "San'Shyuum Advisor",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "a654-55fb-e663-c87f",
+                    "childName": "Sangheili Shipmaster",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "4d66-a95e-2bf0-ca09",
+                    "childName": "Sangheili Fieldmaster",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "b31b-1dca-640f-b688",
+                    "childName": "Sangheili Blademaster",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "2c3e-2822-2c5b-8127",
+                    "childName": "Jiralhanae Chieftain",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "1796-d318-b971-212b",
+                    "childName": "Yig-Yar Corsair-Talon",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "9feb-a60c-0fba-fd62",
+                    "childName": "Yig-Yar Headtaker",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "5877-9114-a196-ec3d",
+                    "childName": "T'vaoan Raider",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "11a3-ea9f-f697-e036",
+                    "childName": "Unggoy Deacon",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   },
                   {
                     "childId": "f521-c268-7286-a22b",
+                    "childName": "Huragok Engineer",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
                     "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
+                    "shared": true
                   }
                 ]
               }
@@ -68124,86 +68124,6 @@
                 ]
               },
               {
-                "name": "Storm Rifle",
-                "id": "cef6-68be-5a35-1b04",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "7bc7-6f02-94eb-d30c",
-                    "name": "Storm Rifle",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "24\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Assault, Plasma (AP1)"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "a115-3416-2ed4-90cc",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "da2e-bed1-b2d4-9f4c",
-                    "name": "Assault",
-                    "targetId": "fc8a-8c24-bae9-cc1c",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "33c5-d7b0-b1c2-9de9",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
                 "name": "Fuel Rod",
                 "id": "ebed-d027-8ad6-aa63",
                 "type": "upgrade",
@@ -68715,15 +68635,6 @@
                       },
                       {
                         "childId": "c2ad-d671-ebc7-50a8",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "cef6-68be-5a35-1b04",
                         "field": "selections",
                         "scope": "self",
                         "shared": true,

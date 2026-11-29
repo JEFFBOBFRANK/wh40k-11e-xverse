@@ -360,7 +360,7 @@ MODELS = {
                "Anti-armour (Skewer) = Skewer + Plasma Pistol + T'vaoan Plasma Sabres": 10,
                "Twin-Blade = 2 Plasma Rifles + Twin-linked Energy Swords": 10})]),
     "Unggoy Auxiliary": S(weapons=[], choices=[
-        C("Ranged weapon", ["Plasma Pistol", "Plasma Rifle", "Needler", "Storm Rifle", "Fuel Rod"], costs={"Fuel Rod": 10}),
+        C("Ranged weapon", ["Plasma Pistol", "Plasma Rifle", "Needler", "Fuel Rod"], costs={"Fuel Rod": 10}),
         C("Melee weapon", [UNG_CCW])]),
     "Huragok Auxiliary": S(),
     # no options in the codex, but weapon slots like the other Auxiliaries so it is added with "+" too

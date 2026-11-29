@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 54
+REVISION = 55
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -940,12 +940,15 @@ class Builder:
         for name in RETINUES:
             unit = by_name[name]
             unit.setdefault("associations", []).append(dict(
-                name="Retinue", id=nid(unit["id"] + ":Retinue"), action="group", childId="unit", childName="unit",
+                # Covenant characters are model entries, so the link targets "model-or-unit" (as the
+                # Necron Cryptothralls' Cryptek Retinue); "unit" offers nothing to pick.
+                name="Retinue", id=nid(unit["id"] + ":Retinue"), action="group", childId="model-or-unit",
+                childName="model-or-unit",
                 includeChildSelections=True, label="Retinue of", max=1, min=0, scope="force",
                 defaultSelectionEntryId="none",
                 conditionGroups=[dict(type="or", conditions=[
-                    dict(childId=c["id"], field="selections", scope="self", type="instanceOf", value=1, shared=True,
-                         includeChildSelections=True) for c in characters])]))
+                    dict(childId=c["id"], childName=c["name"], field="selections", scope="self", type="instanceOf",
+                         value=1, shared=True) for c in characters])]))
 
     # ------------------------------------------------------------ detachments
     def plain_keywords(self, text):
