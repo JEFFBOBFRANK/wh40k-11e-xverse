@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 56
+REVISION = 57
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -479,9 +479,11 @@ class Builder:
                         includeChildSelections=True, type=kind, value=value)
 
         mods = []
-        for option, others in spec.get("exclude", []):
-            names = others[0] if len(others) == 1 else ", ".join(others[:-1]) + " or " + others[-1]
-            mods.append(dict(type="add", field="error", value=f"{option} cannot be taken with a {names}.",
+        for option, others, *message in spec.get("exclude", []):
+            shown = [option_name(o) for o in others]
+            names = shown[0] if len(shown) == 1 else ", ".join(shown[:-1]) + " or " + shown[-1]
+            text = message[0] if message else f"{option_name(option)} cannot be taken with a {names}."
+            mods.append(dict(type="add", field="error", value=text,
                              conditionGroups=[dict(type="and", conditions=[has(option)], conditionGroups=[
                                  dict(type="or", conditions=[has(o) for o in others])])]))
         groups = {c["label"]: (c, g) for c, g in zip(choices, node["selectionEntryGroups"])}
@@ -757,7 +759,7 @@ class Builder:
             slots = [c for c in spec["choices"] if c["label"] != "Wargear"]
             fixed = self.default_items(ds, spec)
             empties = {o: set(labels) for o, labels in spec.get("empties", [])}
-            excluded = {o: set(others) for o, others in spec.get("exclude", [])}
+            excluded = {o: set(others) for o, others, *_ in spec.get("exclude", [])}
             combos = [([], 0)]
             for c in slots:  # every legal loadout across the weapon slots is one model type
                 combos = [(picked + [(c["label"], o)], cost + (c["costs"].get(o, 0) if o else 0))

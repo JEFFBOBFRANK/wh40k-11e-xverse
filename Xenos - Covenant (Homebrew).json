@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 56,
+    "revision": 57,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -74592,72 +74592,27 @@
         "selectionEntries": [],
         "selectionEntryGroups": [
           {
-            "name": "Loadout package",
-            "id": "fcf1-4cfb-fcda-69bc",
+            "name": "Ranged weapon",
+            "id": "461c-9df0-3165-5ec7",
             "hidden": false,
             "selectionEntries": [
               {
-                "name": "Rifleman",
-                "id": "8f57-2f5b-dc9f-85b9",
+                "name": "2 Plasma Rifles",
+                "id": "9af5-ef34-c006-8b35",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
-                "profiles": [
-                  {
-                    "id": "e000-4124-67f0-e181",
-                    "name": "T'vaoan Plasma Sabres",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Twin-linked, Plasma (AP1)"
-                      }
-                    ]
-                  }
-                ],
+                "profiles": [],
                 "selectionEntries": [
                   {
                     "name": "Plasma Rifle",
-                    "id": "0b5b-2c82-f985-b707",
+                    "id": "b3e6-cb97-ba52-130d",
                     "type": "upgrade",
                     "hidden": false,
                     "import": true,
                     "profiles": [
                       {
-                        "id": "6e1c-9f00-43fe-1442",
+                        "id": "6b4e-504d-2ba9-7b97",
                         "name": "Plasma Rifle",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
@@ -74703,7 +74658,7 @@
                     ],
                     "constraints": [
                       {
-                        "id": "4c7b-1f2f-f1cb-894c",
+                        "id": "b480-2c8c-aed4-2467",
                         "type": "min",
                         "value": 2,
                         "scope": "parent",
@@ -74712,7 +74667,7 @@
                         "includeChildSelections": false
                       },
                       {
-                        "id": "1b01-a45d-7634-ebed",
+                        "id": "1da3-86f2-a9c2-075f",
                         "type": "max",
                         "value": 2,
                         "scope": "parent",
@@ -74723,21 +74678,21 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "6409-6c9a-ca5f-18e4",
+                        "id": "e58f-76af-4a59-1302",
                         "name": "Assault",
                         "targetId": "fc8a-8c24-bae9-cc1c",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "4424-fe7e-b77d-c8b0",
+                        "id": "5def-9306-3f44-33b8",
                         "name": "Pistol",
                         "targetId": "8bf7-8812-923d-29e4",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "0ff6-a7c4-df60-7524",
+                        "id": "9540-9bbe-fdeb-eeca",
                         "name": "Plasma",
                         "targetId": "96fc-ca3e-b5fb-a002",
                         "type": "rule",
@@ -74748,7 +74703,71 @@
                 ],
                 "constraints": [
                   {
-                    "id": "09b9-234a-6d4c-448d",
+                    "id": "23d0-844f-9ef5-c451",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "name": "Plasma Rifle",
+                "id": "1be4-5e01-67cd-1e20",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "8368-9f97-0269-50ab",
+                    "name": "Plasma Rifle",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "15\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Assault, Pistol, Plasma (AP1)"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "e986-9483-8ca6-80b6",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -74759,14 +74778,21 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "c86c-caa6-57dd-ba21",
-                    "name": "Twin-linked",
-                    "targetId": "cf93-ad4d-2f08-a79d",
+                    "id": "6d05-d484-b00d-6298",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "2107-9d26-170f-17ea",
+                    "id": "4139-f7a3-86f4-e334",
+                    "name": "Pistol",
+                    "targetId": "8bf7-8812-923d-29e4",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "5477-c76b-a5d8-5a9b",
                     "name": "Plasma",
                     "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
@@ -74775,14 +74801,14 @@
                 ]
               },
               {
-                "name": "Carbine",
-                "id": "a57a-177b-5a95-5d48",
+                "name": "Covenant Carbine and Plasma Rifle",
+                "id": "d247-d0c1-f8dd-2162",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "54af-1a6e-f1da-e933",
+                    "id": "d427-9d55-bb7f-0d72",
                     "name": "Covenant Carbine",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -74826,7 +74852,7 @@
                     ]
                   },
                   {
-                    "id": "4f84-3d8f-7dcf-24f9",
+                    "id": "de18-10e4-094a-8839",
                     "name": "Plasma Rifle",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -74868,55 +74894,11 @@
                         "$text": "Assault, Pistol, Plasma (AP1)"
                       }
                     ]
-                  },
-                  {
-                    "id": "bddf-64e4-c62b-995c",
-                    "name": "T'vaoan Plasma Sabres",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Twin-linked, Plasma (AP1)"
-                      }
-                    ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "70cf-1111-02cf-94f3",
+                    "id": "fd51-5b4b-033f-1972",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -74927,42 +74909,35 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "219c-8b88-87c5-6f02",
+                    "id": "b80b-7d8b-bb86-2afa",
                     "name": "Assault",
                     "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "edad-7d6c-a945-d364",
-                    "name": "Twin-linked",
-                    "targetId": "cf93-ad4d-2f08-a79d",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "9f08-13b8-850f-3b3a",
+                    "id": "e5d1-3107-e6e5-f7d9",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "400b-3b8b-d293-1b81",
+                    "id": "0f6b-1f5f-1671-30bf",
                     "name": "Lethal Hits",
                     "targetId": "d1d1-611e-5191-1095",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "fad6-27eb-7c6d-87b6",
+                    "id": "50f1-fd5c-edd5-deea",
                     "name": "Pistol",
                     "targetId": "8bf7-8812-923d-29e4",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "46d3-6813-6cb3-76dd",
+                    "id": "5d11-8e92-962d-81aa",
                     "name": "Plasma",
                     "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
@@ -74971,14 +74946,14 @@
                 ]
               },
               {
-                "name": "Storm",
-                "id": "7fe4-0c4d-6c17-39dd",
+                "name": "Storm Rifle",
+                "id": "e78a-2955-cd0e-137f",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "a076-10c8-ee5a-0eb2",
+                    "id": "1b6d-c758-59bc-5313",
                     "name": "Storm Rifle",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -75020,99 +74995,11 @@
                         "$text": "Assault, Plasma (AP1)"
                       }
                     ]
-                  },
-                  {
-                    "id": "9e87-32ef-ae85-bb75",
-                    "name": "Bolt Spiker",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "24\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Devastating Wounds, Rapid Fire 3"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "3bce-b370-05a2-7594",
-                    "name": "T'vaoan Plasma Sabres",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Twin-linked, Plasma (AP1)"
-                      }
-                    ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "f4fd-7d4c-faf7-5ac9",
+                    "id": "53f8-81bd-61e0-45c7",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -75123,35 +75010,14 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "7723-7a13-521b-5f00",
-                    "name": "Devastating Wounds",
-                    "targetId": "be1e-ac8e-1e2c-3528",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "7772-c0f1-0578-7521",
+                    "id": "8386-58d3-a15c-f7b9",
                     "name": "Assault",
                     "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "1877-a90e-7685-266e",
-                    "name": "Twin-linked",
-                    "targetId": "cf93-ad4d-2f08-a79d",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "6c5d-7965-0bf8-a6a7",
-                    "name": "Rapid Fire",
-                    "targetId": "c5c8-8b58-b8b6-7786",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "8257-1386-d310-dae6",
+                    "id": "5bb7-784d-9d2d-dc11",
                     "name": "Plasma",
                     "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
@@ -75160,14 +75026,14 @@
                 ]
               },
               {
-                "name": "Repeater",
-                "id": "35a9-1a4f-73fb-a79e",
+                "name": "Plasma Repeater",
+                "id": "bb50-34ad-beb4-6e38",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "29da-7b52-442d-35c9",
+                    "id": "e7cb-5789-3f77-7863",
                     "name": "Plasma Repeater",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -75209,99 +75075,11 @@
                         "$text": "Lethal Hits, Plasma (AP1)"
                       }
                     ]
-                  },
-                  {
-                    "id": "18d9-6a96-afe7-7f0a",
-                    "name": "Spiker",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "24\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Devastating Wounds"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "22d8-06fd-e26f-96c7",
-                    "name": "T'vaoan Plasma Sabres",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Twin-linked, Plasma (AP1)"
-                      }
-                    ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "992b-c68f-087a-4099",
+                    "id": "bfd6-4744-0280-89ae",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -75312,28 +75090,14 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "9a9d-437a-1e98-4fa9",
-                    "name": "Devastating Wounds",
-                    "targetId": "be1e-ac8e-1e2c-3528",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "2f22-1a92-b288-e7b1",
-                    "name": "Twin-linked",
-                    "targetId": "cf93-ad4d-2f08-a79d",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "b007-215a-dda2-6343",
+                    "id": "abc3-6511-b710-116e",
                     "name": "Lethal Hits",
                     "targetId": "d1d1-611e-5191-1095",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "8160-fba1-98f7-c3f2",
+                    "id": "4c71-c209-e431-e76b",
                     "name": "Plasma",
                     "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
@@ -75342,14 +75106,14 @@
                 ]
               },
               {
-                "name": "Demolitionist",
-                "id": "26b6-f660-f6e3-c6f9",
+                "name": "Brute Shot",
+                "id": "6bfa-5541-fb61-2666",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "1e20-f7ac-99c7-cd5a",
+                    "id": "8856-dcb9-bc42-b4f3",
                     "name": "Brute Shot",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -75391,143 +75155,11 @@
                         "$text": "Blast, Ignores Cover"
                       }
                     ]
-                  },
-                  {
-                    "id": "1bbf-468e-fadd-feb9",
-                    "name": "Plasma Pistol",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "2697-ac47-04f3-d127",
-                    "name": "Satchel Charge",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "8"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "D3"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Blast, One Shot"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "1dd0-ff5d-ed8b-357e",
-                    "name": "T'vaoan Plasma Sabres",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Twin-linked, Plasma (AP1)"
-                      }
-                    ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "9d09-ab4e-71ba-693c",
+                    "id": "d9ed-7871-1023-6393",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -75538,977 +75170,38 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "309a-8fbb-cced-a023",
-                    "name": "Twin-linked",
-                    "targetId": "cf93-ad4d-2f08-a79d",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "2ac8-8eb7-fec4-4a6f",
+                    "id": "d9c0-19a0-5061-0e14",
                     "name": "Blast",
                     "targetId": "6c1f-1cf7-ff25-c99e",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "d3c1-1ac6-89e9-dec9",
+                    "id": "1fdc-49df-8886-d965",
                     "name": "Ignores Cover",
                     "targetId": "4640-43e7-30b-215a",
                     "type": "rule",
                     "hidden": false
-                  },
-                  {
-                    "id": "87c4-e160-2bce-34aa",
-                    "name": "One Shot",
-                    "targetId": "cd26-1611-860a-91e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "0f89-0ea5-999a-3136",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "064e-31fc-c4ba-b446",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
                   }
                 ]
               },
               {
-                "name": "Heavy Gunner (Heavy Plasma)",
-                "id": "7bad-049a-30ad-ddbc",
+                "name": "2 Needlers",
+                "id": "be2c-4847-5892-68ff",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
-                "profiles": [
-                  {
-                    "id": "c871-a177-ac40-8d14",
-                    "name": "Heavy Plasma Melee Weapon",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "7"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Plasma (AP1), Cleave 1"
-                      }
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Plasma Rifle",
-                    "id": "4976-cc36-10f6-a26d",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "0f3d-6165-0273-6eb0",
-                        "name": "Plasma Rifle",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc",
-                            "$text": "15\""
-                          },
-                          {
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "3"
-                          },
-                          {
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e",
-                            "$text": "3+"
-                          },
-                          {
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3",
-                            "$text": "6"
-                          },
-                          {
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15",
-                            "$text": "-2"
-                          },
-                          {
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3",
-                            "$text": "1"
-                          },
-                          {
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Assault, Pistol, Plasma (AP1)"
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "1744-53d7-389e-771e",
-                        "type": "min",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "9206-d096-45cc-7e47",
-                        "type": "max",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "id": "8eb5-8cf5-3a97-ca0c",
-                        "name": "Assault",
-                        "targetId": "fc8a-8c24-bae9-cc1c",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "77f3-ab69-1845-652e",
-                        "name": "Pistol",
-                        "targetId": "8bf7-8812-923d-29e4",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "5573-8a5b-a9bd-a64c",
-                        "name": "Plasma",
-                        "targetId": "96fc-ca3e-b5fb-a002",
-                        "type": "rule",
-                        "hidden": false
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "f2db-8ceb-75bf-fa15",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "70b2-6712-04fd-8967",
-                    "name": "Cleave",
-                    "targetId": "bf16-5d16-4725-f912",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "a885-c3cf-9347-cd07",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Heavy Gunner (Brute Heavy)",
-                "id": "c732-25ff-3cec-f241",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "d86a-9dc0-a635-4532",
-                    "name": "Brute Heavy Melee Weapon",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Lethal Hits, Cleave 1"
-                      }
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Plasma Rifle",
-                    "id": "6574-7144-37cc-edf6",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "a307-009b-6af1-b807",
-                        "name": "Plasma Rifle",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc",
-                            "$text": "15\""
-                          },
-                          {
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "3"
-                          },
-                          {
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e",
-                            "$text": "3+"
-                          },
-                          {
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3",
-                            "$text": "6"
-                          },
-                          {
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15",
-                            "$text": "-2"
-                          },
-                          {
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3",
-                            "$text": "1"
-                          },
-                          {
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Assault, Pistol, Plasma (AP1)"
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "db0c-b36a-f08c-d95d",
-                        "type": "min",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "f89d-bb7a-29a6-43f2",
-                        "type": "max",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "id": "a205-7595-0c39-8f1d",
-                        "name": "Assault",
-                        "targetId": "fc8a-8c24-bae9-cc1c",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "a5df-eeac-f7d6-5615",
-                        "name": "Pistol",
-                        "targetId": "8bf7-8812-923d-29e4",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "74e4-5210-71b9-f7b7",
-                        "name": "Plasma",
-                        "targetId": "96fc-ca3e-b5fb-a002",
-                        "type": "rule",
-                        "hidden": false
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "cc98-93b1-62b8-240f",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "86f1-a3d4-18ec-5acb",
-                    "name": "Lethal Hits",
-                    "targetId": "d1d1-611e-5191-1095",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "98a6-fb50-e949-ca17",
-                    "name": "Cleave",
-                    "targetId": "bf16-5d16-4725-f912",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Melee Specialist",
-                "id": "35db-dd4f-c74f-717b",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "03ac-c45c-4b8d-72aa",
-                    "name": "Energy Sword",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "8"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-3"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "-"
-                      }
-                    ]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Plasma Rifle",
-                    "id": "58d5-9067-261d-8ff2",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "1df7-8443-87ca-16f3",
-                        "name": "Plasma Rifle",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc",
-                            "$text": "15\""
-                          },
-                          {
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "3"
-                          },
-                          {
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e",
-                            "$text": "3+"
-                          },
-                          {
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3",
-                            "$text": "6"
-                          },
-                          {
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15",
-                            "$text": "-2"
-                          },
-                          {
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3",
-                            "$text": "1"
-                          },
-                          {
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Assault, Pistol, Plasma (AP1)"
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "1e84-a65c-3459-7c74",
-                        "type": "min",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "8864-92f3-7714-d9f0",
-                        "type": "max",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "id": "c684-d478-543a-ecc1",
-                        "name": "Assault",
-                        "targetId": "fc8a-8c24-bae9-cc1c",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "f28f-5b16-9c6a-54e3",
-                        "name": "Pistol",
-                        "targetId": "8bf7-8812-923d-29e4",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "e2b1-4359-feda-428c",
-                        "name": "Plasma",
-                        "targetId": "96fc-ca3e-b5fb-a002",
-                        "type": "rule",
-                        "hidden": false
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "e3bb-74b9-014b-add5",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ]
-              },
-              {
-                "name": "Tracker",
-                "id": "a717-236a-0c1c-4059",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "0c2d-e0fc-ed03-0f3f",
-                    "name": "Storm Rifle",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "24\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Assault, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "c939-e357-c488-3bb5",
-                    "name": "Plasma Pistol",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "1a41-de38-6acc-d7e8",
-                    "name": "Yig-Yar Plasma Sabre",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Plasma (AP1)"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "57fb-e350-33de-0037",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "ec2d-ce6e-6eaa-663d",
-                    "name": "Assault",
-                    "targetId": "fc8a-8c24-bae9-cc1c",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "7ff9-fda9-4ca4-f685",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "da6e-1577-77b5-e170",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Shield Raider",
-                "id": "860f-ce84-b7b5-2d92",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "cc5d-5845-52c2-9cc2",
-                    "name": "Plasma Rifle",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "15\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Assault, Pistol, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "6428-e420-45af-baff",
-                    "name": "Wrist Shield",
-                    "hidden": false,
-                    "typeId": "703f-1e32-e9bc-f54f",
-                    "typeName": "Auxiliary",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
-                      }
-                    ]
-                  },
-                  {
-                    "id": "2ab9-db15-02f7-1694",
-                    "name": "Wrist Shield",
-                    "hidden": false,
-                    "typeId": "6f69-e28a-7643-db6f",
-                    "typeName": "Shields",
-                    "characteristics": [
-                      {
-                        "name": "SP",
-                        "typeId": "de31-d72e-cbc6-9c6e",
-                        "$text": "6"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "2d39-567a-b5ff-d894",
-                    "name": "T'vaoan Plasma Sabres",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Twin-linked, Plasma (AP1)"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "11e4-e19a-1422-4c48",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 5
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "4e13-4728-0647-e71e",
-                    "name": "Assault",
-                    "targetId": "fc8a-8c24-bae9-cc1c",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "9362-aa07-afb6-befa",
-                    "name": "Twin-linked",
-                    "targetId": "cf93-ad4d-2f08-a79d",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "94fd-9051-4898-bdad",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "ae51-1593-74b1-d25a",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Needler",
-                "id": "20f9-1a5a-98bd-8241",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "99d7-32e4-c67a-97dd",
-                    "name": "T'vaoan Plasma Sabres",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Twin-linked, Plasma (AP1)"
-                      }
-                    ]
-                  }
-                ],
+                "profiles": [],
                 "selectionEntries": [
                   {
                     "name": "Needler",
-                    "id": "2344-98d8-f641-aa81",
+                    "id": "fbae-9a5a-8ac5-3056",
                     "type": "upgrade",
                     "hidden": false,
                     "import": true,
                     "profiles": [
                       {
-                        "id": "d4db-b458-9126-0dfb",
+                        "id": "6cc7-7f18-6ab7-ccfc",
                         "name": "Needler",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
@@ -76554,7 +75247,7 @@
                     ],
                     "constraints": [
                       {
-                        "id": "b80b-ffff-39df-6a1b",
+                        "id": "4063-3ecc-c65e-9ff2",
                         "type": "min",
                         "value": 2,
                         "scope": "parent",
@@ -76563,7 +75256,7 @@
                         "includeChildSelections": false
                       },
                       {
-                        "id": "e9b6-e629-3d48-274b",
+                        "id": "5a7b-207a-cc2a-7ee3",
                         "type": "max",
                         "value": 2,
                         "scope": "parent",
@@ -76574,21 +75267,21 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "b5ad-a966-6e0e-1ca7",
+                        "id": "cb61-577e-35c1-a95a",
                         "name": "Anti",
                         "targetId": "4111-82e3-9444-e942",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "4b7e-8b23-a71e-866c",
+                        "id": "0bc6-0ca6-6f3a-a98d",
                         "name": "Sustained Hits",
                         "targetId": "1897-c22c-9597-12b1",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "f156-7d68-82af-fc74",
+                        "id": "063d-63f8-c6ef-8fe9",
                         "name": "Supercombine",
                         "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
@@ -76599,7 +75292,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "f340-753f-5d15-f85c",
+                    "id": "4a62-ac8d-a5b8-c03a",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -76614,33 +75307,17 @@
                     "typeId": "51b2-306e-1021-d207",
                     "value": 10
                   }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "d565-2240-cae3-8de2",
-                    "name": "Twin-linked",
-                    "targetId": "cf93-ad4d-2f08-a79d",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "bb79-a0c3-46c0-9d7b",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
-                  }
                 ]
               },
               {
-                "name": "Anti-armour (Fuel Rod)",
-                "id": "367f-01ab-939a-3951",
+                "name": "Fuel Rod",
+                "id": "9ad6-0f04-e294-db34",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "e061-e4db-1ec9-8f92",
+                    "id": "8f16-b380-9d38-0f5f",
                     "name": "Fuel Rod",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -76682,99 +75359,11 @@
                         "$text": "Blast"
                       }
                     ]
-                  },
-                  {
-                    "id": "51c4-6f5b-f063-aefa",
-                    "name": "Plasma Pistol",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "16b7-f092-3e39-8d74",
-                    "name": "T'vaoan Plasma Sabres",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Twin-linked, Plasma (AP1)"
-                      }
-                    ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "4ede-0f37-3396-2c3c",
+                    "id": "d158-713b-1e4d-b0ad",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -76792,44 +75381,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "33c5-3a59-f1ad-462b",
-                    "name": "Twin-linked",
-                    "targetId": "cf93-ad4d-2f08-a79d",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "eb3a-4564-e0f1-50bb",
+                    "id": "d050-9f77-b5b4-4fb5",
                     "name": "Blast",
                     "targetId": "6c1f-1cf7-ff25-c99e",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "f2c2-9f4c-71d2-548e",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "bd0c-8c03-1e0f-4cbb",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
                     "hidden": false
                   }
                 ]
               },
               {
-                "name": "Anti-armour (Skewer)",
-                "id": "7024-0a38-104e-6bb3",
+                "name": "Skewer",
+                "id": "35d7-c1e6-5406-496e",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "3939-9447-fa63-f511",
+                    "id": "5d46-fa7b-50e8-4328",
                     "name": "Skewer",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -76871,9 +75439,73 @@
                         "$text": "Devastating Wounds"
                       }
                     ]
-                  },
+                  }
+                ],
+                "constraints": [
                   {
-                    "id": "9220-82ac-059c-c9f1",
+                    "id": "eafe-3c59-9d29-cac1",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "9875-0bf5-a693-478c",
+                    "name": "Devastating Wounds",
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "400b-a8d6-2cd4-6564",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "246b-314f-2e6f-ecb3",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "defaultSelectionEntryId": "9af5-ef34-c006-8b35"
+          },
+          {
+            "name": "Sidearm",
+            "id": "db1d-c2dd-ba33-6308",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Plasma Pistol",
+                "id": "bb55-beaf-ee1b-62c9",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "0a44-6674-f7ea-3b74",
                     "name": "Plasma Pistol",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -76915,9 +75547,355 @@
                         "$text": "Pistol, Plasma (AP1)"
                       }
                     ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "55d0-0836-29df-71b4",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "8d62-857b-12f1-e7dd",
+                    "name": "Pistol",
+                    "targetId": "8bf7-8812-923d-29e4",
+                    "type": "rule",
+                    "hidden": false
                   },
                   {
-                    "id": "b51b-7e0f-c765-f592",
+                    "id": "652d-7db7-7f89-a9e6",
+                    "name": "Plasma",
+                    "targetId": "96fc-ca3e-b5fb-a002",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Bolt Spiker",
+                "id": "c629-5bfa-fbc2-a003",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "f6ad-1f48-2460-ac31",
+                    "name": "Bolt Spiker",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "24\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Devastating Wounds, Rapid Fire 3"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "0228-37b9-79bc-06d1",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "2b7d-4ce1-170d-fb1e",
+                    "name": "Devastating Wounds",
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "a9ec-8ac9-0e86-9a47",
+                    "name": "Rapid Fire",
+                    "targetId": "c5c8-8b58-b8b6-7786",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Spiker",
+                "id": "1677-5f7b-2126-3175",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "1299-3a4d-e7e7-7c1c",
+                    "name": "Spiker",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "24\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Devastating Wounds"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "8f82-fa45-619d-14d8",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "a32e-24e9-df31-63c0",
+                    "name": "Devastating Wounds",
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "e4e2-af99-d03b-ccf8",
+                "type": "min",
+                "value": 0,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "2bef-2c41-9e12-5555",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "e4e2-af99-d03b-ccf8",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "9af5-ef34-c006-8b35",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "2bef-2c41-9e12-5555",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "9af5-ef34-c006-8b35",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e4e2-af99-d03b-ccf8",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "1be4-5e01-67cd-1e20",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "2bef-2c41-9e12-5555",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "1be4-5e01-67cd-1e20",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e4e2-af99-d03b-ccf8",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "d247-d0c1-f8dd-2162",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "2bef-2c41-9e12-5555",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "d247-d0c1-f8dd-2162",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e4e2-af99-d03b-ccf8",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "be2c-4847-5892-68ff",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "2bef-2c41-9e12-5555",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "be2c-4847-5892-68ff",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Melee weapon",
+            "id": "202d-f4dc-8bcc-83c3",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "T'vaoan Plasma Sabres",
+                "id": "dffe-b8b1-1240-00f8",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "54b6-aa23-f708-e6bb",
                     "name": "T'vaoan Plasma Sabres",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -76963,7 +75941,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "c606-453e-c57b-4543",
+                    "id": "71a2-6771-fdd6-a8c7",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -76972,37 +75950,16 @@
                     "includeChildSelections": false
                   }
                 ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
                 "infoLinks": [
                   {
-                    "id": "86f9-ce1a-ea61-3fe7",
-                    "name": "Devastating Wounds",
-                    "targetId": "be1e-ac8e-1e2c-3528",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "f9f9-1df5-6599-6591",
+                    "id": "1561-5247-fc7d-999e",
                     "name": "Twin-linked",
                     "targetId": "cf93-ad4d-2f08-a79d",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "585b-7789-1cf0-28a4",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "d4e6-9d20-b06a-3b85",
+                    "id": "3d53-ca10-e275-d7cc",
                     "name": "Plasma",
                     "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
@@ -77011,14 +75968,238 @@
                 ]
               },
               {
-                "name": "Twin-Blade",
-                "id": "922f-33bf-ccd9-fb0a",
+                "name": "Energy Sword",
+                "id": "e350-b19d-d1c4-57d5",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "7fcd-e978-2437-1d10",
+                    "id": "67bf-5af1-742b-b90c",
+                    "name": "Energy Sword",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba",
+                        "$text": "8"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9c29-0093-7c95-39c0",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "name": "Heavy Plasma Melee Weapon",
+                "id": "f7ba-d436-f128-f72a",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "f391-c40e-3f04-51d9",
+                    "name": "Heavy Plasma Melee Weapon",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba",
+                        "$text": "7"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": "Plasma (AP1), Cleave 1"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9816-91a3-280f-8302",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "c3ab-6cbd-80b0-b9c7",
+                    "name": "Cleave",
+                    "targetId": "bf16-5d16-4725-f912",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "5292-7bf6-2025-db91",
+                    "name": "Plasma",
+                    "targetId": "96fc-ca3e-b5fb-a002",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Brute Heavy Melee Weapon",
+                "id": "d793-e7de-ffec-ff6e",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "9d40-acac-0ee1-8179",
+                    "name": "Brute Heavy Melee Weapon",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": "Lethal Hits, Cleave 1"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "22b6-b658-21cd-2b23",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "6d66-7484-8cd3-2e49",
+                    "name": "Lethal Hits",
+                    "targetId": "d1d1-611e-5191-1095",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "d5e3-f5f5-b09d-16df",
+                    "name": "Cleave",
+                    "targetId": "bf16-5d16-4725-f912",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Twin-linked Energy Swords",
+                "id": "7a65-4891-a760-2f62",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "2110-07aa-39c9-15eb",
                     "name": "Twin-linked Energy Swords",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -77062,107 +76243,9 @@
                     ]
                   }
                 ],
-                "selectionEntries": [
-                  {
-                    "name": "Plasma Rifle",
-                    "id": "b494-047d-4883-5123",
-                    "type": "upgrade",
-                    "hidden": false,
-                    "import": true,
-                    "profiles": [
-                      {
-                        "id": "e221-904d-4219-e9b4",
-                        "name": "Plasma Rifle",
-                        "hidden": false,
-                        "typeId": "f77d-b953-8fa4-b762",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {
-                            "name": "Range",
-                            "typeId": "9896-9419-16a1-92fc",
-                            "$text": "15\""
-                          },
-                          {
-                            "name": "A",
-                            "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "3"
-                          },
-                          {
-                            "name": "BS",
-                            "typeId": "94d-8a98-cf90-183e",
-                            "$text": "3+"
-                          },
-                          {
-                            "name": "S",
-                            "typeId": "2229-f494-25db-c5d3",
-                            "$text": "6"
-                          },
-                          {
-                            "name": "AP",
-                            "typeId": "9ead-8a10-520-de15",
-                            "$text": "-2"
-                          },
-                          {
-                            "name": "D",
-                            "typeId": "a354-c1c8-a745-f9e3",
-                            "$text": "1"
-                          },
-                          {
-                            "name": "Keywords",
-                            "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Assault, Pistol, Plasma (AP1)"
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "8035-4def-b35f-623d",
-                        "type": "min",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "817e-bbea-dbb9-ff44",
-                        "type": "max",
-                        "value": 2,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "infoLinks": [
-                      {
-                        "id": "ccd9-3363-1b50-6690",
-                        "name": "Assault",
-                        "targetId": "fc8a-8c24-bae9-cc1c",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "84cb-e0cb-e662-db63",
-                        "name": "Pistol",
-                        "targetId": "8bf7-8812-923d-29e4",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "e86a-6c08-faab-0dd4",
-                        "name": "Plasma",
-                        "targetId": "96fc-ca3e-b5fb-a002",
-                        "type": "rule",
-                        "hidden": false
-                      }
-                    ]
-                  }
-                ],
                 "constraints": [
                   {
-                    "id": "df92-87ed-bc0f-3cc6",
+                    "id": "3099-1de0-ce0b-c44c",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -77180,9 +76263,82 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "bb05-e996-8253-31bb",
+                    "id": "c021-3c60-cedc-d988",
                     "name": "Twin-linked",
                     "targetId": "cf93-ad4d-2f08-a79d",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Yig-Yar Plasma Sabre",
+                "id": "4f44-fa45-809a-6290",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "a32a-48b3-8584-2184",
+                    "name": "Yig-Yar Plasma Sabre",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": "Plasma (AP1)"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "5a6e-bed2-367a-4d37",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "177d-6cf6-d72b-19d9",
+                    "name": "Plasma",
+                    "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
                     "hidden": false
                   }
@@ -77191,7 +76347,7 @@
             ],
             "constraints": [
               {
-                "id": "b7f8-b197-69a2-1af6",
+                "id": "c243-2193-dc17-614e",
                 "type": "min",
                 "value": 1,
                 "scope": "parent",
@@ -77200,7 +76356,7 @@
                 "includeChildSelections": false
               },
               {
-                "id": "d880-3e4d-10f9-173c",
+                "id": "12d3-b9b3-6151-7b11",
                 "type": "max",
                 "value": 1,
                 "scope": "parent",
@@ -77209,7 +76365,169 @@
                 "includeChildSelections": false
               }
             ],
-            "defaultSelectionEntryId": "8f57-2f5b-dc9f-85b9"
+            "defaultSelectionEntryId": "dffe-b8b1-1240-00f8"
+          },
+          {
+            "name": "Wargear",
+            "id": "7511-822d-ce63-c232",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Satchel Charge",
+                "id": "a420-6af0-af58-e52d",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "a3ac-e421-fdba-7bff",
+                    "name": "Satchel Charge",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "8"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "D3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Blast, One Shot"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "fccc-5d65-742d-6e02",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "84f4-f294-9a36-b888",
+                    "name": "Blast",
+                    "targetId": "6c1f-1cf7-ff25-c99e",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "4fc4-2541-b0b3-7824",
+                    "name": "One Shot",
+                    "targetId": "cd26-1611-860a-91e4",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Wrist Shield",
+                "id": "5f0a-534d-34df-0989",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "6a63-bec6-9f4e-835c",
+                    "name": "Wrist Shield",
+                    "hidden": false,
+                    "typeId": "703f-1e32-e9bc-f54f",
+                    "typeName": "Auxiliary",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "e2d4-dc8c-d7b0-19ec",
+                        "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "8981-d938-db10-1e54",
+                    "name": "Wrist Shield",
+                    "hidden": false,
+                    "typeId": "6f69-e28a-7643-db6f",
+                    "typeName": "Shields",
+                    "characteristics": [
+                      {
+                        "name": "SP",
+                        "typeId": "de31-d72e-cbc6-9c6e",
+                        "$text": "6"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "b401-d6f1-2f75-8eb9",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 5
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "3050-7bd0-b687-69db",
+                "type": "min",
+                "value": 0,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "8834-58aa-a7ce-31a1",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
           },
           {
             "name": "Specialist ability",
@@ -77317,6 +76635,1167 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Storm Rifle cannot be taken with a Spiker.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e78a-2955-cd0e-137f",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Plasma Repeater cannot be taken with a Plasma Pistol or Bolt Spiker.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "bb50-34ad-beb4-6e38",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "bb55-beaf-ee1b-62c9",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Brute Shot cannot be taken with a Bolt Spiker or Spiker.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "6bfa-5541-fb61-2666",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Fuel Rod cannot be taken with a Bolt Spiker or Spiker.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "9ad6-0f04-e294-db34",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Skewer cannot be taken with a Bolt Spiker or Spiker.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "35d7-c1e6-5406-496e",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Energy Sword can only be taken with 2 Plasma Rifles.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e350-b19d-d1c4-57d5",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "1be4-5e01-67cd-1e20",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d247-d0c1-f8dd-2162",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e78a-2955-cd0e-137f",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bb50-34ad-beb4-6e38",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6bfa-5541-fb61-2666",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be2c-4847-5892-68ff",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9ad6-0f04-e294-db34",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35d7-c1e6-5406-496e",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Heavy Plasma Melee Weapon can only be taken with 2 Plasma Rifles.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f7ba-d436-f128-f72a",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "1be4-5e01-67cd-1e20",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d247-d0c1-f8dd-2162",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e78a-2955-cd0e-137f",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bb50-34ad-beb4-6e38",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6bfa-5541-fb61-2666",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be2c-4847-5892-68ff",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9ad6-0f04-e294-db34",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35d7-c1e6-5406-496e",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Brute Heavy Melee Weapon can only be taken with 2 Plasma Rifles.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "d793-e7de-ffec-ff6e",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "1be4-5e01-67cd-1e20",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d247-d0c1-f8dd-2162",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e78a-2955-cd0e-137f",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bb50-34ad-beb4-6e38",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6bfa-5541-fb61-2666",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be2c-4847-5892-68ff",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9ad6-0f04-e294-db34",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35d7-c1e6-5406-496e",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Twin-linked Energy Swords can only be taken with 2 Plasma Rifles.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7a65-4891-a760-2f62",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "1be4-5e01-67cd-1e20",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d247-d0c1-f8dd-2162",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e78a-2955-cd0e-137f",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bb50-34ad-beb4-6e38",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6bfa-5541-fb61-2666",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be2c-4847-5892-68ff",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9ad6-0f04-e294-db34",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35d7-c1e6-5406-496e",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "A Yig-Yar Plasma Sabre can only be taken with a Storm Rifle and Plasma Pistol.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4f44-fa45-809a-6290",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9af5-ef34-c006-8b35",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1be4-5e01-67cd-1e20",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d247-d0c1-f8dd-2162",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bb50-34ad-beb4-6e38",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6bfa-5541-fb61-2666",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be2c-4847-5892-68ff",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9ad6-0f04-e294-db34",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35d7-c1e6-5406-496e",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "A Satchel Charge can only be taken with a Brute Shot.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a420-6af0-af58-e52d",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9af5-ef34-c006-8b35",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1be4-5e01-67cd-1e20",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d247-d0c1-f8dd-2162",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e78a-2955-cd0e-137f",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bb50-34ad-beb4-6e38",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be2c-4847-5892-68ff",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9ad6-0f04-e294-db34",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35d7-c1e6-5406-496e",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "A Wrist Shield can only be taken with a single Plasma Rifle.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "5f0a-534d-34df-0989",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9af5-ef34-c006-8b35",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d247-d0c1-f8dd-2162",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e78a-2955-cd0e-137f",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bb50-34ad-beb4-6e38",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6bfa-5541-fb61-2666",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "be2c-4847-5892-68ff",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9ad6-0f04-e294-db34",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35d7-c1e6-5406-496e",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "2 Plasma Rifles replaces the sidearm: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "9af5-ef34-c006-8b35",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "bb55-beaf-ee1b-62c9",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Plasma Rifle replaces the sidearm: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "1be4-5e01-67cd-1e20",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "bb55-beaf-ee1b-62c9",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Covenant Carbine and Plasma Rifle replaces the sidearm: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "d247-d0c1-f8dd-2162",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "bb55-beaf-ee1b-62c9",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "2 Needlers replaces the sidearm: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "be2c-4847-5892-68ff",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "bb55-beaf-ee1b-62c9",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c629-5bfa-fbc2-a003",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1677-5f7b-2126-3175",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }

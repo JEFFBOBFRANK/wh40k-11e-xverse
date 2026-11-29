@@ -11,7 +11,8 @@ V(...)     a model type with other weapons, beside the plain model (as the Emper
            per/count: up to `count` for every `per` plain models of the family; count alone: a flat limit;
            neither: any number. Model types with the same `key` share one limit. `cost` is extra points.
 C(...)     a choice group on a single model. Options are "A + B" strings; costs maps an option to extra points.
-           exclude=[(option, [options])] on S(): the first option cannot be taken with any of the others.
+           exclude=[(option, [options], message?)] on S(): the first option cannot be taken with any of the
+           others; an optional message replaces the default error text.
            empties=[(option, [group labels])] on S(): the option replaces those slots too (as "2 Plasma Rifles"
            replacing the Plasma Pistol); the groups must be cleared when it is taken.
            Sergeant and Auxiliary weapons use one group per slot, as the Emperor's Children Obsessionist
@@ -283,6 +284,15 @@ UNITS = {
     "Covenant Barricade": S(),
 }
 
+# T'vaoan Auxiliary ranged weapons (the codex's loadout packages, by their guns).
+TV_RANGED = ["2 Plasma Rifles", "Plasma Rifle", "Covenant Carbine + Plasma Rifle", "Storm Rifle", "Plasma Repeater",
+             "Brute Shot", "2 Needlers", "Fuel Rod", "Skewer"]
+
+
+def tv_except(*keep):
+    return [o for o in TV_RANGED if o not in keep]
+
+
 # Sergeant and Auxiliary models: added to units, never taken on their own.
 MODELS = {
     "Sangheili Ultra": S(weapons=[], choices=[
@@ -339,26 +349,27 @@ MODELS = {
           costs={"Needle Rifle": 10, "Particle Beam Rifle": 10, "Stalker Rifle": 10}),
         C("Wargear", ["Wrist Shield"], minimum=0, costs={"Wrist Shield": 5})],
         exclude=[("Wrist Shield", ["Covenant Carbine", "Needle Rifle", "Particle Beam Rifle", "Stalker Rifle"])]),
-    "T'vaoan Auxiliary": S(weapons=[], gear=[], choices=[C("Loadout package", [
-        "Rifleman = 2 Plasma Rifles + T'vaoan Plasma Sabres",
-        "Carbine = Covenant Carbine + Plasma Rifle + T'vaoan Plasma Sabres",
-        "Storm = Storm Rifle + Bolt Spiker + T'vaoan Plasma Sabres",
-        "Repeater = Plasma Repeater + Spiker + T'vaoan Plasma Sabres",
-        "Demolitionist = Brute Shot + Plasma Pistol + Satchel Charge + T'vaoan Plasma Sabres",
-        "Heavy Gunner (Heavy Plasma) = 2 Plasma Rifles + Heavy Plasma Melee Weapon",
-        "Heavy Gunner (Brute Heavy) = 2 Plasma Rifles + Brute Heavy Melee Weapon",
-        "Melee Specialist = 2 Plasma Rifles + Energy Sword",
-        "Tracker = Storm Rifle + Plasma Pistol + Yig-Yar Plasma Sabre",
-        "Shield Raider = Plasma Rifle + Wrist Shield + T'vaoan Plasma Sabres",
-        "Needler = 2 Needlers + T'vaoan Plasma Sabres",
-        "Anti-armour (Fuel Rod) = Fuel Rod + Plasma Pistol + T'vaoan Plasma Sabres",
-        "Anti-armour (Skewer) = Skewer + Plasma Pistol + T'vaoan Plasma Sabres",
-        "Twin-Blade = 2 Plasma Rifles + Twin-linked Energy Swords"],
-        costs={"Shield Raider = Plasma Rifle + Wrist Shield + T'vaoan Plasma Sabres": 5,
-               "Needler = 2 Needlers + T'vaoan Plasma Sabres": 10,
-               "Anti-armour (Fuel Rod) = Fuel Rod + Plasma Pistol + T'vaoan Plasma Sabres": 10,
-               "Anti-armour (Skewer) = Skewer + Plasma Pistol + T'vaoan Plasma Sabres": 10,
-               "Twin-Blade = 2 Plasma Rifles + Twin-linked Energy Swords": 10})]),
+    # The codex's loadout packages as weapon slots, like the other Auxiliaries; the pairings are New Recruit errors.
+    "T'vaoan Auxiliary": S(weapons=[], gear=[], choices=[
+        C("Ranged weapon", TV_RANGED, costs={"2 Needlers": 10, "Fuel Rod": 10, "Skewer": 10}),
+        C("Sidearm", ["Plasma Pistol", "Bolt Spiker", "Spiker"], minimum=0),
+        C("Melee weapon", ["T'vaoan Plasma Sabres", "Energy Sword", "Heavy Plasma Melee Weapon",
+                           "Brute Heavy Melee Weapon", "Twin-linked Energy Swords", "Yig-Yar Plasma Sabre"],
+          costs={"Twin-linked Energy Swords": 10}),
+        C("Wargear", ["Satchel Charge", "Wrist Shield"], minimum=0, costs={"Wrist Shield": 5})],
+        empties=[(o, ["Sidearm"]) for o in ["2 Plasma Rifles", "Plasma Rifle", "Covenant Carbine + Plasma Rifle",
+                                            "2 Needlers"]],
+        exclude=[("Storm Rifle", ["Spiker"]),
+                 ("Plasma Repeater", ["Plasma Pistol", "Bolt Spiker"]),
+                 *[(o, ["Bolt Spiker", "Spiker"]) for o in ["Brute Shot", "Fuel Rod", "Skewer"]],
+                 *[(o, tv_except("2 Plasma Rifles"), f"{o} can only be taken with 2 Plasma Rifles.")
+                   for o in ["Energy Sword", "Heavy Plasma Melee Weapon", "Brute Heavy Melee Weapon",
+                             "Twin-linked Energy Swords"]],
+                 ("Yig-Yar Plasma Sabre", tv_except("Storm Rifle") + ["Bolt Spiker", "Spiker"],
+                  "A Yig-Yar Plasma Sabre can only be taken with a Storm Rifle and Plasma Pistol."),
+                 ("Satchel Charge", tv_except("Brute Shot"), "A Satchel Charge can only be taken with a Brute Shot."),
+                 ("Wrist Shield", tv_except("Plasma Rifle"),
+                  "A Wrist Shield can only be taken with a single Plasma Rifle.")]),
     "Unggoy Auxiliary": S(weapons=[], choices=[
         C("Ranged weapon", ["Plasma Pistol", "Plasma Rifle", "Needler", "Fuel Rod"], costs={"Fuel Rod": 10}),
         C("Melee weapon", [UNG_CCW])]),

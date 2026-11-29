@@ -42,8 +42,13 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   Proximity Detonation replaces all of the Unggoy's weapons with Unstable Plasma Charges: taking it empties the
   Weapons group, and New Recruit shows an error until the other weapon is removed. A Yig-Yar with a Covenant
   Carbine, Needle Rifle, Particle Beam Rifle or Stalker Rifle cannot take a Wrist Shield (New Recruit shows an
-  error). The T'vaoan's loadout packages are the Skirmisher's, plus the Tracker's Storm Rifle, Plasma Pistol and
-  Yig-Yar Plasma Sabre.
+  error). The T'vaoan Auxiliary (revision 57) uses the same weapon slots as the others: Ranged weapon (2 Plasma
+  Rifles, Plasma Rifle, Covenant Carbine and Plasma Rifle, Storm Rifle, Plasma Repeater, Brute Shot; 2 Needlers, Fuel
+  Rod or Skewer +10), Sidearm (Plasma Pistol, Bolt Spiker, Spiker), Melee weapon (T'vaoan Plasma Sabres; Energy Sword,
+  Heavy Plasma or Brute Heavy Melee Weapon, Twin-linked Energy Swords +10, only with 2 Plasma Rifles; Yig-Yar Plasma
+  Sabre, only with a Storm Rifle and Plasma Pistol) and Wargear (Satchel Charge with a Brute Shot; Wrist Shield +5
+  with a single Plasma Rifle). The codex's package pairings are New Recruit errors. Two small loosenings: a sidearm
+  can be left off, and a Storm Rifle and Plasma Pistol can keep the T'vaoan Plasma Sabres.
 - **Auxiliary table** (revision 40): an Auxiliary model's abilities, its Specialist ability and its keywords show
   in their own "Auxiliary" table on the unit, apart from the unit's Abilities (as the Shields table).
 - **Shields**: a "Shields" table shows SP on the wargear that gives it (e.g. "Sangheili Personal Shield: 2",
