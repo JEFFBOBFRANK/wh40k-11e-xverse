@@ -35,8 +35,10 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 If your Army Faction is LEGIONS OF THE DEAD, each friendly LEGIONS OF THE DEAD CHARACTER model and each objective marker
 you control has an area of Dominion that extends 6" from it, unless a rule says otherwise.
 
-**Death's Harvest:** Each model destroyed within your Dominion is a death. At the end of each phase, each Death's
-Harvest ability triggers once for every death it counts from that phase.
+**Death's Harvest:** Each time a model is destroyed within your Dominion, whatever kind of model it is, you gain one
+Death's Harvest. Spend it at once on one Death's Harvest ability that can use it, and that ability takes effect. Your
+Death's Harvest abilities compete for it: each Death's Harvest is spent on only one of them, and if you do not spend it
+straight away, it is lost.
 
 ### II. The Edicts of Nagash
 
@@ -50,8 +52,8 @@ At the start of each battle round, you can burn one Active Edict. Its Burning ef
 battle round, and that Edict becomes Suspended.
 
 **Edict of Resurrection**
-- *Passive — The Dead Shall Rise (Death's Harvest: enemy models destroyed within your Dominion):* Select one friendly unit
-  within your Dominion for each of those deaths; each time, that unit heals 1.
+- *Passive — The Dead Shall Rise (Death's Harvest: an enemy model):* Select one friendly unit within your Dominion; that
+  unit heals 1.
 - *Burning — Legion Reborn:* Select up to three friendly units that were destroyed within your Dominion, excluding
   CHARACTER, MONSTER and VEHICLE units. For each of those units, add a new unit to your army that is identical to it,
   at its starting strength and with the same wargear, excluding any attached CHARACTER models. Place those new units
@@ -139,8 +141,8 @@ Unit composition: 1 Mortek Liege.
 | 6" | 7 | 2+ | 6 | 6+ | 2 | 4+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Lord of the Harvest:** The first time in each phase that a model is destroyed within your Dominion
-  while this model is leading a unit, models in that unit have Feel No Pain 5+ until the end of that phase.
+- **Lord of the Harvest (Death's Harvest: once per phase, while this model is leading a unit):** Until the end of the
+  phase, models in that unit have Feel No Pain 5+.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ IMMORTIS GUARD
 
 **Wargear ability — Ossiarch Aegis:** Each time an attack is allocated to the bearer, worsen the AP characteristic of
@@ -192,8 +194,8 @@ Unit composition: 1 Bone-tithe Collector.
 | 6" | 5 | 4+ | 3 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Collection of the Tithe (Death's Harvest: models destroyed within your Dominion within 6" of this model):** For each
-  of those deaths, the unit this model is leading heals 1.
+- **Collection of the Tithe (Death's Harvest: a model destroyed within 6" of this model):** The unit this model is
+  leading heals 1.
 - **Unpaid Tithe:** While this model is leading a unit, add 1 to the OC characteristic of models in that unit.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS
 
@@ -213,8 +215,8 @@ Unit composition: 1 Mortisan Boneshaper.
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Reconstitution (Death's Harvest: models destroyed within your Dominion within 6" of this model):** For each of
-  those deaths, select one friendly OSSIARCH INFANTRY unit within 6" of this model; that unit heals 1.
+- **Reconstitution (Death's Harvest: a model destroyed within 6" of this model):** Select one friendly OSSIARCH
+  INFANTRY unit within 6" of this model; that unit heals 1.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ IMMORTIS GUARD ■ MORTIS REAPERS
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -233,9 +235,8 @@ Unit composition: 1 Mortisan Soulmason.
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Soul Empowerment:** The first time in each phase that a model is destroyed within your Dominion
-  while this model is leading a unit, add 1 to the S characteristic of melee weapons equipped by models in
-  that unit until the end of the phase.
+- **Soul Empowerment (Death's Harvest: once per phase, while this model is leading a unit):** Until the end of the
+  phase, add 1 to the S characteristic of melee weapons equipped by models in that unit.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS ■ NECROPOLIS STALKERS
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -254,9 +255,8 @@ Unit composition: 1 Mortisan Soulreaper.
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Soul Rend (Death's Harvest: models destroyed within your Dominion within 6" of this model):** For each of those
-  deaths, select one enemy unit within 12" of this model; that unit suffers 1 mortal wound. At most 6 mortal wounds can
-  be inflicted by this ability each battle round.
+- **Soul Rend (Death's Harvest: a model destroyed within 6" of this model):** Select one enemy unit within 12" of this
+  model; that unit suffers 1 mortal wound. At most 6 mortal wounds can be inflicted by this ability each battle round.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS ■ IMMORTIS GUARD
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -275,9 +275,8 @@ Unit composition: 1 Mortisan Ossifector.
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Ossified Arsenal:** The first time in each phase that a model is destroyed within your Dominion
-  within 6" of this model, improve the AP characteristic of weapons equipped by models in the unit this
-  model is leading by 1 until the end of the phase.
+- **Ossified Arsenal (Death's Harvest: once per phase, a model destroyed within 6" of this model):** Until the end of
+  the phase, improve the AP characteristic of weapons equipped by models in the unit this model is leading by 1.
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTEK SENTINELS ■ IMMORTIS GUARD
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -418,11 +417,11 @@ Unit composition: 1 Mortis Hekatos and 4 Mortis Reapers.
 | 8" | 5 | 3+ | 2 | 6+ | 1 | 4+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Reapers of the Dominion (Death's Harvest: models destroyed within your Dominion within 12" of this unit):** This unit gains
-  1 Reaping token for each of those deaths. It can hold at most 3 Reaping tokens; any more are lost. At the start of your
-  Shooting phase or of the Fight phase, you can spend any number of this unit's Reaping tokens. For each one, add 1 to
-  the A characteristic of the ranged weapons (Shooting phase) or melee weapons (Fight phase) equipped by models in this
-  unit until the end of the phase.
+- **Reapers of the Dominion (Death's Harvest: a model destroyed within 12" of this unit):** This unit gains 1 Reaping
+  token. It can hold at most 3 Reaping tokens; any more are lost. At the start of your Shooting phase or of the Fight
+  phase, you can spend any number of this unit's Reaping tokens. For each one, add 1 to the A characteristic of the
+  ranged weapons (Shooting phase) or melee weapons (Fight phase) equipped by models in this unit until the end of the
+  phase.
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
@@ -513,8 +512,8 @@ Unit composition: 1 Gothizzar Harvester.
 | 8" | 9 | 2+ | 12 | 6+ | 3 | 4+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Bone Harvest (Death's Harvest: enemy models destroyed within 12" of this unit):** This unit gains 1 Bone token for
-  each of those deaths. It can hold at most 6 Bone tokens; any more are lost.
+- **Bone Harvest (Death's Harvest: an enemy model destroyed within 12" of this unit):** This unit gains 1 Bone token.
+  It can hold at most 6 Bone tokens; any more are lost.
 - **Reconstitute the Legion:** At the end of your Command phase, you can spend Bone tokens. For each one, select one
   friendly OSSIARCH INFANTRY unit within 12" of this unit; that unit heals 1.
 - **Endless Reconstruction:** At the end of your Command phase, if this model has lost wounds, you can spend 3 Bone
@@ -632,20 +631,17 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 
 ## Decisions
 
-- **OSSIARCH keyword:** OSSIARCH units heal at most 3 wounds a phase, from every source together (Death's Harvest,
-  The Dead Shall Rise, Invocation of Life, Gothizzar tokens...). Death's Harvest itself stays uncapped, so Legions
+- **OSSIARCH keyword:** OSSIARCH units heal at most 3 wounds a phase, from every source together (Death's Harvest
+  abilities, Invocation of Life, Gothizzar tokens...). Death's Harvest itself is not capped, so Legions
   with 1-wound models get a model back per death.
-- **Death's Harvest:** death is death. Every model destroyed within your Dominion counts once, whatever it is, and each
-  Death's Harvest ability triggers once per death; the deaths are counted during the phase and resolved together at
-  its end. Ossiarchs gain less from it because they are bigger: healing 1 per death is a third of a Mortek, where
-  Legions with 1-wound models (skeletons) will bring a model back per death. The per-phase healing caps added earlier
-  are gone; the Soulreaper keeps its own 6-a-round limit. Buffs that act during the phase stay "the first time each
-  phase" (Mortek Liege, Soulmason, Ossifector).
+- **Death's Harvest is a resource.** Each death in your Dominion, whatever the model, gives one Death's Harvest the
+  moment it happens; it is spent at once on one Death's Harvest ability (they compete for it) or lost. Nothing is
+  counted or stored, and one death powers one ability. The buffs (Mortek Liege, Soulmason, Ossifector) are Death's
+  Harvest abilities too, used once per phase, and The Dead Shall Rise competes like the others.
 - Held until play testing: Legion Reborn returning up to three units; a mounted
   leader for the Kavalos Deathriders.
 - The Liege-Kavalos is renamed Mortek Liege (MORTEK, not KAVALOS: an infantry lord at M6" who leads Mortek Wardens
   and Immortis Guard).
-
 - A State of Undeath also covers rules that battle-shock a unit without a roll (combat or emergency disembark):
   those units make Unbinding Hazard rolls instead.
 - Burning an Edict suspends it for the rest of the battle (at most three burns): kept.
