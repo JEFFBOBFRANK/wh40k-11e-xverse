@@ -134,19 +134,19 @@ UNITS = {
 
     # Infantry
     "Sangheili Warrior Cadre": U(
-        # Minor and Major ranks: every loadout is its own counter (revision 44); IDs as in revision 38
+        # Classes (revision 52): Sangheili Minors (Storm Rifle) are the counter; a special Minor (Carbine or Needler) and
+        # a Major (Repeater or Fuel Rod) are added with "+" and their weapon picked on the model; the Officer (2 Plasma
+        # Rifles, not a lore rank) is a counter. Entry IDs follow the earlier names so saved lists keep their models.
         [M("Sangheili Minor", (3, 6), ["Plasma Pistol", "Storm Rifle", SANG_CCW], gear=["Sangheili Personal Shield"],
            id_name="Sangheili Warrior", plural="Sangheili Warriors", variants=[
-               V("Sangheili Minor with Plasma Rifles", ["2 Plasma Rifles", SANG_CCW], per=3, count=1, key="rifles",
-                 id_name="Sangheili Warrior with Plasma Rifles"),
-               V("Sangheili Minor with Covenant Carbine", ["Plasma Pistol", "Covenant Carbine", SANG_CCW], per=3,
-                 count=1, key="carbine", id_name="Sangheili Warrior with Covenant Carbine"),
-               V("Sangheili Minor with Needler", ["Plasma Pistol", "Needler", SANG_CCW], per=3, count=1,
-                 key="carbine", id_name="Sangheili Warrior with Needler"),
-               V("Sangheili Major with Plasma Repeater", ["Plasma Pistol", "Plasma Repeater", SANG_CCW], per=3,
-                 count=1, key="heavy", id_name="Sangheili Warrior with Plasma Repeater"),
-               V("Sangheili Major with Fuel Rod", ["Plasma Pistol", "Fuel Rod", SANG_CCW], per=3, count=1,
-                 key="heavy", cost=10, id_name="Sangheili Warrior with Fuel Rod")])],
+               V("Sangheili Minor (Carbine or Needler)", ["Plasma Pistol", SANG_CCW], per=3, count=1, key="carbine",
+                 choice=C("Ranged weapon", ["Covenant Carbine", "Needler"]),
+                 id_name="Sangheili Warrior with Carbine or Needler"),
+               V("Sangheili Major", ["Plasma Pistol", SANG_CCW], per=3, count=1, key="heavy",
+                 choice=C("Ranged weapon", ["Plasma Repeater", "Fuel Rod"], costs={"Fuel Rod": 10}),
+                 id_name="Sangheili Warrior with Repeater or Fuel Rod"),
+               V("Sangheili Officer", ["2 Plasma Rifles", SANG_CCW], per=3, count=1, key="rifles",
+                 id_name="Sangheili Warrior with Plasma Rifles")])],
         sizes=[3, 6], prices=[50, 100], exact=False, sergeants=["Sangheili Ultra"],
         aux=[Pool(lists=["Unggoy", "Yig-Yar", "Jiralhanae"], per=3, slots=2, weights={"Jiralhanae": 2})]),
     "Sangheili Rangers": U(
