@@ -103,6 +103,8 @@ UNITS = {
     "T'vaoan Raider": S(),
     "Unggoy Deacon": S(),
     "Huragok Engineer": S(),
+    "Yanme'e Hive Leader": S(weapons=["Hive Leader's Talons"], choices=[
+        C("Ranged weapon", ["Hive Leader's Plasma Rifle", "Needler"])]),
 
     # Battleline
     "Jiralhanae Assault Pack": U(
@@ -134,6 +136,13 @@ UNITS = {
     "Yanme'e Drone Swarm": U(
         [M("Yanme'e Drone", (5, 10), ["2 Plasma Pistols", "Drone Claws"])], sizes=[5, 10], prices=[40, 80], exact=False,
         sergeants=["Yanme'e Major"]),
+    "Yanme'e Raider Swarm": U(
+        [M("Yanme'e Raider", (5, 10), ["Plasma Pistol", "Raider Claws"])], sizes=[5, 10], prices=[55, 110], exact=False,
+        sergeants=["Yanme'e Major"]),
+    "Yanme'e Strike Swarm": U(
+        [M("Yanme'e Striker", (5, 10), ["Plasma Rifle", "Drone Claws"], variants=[
+            V("Yanme'e Striker with Needler", ["Needler", "Drone Claws"], per=5, count=2)])],
+        sizes=[5, 10], prices=[55, 110], exact=False, sergeants=["Yanme'e Major"]),
 
     # Infantry
     "Sangheili Warrior Cadre": U(
@@ -396,7 +405,8 @@ MODELS = {
         C("Melee weapon", [UNG_CCW])]),
     "Huragok Auxiliary": S(weapons=[], choices=[C("Melee weapon", ["Delicate Manipulators"])]),
     # no weapon options in the codex, but weapon slots like the other Auxiliaries so it is added with "+" too
-    "Yanme'e Auxiliary": S(weapons=[], choices=[C("Ranged weapon", ["Plasma Rifle"]), C("Melee weapon", ["Drone Claws"])]),
+    "Yanme'e Auxiliary": S(weapons=[], choices=[C("Ranged weapon", ["Plasma Rifle", "2 Plasma Pistols", "Needler"]),
+                                                C("Melee weapon", ["Drone Claws"])]),
 }
 
 # The codex's Auxiliary lists, by the keyword on each Auxiliary entry.

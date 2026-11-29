@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 68,
+    "revision": 69,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -225,6 +225,16 @@
         "hidden": false
       },
       {
+        "name": "Yanme'e",
+        "id": "3685-11dd-af33-7fe6",
+        "hidden": false
+      },
+      {
+        "name": "Hive Leader",
+        "id": "36f1-e9a1-c25a-0c18",
+        "hidden": false
+      },
+      {
         "name": "Count: Jiralhanae Assault Pack - Jiralhanae Warrior",
         "id": "04b1-9a77-d553-0bb6",
         "hidden": true
@@ -285,13 +295,33 @@
         "hidden": true
       },
       {
-        "name": "Yanme'e",
-        "id": "3685-11dd-af33-7fe6",
+        "name": "Drone Swarm",
+        "id": "388e-ef64-6a32-a2d2",
         "hidden": false
       },
       {
-        "name": "Drone Swarm",
-        "id": "388e-ef64-6a32-a2d2",
+        "name": "Count: Yanme'e Raider Swarm - Yanme'e Raider",
+        "id": "b4c5-9279-024e-e59b",
+        "hidden": true
+      },
+      {
+        "name": "Raider Swarm",
+        "id": "6067-c686-fb34-151d",
+        "hidden": false
+      },
+      {
+        "name": "Count: Yanme'e Strike Swarm - Yanme'e Striker",
+        "id": "d9a1-26d2-eff8-f32f",
+        "hidden": true
+      },
+      {
+        "name": "Count: Yanme'e Strike Swarm - Yanme'e Striker with Needler",
+        "id": "0d03-657b-b8d3-dfeb",
+        "hidden": true
+      },
+      {
+        "name": "Strike Swarm",
+        "id": "8c79-8be3-cdf8-3cd6",
         "hidden": false
       },
       {
@@ -19357,6 +19387,981 @@
         ]
       },
       {
+        "name": "Yanme'e Hive Leader",
+        "id": "7506-9b27-93c6-0cc6",
+        "type": "model",
+        "hidden": false,
+        "import": true,
+        "profiles": [
+          {
+            "id": "02ee-9d2b-d5c1-359f",
+            "name": "Yanme'e Hive Leader",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "12\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "4"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "4+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "4"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "6+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "1"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ]
+          },
+          {
+            "id": "6711-199e-af14-f409",
+            "name": "Hive Command",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model is a YANME'E Sergeant model for the purpose of issuing Caste Doctrines, and can issue up to 2 Caste Doctrines each battle round: Swarm Convergence, Predatory Descent or Fade Into Shadow."
+              }
+            ]
+          },
+          {
+            "id": "b8a1-aa91-141d-786c",
+            "name": "Hive Pheromones",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "While this model is leading a unit, add 1 to the OC characteristic of models in that unit, and you can re-roll advance rolls made for that unit."
+              }
+            ]
+          },
+          {
+            "id": "ff33-8666-52ec-8983",
+            "name": "Leader",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n\n■ YANME'E DRONE SWARM\n■ YANME'E RAIDER SWARM\n■ YANME'E STRIKE SWARM"
+              }
+            ]
+          },
+          {
+            "id": "43d0-a15c-677d-1771",
+            "name": "Swarm Convergence",
+            "hidden": false,
+            "typeId": "15b2-0140-fd17-7025",
+            "typeName": "Caste Doctrines",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "2eac-1f1c-7490-94b9",
+                "$text": "At the start of your Shooting or Fight phase, until the end of the phase, add 1 to hit rolls for attacks made by models in this unit while it contains 5 or more models."
+              }
+            ]
+          },
+          {
+            "id": "5147-ad56-6469-70a7",
+            "name": "Predatory Descent",
+            "hidden": false,
+            "typeId": "15b2-0140-fd17-7025",
+            "typeName": "Caste Doctrines",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "2eac-1f1c-7490-94b9",
+                "$text": "At the start of your Charge or Fight phase, until the end of the phase, add 1 to charge rolls made for this unit and melee weapons equipped by its models have [SUSTAINED HITS 1]."
+              }
+            ]
+          },
+          {
+            "id": "7b3c-6cbd-4663-8b83",
+            "name": "Fade Into Shadow",
+            "hidden": false,
+            "typeId": "15b2-0140-fd17-7025",
+            "typeName": "Caste Doctrines",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "2eac-1f1c-7490-94b9",
+                "$text": "At the start of your opponent's Shooting phase, until the end of the phase, this unit has the Stealth ability."
+              }
+            ]
+          },
+          {
+            "id": "9017-dba0-32ec-5949",
+            "name": "Printed Keywords and Notes",
+            "hidden": true,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Keywords: Yanme'e, Drone, Infantry, Fly, Character, Hive Leader. Faction: Covenant."
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Hive Leader's Talons",
+            "id": "e56e-61e2-07a5-d1b1",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "0406-b90d-904a-cad0",
+                "name": "Hive Leader's Talons",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132",
+                    "$text": "Melee"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2",
+                    "$text": "-1"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": "-"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "2688-e2e5-44b2-a3d7",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "8836-b134-53e2-fc26",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Ranged weapon",
+            "id": "4a9f-8478-7ae3-7aa4",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Hive Leader's Plasma Rifle",
+                "id": "4e72-8e71-05d5-5d98",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "829f-ded7-963b-d20a",
+                    "name": "Hive Leader's Plasma Rifle",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "15\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Assault, Pistol, Plasma (AP1)"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "ea3b-028f-2a12-7749",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "9225-6aa8-e273-4a4d",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "8a78-e1f5-6a67-d39f",
+                    "name": "Pistol",
+                    "targetId": "8bf7-8812-923d-29e4",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "05b1-ccbc-bc67-4f2e",
+                    "name": "Plasma",
+                    "targetId": "96fc-ca3e-b5fb-a002",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Needler",
+                "id": "e2cd-c328-a613-120e",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "194e-8a3c-b763-f051",
+                    "name": "Needler",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "14\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "41ce-71ba-e15f-36e4",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "ded9-584e-b5fc-8ba8",
+                    "name": "Anti",
+                    "targetId": "4111-82e3-9444-e942",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "afe1-acbb-2b96-219b",
+                    "name": "Sustained Hits",
+                    "targetId": "1897-c22c-9597-12b1",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "2bab-b98e-c5e3-fdaf",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "bf6c-12f2-aa67-5d51",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "defaultSelectionEntryId": "4e72-8e71-05d5-5d98"
+          },
+          {
+            "name": "Enhancements and Upgrades",
+            "id": "e355-02f6-0007-f276",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Orbital Homing Beacon",
+                "id": "5484-3672-b57c-9ce5",
+                "targetId": "bc79-116a-5e67-2529",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "2335-cecb-78db-38cf",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "dd38-5a14-87af-a6fd",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Groundside Targeting Beacon",
+                "id": "27fd-d11a-4b75-1fde",
+                "targetId": "7954-51f9-0112-f6b9",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "2335-cecb-78db-38cf",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "40f9-a902-4f74-871a",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Veteran of the First Wave",
+                "id": "cf00-5427-6221-01a1",
+                "targetId": "b906-a97f-7556-0ca7",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "2335-cecb-78db-38cf",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "39b6-6b2d-5fda-f024",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Hierarch's Mandate",
+                "id": "9f0d-bdcf-77b7-77db",
+                "targetId": "e1b5-b95b-f141-6493",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "c8e8-afdd-69c2-e68c",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "ed2f-6308-93b7-040d",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Target Designator",
+                "id": "d8ca-90a1-74f0-956b",
+                "targetId": "5217-b18d-1c47-7755",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "c8e8-afdd-69c2-e68c",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "1ae8-69c9-6de5-55b5",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Liaison Officer",
+                "id": "a6c2-c650-c0ef-2f14",
+                "targetId": "ea6d-dc4a-ab86-90e3",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "c8e8-afdd-69c2-e68c",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "04ba-f7c3-413e-cc27",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Battle Group Marshal",
+                "id": "2530-af91-3b39-f6c7",
+                "targetId": "2bcc-b2c5-31ef-77dc",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "c8e8-afdd-69c2-e68c",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "1ce9-ca3f-01b1-1443",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Armour Commander",
+                "id": "443a-a59f-add7-f4a2",
+                "targetId": "1cc9-9a83-b127-6e38",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "915a-d21e-defe-3499",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "ea8d-d3ca-d8f5-9d7f",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Hive Beacon",
+                "id": "69a5-e29a-22f0-f5bb",
+                "targetId": "fc77-ddc6-393c-a4a1",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "4d39-77fb-f19a-1225",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "aae1-aac3-6c13-d62b",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Siege Coordinator",
+                "id": "12fb-a880-3f52-15c1",
+                "targetId": "6821-616d-9bef-6674",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "a0ba-2d65-0b7b-a951",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "21ca-2ff6-0d34-6183",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "161b-5bc4-f5a1-8e5a",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Character",
+            "id": "2e59-cead-f80d-b579",
+            "targetId": "9cfd-1c32-585f-7d5c",
+            "primary": true,
+            "hidden": false
+          },
+          {
+            "name": "Yanme'e",
+            "id": "8559-d574-51dc-4bd3",
+            "targetId": "3685-11dd-af33-7fe6",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Drone",
+            "id": "d810-6286-36b4-f8be",
+            "targetId": "2471-e2e0-3f55-d6cb",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Infantry",
+            "id": "268d-1ea5-316c-f697",
+            "targetId": "cf47-a0d7-7207-29dc",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Fly",
+            "id": "de59-c822-ed2b-f587",
+            "targetId": "c619-2086-bbcf-69c9",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Hive Leader",
+            "id": "ec95-9d34-44f9-f2f6",
+            "targetId": "36f1-e9a1-c25a-0c18",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Faction: Covenant",
+            "id": "ae10-f311-a5ce-2ae1",
+            "targetId": "f2ef-4db6-96d1-c34c",
+            "primary": false,
+            "hidden": false
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 60
+          }
+        ],
+        "constraints": [
+          {
+            "id": "3bb8-20cf-9adb-acce",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true
+          },
+          {
+            "id": "e9c3-ecb7-5b78-2841",
+            "childId": "any",
+            "field": "95f2-42d3-abb6-ebf1",
+            "type": "max",
+            "value": 1,
+            "scope": "root-entry",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "traverseAssociationGroup": true,
+            "message": "An attached unit can only take 1 Enhancement or Upgrade."
+          }
+        ],
+        "infoLinks": [
+          {
+            "id": "3d89-0b25-bf68-bacf",
+            "name": "Deep Strike",
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "d32f-3f14-2ac3-8636",
+            "name": "Leader",
+            "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "bd5f-7efb-e5c4-8b1f",
+            "name": "Scouts 8\"",
+            "targetId": "a5f4-4af8-4735-7384",
+            "type": "rule",
+            "hidden": false
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "5790-1bdb-7640-43f5",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "78dc-5a3f-2ee3-d5fa",
+                    "field": "selections",
+                    "scope": "self",
+                    "type": "instanceOf",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "b2c4-212f-4ac2-62bb",
+                    "field": "selections",
+                    "scope": "self",
+                    "type": "instanceOf",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "fc87-81b7-2e1a-66d4",
+                    "field": "selections",
+                    "scope": "self",
+                    "type": "instanceOf",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "5328-c4a1-e386-ffd4",
+            "targetId": "ba4d-301d-0906-eca3",
+            "type": "selectionEntry",
+            "hidden": false,
+            "import": true
+          }
+        ]
+      },
+      {
         "name": "Jiralhanae Assault Pack",
         "id": "49fd-d448-c9d3-9cc9",
         "type": "unit",
@@ -25473,6 +26478,1474 @@
         "infoLinks": [
           {
             "id": "b716-7a44-2590-00bf",
+            "name": "Scouts 8\"",
+            "targetId": "a5f4-4af8-4735-7384",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Yanme'e Raider Swarm",
+        "id": "b2c4-212f-4ac2-62bb",
+        "type": "unit",
+        "hidden": false,
+        "import": true,
+        "profiles": [
+          {
+            "id": "bc87-fb97-48c9-4f33",
+            "name": "Diving Assault",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In a turn in which this unit made an ingress move, add 2 to charge rolls made for it."
+              }
+            ]
+          },
+          {
+            "id": "751b-3ceb-2502-98e0",
+            "name": "Break Contact",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "At the end of the Fight phase, if this unit is engaged, it can make a fall-back move of up to 6\"."
+              }
+            ]
+          },
+          {
+            "id": "e426-dcb1-c0d8-9c3c",
+            "name": "Printed Keywords and Notes",
+            "hidden": true,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Keywords: Yanme'e, Drone, Infantry, Fly, Raider Swarm. Faction: Covenant."
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "5-10 Yanme'e Raiders",
+            "id": "2f91-0f98-a61c-3521",
+            "hidden": false,
+            "defaultSelectionEntryId": "7679-8dc1-010d-396b",
+            "selectionEntries": [
+              {
+                "name": "Yanme'e Raider",
+                "id": "7679-8dc1-010d-396b",
+                "type": "model",
+                "hidden": false,
+                "import": true,
+                "selectionEntries": [
+                  {
+                    "name": "Plasma Pistol",
+                    "id": "706d-f855-f172-09f2",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "61ac-db27-14aa-d8a7",
+                        "name": "Plasma Pistol",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc",
+                            "$text": "12\""
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Pistol, Plasma (AP1)"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "547a-d253-0dfc-5065",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "b439-db35-cf3b-e421",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "id": "7672-4e85-ba1f-70e8",
+                        "name": "Pistol",
+                        "targetId": "8bf7-8812-923d-29e4",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "49fd-b4eb-c528-d279",
+                        "name": "Plasma",
+                        "targetId": "96fc-ca3e-b5fb-a002",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Raider Claws",
+                    "id": "c6a1-57b9-2583-2cf7",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "42f5-514d-54c6-fc33",
+                        "name": "Raider Claws",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "b45e-9772-d6c9-85b6",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "1e1b-d489-e24d-4cac",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "id": "42fc-8228-523a-5397",
+                    "name": "Yanme'e Raider",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "typeId": "e703-ecb6-5ce7-aec1",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "T",
+                        "typeId": "d29d-cf75-fc2d-34a4",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Sv",
+                        "typeId": "450-a17e-9d5e-29da",
+                        "$text": "5+"
+                      },
+                      {
+                        "name": "W",
+                        "typeId": "750a-a2ec-90d3-21fe",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "LD",
+                        "typeId": "58d2-b879-49c7-43bc",
+                        "$text": "8+"
+                      },
+                      {
+                        "name": "OC",
+                        "typeId": "bef7-942a-1a23-59f8",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "InSv",
+                        "typeId": "55a7-5b54-c60d-11dc",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "count",
+                    "id": "e86e-abf1-2e7a-eeaf",
+                    "targetId": "b4c5-9279-024e-e59b",
+                    "primary": false,
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "f53d-4dfc-6d50-daaa",
+                    "type": "min",
+                    "value": 5,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  },
+                  {
+                    "id": "74b8-073a-a006-c2f5",
+                    "type": "max",
+                    "value": 10,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "defaultAmount": 5
+              }
+            ],
+            "constraints": [
+              {
+                "id": "d242-7fc6-11ec-b921",
+                "type": "min",
+                "value": 5,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "375c-a956-1406-af8b",
+                "type": "max",
+                "value": 10,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          },
+          {
+            "name": "Sergeant",
+            "id": "9108-ebf7-0379-599f",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Yanme'e Major",
+                "id": "f2da-6a64-8029-cad1",
+                "targetId": "1130-8916-fb3c-0f8c",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "625b-1058-2910-ce2e",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "sortIndex": 0
+          },
+          {
+            "name": "Enhancements and Upgrades",
+            "id": "bf3a-2a73-a7b9-7f08",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Brood of the Queen [Upgrade]",
+                "id": "6d68-5479-c2be-3e55",
+                "targetId": "cdd7-cffa-3a7c-5721",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "4d39-77fb-f19a-1225",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "640c-e8ad-4aec-4564",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "91e6-36cb-f18d-23a5",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 55,
+            "conditions": [
+              {
+                "childId": "b4c5-9279-024e-e59b",
+                "field": "selections",
+                "scope": "b2c4-212f-4ac2-62bb",
+                "type": "atLeast",
+                "value": 6,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Infantry",
+            "id": "1e7f-452a-8628-a51a",
+            "targetId": "cf47-a0d7-7207-29dc",
+            "primary": true,
+            "hidden": false
+          },
+          {
+            "name": "Yanme'e",
+            "id": "9ea3-c0b7-bc4e-9434",
+            "targetId": "3685-11dd-af33-7fe6",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Drone",
+            "id": "0961-c274-a784-25b8",
+            "targetId": "2471-e2e0-3f55-d6cb",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Fly",
+            "id": "c075-f29d-74a3-c9b4",
+            "targetId": "c619-2086-bbcf-69c9",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Raider Swarm",
+            "id": "f33a-d9f2-99db-b31b",
+            "targetId": "6067-c686-fb34-151d",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Faction: Covenant",
+            "id": "6dc0-57a6-d49b-62b8",
+            "targetId": "f2ef-4db6-96d1-c34c",
+            "primary": false,
+            "hidden": false
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 55
+          }
+        ],
+        "constraints": [
+          {
+            "id": "f0c1-2f04-1f2d-5ffe",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true
+          },
+          {
+            "id": "ac84-3e25-64e7-e574",
+            "childId": "any",
+            "field": "95f2-42d3-abb6-ebf1",
+            "type": "max",
+            "value": 1,
+            "scope": "root-entry",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "traverseAssociationGroup": true,
+            "message": "An attached unit can only take 1 Enhancement or Upgrade."
+          }
+        ],
+        "infoLinks": [
+          {
+            "id": "4638-2096-6450-c05d",
+            "name": "Deep Strike",
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Yanme'e Strike Swarm",
+        "id": "fc87-81b7-2e1a-66d4",
+        "type": "unit",
+        "hidden": false,
+        "import": true,
+        "profiles": [
+          {
+            "id": "6e8e-c3cb-8e14-6e4b",
+            "name": "Strafing Run",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "After this unit has shot, it can make a normal move of up to 6\". If it does, it cannot declare a charge this turn."
+              }
+            ]
+          },
+          {
+            "id": "b90a-38a2-c25c-0673",
+            "name": "Printed Keywords and Notes",
+            "hidden": true,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Keywords: Yanme'e, Drone, Infantry, Fly, Strike Swarm. Faction: Covenant."
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "5-10 Yanme'e Strikers",
+            "id": "0b51-adb1-2d89-334a",
+            "hidden": false,
+            "defaultSelectionEntryId": "e7fa-07a6-94ba-c2e6",
+            "selectionEntries": [
+              {
+                "name": "Yanme'e Striker",
+                "id": "e7fa-07a6-94ba-c2e6",
+                "type": "model",
+                "hidden": false,
+                "import": true,
+                "selectionEntries": [
+                  {
+                    "name": "Plasma Rifle",
+                    "id": "c7b1-3c00-f95c-07ef",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "cb49-2e0f-fb54-e008",
+                        "name": "Plasma Rifle",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc",
+                            "$text": "15\""
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Assault, Pistol, Plasma (AP1)"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "ddfa-e4eb-40d6-e958",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "b752-ea90-b766-65ff",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "id": "f9d7-24d5-4d47-b3c1",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "2657-891c-0d46-3dc3",
+                        "name": "Pistol",
+                        "targetId": "8bf7-8812-923d-29e4",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "01f6-35d7-d331-a375",
+                        "name": "Plasma",
+                        "targetId": "96fc-ca3e-b5fb-a002",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Drone Claws",
+                    "id": "cbcd-5c09-7487-dcca",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "e275-32f2-4595-76b1",
+                        "name": "Drone Claws",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "e56e-f7f8-27c2-ebd6",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "6c11-0931-3b60-d3cd",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "id": "64de-3f6d-b974-fec8",
+                    "name": "Yanme'e Striker",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "typeId": "e703-ecb6-5ce7-aec1",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "T",
+                        "typeId": "d29d-cf75-fc2d-34a4",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Sv",
+                        "typeId": "450-a17e-9d5e-29da",
+                        "$text": "6+"
+                      },
+                      {
+                        "name": "W",
+                        "typeId": "750a-a2ec-90d3-21fe",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "LD",
+                        "typeId": "58d2-b879-49c7-43bc",
+                        "$text": "8+"
+                      },
+                      {
+                        "name": "OC",
+                        "typeId": "bef7-942a-1a23-59f8",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "InSv",
+                        "typeId": "55a7-5b54-c60d-11dc",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "count",
+                    "id": "f35a-b626-0a72-95cd",
+                    "targetId": "d9a1-26d2-eff8-f32f",
+                    "primary": false,
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "2482-9fdf-c69f-01ed",
+                    "type": "min",
+                    "value": 5,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  },
+                  {
+                    "id": "2969-c1f3-0940-6156",
+                    "type": "max",
+                    "value": 10,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "defaultAmount": 5,
+                "modifiers": [
+                  {
+                    "field": "2482-9fdf-c69f-01ed",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "349c-3cb5-4d0d-a6e3",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  },
+                  {
+                    "field": "2969-c1f3-0940-6156",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "349c-3cb5-4d0d-a6e3",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Yanme'e Striker with Needler",
+                "id": "349c-3cb5-4d0d-a6e3",
+                "type": "model",
+                "hidden": false,
+                "import": true,
+                "selectionEntries": [
+                  {
+                    "name": "Needler",
+                    "id": "48a3-804c-6fa6-2f20",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "7baf-9a47-c073-91a3",
+                        "name": "Needler",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc",
+                            "$text": "14\""
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "fcff-e24c-819f-d202",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "231b-7025-5da4-d54b",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "id": "3e28-69f2-0225-3987",
+                        "name": "Anti",
+                        "targetId": "4111-82e3-9444-e942",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "d9d0-68b3-41b4-9020",
+                        "name": "Sustained Hits",
+                        "targetId": "1897-c22c-9597-12b1",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Drone Claws",
+                    "id": "609a-abec-74e7-583b",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "b6cb-b4b4-4c1b-1074",
+                        "name": "Drone Claws",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "87ce-ed49-fe61-135d",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "8a5b-fc7e-e7a5-516f",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "id": "5f6a-5dc4-7670-ff8f",
+                    "name": "Yanme'e Striker with Needler",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "typeId": "e703-ecb6-5ce7-aec1",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "T",
+                        "typeId": "d29d-cf75-fc2d-34a4",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Sv",
+                        "typeId": "450-a17e-9d5e-29da",
+                        "$text": "6+"
+                      },
+                      {
+                        "name": "W",
+                        "typeId": "750a-a2ec-90d3-21fe",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "LD",
+                        "typeId": "58d2-b879-49c7-43bc",
+                        "$text": "8+"
+                      },
+                      {
+                        "name": "OC",
+                        "typeId": "bef7-942a-1a23-59f8",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "InSv",
+                        "typeId": "55a7-5b54-c60d-11dc",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "count",
+                    "id": "d990-c3cf-2ea3-17ac",
+                    "targetId": "d9a1-26d2-eff8-f32f",
+                    "primary": false,
+                    "hidden": false
+                  },
+                  {
+                    "name": "count",
+                    "id": "0864-864c-1636-1807",
+                    "targetId": "0d03-657b-b8d3-dfeb",
+                    "primary": false,
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "07fe-4a19-0319-acb1",
+                    "type": "max",
+                    "value": 0,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "07fe-4a19-0319-acb1",
+                    "type": "increment",
+                    "value": 2,
+                    "repeats": [
+                      {
+                        "childId": "d9a1-26d2-eff8-f32f",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 5,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "b126-0fc2-889f-7dc0",
+                "type": "min",
+                "value": 5,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "f91d-3c44-4349-604b",
+                "type": "max",
+                "value": 10,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          },
+          {
+            "name": "Sergeant",
+            "id": "b8bb-9990-bcf7-c7e4",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Yanme'e Major",
+                "id": "981f-58f2-88db-1d3d",
+                "targetId": "1130-8916-fb3c-0f8c",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "3ab6-0c20-7b44-b8d8",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "sortIndex": 0
+          },
+          {
+            "name": "Enhancements and Upgrades",
+            "id": "fee4-f63e-d492-28a8",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Brood of the Queen [Upgrade]",
+                "id": "f176-5d79-8791-6bbb",
+                "targetId": "cdd7-cffa-3a7c-5721",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "4d39-77fb-f19a-1225",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "2bf9-bf55-62b2-47d7",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "09b1-8fd5-22ea-0f28",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "add",
+            "field": "error",
+            "value": "At most 2 Needler for every 5 models.",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d9a1-26d2-eff8-f32f",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "equalTo",
+                        "value": 5,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "0d03-657b-b8d3-dfeb",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d9a1-26d2-eff8-f32f",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "equalTo",
+                        "value": 6,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "0d03-657b-b8d3-dfeb",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d9a1-26d2-eff8-f32f",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "equalTo",
+                        "value": 7,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "0d03-657b-b8d3-dfeb",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d9a1-26d2-eff8-f32f",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "equalTo",
+                        "value": 8,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "0d03-657b-b8d3-dfeb",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d9a1-26d2-eff8-f32f",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "equalTo",
+                        "value": 9,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "0d03-657b-b8d3-dfeb",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d9a1-26d2-eff8-f32f",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "equalTo",
+                        "value": 10,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "0d03-657b-b8d3-dfeb",
+                        "field": "selections",
+                        "scope": "fc87-81b7-2e1a-66d4",
+                        "type": "atLeast",
+                        "value": 5,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 55,
+            "conditions": [
+              {
+                "childId": "d9a1-26d2-eff8-f32f",
+                "field": "selections",
+                "scope": "fc87-81b7-2e1a-66d4",
+                "type": "atLeast",
+                "value": 6,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Infantry",
+            "id": "5be2-4f7c-1aad-9e34",
+            "targetId": "cf47-a0d7-7207-29dc",
+            "primary": true,
+            "hidden": false
+          },
+          {
+            "name": "Yanme'e",
+            "id": "39a6-e14d-428b-e49c",
+            "targetId": "3685-11dd-af33-7fe6",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Drone",
+            "id": "31a9-1082-3864-9f8b",
+            "targetId": "2471-e2e0-3f55-d6cb",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Fly",
+            "id": "2295-74e7-909d-4987",
+            "targetId": "c619-2086-bbcf-69c9",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Strike Swarm",
+            "id": "1a94-b1b4-bb7c-0a22",
+            "targetId": "8c79-8be3-cdf8-3cd6",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Faction: Covenant",
+            "id": "5f52-7338-e814-d518",
+            "targetId": "f2ef-4db6-96d1-c34c",
+            "primary": false,
+            "hidden": false
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 55
+          }
+        ],
+        "constraints": [
+          {
+            "id": "7fcf-0d8e-6cf5-4b73",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true
+          },
+          {
+            "id": "c1e3-05cc-d529-c629",
+            "childId": "any",
+            "field": "95f2-42d3-abb6-ebf1",
+            "type": "max",
+            "value": 1,
+            "scope": "root-entry",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "traverseAssociationGroup": true,
+            "message": "An attached unit can only take 1 Enhancement or Upgrade."
+          }
+        ],
+        "infoLinks": [
+          {
+            "id": "bf15-96e6-697c-3f38",
             "name": "Scouts 8\"",
             "targetId": "a5f4-4af8-4735-7384",
             "type": "rule",
@@ -35120,6 +37593,15 @@
                     "type": "instanceOf",
                     "value": 1,
                     "shared": true
+                  },
+                  {
+                    "childId": "7506-9b27-93c6-0cc6",
+                    "childName": "Yanme'e Hive Leader",
+                    "field": "selections",
+                    "scope": "self",
+                    "type": "instanceOf",
+                    "value": 1,
+                    "shared": true
                   }
                 ]
               }
@@ -37775,6 +40257,15 @@
                   {
                     "childId": "f521-c268-7286-a22b",
                     "childName": "Huragok Engineer",
+                    "field": "selections",
+                    "scope": "self",
+                    "type": "instanceOf",
+                    "value": 1,
+                    "shared": true
+                  },
+                  {
+                    "childId": "7506-9b27-93c6-0cc6",
+                    "childName": "Yanme'e Hive Leader",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
@@ -78007,7 +80498,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While this model is in a DRONE unit, improve the BS and WS characteristics of weapons equipped by other Yanme'e Drone models in that unit by 1."
+                "$text": "While this model is in a DRONE unit, improve the BS and WS characteristics of weapons equipped by other YANME'E models in that unit by 1."
               }
             ]
           },
@@ -79407,6 +81898,196 @@
                     "hidden": false
                   }
                 ]
+              },
+              {
+                "name": "2 Plasma Pistols",
+                "id": "4da7-19c2-ea05-67ac",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [],
+                "selectionEntries": [
+                  {
+                    "name": "Plasma Pistol",
+                    "id": "4c26-a7f0-e18b-4347",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "55a5-9ec8-80cf-481c",
+                        "name": "Plasma Pistol",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc",
+                            "$text": "12\""
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Pistol, Plasma (AP1)"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "2709-4694-15e5-c886",
+                        "type": "min",
+                        "value": 2,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "a42e-4cce-769f-578a",
+                        "type": "max",
+                        "value": 2,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "id": "aa81-31aa-59ce-10d2",
+                        "name": "Pistol",
+                        "targetId": "8bf7-8812-923d-29e4",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "9850-2440-5a0f-8c82",
+                        "name": "Plasma",
+                        "targetId": "96fc-ca3e-b5fb-a002",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "28d7-c78b-779a-452d",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "name": "Needler",
+                "id": "cac2-7266-1030-1bb7",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "c23c-b3bf-df1c-eda4",
+                    "name": "Needler",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "14\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "84fc-f563-2486-432b",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "c350-2392-5734-0acd",
+                    "name": "Anti",
+                    "targetId": "4111-82e3-9444-e942",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "86a5-90a1-f9bf-4b42",
+                    "name": "Sustained Hits",
+                    "targetId": "1897-c22c-9597-12b1",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
               }
             ],
             "constraints": [
@@ -79600,6 +82281,47 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 10
+                  }
+                ]
+              },
+              {
+                "name": "Harrying Swarm",
+                "id": "7ab1-a016-9e93-b689",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "e104-f43c-7fa2-eed6",
+                    "name": "Harrying Swarm",
+                    "hidden": false,
+                    "typeId": "703f-1e32-e9bc-f54f",
+                    "typeName": "Auxiliary",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "e2d4-dc8c-d7b0-19ec",
+                        "$text": "Each time an enemy unit declares a charge that targets this model's unit, subtract 1 from that charge roll."
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "8dc5-58c8-b026-2766",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 5
                   }
                 ]
               }
@@ -83026,6 +85748,14 @@
         "import": true
       },
       {
+        "name": "Yanme'e Hive Leader",
+        "id": "cf7d-86d5-0fca-3d5e",
+        "hidden": false,
+        "targetId": "7506-9b27-93c6-0cc6",
+        "type": "selectionEntry",
+        "import": true
+      },
+      {
         "name": "Jiralhanae Assault Pack",
         "id": "cc28-0351-2a46-c20f",
         "hidden": false,
@@ -83054,6 +85784,22 @@
         "id": "9b74-4e76-1d54-c4e7",
         "hidden": false,
         "targetId": "78dc-5a3f-2ee3-d5fa",
+        "type": "selectionEntry",
+        "import": true
+      },
+      {
+        "name": "Yanme'e Raider Swarm",
+        "id": "1340-2331-e69e-a595",
+        "hidden": false,
+        "targetId": "b2c4-212f-4ac2-62bb",
+        "type": "selectionEntry",
+        "import": true
+      },
+      {
+        "name": "Yanme'e Strike Swarm",
+        "id": "8d99-ed5b-51c1-805a",
+        "hidden": false,
+        "targetId": "fc87-81b7-2e1a-66d4",
         "type": "selectionEntry",
         "import": true
       },

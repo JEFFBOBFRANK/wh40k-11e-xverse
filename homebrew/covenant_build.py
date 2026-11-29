@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 68
+REVISION = 69
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -40,6 +40,8 @@ SERGEANT_DOCTRINES = {"Sangheili Ultra": ["Sangheili Doctrines"],
                       "Sangheili Shadowmaster": ["Sangheili Doctrines", "Sangheili Special Operations Doctrines"],
                       "Jiralhanae Pack Alpha": ["Jiralhanae Doctrines"], "Yig-Yar Talon": ["Yig-Yar Doctrines"],
                       "Unggoy Ultra": ["Unggoy Doctrines"], "Yanme'e Major": ["Yanme'e Doctrines"]}
+# Characters that issue Caste Doctrines as a Sergeant show those Doctrines in their own box too.
+CHARACTER_DOCTRINES = {"Yanme'e Hive Leader": ["Yanme'e Doctrines"]}
 WEAPON_RULES = {"Plasma": r"\bPlasma \((?:D|AP)[\dD+]+\)",
                 "Conversion": r"\bConversion\b", "Gravity Slam": r"\bGravity Slam\b", "Siegebreaker": r"\bSiegebreaker\b"}
 # Commanders with Chosen of the Hierarchs (+1CP each battle round while your Warlord), as EC's Sublime Strategist.
@@ -550,6 +552,10 @@ class Builder:
         if step:  # points step, as Skaven: e.g. +10pts from the 3rd copy of this datasheet
             node.setdefault("modifiers", []).append(step)
         self.add_abilities(node, ds)
+        for rule in CHARACTER_DOCTRINES.get(name, []):
+            for doctrine, text in self.doctrines[rule]:
+                node["profiles"].append(self.text_profile(self.doctrine_type, nid(unit_id + ":doctrine:" + doctrine),
+                                                          doctrine, text))
         if name in WARLORD_CP:
             rule_link(node, self.rules["Chosen of the Hierarchs"])
         node["profiles"].append(self.ability_profile(nid(unit_id + ":keywords"), "Printed Keywords and Notes",

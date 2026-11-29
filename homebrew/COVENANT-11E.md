@@ -33,7 +33,7 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   | T'vaoan | 20 | Trailblazer +10, Break from the Pack +10 |
   | Unggoy | 15 | Ammunition Runner free, Forward Infiltration +10, Proximity Detonation +5 |
   | Huragok | 25 | Biological Restoration free, Shield Maintenance +5 |
-  | Yanme'e | 10 | Targeting Relay free, Forward Swarm (its unit has Scouts 8") +10 (revision 58) |
+  | Yanme'e | 10 | Targeting Relay free, Forward Swarm (its unit has Scouts 8") +10 (revision 58), Harrying Swarm (-1 to charge rolls against its unit) +5 (revision 69) |
 
   The Unggoy Auxiliary's ranged weapon is a Plasma Pistol, Plasma Rifle, Needler or Fuel Rod (+10); the Storm Rifle
   is no longer an option (revision 55).
@@ -352,12 +352,33 @@ paid, but cheap.
 | Sergeants | Sangheili Ultra 15, Shadowmaster 20, Yig-Yar Talon 10, Pack Alpha 10, Unggoy Ultra 5, Yanme'e Major 5 |
 | Auxiliaries | Unggoy 5, Yig-Yar 5, T'vaoan 15, Sangheili 15, Jiralhanae 20, Yanme'e 10, Huragok 15 (revision 36: every price is a multiple of 5) |
 | Sangheili infantry | Warrior Cadre 50/100, Swordmasters 55/110, Zealots 125/250, Honor Guard 100, Rangers 45, Assassins 75/150, Special Operations Team 110 |
-| Other infantry | Drone Swarm 40/80, Marauders 55, Shock Pack 90/180, Entourage 80, Butchers 65/120, Skirmishers 150, Corsairs 65/130, Marksmen 90/170, Unggoy Heavy Weapons Team 75/150; Grunt Cadre, Assault Pack, Heavy Weapons Pack, Linebreakers, Unggoy Zealots, Suicide Grunts unchanged |
+| Other infantry | Drone Swarm 40/80, Raider Swarm 55/110 and Strike Swarm 55/110 (revision 69), Marauders 55, Shock Pack 90/180, Entourage 80, Butchers 65/120, Skirmishers 150, Corsairs 65/130, Marksmen 90/170, Unggoy Heavy Weapons Team 75/150; Grunt Cadre, Assault Pack, Heavy Weapons Pack, Linebreakers, Unggoy Zealots, Suicide Grunts unchanged |
 | Mgalekgolo | Bond-Brother Pair 200, Assault Pair 180, Artillery Pair 190, Goliath 300 |
-| Characters | Chieftain 100, Blademaster 80, Headtaker 60; Prophets of Truth 130, Regret 110, Mercy 95; Thel 'Vadam 150, Tartarus 150, Champions of the Arbiter 160 |
+| Characters | Chieftain 100, Blademaster 80, Headtaker 60, Yanme'e Hive Leader 60 (revision 69); Prophets of Truth 130, Regret 110, Mercy 95; Thel 'Vadam 150, Tartarus 150, Champions of the Arbiter 160 |
 | Vehicles | Wraith 170, Spirit 120 (revision 45), Shadow 85, Banshee 100, Seraph 220, Vampire 150, Blisterback 200, Goblin 160, Locust 140, Marauder 130, Prowler 150, Raider-Skiff 80, Ghost 40, Revenant 75, Spectre 70, Brute Chopper 70 each, Scarab 700, Lich 700; Phantom 160 (revision 45), Kraken 2000 unchanged |
 
 The points steps (revision 23) apply on top of these prices.
+
+## Yanme'e expansion (revision 69)
+
+Three new DRONE datasheets join the Drone Swarm, and the Yanme'e Auxiliary gets weapon choices and a third Specialist
+ability. All new units are YANME'E DRONE INFANTRY FLY, so the Drone Hive Swarm detachment, Hive Link and the Yanme'e
+Doctrines cover them.
+
+| Datasheet | Points | Role | Profile | Weapons | Abilities |
+|---|---|---|---|---|---|
+| Yanme'e Hive Leader (CHARACTER) | 60 | Leader of the Drone, Raider and Strike Swarms | M12" T4 Sv4+ W4 Ld6+ OC1 | Hive Leader's Plasma Rifle 15" A4 BS3+ S6 AP-2 D1 (or a Needler), Hive Leader's Talons A4 WS3+ S4 AP-1 | Deep Strike, Scouts 8"; Hive Command (a YANME'E Sergeant for Doctrines, up to 2 a battle round); Hive Pheromones (led unit +1 OC, re-roll advance rolls) |
+| Yanme'e Raider Swarm | 55/110 (5-10) | Deep-striking assault | M12" T3 Sv5+ W1 Ld8+ OC1 | Plasma Pistol, Raider Claws A3 WS4+ S4 AP-1 | Deep Strike; Diving Assault (+2 to charge rolls in a turn it made an ingress move); Break Contact (fall back up to 6" at the end of the Fight phase if engaged) |
+| Yanme'e Strike Swarm | 55/110 (5-10) | Mobile fire support | M12" T3 Sv6+ W1 Ld8+ OC1 | Plasma Rifle; 2 per 5 models can take a Needler | Scouts 8"; Strafing Run (normal move up to 6" after shooting, then no charge) |
+
+- Both swarms take a Yanme'e Major as their Sergeant and no Auxiliaries, like the Drone Swarm.
+- The Yanme'e Major's Control Node now improves BS and WS for every other YANME'E model in its DRONE unit (it named
+  "Yanme'e Drone" models, so it missed the new swarms).
+- The Hive Leader shows its Yanme'e Doctrines in a Caste Doctrines box, as Sergeants do.
+- Yanme'e Auxiliary: Ranged weapon Plasma Rifle, 2 Plasma Pistols or Needler (free); Specialist ability Targeting
+  Relay (free), Forward Swarm (+10) or Harrying Swarm (+5: each time an enemy unit declares a charge that targets
+  this model's unit, subtract 1 from that charge roll).
+- New Needlers use today's profile without [SUPERCOMBINE]; they follow whatever the Needler rework decides.
 
 ## Plasma and Transport Space (revision 13)
 

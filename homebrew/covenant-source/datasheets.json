@@ -1668,6 +1668,102 @@
   "repeat_cost": "+5pts from the 3rd copy"
  },
  {
+  "name": "Yanme'e Hive Leader",
+  "category": "CHARACTER",
+  "subtitle": "Drone Swarm Commander",
+  "points": 60,
+  "profile": {
+   "M": "12\"",
+   "T": "4",
+   "SV": "4+",
+   "W": "4",
+   "LD": "6+",
+   "OC": "1"
+  },
+  "page": null,
+  "unit_composition": [
+   "1 Yanme'e Hive Leader"
+  ],
+  "equipped": [
+   "Hive Leader's Plasma Rifle",
+   "Hive Leader's Talons"
+  ],
+  "sergeant": [],
+  "auxiliary": [],
+  "wargear_options": [
+   "Replace the Hive Leader's Plasma Rifle with a Needler."
+  ],
+  "leader": [
+   "This model can be attached to: Yanme'e Drone Swarm, Yanme'e Raider Swarm, Yanme'e Strike Swarm."
+  ],
+  "transport": [],
+  "rules_notes": [],
+  "wargear": [],
+  "ranged_weapons": [
+   {
+    "name": "Hive Leader's Plasma Rifle",
+    "range": "15\"",
+    "A": "4",
+    "BS_WS": "3+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Assault",
+     "Pistol",
+     "Plasma (AP1)"
+    ]
+   },
+   {
+    "name": "Needler",
+    "range": "14\"",
+    "A": "4",
+    "BS_WS": "3+",
+    "S": "1",
+    "AP": "0",
+    "D": "1",
+    "keywords": [
+     "Anti-Infantry 2+",
+     "Sustained Hits 4"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Hive Leader's Talons",
+    "range": "Melee",
+    "A": "4",
+    "BS_WS": "3+",
+    "S": "4",
+    "AP": "-1",
+    "D": "1",
+    "keywords": []
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Core",
+    "text": "Deep Strike, Leader, Scouts 8 inches"
+   },
+   {
+    "name": "Hive Command",
+    "text": "This model is a YANME'E Sergeant model for the purpose of issuing Caste Doctrines, and can issue up to 2 Caste Doctrines each battle round: Swarm Convergence, Predatory Descent or Fade Into Shadow."
+   },
+   {
+    "name": "Hive Pheromones",
+    "text": "While this model is leading a unit, add 1 to the OC characteristic of models in that unit, and you can re-roll advance rolls made for that unit."
+   }
+  ],
+  "keywords": [
+   "Yanme'e",
+   "Drone",
+   "Infantry",
+   "Fly",
+   "Character",
+   "Hive Leader"
+  ]
+ },
+ {
   "name": "Jiralhanae Assault Pack",
   "category": "BATTLELINE",
   "subtitle": "Battleline Infantry Squad",
@@ -2132,6 +2228,182 @@
    "Fly",
    "Battleline",
    "Drone Swarm"
+  ]
+ },
+ {
+  "name": "Yanme'e Raider Swarm",
+  "category": "INFANTRY",
+  "subtitle": "Assault Flying Infantry Swarm",
+  "points": 55,
+  "profile": {
+   "M": "12\"",
+   "T": "3",
+   "SV": "5+",
+   "W": "1",
+   "LD": "8+",
+   "OC": "1"
+  },
+  "page": null,
+  "unit_composition": [
+   "5 Yanme'e Raiders",
+   "Add up to 5 additional Yanme'e Raiders - 55pts."
+  ],
+  "equipped": [
+   "Plasma Pistol",
+   "Raider Claws"
+  ],
+  "sergeant": [
+   "Add 1 Yanme'e Major."
+  ],
+  "auxiliary": [
+   "This unit cannot include Auxiliary models."
+  ],
+  "wargear_options": [],
+  "leader": [],
+  "transport": [],
+  "rules_notes": [],
+  "wargear": [],
+  "ranged_weapons": [
+   {
+    "name": "Plasma Pistol",
+    "range": "12\"",
+    "A": "1",
+    "BS_WS": "4+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Pistol",
+     "Plasma (AP1)"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Raider Claws",
+    "range": "Melee",
+    "A": "3",
+    "BS_WS": "4+",
+    "S": "4",
+    "AP": "-1",
+    "D": "1",
+    "keywords": []
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Core",
+    "text": "Deep Strike"
+   },
+   {
+    "name": "Diving Assault",
+    "text": "In a turn in which this unit made an ingress move, add 2 to charge rolls made for it."
+   },
+   {
+    "name": "Break Contact",
+    "text": "At the end of the Fight phase, if this unit is engaged, it can make a fall-back move of up to 6\"."
+   }
+  ],
+  "keywords": [
+   "Yanme'e",
+   "Drone",
+   "Infantry",
+   "Fly",
+   "Raider Swarm"
+  ]
+ },
+ {
+  "name": "Yanme'e Strike Swarm",
+  "category": "INFANTRY",
+  "subtitle": "Fire-support Flying Infantry Swarm",
+  "points": 55,
+  "profile": {
+   "M": "12\"",
+   "T": "3",
+   "SV": "6+",
+   "W": "1",
+   "LD": "8+",
+   "OC": "1"
+  },
+  "page": null,
+  "unit_composition": [
+   "5 Yanme'e Strikers",
+   "Add up to 5 additional Yanme'e Strikers - 55pts."
+  ],
+  "equipped": [
+   "Plasma Rifle",
+   "Drone Claws"
+  ],
+  "sergeant": [
+   "Add 1 Yanme'e Major."
+  ],
+  "auxiliary": [
+   "This unit cannot include Auxiliary models."
+  ],
+  "wargear_options": [
+   "For every 5 models, up to 2 can replace their Plasma Rifle with a Needler."
+  ],
+  "leader": [],
+  "transport": [],
+  "rules_notes": [],
+  "wargear": [],
+  "ranged_weapons": [
+   {
+    "name": "Plasma Rifle",
+    "range": "15\"",
+    "A": "3",
+    "BS_WS": "4+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Assault",
+     "Pistol",
+     "Plasma (AP1)"
+    ]
+   },
+   {
+    "name": "Needler",
+    "range": "14\"",
+    "A": "4",
+    "BS_WS": "4+",
+    "S": "1",
+    "AP": "0",
+    "D": "1",
+    "keywords": [
+     "Anti-Infantry 2+",
+     "Sustained Hits 4"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Drone Claws",
+    "range": "Melee",
+    "A": "2",
+    "BS_WS": "4+",
+    "S": "3",
+    "AP": "0",
+    "D": "1",
+    "keywords": []
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Core",
+    "text": "Scouts 8 inches"
+   },
+   {
+    "name": "Strafing Run",
+    "text": "After this unit has shot, it can make a normal move of up to 6\". If it does, it cannot declare a charge this turn."
+   }
+  ],
+  "keywords": [
+   "Yanme'e",
+   "Drone",
+   "Infantry",
+   "Fly",
+   "Strike Swarm"
   ]
  },
  {
@@ -7364,7 +7636,7 @@
    },
    {
     "name": "Control Node",
-    "text": "While this model is in a DRONE unit, improve the BS and WS characteristics of weapons equipped by other Yanme'e Drone models in that unit by 1."
+    "text": "While this model is in a DRONE unit, improve the BS and WS characteristics of weapons equipped by other YANME'E models in that unit by 1."
    },
    {
     "name": "Caste Doctrines",
@@ -8450,7 +8722,9 @@
   ],
   "sergeant": [],
   "auxiliary": [],
-  "wargear_options": [],
+  "wargear_options": [
+   "Replace the Plasma Rifle with 2 Plasma Pistols or a Needler for free."
+  ],
   "leader": [],
   "transport": [],
   "rules_notes": [],
@@ -8468,6 +8742,32 @@
      "Assault",
      "Pistol",
      "Plasma (AP1)"
+    ]
+   },
+   {
+    "name": "Plasma Pistols",
+    "range": "12\"",
+    "A": "2",
+    "BS_WS": "4+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Pistol",
+     "Plasma (AP1)"
+    ]
+   },
+   {
+    "name": "Needler",
+    "range": "14\"",
+    "A": "4",
+    "BS_WS": "4+",
+    "S": "1",
+    "AP": "0",
+    "D": "1",
+    "keywords": [
+     "Anti-Infantry 2+",
+     "Sustained Hits 4"
     ]
    }
   ],
@@ -8496,6 +8796,12 @@
     "points": 10,
     "text": "Models in this model's unit have Scouts 8\".",
     "source": "Yanme'e Drone"
+   },
+   {
+    "name": "Harrying Swarm",
+    "points": 5,
+    "source": "Yanme'e Drone",
+    "text": "Each time an enemy unit declares a charge that targets this model's unit, subtract 1 from that charge roll."
    }
   ],
   "keywords": [
