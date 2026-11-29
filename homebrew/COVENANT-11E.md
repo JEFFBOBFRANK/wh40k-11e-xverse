@@ -388,9 +388,10 @@ and the 125/250 points stay. Revision 78 drops the 2 Plasma Rifles option.
 - **Yanme'e Raider Swarm** gains **Engulfing Swarm**: models in enemy units engaged with it have OC 0, and each time
   such an enemy unit is selected to make a fall-back move, roll a D6: on a 3+ it cannot make that move this phase.
 - **Yanme'e Bombardier Swarm** (new, 55/110 for 5-10, Sergeant: Yanme'e Major, no Auxiliaries; M12" T3 Sv6+ W1 Ld8+
-  OC1; Plasma Pistol and Drone Claws). **Plasma Bombing Run**: after it makes a normal or advance move in which it took
-  to the skies, select one enemy unit it moved over; roll a D6 per model, each 5+ inflicts 1 mortal wound (about 1.7
-  mortal wounds from 5 models, 3.3 from 10). The Hive Leader can lead it.
+  OC1; GRENADES). Revision 86: Drone Grenade Launcher 18" A D3 BS4+ S6 AP-1 D1 [BLAST] Plasma (AP1) and Drone Claws;
+  **Bombardier Payload**: it can use the Explosives Stratagem for 0CP, and doing so does not stop it shooting that
+  phase, at any targets (not only the one the Stratagem picked). The revision 85 Plasma Bombing Run is gone. The Hive
+  Leader can lead it.
 
 ## Yanme'e Drone Swarm (revision 81)
 

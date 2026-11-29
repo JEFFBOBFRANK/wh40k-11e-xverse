@@ -2471,7 +2471,7 @@
    "Add up to 5 additional Yanme'e Bombardiers - 55pts."
   ],
   "equipped": [
-   "Plasma Pistol",
+   "Drone Grenade Launcher",
    "Drone Claws"
   ],
   "sergeant": [
@@ -2487,15 +2487,15 @@
   "wargear": [],
   "ranged_weapons": [
    {
-    "name": "Plasma Pistol",
-    "range": "12\"",
-    "A": "1",
+    "name": "Drone Grenade Launcher",
+    "range": "18\"",
+    "A": "D3",
     "BS_WS": "4+",
     "S": "6",
-    "AP": "-2",
+    "AP": "-1",
     "D": "1",
     "keywords": [
-     "Close-Quarters",
+     "Blast",
      "Plasma (AP1)"
     ]
    }
@@ -2514,8 +2514,8 @@
   ],
   "abilities": [
    {
-    "name": "Plasma Bombing Run",
-    "text": "After this unit makes a normal or advance move in which it took to the skies, select one enemy unit it moved over during that move. Roll one D6 for each model in this unit: for each 5+, that enemy unit suffers 1 mortal wound."
+    "name": "Bombardier Payload",
+    "text": "This unit can use the Explosives Stratagem for 0CP. Using it does not stop this unit from shooting in that phase, and its ranged attacks can target units other than the one selected for that Stratagem."
    }
   ],
   "keywords": [
@@ -2523,6 +2523,7 @@
    "Drone",
    "Infantry",
    "Fly",
+   "Grenades",
    "Bombardier Swarm"
   ]
  },

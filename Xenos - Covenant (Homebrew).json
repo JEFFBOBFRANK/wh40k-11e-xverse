@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 85,
+    "revision": 86,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -28969,8 +28969,8 @@
         "import": true,
         "profiles": [
           {
-            "id": "27be-b927-3fad-f6a0",
-            "name": "Plasma Bombing Run",
+            "id": "09e8-8511-48bf-3798",
+            "name": "Bombardier Payload",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -28978,7 +28978,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "After this unit makes a normal or advance move in which it took to the skies, select one enemy unit it moved over during that move. Roll one D6 for each model in this unit: for each 5+, that enemy unit suffers 1 mortal wound."
+                "$text": "This unit can use the Explosives Stratagem for 0CP. Using it does not stop this unit from shooting in that phase, and its ranged attacks can target units other than the one selected for that Stratagem."
               }
             ]
           },
@@ -28992,7 +28992,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Keywords: Yanme'e, Drone, Infantry, Fly, Bombardier Swarm. Faction: Covenant."
+                "$text": "Keywords: Yanme'e, Drone, Infantry, Fly, Grenades, Bombardier Swarm. Faction: Covenant."
               }
             ]
           }
@@ -29012,15 +29012,15 @@
                 "import": true,
                 "selectionEntries": [
                   {
-                    "name": "Plasma Pistol",
-                    "id": "8c4b-758a-c0c0-935f",
+                    "name": "Drone Grenade Launcher",
+                    "id": "775f-d3bc-5efe-1b99",
                     "type": "upgrade",
                     "hidden": false,
                     "import": true,
                     "profiles": [
                       {
-                        "id": "e16f-2d26-f740-3fb3",
-                        "name": "Plasma Pistol",
+                        "id": "0c2d-d671-65b2-df72",
+                        "name": "Drone Grenade Launcher",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
                         "typeName": "Ranged Weapons",
@@ -29028,12 +29028,12 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "12\""
+                            "$text": "18\""
                           },
                           {
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "1"
+                            "$text": "D3"
                           },
                           {
                             "name": "BS",
@@ -29048,7 +29048,7 @@
                           {
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15",
-                            "$text": "-2"
+                            "$text": "-1"
                           },
                           {
                             "name": "D",
@@ -29058,14 +29058,14 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Close-Quarters, Plasma (AP1)"
+                            "$text": "Blast, Plasma (AP1)"
                           }
                         ]
                       }
                     ],
                     "constraints": [
                       {
-                        "id": "51f1-2332-e5ee-3711",
+                        "id": "c3d0-eeef-bbfc-4d79",
                         "type": "min",
                         "value": 1,
                         "scope": "parent",
@@ -29074,7 +29074,7 @@
                         "includeChildSelections": false
                       },
                       {
-                        "id": "1048-e13d-4682-4262",
+                        "id": "374b-8237-7ecf-7c17",
                         "type": "max",
                         "value": 1,
                         "scope": "parent",
@@ -29085,14 +29085,14 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "d469-a6a3-c5dd-76b1",
-                        "name": "Close-quarters",
-                        "targetId": "5238-5ad4-52f7-6eb4",
+                        "id": "ea9b-296d-62d6-8831",
+                        "name": "Blast",
+                        "targetId": "6c1f-1cf7-ff25-c99e",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "2b1a-7da9-38a3-3724",
+                        "id": "eda8-0367-1739-c351",
                         "name": "Plasma",
                         "targetId": "96fc-ca3e-b5fb-a002",
                         "type": "rule",
@@ -29400,6 +29400,13 @@
             "name": "Fly",
             "id": "975b-1ce1-e533-c314",
             "targetId": "c619-2086-bbcf-69c9",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Grenades",
+            "id": "e07d-3b40-78eb-595a",
+            "targetId": "5a61-81ac-eb7c-a87e",
             "primary": false,
             "hidden": false
           },
