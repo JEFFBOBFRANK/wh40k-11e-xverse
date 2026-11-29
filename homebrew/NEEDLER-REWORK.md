@@ -1,6 +1,9 @@
-# Needler overhaul (draft, not built)
+# Needler overhaul (built in revision 73)
 
-Status: Supercombine was dropped in revision 60. Every Needler-family weapon still has its codex profile: S1, AP0,
+Built in revision 73 with option C, the model's own BS, an 18" Needler and the 36" Needle Rifle (the answers to
+Part 3). The rest of this page is the proposal as it was written.
+
+Status before revision 73: Supercombine was dropped in revision 60. Every Needler-family weapon still has its codex profile: S1, AP0,
 [ANTI-INFANTRY 2+] and [SUSTAINED HITS 3-4]. That profile is about 1.7 times a Plasma Rifle against infantry and does
 almost nothing to vehicles, and the Heavy Needler on an 80pt Raider-Skiff kills more Marines than a pair of Twin
 Plasma Repeaters three times over.

@@ -96,8 +96,13 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
 - Army Rules and References: Caste Hierarchy, Shielding Trait, Chosen of the Hierarchs, Caste Doctrines (how they
   are issued), then one rule per species: Sangheili, Sangheili Special Operations, Jiralhanae, Yig-Yar, Unggoy and
   Yanme'e Doctrines (revision 40), then Plasma, Conversion, Gravity Slam, Siegebreaker, Wargear Costs and Transport
-  Space. Weapons link Plasma and Siegebreaker, and the core rules. Supercombine is dropped for now (revision 60): the
-  rule and the [SUPERCOMBINE] tag are gone, and the Needler-family profiles are otherwise unchanged.
+  Space. Weapons link Supercombine, Plasma and Siegebreaker, and the core rules.
+- **Needler overhaul** (revision 73, homebrew/NEEDLER-REWORK.md): Supercombine is back as "each critical wound from a
+  Supercombine weapon adds 1 mortal wound" (option C). Needler 18" A5 S3 AP0 D1 [ASSAULT] [IGNORES COVER] at the
+  model's own BS (Sangheili 3+, Yig-Yar and Unggoy 4+); 2 Needlers A10; Pirate's Needler 18" A6 BS2+ S3 AP-1;
+  Needle Rifle 36" A3 S4 AP-1 D2 [PRECISION] (Headtaker A4); Heavy Needler (Raider-Skiff) 24" A10 S4 AP-1 D1
+  [IGNORES COVER]; Goblin Heavy Needle Cannon 30" A10 BS2+ S4 AP-1 D1 [IGNORES COVER]. No Needler has [ANTI-INFANTRY]
+  or [SUSTAINED HITS] any more. The Vampire's Heavy Needle Cannon is a different weapon and is unchanged.
 - 18 detachments with their DP and Force Disposition (see the detachments below). None is Unique.
   Enhancements appear only on eligible units of the chosen detachment; Upgrades that up to three units can
   take share one Enhancement selection. An attached unit can have only one Enhancement or Upgrade.

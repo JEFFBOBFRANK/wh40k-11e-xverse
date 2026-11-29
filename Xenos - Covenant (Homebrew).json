@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 72,
+    "revision": 73,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -1966,6 +1966,13 @@
             "id": "19ed-2a9e-189b-d096",
             "name": "Yanme'e Doctrines",
             "targetId": "dd52-86b6-c681-d569",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "e988-69b7-234b-e459",
+            "name": "Supercombine",
+            "targetId": "0b56-995d-14f8-c61c",
             "type": "rule",
             "hidden": false
           },
@@ -14685,12 +14692,12 @@
                   {
                     "name": "Range",
                     "typeId": "9896-9419-16a1-92fc",
-                    "$text": "14\""
+                    "$text": "18\""
                   },
                   {
                     "name": "A",
                     "typeId": "3bb-c35f-f54-fb08",
-                    "$text": "5"
+                    "$text": "6"
                   },
                   {
                     "name": "BS",
@@ -14700,12 +14707,12 @@
                   {
                     "name": "S",
                     "typeId": "2229-f494-25db-c5d3",
-                    "$text": "1"
+                    "$text": "3"
                   },
                   {
                     "name": "AP",
                     "typeId": "9ead-8a10-520-de15",
-                    "$text": "0"
+                    "$text": "-1"
                   },
                   {
                     "name": "D",
@@ -14715,7 +14722,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                    "$text": "Assault, Ignores Cover, Supercombine"
                   }
                 ]
               }
@@ -14742,16 +14749,23 @@
             ],
             "infoLinks": [
               {
-                "id": "ff93-262d-b346-8b02",
-                "name": "Anti",
-                "targetId": "4111-82e3-9444-e942",
+                "id": "f84c-9003-59da-047e",
+                "name": "Assault",
+                "targetId": "fc8a-8c24-bae9-cc1c",
                 "type": "rule",
                 "hidden": false
               },
               {
-                "id": "7746-0fb5-1ce9-5095",
-                "name": "Sustained Hits",
-                "targetId": "1897-c22c-9597-12b1",
+                "id": "4ce6-b82f-8bc6-bb8c",
+                "name": "Ignores Cover",
+                "targetId": "4640-43e7-30b-215a",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "1146-ebad-159b-3660",
+                "name": "Supercombine",
+                "targetId": "0b56-995d-14f8-c61c",
                 "type": "rule",
                 "hidden": false
               }
@@ -15939,7 +15953,7 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "60\""
+                        "$text": "36\""
                       },
                       {
                         "name": "A",
@@ -15954,12 +15968,12 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "4"
                       },
                       {
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15",
-                        "$text": "0"
+                        "$text": "-1"
                       },
                       {
                         "name": "D",
@@ -15969,7 +15983,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
+                        "$text": "Precision, Supercombine"
                       }
                     ]
                   }
@@ -15987,23 +16001,16 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "0f23-e210-e7b2-cdf0",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "3d10-f658-16e6-1f83",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
                     "id": "8a61-3fe2-02c4-50dd",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "ac0d-c25d-2a64-9d2e",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -19721,12 +19728,12 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "14\""
+                        "$text": "18\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "BS",
@@ -19736,7 +19743,7 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "3"
                       },
                       {
                         "name": "AP",
@@ -19751,7 +19758,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Assault, Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -19769,16 +19776,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "ded9-584e-b5fc-8ba8",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "721f-39c8-24d1-ad40",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "afe1-acbb-2b96-219b",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "439a-2dac-e76c-be8a",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "ea76-0ae4-2603-b57c",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -22910,22 +22924,22 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "14\""
+                            "$text": "18\""
                           },
                           {
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e",
-                            "$text": "3+"
+                            "$text": "4+"
                           },
                           {
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3",
-                            "$text": "1"
+                            "$text": "3"
                           },
                           {
                             "name": "AP",
@@ -22940,7 +22954,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                            "$text": "Assault, Ignores Cover, Supercombine"
                           }
                         ]
                       }
@@ -22967,16 +22981,23 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "a2f3-eda7-4e8b-7bb6",
-                        "name": "Anti",
-                        "targetId": "4111-82e3-9444-e942",
+                        "id": "f851-f974-0e5a-8bc5",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "15aa-a862-ca62-7265",
-                        "name": "Sustained Hits",
-                        "targetId": "1897-c22c-9597-12b1",
+                        "id": "a608-ed2b-5255-763c",
+                        "name": "Ignores Cover",
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "ce1f-5186-5d0e-d7f8",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -24827,12 +24848,12 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "14\""
+                            "$text": "18\""
                           },
                           {
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "BS",
@@ -24842,7 +24863,7 @@
                           {
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3",
-                            "$text": "1"
+                            "$text": "3"
                           },
                           {
                             "name": "AP",
@@ -24857,7 +24878,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                            "$text": "Assault, Ignores Cover, Supercombine"
                           }
                         ]
                       }
@@ -24884,16 +24905,23 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "fb1d-087b-17b9-ce1c",
-                        "name": "Anti",
-                        "targetId": "4111-82e3-9444-e942",
+                        "id": "2ae3-f5f3-ebaf-a7ae",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "3a0f-4f64-2cfd-c058",
-                        "name": "Sustained Hits",
-                        "targetId": "1897-c22c-9597-12b1",
+                        "id": "7d85-8dce-07ab-f7b7",
+                        "name": "Ignores Cover",
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "5f16-6a50-8ac1-17bd",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -27355,12 +27383,12 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "14\""
+                            "$text": "18\""
                           },
                           {
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "BS",
@@ -27370,7 +27398,7 @@
                           {
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3",
-                            "$text": "1"
+                            "$text": "3"
                           },
                           {
                             "name": "AP",
@@ -27385,7 +27413,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                            "$text": "Assault, Ignores Cover, Supercombine"
                           }
                         ]
                       }
@@ -27412,16 +27440,23 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "3e28-69f2-0225-3987",
-                        "name": "Anti",
-                        "targetId": "4111-82e3-9444-e942",
+                        "id": "e7da-c99f-a18e-1971",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "d9d0-68b3-41b4-9020",
-                        "name": "Sustained Hits",
-                        "targetId": "1897-c22c-9597-12b1",
+                        "id": "e77b-61e9-7c10-2b0d",
+                        "name": "Ignores Cover",
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "947c-07e9-fb41-37b2",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -29212,22 +29247,22 @@
                               {
                                 "name": "Range",
                                 "typeId": "9896-9419-16a1-92fc",
-                                "$text": "14\""
+                                "$text": "18\""
                               },
                               {
                                 "name": "A",
                                 "typeId": "3bb-c35f-f54-fb08",
-                                "$text": "4"
+                                "$text": "5"
                               },
                               {
                                 "name": "BS",
                                 "typeId": "94d-8a98-cf90-183e",
-                                "$text": "2+"
+                                "$text": "3+"
                               },
                               {
                                 "name": "S",
                                 "typeId": "2229-f494-25db-c5d3",
-                                "$text": "1"
+                                "$text": "3"
                               },
                               {
                                 "name": "AP",
@@ -29242,7 +29277,7 @@
                               {
                                 "name": "Keywords",
                                 "typeId": "7f1b-8591-2fcf-d01c",
-                                "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                                "$text": "Assault, Ignores Cover, Supercombine"
                               }
                             ]
                           }
@@ -29260,16 +29295,23 @@
                         ],
                         "infoLinks": [
                           {
-                            "id": "daa2-d6e0-76e2-6dc6",
-                            "name": "Anti",
-                            "targetId": "4111-82e3-9444-e942",
+                            "id": "08c6-7a19-b05c-4d05",
+                            "name": "Assault",
+                            "targetId": "fc8a-8c24-bae9-cc1c",
                             "type": "rule",
                             "hidden": false
                           },
                           {
-                            "id": "6df4-a2a2-3725-8c76",
-                            "name": "Sustained Hits",
-                            "targetId": "1897-c22c-9597-12b1",
+                            "id": "83f0-9118-9c88-432e",
+                            "name": "Ignores Cover",
+                            "targetId": "4640-43e7-30b-215a",
+                            "type": "rule",
+                            "hidden": false
+                          },
+                          {
+                            "id": "fb2f-a36a-b7c8-ec2b",
+                            "name": "Supercombine",
+                            "targetId": "0b56-995d-14f8-c61c",
                             "type": "rule",
                             "hidden": false
                           }
@@ -40743,22 +40785,22 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "14\""
+                            "$text": "18\""
                           },
                           {
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e",
-                            "$text": "3+"
+                            "$text": "4+"
                           },
                           {
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3",
-                            "$text": "1"
+                            "$text": "3"
                           },
                           {
                             "name": "AP",
@@ -40773,7 +40815,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                            "$text": "Assault, Ignores Cover, Supercombine"
                           }
                         ]
                       }
@@ -40800,16 +40842,23 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "6df0-36c4-f167-2417",
-                        "name": "Anti",
-                        "targetId": "4111-82e3-9444-e942",
+                        "id": "fad3-0a21-7a27-9775",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "fc90-f126-0962-cb78",
-                        "name": "Sustained Hits",
-                        "targetId": "1897-c22c-9597-12b1",
+                        "id": "bac1-beed-d213-6377",
+                        "name": "Ignores Cover",
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "c0ef-6665-4c14-6bf3",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -42021,7 +42070,7 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "60\""
+                            "$text": "36\""
                           },
                           {
                             "name": "A",
@@ -42036,12 +42085,12 @@
                           {
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3",
-                            "$text": "1"
+                            "$text": "4"
                           },
                           {
                             "name": "AP",
                             "typeId": "9ead-8a10-520-de15",
-                            "$text": "0"
+                            "$text": "-1"
                           },
                           {
                             "name": "D",
@@ -42051,7 +42100,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
+                            "$text": "Precision, Supercombine"
                           }
                         ]
                       }
@@ -42078,23 +42127,16 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "03ed-d070-89d1-760b",
-                        "name": "Anti",
-                        "targetId": "4111-82e3-9444-e942",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
-                        "id": "921c-1884-8405-d286",
-                        "name": "Sustained Hits",
-                        "targetId": "1897-c22c-9597-12b1",
-                        "type": "rule",
-                        "hidden": false
-                      },
-                      {
                         "id": "15bd-52b8-464e-82b6",
                         "name": "Precision",
                         "targetId": "9143-31ae-e0a6-6007",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "df71-a5ab-5f67-b51b",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -47325,12 +47367,12 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "14\""
+                            "$text": "18\""
                           },
                           {
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "BS",
@@ -47340,7 +47382,7 @@
                           {
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3",
-                            "$text": "1"
+                            "$text": "3"
                           },
                           {
                             "name": "AP",
@@ -47355,7 +47397,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                            "$text": "Assault, Ignores Cover, Supercombine"
                           }
                         ]
                       }
@@ -47382,16 +47424,23 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "b27a-d576-5490-9457",
-                        "name": "Anti",
-                        "targetId": "4111-82e3-9444-e942",
+                        "id": "2553-8ef4-f7ce-33f3",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "8cf4-74c7-0660-5ddd",
-                        "name": "Sustained Hits",
-                        "targetId": "1897-c22c-9597-12b1",
+                        "id": "cbba-2f78-2319-8c6a",
+                        "name": "Ignores Cover",
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "79b3-520b-9f25-ee13",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -56442,12 +56491,12 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "28\""
+                        "$text": "30\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "8"
+                        "$text": "10"
                       },
                       {
                         "name": "BS",
@@ -56457,7 +56506,7 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "4"
                       },
                       {
                         "name": "AP",
@@ -56467,12 +56516,12 @@
                       {
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
+                        "$text": "1"
                       },
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -56490,16 +56539,16 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "8be4-44c4-38f9-9a96",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "b036-3498-3019-ba07",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "95ef-e665-0524-b333",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "10e7-e735-ab43-4bc6",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -62399,12 +62448,12 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "28\""
+                        "$text": "24\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "8"
+                        "$text": "10"
                       },
                       {
                         "name": "BS",
@@ -62414,7 +62463,7 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "4"
                       },
                       {
                         "name": "AP",
@@ -62424,12 +62473,12 @@
                       {
                         "name": "D",
                         "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
+                        "$text": "1"
                       },
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -62447,16 +62496,16 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "d2a3-b5c2-4092-5d05",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "5959-c835-718c-bd41",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "0654-17ab-5ccb-9d69",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "1439-3a14-1d42-4849",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -68748,7 +68797,7 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "60\""
+                        "$text": "36\""
                       },
                       {
                         "name": "A",
@@ -68763,12 +68812,12 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "4"
                       },
                       {
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15",
-                        "$text": "0"
+                        "$text": "-1"
                       },
                       {
                         "name": "D",
@@ -68778,7 +68827,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
+                        "$text": "Precision, Supercombine"
                       }
                     ]
                   }
@@ -68796,23 +68845,16 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "59fd-b672-a356-dd7e",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "739f-f9c7-018d-90fe",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
                     "id": "13d8-fd73-b378-315a",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "9ecf-862f-768f-0106",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -69310,22 +69352,22 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "14\""
+                            "$text": "18\""
                           },
                           {
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "BS",
                             "typeId": "94d-8a98-cf90-183e",
-                            "$text": "2+"
+                            "$text": "3+"
                           },
                           {
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3",
-                            "$text": "1"
+                            "$text": "3"
                           },
                           {
                             "name": "AP",
@@ -69340,7 +69382,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                            "$text": "Assault, Ignores Cover, Supercombine"
                           }
                         ]
                       }
@@ -69367,16 +69409,23 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "3638-3120-dd4d-85e3",
-                        "name": "Anti",
-                        "targetId": "4111-82e3-9444-e942",
+                        "id": "b829-37f9-d851-3791",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "45af-35ca-6c93-d6f5",
-                        "name": "Sustained Hits",
-                        "targetId": "1897-c22c-9597-12b1",
+                        "id": "3598-f306-2c61-d900",
+                        "name": "Ignores Cover",
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "c975-69a8-09a2-8dbd",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -70403,12 +70452,12 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "14\""
+                        "$text": "18\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "BS",
@@ -70418,7 +70467,7 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "3"
                       },
                       {
                         "name": "AP",
@@ -70433,7 +70482,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Assault, Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -70451,16 +70500,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "55b9-20ae-f5a4-125c",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "b5ba-1434-75d8-9017",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "377c-2ced-143b-7323",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "9c95-513b-b1ae-6342",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "3e06-afee-d0b1-a898",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -71155,22 +71211,22 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "14\""
+                        "$text": "18\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
+                        "$text": "4+"
                       },
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "3"
                       },
                       {
                         "name": "AP",
@@ -71185,7 +71241,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Assault, Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -71203,16 +71259,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "e3c1-ee96-55e8-b61b",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "a986-dae6-879d-d83b",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "391b-728e-ad01-559f",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "441d-4ec0-817b-bbad",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "a838-5118-7ce0-2939",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -71315,7 +71378,7 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "60\""
+                        "$text": "36\""
                       },
                       {
                         "name": "A",
@@ -71330,12 +71393,12 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "4"
                       },
                       {
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15",
-                        "$text": "0"
+                        "$text": "-1"
                       },
                       {
                         "name": "D",
@@ -71345,7 +71408,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
+                        "$text": "Precision, Supercombine"
                       }
                     ]
                   }
@@ -71363,23 +71426,16 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "a5a0-3b58-c031-3731",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "99e6-a1e3-c4c9-f033",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
                     "id": "be4e-12b3-5802-e041",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "63c2-faec-02bf-e390",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -72562,12 +72618,12 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "14\""
+                        "$text": "18\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "BS",
@@ -72577,7 +72633,7 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "3"
                       },
                       {
                         "name": "AP",
@@ -72592,7 +72648,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Assault, Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -72610,16 +72666,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "e56f-caac-0333-4996",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "8f24-b363-81aa-a4f5",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "95c2-eb2a-5b0f-2229",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "ed20-e5b7-6826-0b3e",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "d23f-f765-06d8-a1bd",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -73386,22 +73449,22 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "14\""
+                        "$text": "18\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
+                        "$text": "3+"
                       },
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "3"
                       },
                       {
                         "name": "AP",
@@ -73416,7 +73479,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Assault, Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -73434,16 +73497,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "d164-99ee-fa6b-880d",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "1bff-fe19-62ab-58e7",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "c813-f0b9-189d-bdf8",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "4c2e-ae15-22b8-a4b7",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "551b-acad-a385-3601",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -76287,22 +76357,22 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "14\""
+                        "$text": "18\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "BS",
                         "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
+                        "$text": "4+"
                       },
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "3"
                       },
                       {
                         "name": "AP",
@@ -76317,7 +76387,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Assault, Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -76335,16 +76405,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "5bf6-d721-0c79-a2d7",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "6d27-80fa-399c-b55c",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "0be4-d594-1a2f-db22",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "0fb4-3fa0-efb5-5b8d",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "dcba-0690-8ae0-918b",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -76447,7 +76524,7 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "60\""
+                        "$text": "36\""
                       },
                       {
                         "name": "A",
@@ -76462,12 +76539,12 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "4"
                       },
                       {
                         "name": "AP",
                         "typeId": "9ead-8a10-520-de15",
-                        "$text": "0"
+                        "$text": "-1"
                       },
                       {
                         "name": "D",
@@ -76477,7 +76554,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Sustained Hits 3"
+                        "$text": "Precision, Supercombine"
                       }
                     ]
                   }
@@ -76502,23 +76579,16 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "333b-81c6-0dbf-f16d",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "f41c-9f65-8eee-e11a",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
                     "id": "7e41-a28f-1529-9ee7",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "86e1-78e6-6a72-f00e",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -77812,12 +77882,12 @@
                           {
                             "name": "Range",
                             "typeId": "9896-9419-16a1-92fc",
-                            "$text": "14\""
+                            "$text": "18\""
                           },
                           {
                             "name": "A",
                             "typeId": "3bb-c35f-f54-fb08",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "BS",
@@ -77827,7 +77897,7 @@
                           {
                             "name": "S",
                             "typeId": "2229-f494-25db-c5d3",
-                            "$text": "1"
+                            "$text": "3"
                           },
                           {
                             "name": "AP",
@@ -77842,7 +77912,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                            "$text": "Assault, Ignores Cover, Supercombine"
                           }
                         ]
                       }
@@ -77869,16 +77939,23 @@
                     ],
                     "infoLinks": [
                       {
-                        "id": "cb61-577e-35c1-a95a",
-                        "name": "Anti",
-                        "targetId": "4111-82e3-9444-e942",
+                        "id": "1440-95e8-f431-5e0c",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
                         "type": "rule",
                         "hidden": false
                       },
                       {
-                        "id": "0bc6-0ca6-6f3a-a98d",
-                        "name": "Sustained Hits",
-                        "targetId": "1897-c22c-9597-12b1",
+                        "id": "64a0-2020-ea69-1acf",
+                        "name": "Ignores Cover",
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "063d-63f8-c6ef-8fe9",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
                         "type": "rule",
                         "hidden": false
                       }
@@ -80684,12 +80761,12 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "14\""
+                        "$text": "18\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "BS",
@@ -80699,7 +80776,7 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "3"
                       },
                       {
                         "name": "AP",
@@ -80714,7 +80791,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Assault, Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -80732,16 +80809,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "a749-ed27-5196-987a",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "13df-e314-f474-b313",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "b056-0986-73d6-fb8c",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "7b1b-ba01-b1d9-115e",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "c095-3a12-570e-b1b2",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -82127,12 +82211,12 @@
                       {
                         "name": "Range",
                         "typeId": "9896-9419-16a1-92fc",
-                        "$text": "14\""
+                        "$text": "18\""
                       },
                       {
                         "name": "A",
                         "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "BS",
@@ -82142,7 +82226,7 @@
                       {
                         "name": "S",
                         "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
+                        "$text": "3"
                       },
                       {
                         "name": "AP",
@@ -82157,7 +82241,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Sustained Hits 4"
+                        "$text": "Assault, Ignores Cover, Supercombine"
                       }
                     ]
                   }
@@ -82175,16 +82259,23 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "c350-2392-5734-0acd",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
+                    "id": "e38d-d2d1-208f-b695",
+                    "name": "Assault",
+                    "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "86a5-90a1-f9bf-4b42",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
+                    "id": "324b-b7ba-4f77-9828",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "34d7-c0dd-2c43-bc3f",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
                     "hidden": false
                   }
@@ -86317,6 +86408,12 @@
         "id": "dd52-86b6-c681-d569",
         "hidden": false,
         "description": "​<br><br>**Swarm Convergence:**<br>At the start of your Shooting or Fight phase, until the end of the phase, add 1 to hit rolls for attacks made by models in this unit while it contains 5 or more models.\n\n**Predatory Descent:**<br>At the start of your Charge or Fight phase, until the end of the phase, add 1 to charge rolls made for this unit and melee weapons equipped by its models have [SUSTAINED HITS 1].\n\n**Fade Into Shadow:**<br>At the start of your opponent's Shooting phase, until the end of the phase, this unit has the Stealth ability."
+      },
+      {
+        "name": "Supercombine",
+        "id": "0b56-995d-14f8-c61c",
+        "hidden": false,
+        "description": "\n\nEach time an attack made with a Supercombine weapon scores a critical wound, the target suffers 1 mortal wound in addition to that attack's normal damage. These mortal wounds are inflicted after the normal damage of those attacks."
       },
       {
         "name": "Plasma",
