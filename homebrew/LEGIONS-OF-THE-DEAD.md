@@ -33,7 +33,8 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 If your Army Faction is LEGIONS OF THE DEAD, your army has areas of Dominion. Each of the following is the source of
 an area of Dominion. The area extends 6" from its source unless a rule says otherwise.
 
-- **Necromantic Dominion:** Each friendly model with this ability.
+- **Necromantic Dominion:** Each friendly LEGIONS OF THE DEAD CHARACTER model. A character's area extends 6" unless
+  its datasheet states a longer one (Nagash 18", Ossiarch Herald 8").
 - **Territorial Dominion:** Each objective marker you control.
 
 **Death's Harvest:** Each time a model is destroyed while it is within one or more areas of your Dominion, that model
@@ -110,7 +111,7 @@ Nagash has no Damaged X ability (decided: kept off).
 - **The Hand of Dust:** Once per battle, at the end of the Fight phase, select one enemy CHARACTER or MONSTER model
   engaged with this model and roll one D6: 1–3, that model suffers D3 mortal wounds; 4–5, it suffers D6 mortal
   wounds; 6, it is destroyed.
-- **The Shyish Nadir (Aura):** This model has Necromantic Dominion, and its area of Dominion extends 18" from it.
+- **The Shyish Nadir (Aura):** This model's area of Dominion extends 18" from it.
   While a friendly LEGIONS OF THE DEAD unit is within 6" of this model, each time a model in that unit makes an
   attack, you can re-roll a hit roll of 1 and a wound roll of 1.
 - **Death Magic Incarnate (Aura):** While a friendly LEGIONS OF THE DEAD unit is within 12" of this model, add 1 to
@@ -162,7 +163,7 @@ Unit composition: 1 Ossiarch Herald.
 | 6" | 5 | 4+ | 3 | 6+ | 1 | 5+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Territorial Subjugation:** This model has Necromantic Dominion; its area of Dominion extends 8" from it.
+- **Territorial Subjugation:** This model's area of Dominion extends 8" from it.
 - **Proclamation of Subjugation:** While this model is leading a unit, add 1 to the OC characteristic of models in that
   unit.
 - **The Conquered Serve:** While this model is leading a unit, each time a model in that unit makes an attack that
@@ -528,8 +529,8 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   Soulshard Repeaters) until you settle it.
 - Leaders so far: Liege-Kavalos (Mortek Wardens, Immortis Guard), Ossiarch Herald (Mortek Wardens, Mortek Sentinels),
   Bone-tithe Collector (Mortek Wardens, Mortis Reapers). One Leader per unit.
-- Dominion sources so far: Nagash (18"), the Ossiarch Herald (8"), objectives you control (6") and Crawler markers
-  (12"). Say if the Liege-Kavalos should also be one.
+- Dominion sources: every LEGIONS OF THE DEAD CHARACTER (6"; Nagash 18", Ossiarch Herald 8"), objectives you control
+  (6") and Mortek Crawler markers (12").
 - Imperial Decree works once per battle round for each Herald, so two Heralds give two 1CP discounts a round.
 - Sentinels can field two Nadirite Annihilators (one Sentinel and the Hekatos); the Hekatos' Annihilator is BS 3+ as
   printed, not 2+ like his other weapons. Kept as written.
@@ -548,8 +549,8 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   different rules cannot share a name in New Recruit).
 - Reaping tokens are capped at 3 per unit: uncapped, a unit near a big kill (or Nagash's 18" Dominion) gained a
   token per model destroyed, friendly or enemy, and added that many attacks to every model.
-- Ossiarch Herald, Territorial Subjugation: written as "this model's Dominion extends 8"", but the Herald had no
-  Dominion to extend, so it now has Necromantic Dominion at 8".
+- Every LEGIONS OF THE DEAD CHARACTER is a source of Necromantic Dominion (6", or longer where its datasheet says), so
+  the Herald's Territorial Subjugation simply extends his to 8".
 - Ossiarch Herald, The Conquered Serve: "each time an attack targets an enemy unit within 12"" read as every friendly
   attack in the army; it now covers the unit the Herald leads, as its "while leading a unit" suggests.
 - Bone-tithe Collector, Collection of the Tithe: up to three heals per phase ("regains 1 lost wound" is "heals 1" in
