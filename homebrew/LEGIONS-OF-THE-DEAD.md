@@ -302,9 +302,9 @@ Wargear options:
 
 Keywords: MOUNTED, KAVALOS DEATHRIDERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
-## Morghast Archai — points TBD
+## Morghast Archai — 340 pts (2 models), 680 pts (4 models)
 
-Unit composition: 2–4 Morghast Archai. (The Morghast datasheet has two configurations, all models in a unit the same;
+Unit composition: 2 or 4 Morghast Archai. (The Morghast datasheet has two configurations, all models in a unit the same;
 they are two datasheets here because each has its own keywords and abilities.)
 
 | M | T | Sv | W | Ld | OC | InSv |
@@ -323,9 +323,9 @@ they are two datasheets here because each has its own keywords and abilities.)
 
 Keywords: MONSTER, FLY, MORGHAST, MORGHAST ARCHAI. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
-## Morghast Harbingers — points TBD
+## Morghast Harbingers — 300 pts (2 models), 600 pts (4 models)
 
-Unit composition: 2–4 Morghast Harbingers.
+Unit composition: 2 or 4 Morghast Harbingers.
 
 | M | T | Sv | W | Ld | OC | InSv |
 |---|---|---|---|---|---|---|
@@ -337,9 +337,34 @@ Unit composition: 2–4 Morghast Harbingers.
 
 | Melee weapon | Range | A | WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Paired Spirit Blades | Melee | 7 | 3+ | 8 | -2 | 2 | [SUSTAINED HITS 1] |
+| Paired Spirit Blades | Melee | 7 | 3+ | 8 | -2 | 2 | [EXTRA ATTACKS], [SUSTAINED HITS 1] |
 
 Keywords: MONSTER, FLY, MORGHAST, MORGHAST HARBINGERS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Gothizzar Harvester — 280 pts
+
+Unit composition: 1 Gothizzar Harvester.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 8" | 9 | 2+ | 12 | 6+ | 3 | 4+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Bone Harvest:** Each time an enemy model is destroyed within 12" of this unit, this unit gains 1 Bone token. It can
+  hold at most 6 Bone tokens; any more are lost.
+- **Reconstitute the Legion:** At the end of your Command phase, you can spend Bone tokens. For each one, select one
+  friendly OSSIARCH INFANTRY unit within 12" of this unit; that unit heals 1.
+- **Endless Reconstruction:** At the end of your Command phase, if this model has lost wounds, you can spend 3 Bone
+  tokens; this model heals 1.
+
+| Melee weapon | Range | A | WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Soulcrusher Bludgeons | Melee | 4 | 3+ | 12 | -3 | 3 | [DEVASTATING WOUNDS] |
+| Bone-Reaping Blades | Melee | 8 | 3+ | 7 | -2 | 2 | [EXTRA ATTACKS], [SUSTAINED HITS 1] |
+
+It fights with both weapons each time (Bone-Reaping Blades are [EXTRA ATTACKS]).
+
+Keywords: MONSTER, GOTHIZZAR HARVESTER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Open points
 
@@ -347,8 +372,7 @@ Keywords: MONSTER, FLY, MORGHAST, MORGHAST HARBINGERS. Faction: LEGIONS OF THE D
   phase. It does nothing yet; when the army's spells arrive it gets a rule (as the Skaven Psyker Level), otherwise
   it is dropped.
 - Unit sizes: Wardens 5, Sentinels 3, Immortis Guard 3, Necropolis Stalkers 4, Mortis Reapers 5, Kavalos
-  Deathriders 3–4, Morghasts 2–4; say if any others can be larger.
-- Points for the Morghast Archai and Harbingers (2–4 models each).
+  Deathriders 3–4, Morghasts 2 or 4, Gothizzar Harvester 1; say if any others can be larger.
 - Kavalos Deathriders' bike-mounted weapon: built as a choice of the three profiles for each model (default
   Soulshard Repeaters) until you settle it.
 - Which characters can lead the Immortis Guard (and the Mortek units) comes with the characters.
@@ -369,6 +393,12 @@ Keywords: MONSTER, FLY, MORGHAST, MORGHAST HARBINGERS. Faction: LEGIONS OF THE D
   different rules cannot share a name in New Recruit).
 - Reaping tokens are capped at 3 per unit: uncapped, a unit near a big kill (or Nagash's 18" Dominion) gained a
   token per model destroyed, friendly or enemy, and added that many attacks to every model.
+- Bone tokens are capped at 6: each one heals 1 (and 11e healing revives models), so uncapped, wiping a horde
+  near the Harvester brought back a whole squad. "Regains 1 lost wound" is written "heals 1", which is the same thing
+  in 11e.
+- [EXTRA ATTACKS] on the Harbingers' only weapon has no effect (it only adds a weapon on top of another); kept as
+  written.
+- Like Nagash, the Gothizzar Harvester has no Damaged X.
 - Morghasts are two datasheets (Archai, Harbingers); their FLY comes from the keyword, so the "Fly" ability line is not
   repeated.
 - Necropolis Stalkers start with Nadirite Stalker Blades (the datasheet gave three choices but no default).
