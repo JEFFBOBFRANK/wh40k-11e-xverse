@@ -423,6 +423,7 @@ A3 BS3+ profile the Fieldmaster had).
 **[CLEAVE]** (core rule; +X attacks for every 5 models in a single target): Brute Close Combat Weapon, Brute Heavy
 Melee Weapon, Gravity Hammer, Chieftain's weapons, Chainwheel, Honor Guard Pike, Heavy Plasma Melee Weapon,
 Mgalekgolo Shield Bash and Crushing Shield [CLEAVE 1]; Fist of Rukt and Goliath Crushing Claws (sweep) [CLEAVE 2].
+The Mgalekgolo Bond-Brother Pair's Shield Bash has no [CLEAVE] (revision 63); the Artillery Pair's keeps [CLEAVE 1].
 
 **Covenant Expeditionary Force:** Liaison Officer replaces Veteran of Many Worlds (units within 6" of the bearer's unit
 always count for Combined Arms); Coordinated Strike, Armoured Escort and Combined Assault use designations; Joint
