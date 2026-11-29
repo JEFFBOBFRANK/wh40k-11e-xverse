@@ -1696,7 +1696,7 @@
    "Replace the Hive Leader's Plasma Rifle with a Needler."
   ],
   "leader": [
-   "This model can be attached to: Yanme'e Drone Swarm, Yanme'e Raider Swarm, Yanme'e Strike Swarm."
+   "This model can be attached to: Yanme'e Drone Swarm, Yanme'e Raider Swarm, Yanme'e Strike Swarm, Yanme'e Bombardier Swarm."
   ],
   "transport": [],
   "rules_notes": [],
@@ -2342,6 +2342,10 @@
    {
     "name": "Break Contact",
     "text": "At the end of the Fight phase, if this unit is engaged, it can make a fall-back move of up to 6\"."
+   },
+   {
+    "name": "Engulfing Swarm",
+    "text": "Models in enemy units engaged with this unit have an OC characteristic of 0. Each time an enemy unit engaged with this unit is selected to make a fall-back move, roll one D6: on a 3+, it cannot make that move this phase."
    }
   ],
   "keywords": [
@@ -2446,6 +2450,80 @@
    "Infantry",
    "Fly",
    "Strike Swarm"
+  ]
+ },
+ {
+  "name": "Yanme'e Bombardier Swarm",
+  "category": "INFANTRY",
+  "subtitle": "Bombing Flying Infantry Swarm",
+  "points": 55,
+  "profile": {
+   "M": "12\"",
+   "T": "3",
+   "SV": "6+",
+   "W": "1",
+   "LD": "8+",
+   "OC": "1"
+  },
+  "page": null,
+  "unit_composition": [
+   "5 Yanme'e Bombardiers",
+   "Add up to 5 additional Yanme'e Bombardiers - 55pts."
+  ],
+  "equipped": [
+   "Plasma Pistol",
+   "Drone Claws"
+  ],
+  "sergeant": [
+   "Add 1 Yanme'e Major."
+  ],
+  "auxiliary": [
+   "This unit cannot include Auxiliary models."
+  ],
+  "wargear_options": [],
+  "leader": [],
+  "transport": [],
+  "rules_notes": [],
+  "wargear": [],
+  "ranged_weapons": [
+   {
+    "name": "Plasma Pistol",
+    "range": "12\"",
+    "A": "1",
+    "BS_WS": "4+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Close-Quarters",
+     "Plasma (AP1)"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Drone Claws",
+    "range": "Melee",
+    "A": "2",
+    "BS_WS": "4+",
+    "S": "3",
+    "AP": "0",
+    "D": "1",
+    "keywords": []
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Plasma Bombing Run",
+    "text": "After this unit makes a normal or advance move in which it took to the skies, select one enemy unit it moved over during that move. Roll one D6 for each model in this unit: for each 5+, that enemy unit suffers 1 mortal wound."
+   }
+  ],
+  "keywords": [
+   "Yanme'e",
+   "Drone",
+   "Infantry",
+   "Fly",
+   "Bombardier Swarm"
   ]
  },
  {

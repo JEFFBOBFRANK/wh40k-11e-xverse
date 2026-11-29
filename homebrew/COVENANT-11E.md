@@ -370,7 +370,7 @@ paid, but cheap.
 | Sergeants | Sangheili Ultra 15, Shadowmaster 20, Yig-Yar Talon 10, Pack Alpha 10, Unggoy Ultra 5, Yanme'e Major 5 |
 | Auxiliaries | Unggoy 5, Yig-Yar 5, T'vaoan 15, Sangheili 15, Jiralhanae 20, Yanme'e 5 (revision 80), Huragok 15 (revision 36: every price is a multiple of 5) |
 | Sangheili infantry | Warrior Cadre 50/100, Swordmasters 55/110, Zealots 125/250, Honor Guard 100, Rangers 45, Assassins 75/150, Special Operations Team 110 |
-| Other infantry | Drone Swarm 40/80/120 (revision 81), Raider Swarm 55/110 and Strike Swarm 55/110 (revision 69), Marauders 55, Shock Pack 90/180, Entourage 80, Butchers 65/120, Skirmishers 150, Corsairs 65/130, Marksmen 90/170, Unggoy Heavy Weapons Team 75/150; Grunt Cadre, Assault Pack, Heavy Weapons Pack, Linebreakers, Unggoy Zealots, Suicide Grunts unchanged |
+| Other infantry | Drone Swarm 40/80/120 (revision 81), Raider Swarm 55/110 and Strike Swarm 55/110 (revision 69), Bombardier Swarm 55/110 (revision 85), Marauders 55, Shock Pack 90/180, Entourage 80, Butchers 65/120, Skirmishers 150, Corsairs 65/130, Marksmen 90/170, Unggoy Heavy Weapons Team 75/150; Grunt Cadre, Assault Pack, Heavy Weapons Pack, Linebreakers, Unggoy Zealots, Suicide Grunts unchanged |
 | Mgalekgolo | Bond-Brother Pair 200, Assault Pair 180, Artillery Pair 190, Goliath 300 |
 | Characters | Chieftain 100, Blademaster 80, Headtaker 60, Yanme'e Hive Leader 60 (revision 69); Prophets of Truth 130, Regret 110, Mercy 95; Thel 'Vadam 150, Tartarus 150, Champions of the Arbiter 160 |
 | Vehicles | Wraith 170, Spirit 120 (revision 45), Shadow 85, Banshee 100, Seraph 220, Vampire 150, Blisterback 200, Goblin 160, Locust 140, Marauder 130, Prowler 150, Raider-Skiff 80, Ghost 40, Revenant 75, Spectre 70, Brute Chopper 70 each, Scarab 700, Lich 700; Phantom 160 (revision 45), Kraken 2000 unchanged |
@@ -382,6 +382,15 @@ Revision 77 reworks them as the shielded sword fanatics: a Zealot Personal Shiel
 can take an Energy Sword in place of the Storm Rifle and Close Combat Weapon, 1 in 5 can take a Fuel Rod (+10; it
 keeps its Close Combat Weapon, not an Energy Sword, since revision 79), and Fanatical Assault (charge after advancing) replaces Sacrificial Advance. Vengeful Pursuit
 and the 125/250 points stay. Revision 78 drops the 2 Plasma Rifles option.
+
+## Raider Swarm and Bombardier Swarm (revision 85)
+
+- **Yanme'e Raider Swarm** gains **Engulfing Swarm**: models in enemy units engaged with it have OC 0, and each time
+  such an enemy unit is selected to make a fall-back move, roll a D6: on a 3+ it cannot make that move this phase.
+- **Yanme'e Bombardier Swarm** (new, 55/110 for 5-10, Sergeant: Yanme'e Major, no Auxiliaries; M12" T3 Sv6+ W1 Ld8+
+  OC1; Plasma Pistol and Drone Claws). **Plasma Bombing Run**: after it makes a normal or advance move in which it took
+  to the skies, select one enemy unit it moved over; roll a D6 per model, each 5+ inflicts 1 mortal wound (about 1.7
+  mortal wounds from 5 models, 3.3 from 10). The Hive Leader can lead it.
 
 ## Yanme'e Drone Swarm (revision 81)
 

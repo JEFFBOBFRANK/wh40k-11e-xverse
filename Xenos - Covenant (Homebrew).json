@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 84,
+    "revision": 85,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -327,6 +327,16 @@
       {
         "name": "Strike Swarm",
         "id": "8c79-8be3-cdf8-3cd6",
+        "hidden": false
+      },
+      {
+        "name": "Count: Yanme'e Bombardier Swarm - Yanme'e Bombardier",
+        "id": "4a62-4899-2989-63cd",
+        "hidden": true
+      },
+      {
+        "name": "Bombardier Swarm",
+        "id": "2438-cfe7-a47f-2a72",
         "hidden": false
       },
       {
@@ -19496,7 +19506,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n\n■ YANME'E DRONE SWARM\n■ YANME'E RAIDER SWARM\n■ YANME'E STRIKE SWARM"
+                "$text": "This model can be attached to the following units:\n\n■ YANME'E DRONE SWARM\n■ YANME'E RAIDER SWARM\n■ YANME'E STRIKE SWARM\n■ YANME'E BOMBARDIER SWARM"
               }
             ]
           },
@@ -20373,6 +20383,15 @@
                   },
                   {
                     "childId": "fc87-81b7-2e1a-66d4",
+                    "field": "selections",
+                    "scope": "self",
+                    "type": "instanceOf",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "699e-70eb-577d-ae61",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
@@ -27482,6 +27501,20 @@
             ]
           },
           {
+            "id": "398a-5420-20e9-964f",
+            "name": "Engulfing Swarm",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Models in enemy units engaged with this unit have an OC characteristic of 0. Each time an enemy unit engaged with this unit is selected to make a fall-back move, roll one D6: on a 3+, it cannot make that move this phase."
+              }
+            ]
+          },
+          {
             "id": "e426-dcb1-c0d8-9c3c",
             "name": "Printed Keywords and Notes",
             "hidden": true,
@@ -28925,6 +28958,496 @@
             "targetId": "a5f4-4af8-4735-7384",
             "type": "rule",
             "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Yanme'e Bombardier Swarm",
+        "id": "699e-70eb-577d-ae61",
+        "type": "unit",
+        "hidden": false,
+        "import": true,
+        "profiles": [
+          {
+            "id": "27be-b927-3fad-f6a0",
+            "name": "Plasma Bombing Run",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "After this unit makes a normal or advance move in which it took to the skies, select one enemy unit it moved over during that move. Roll one D6 for each model in this unit: for each 5+, that enemy unit suffers 1 mortal wound."
+              }
+            ]
+          },
+          {
+            "id": "05ec-943d-3f85-aa59",
+            "name": "Printed Keywords and Notes",
+            "hidden": true,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Keywords: Yanme'e, Drone, Infantry, Fly, Bombardier Swarm. Faction: Covenant."
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "5-10 Yanme'e Bombardiers",
+            "id": "8090-36bb-0069-a628",
+            "hidden": false,
+            "defaultSelectionEntryId": "8d3b-06b1-8b6e-dbcb",
+            "selectionEntries": [
+              {
+                "name": "Yanme'e Bombardier",
+                "id": "8d3b-06b1-8b6e-dbcb",
+                "type": "model",
+                "hidden": false,
+                "import": true,
+                "selectionEntries": [
+                  {
+                    "name": "Plasma Pistol",
+                    "id": "8c4b-758a-c0c0-935f",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "e16f-2d26-f740-3fb3",
+                        "name": "Plasma Pistol",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc",
+                            "$text": "12\""
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Close-Quarters, Plasma (AP1)"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "51f1-2332-e5ee-3711",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "1048-e13d-4682-4262",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "id": "d469-a6a3-c5dd-76b1",
+                        "name": "Close-quarters",
+                        "targetId": "5238-5ad4-52f7-6eb4",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "2b1a-7da9-38a3-3724",
+                        "name": "Plasma",
+                        "targetId": "96fc-ca3e-b5fb-a002",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Drone Claws",
+                    "id": "ae3c-a315-3e3b-9198",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "87ef-ae2b-f471-4fb9",
+                        "name": "Drone Claws",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "77dd-7dec-573e-afa6",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "9f03-325e-89a0-15f1",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "id": "7946-2b9f-6b55-386b",
+                    "name": "Yanme'e Bombardier",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "typeId": "e703-ecb6-5ce7-aec1",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "T",
+                        "typeId": "d29d-cf75-fc2d-34a4",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Sv",
+                        "typeId": "450-a17e-9d5e-29da",
+                        "$text": "6+"
+                      },
+                      {
+                        "name": "W",
+                        "typeId": "750a-a2ec-90d3-21fe",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "LD",
+                        "typeId": "58d2-b879-49c7-43bc",
+                        "$text": "8+"
+                      },
+                      {
+                        "name": "OC",
+                        "typeId": "bef7-942a-1a23-59f8",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "InSv",
+                        "typeId": "55a7-5b54-c60d-11dc",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "count",
+                    "id": "3fef-445b-de71-b746",
+                    "targetId": "4a62-4899-2989-63cd",
+                    "primary": false,
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "f14d-e278-fbcf-c655",
+                    "type": "min",
+                    "value": 5,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  },
+                  {
+                    "id": "58bb-295a-c65a-d8e9",
+                    "type": "max",
+                    "value": 10,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "defaultAmount": 5
+              }
+            ],
+            "constraints": [
+              {
+                "id": "af57-7cde-83dd-c8ee",
+                "type": "min",
+                "value": 5,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "6013-8a78-f42b-3705",
+                "type": "max",
+                "value": 10,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          },
+          {
+            "name": "Sergeant",
+            "id": "e32e-80f7-e7f0-89b7",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Yanme'e Major",
+                "id": "f604-5633-e2fd-f4a9",
+                "targetId": "1130-8916-fb3c-0f8c",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "b4f3-be54-dc80-e92e",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "sortIndex": 0
+          },
+          {
+            "name": "Enhancements and Upgrades",
+            "id": "01d4-d3c7-4469-552a",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Brood of the Queen [Upgrade]",
+                "id": "9209-0099-e9d9-83f4",
+                "targetId": "cdd7-cffa-3a7c-5721",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "4d39-77fb-f19a-1225",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "6197-f965-506b-62e6",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "dcc0-7c04-1d04-f18f",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 55,
+            "conditions": [
+              {
+                "childId": "4a62-4899-2989-63cd",
+                "field": "selections",
+                "scope": "699e-70eb-577d-ae61",
+                "type": "atLeast",
+                "value": 6,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Infantry",
+            "id": "1945-a2cf-5512-9207",
+            "targetId": "cf47-a0d7-7207-29dc",
+            "primary": true,
+            "hidden": false
+          },
+          {
+            "name": "Yanme'e",
+            "id": "219a-b33f-2e2e-9b6b",
+            "targetId": "3685-11dd-af33-7fe6",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Drone",
+            "id": "d88b-d80f-bb40-a3f6",
+            "targetId": "2471-e2e0-3f55-d6cb",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Fly",
+            "id": "975b-1ce1-e533-c314",
+            "targetId": "c619-2086-bbcf-69c9",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Bombardier Swarm",
+            "id": "754a-a290-53c5-cf7f",
+            "targetId": "2438-cfe7-a47f-2a72",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Faction: Covenant",
+            "id": "fbfd-0075-e631-71a5",
+            "targetId": "f2ef-4db6-96d1-c34c",
+            "primary": false,
+            "hidden": false
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 55
+          }
+        ],
+        "constraints": [
+          {
+            "id": "5981-426a-f8b7-0c13",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true
+          },
+          {
+            "id": "4865-df47-b854-c9e0",
+            "childId": "any",
+            "field": "95f2-42d3-abb6-ebf1",
+            "type": "max",
+            "value": 1,
+            "scope": "root-entry",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": false,
+            "traverseAssociationGroup": true,
+            "message": "An attached unit can only take 1 Enhancement or Upgrade."
           }
         ]
       },
@@ -86768,6 +87291,14 @@
         "id": "8d99-ed5b-51c1-805a",
         "hidden": false,
         "targetId": "fc87-81b7-2e1a-66d4",
+        "type": "selectionEntry",
+        "import": true
+      },
+      {
+        "name": "Yanme'e Bombardier Swarm",
+        "id": "0798-c6f3-bcbb-a7fb",
+        "hidden": false,
+        "targetId": "699e-70eb-577d-ae61",
         "type": "selectionEntry",
         "import": true
       },

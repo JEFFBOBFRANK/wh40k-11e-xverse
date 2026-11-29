@@ -145,6 +145,9 @@ UNITS = {
         [M("Yanme'e Striker", (5, 10), ["Plasma Rifle", "Drone Claws"], variants=[
             V("Yanme'e Striker with Needler", ["Needler", "Drone Claws"], per=5, count=2)])],
         sizes=[5, 10], prices=[55, 110], exact=False, sergeants=["Yanme'e Major"]),
+    "Yanme'e Bombardier Swarm": U(
+        [M("Yanme'e Bombardier", (5, 10), ["Plasma Pistol", "Drone Claws"])], sizes=[5, 10], prices=[55, 110],
+        exact=False, sergeants=["Yanme'e Major"]),
 
     # Infantry
     "Sangheili Warrior Cadre": U(
