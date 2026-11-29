@@ -35,10 +35,8 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 If your Army Faction is LEGIONS OF THE DEAD, each friendly LEGIONS OF THE DEAD CHARACTER model and each objective marker
 you control has an area of Dominion that extends 6" from it, unless a rule says otherwise.
 
-**Death's Harvest:** Each time a model is destroyed within your Dominion, whatever kind of model it is, you gain one
-Death's Harvest. Spend it at once on one Death's Harvest ability that can use it, and that ability takes effect. Your
-Death's Harvest abilities compete for it: each Death's Harvest is spent on only one of them, and if you do not spend it
-straight away, it is lost.
+**Death's Harvest:** Each time a model is destroyed within your Dominion, Death's Harvest triggers, and you can resolve
+one Death's Harvest ability that can harvest that death.
 
 ### II. The Edicts of Nagash
 
@@ -634,9 +632,8 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 - **OSSIARCH keyword:** OSSIARCH units heal at most 3 wounds a phase, from every source together (Death's Harvest
   abilities, Invocation of Life, Gothizzar tokens...). Death's Harvest itself is not capped, so Legions
   with 1-wound models get a model back per death.
-- **Death's Harvest is a resource.** Each death in your Dominion, whatever the model, gives one Death's Harvest the
-  moment it happens; it is spent at once on one Death's Harvest ability (they compete for it) or lost. Nothing is
-  counted or stored, and one death powers one ability. The buffs (Mortek Liege, Soulmason, Ossifector) are Death's
+- **Death's Harvest triggers on each death** in your Dominion, at once, and resolves one Death's Harvest ability that can
+  harvest that death (so the abilities compete). Nothing is counted or stored. The buffs (Mortek Liege, Soulmason, Ossifector) are Death's
   Harvest abilities too, used once per phase, and The Dead Shall Rise competes like the others.
 - Held until play testing: Legion Reborn returning up to three units; a mounted
   leader for the Kavalos Deathriders.
