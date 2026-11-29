@@ -24,7 +24,8 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
   are). The Army Faction stays LEGIONS OF THE DEAD.
 - Plus the usual keywords (INFANTRY, BATTLELINE, CHARACTER...) and the datasheet name. No GRENADES.
 - Family keywords, so rules can target a whole family: MORTEK (Wardens, Sentinels, Crawler), KAVALOS (Deathriders,
-  Assault Carrier, Liege-Kavalos), MORTIS (Reapers, Vulture), MORGHAST (Archai, Harbingers).
+  Assault Carrier, Liege-Kavalos), MORTIS (Reapers, Vulture), MORGHAST (Archai, Harbingers), MORTISAN (Boneshaper,
+  Soulmason, Soulreaper, Ossifector).
 
 ## Army rules
 
@@ -168,8 +169,9 @@ Unit composition: 1 Ossiarch Herald.
   unit.
 - **The Conquered Serve:** While this model is leading a unit, each time a model in that unit makes an attack that
   targets an enemy unit within 12" of this model, you can re-roll the hit roll if it is a 1.
-- **Imperial Decree:** Once per battle round for your army (however many Heralds it has), when you use a Stratagem, if
-  this model is on the battlefield, reduce the CP cost of that Stratagem by 1CP.
+- **Imperial Decree:** Once per battle round, one unit from your army with this ability can use it when its unit is
+  targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP. (Worded as the
+  Space Marine Captain's Rites of Battle.)
 - **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTEK SENTINELS
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
@@ -199,6 +201,90 @@ Unit composition: 1 Bone-tithe Collector.
 | Bone-tithe Implements | Melee | 2 | 4+ | 3 | 0 | 1 | - |
 
 Keywords: INFANTRY, CHARACTER, BONE-TITHE COLLECTOR. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Mortisan Boneshaper (Character) — 85 pts
+
+Unit composition: 1 Mortisan Boneshaper.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Reconstitution:** Up to three times per phase, when a model is destroyed within your Dominion (Death's
+  Harvest) within 6" of this model, select one friendly OSSIARCH INFANTRY unit within 6" of this model; that unit
+  heals 1.
+- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ IMMORTIS GUARD ■ MORTIS REAPERS
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Soulshard Blast | 24" | 3 | 3+ | 6 | -1 | 2 | [ASSAULT] |
+| Mortisan's Staff | Melee | 3 | 4+ | 4 | 0 | 1 | - |
+
+Keywords: INFANTRY, CHARACTER, MORTISAN, BONESHAPER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Mortisan Soulmason (Character) — 85 pts
+
+Unit composition: 1 Mortisan Soulmason.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Soul Empowerment:** The first time in each phase that a model is destroyed within your Dominion (Death's
+  Harvest) while this model is leading a unit, add 1 to the S characteristic of melee weapons equipped by models in
+  that unit until the end of the phase.
+- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTEK SENTINELS ■ NECROPOLIS STALKERS
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Soulshard Blast | 24" | 3 | 3+ | 6 | -1 | 2 | [ASSAULT] |
+| Mortisan's Staff | Melee | 3 | 4+ | 4 | 0 | 1 | - |
+
+Keywords: INFANTRY, CHARACTER, MORTISAN, SOULMASON. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Mortisan Soulreaper (Character) — 80 pts
+
+Unit composition: 1 Mortisan Soulreaper.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Soul Rend:** Each time a model is destroyed within your Dominion (Death's Harvest) within 6" of this model,
+  select one enemy unit within 12" of this model; that unit suffers 1 mortal wound. At most 6 mortal wounds can be
+  inflicted by this ability each battle round.
+- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS ■ IMMORTIS GUARD
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Soulshard Blast | 24" | 3 | 3+ | 6 | -1 | 2 | [ASSAULT] |
+| Mortisan's Staff | Melee | 3 | 4+ | 4 | 0 | 1 | - |
+
+Keywords: INFANTRY, CHARACTER, MORTISAN, SOULREAPER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Mortisan Ossifector (Character) — 85 pts
+
+Unit composition: 1 Mortisan Ossifector.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Ossified Arsenal:** The first time in each phase that a model is destroyed within your Dominion (Death's
+  Harvest) within 6" of this model, improve the AP characteristic of weapons equipped by models in the unit this
+  model is leading by 1 until the end of the phase.
+- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTEK SENTINELS ■ IMMORTIS GUARD
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Soulshard Blast | 24" | 3 | 3+ | 6 | -1 | 2 | [ASSAULT] |
+| Mortisan's Staff | Melee | 3 | 4+ | 4 | 0 | 1 | - |
+
+Keywords: INFANTRY, CHARACTER, MORTISAN, OSSIFECTOR. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
 ## Mortek Wardens (Battleline) — 250 pts
 
@@ -527,11 +613,18 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   Deathriders 3–4, Morghasts 2 or 4, Gothizzar Harvester 1; say if any others can be larger.
 - Kavalos Deathriders' bike-mounted weapon: built as a choice of the three profiles for each model (default
   Soulshard Repeaters) until you settle it.
-- Leaders so far: Liege-Kavalos (Mortek Wardens, Immortis Guard), Ossiarch Herald (Mortek Wardens, Mortek Sentinels),
-  Bone-tithe Collector (Mortek Wardens, Mortis Reapers). One Leader per unit.
+- Leaders so far (one per unit):
+  - Mortek Wardens: Liege-Kavalos, Ossiarch Herald, Bone-tithe Collector, all four Mortisans.
+  - Mortek Sentinels: Ossiarch Herald, Mortisan Soulmason, Mortisan Ossifector.
+  - Immortis Guard: Liege-Kavalos, Mortisan Boneshaper, Soulreaper, Ossifector.
+  - Mortis Reapers: Bone-tithe Collector, Mortisan Boneshaper, Soulreaper.
+  - Necropolis Stalkers: Mortisan Soulmason.
+- Mortek Sentinels have no melee weapon, so a Soulmason leading them adds nothing (and they cannot fight). Give them
+  a melee profile (e.g. a close combat weapon)?
 - Dominion sources: every LEGIONS OF THE DEAD CHARACTER (6"; Nagash 18", Ossiarch Herald 8"), objectives you control
   (6") and Mortek Crawler markers (12").
-- Imperial Decree is once per battle round for the whole army; extra Heralds do not give extra discounts.
+- Imperial Decree follows the Captain's Rites of Battle: once per battle round for the whole army, and only for a
+  Stratagem that targets the Herald's own unit.
 - Sentinels can field two Nadirite Annihilators (one Sentinel and the Hekatos); the Hekatos' Annihilator is BS 3+ as
   printed, not 2+ like his other weapons. Kept as written.
 
@@ -553,6 +646,7 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   the Herald's Territorial Subjugation simply extends his to 8".
 - Ossiarch Herald, The Conquered Serve: "each time an attack targets an enemy unit within 12"" read as every friendly
   attack in the army; it now covers the unit the Herald leads, as its "while leading a unit" suggests.
+- Mortisan Boneshaper, Reconstitution: up to three heals per phase, like the Bone-tithe Collector.
 - Bone-tithe Collector, Collection of the Tithe: up to three heals per phase ("regains 1 lost wound" is "heals 1" in
   11e, which revives models), like the other healing caps.
 - Immortis Guard's Soulbound Guardians gives Feel No Pain 5+ to a CHARACTER unit within 3"; with a Liege-Kavalos
