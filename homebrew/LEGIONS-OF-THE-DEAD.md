@@ -177,7 +177,7 @@ Unit composition: 1 Ossiarch Herald.
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
 | Soulshard Gaze | 24" | 4 | 3+ | 6 | -2 | 2 | [ASSAULT] |
-| Bone Staff | Melee | 2 | 4+ | 3 | 0 | 1 | - |
+| Herald's Bone Staff | Melee | 2 | 4+ | 4 | 0 | 1 | - |
 
 Keywords: INFANTRY, CHARACTER, HERALD. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
@@ -197,8 +197,8 @@ Unit composition: 1 Bone-tithe Collector.
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Tithe Repeater | 24" | 4 | 3+ | 6 | -2 | 2 | [ASSAULT] |
-| Bone-tithe Implements | Melee | 2 | 4+ | 3 | 0 | 1 | - |
+| Tithe Repeater | 18" | 3 | 3+ | 5 | -1 | 1 | [ASSAULT], [RAPID FIRE 3] |
+| Tithe-reaper Blade | Melee | 4 | 3+ | 5 | -1 | 2 | [SUSTAINED HITS 1] |
 
 Keywords: INFANTRY, CHARACTER, BONE-TITHE COLLECTOR. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
@@ -218,8 +218,8 @@ Unit composition: 1 Mortisan Boneshaper.
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Soulshard Blast | 24" | 3 | 3+ | 6 | -1 | 2 | [ASSAULT] |
-| Mortisan's Staff | Melee | 3 | 4+ | 4 | 0 | 1 | - |
+| Shard-storm | 18" | 6 | 3+ | 4 | -1 | 1 | [ASSAULT] |
+| Boneshaper's Staff | Melee | 3 | 4+ | 5 | -1 | 1 | - |
 
 Keywords: INFANTRY, CHARACTER, MORTISAN, BONESHAPER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
@@ -239,8 +239,8 @@ Unit composition: 1 Mortisan Soulmason.
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Soulshard Blast | 24" | 3 | 3+ | 6 | -1 | 2 | [ASSAULT] |
-| Mortisan's Staff | Melee | 3 | 4+ | 4 | 0 | 1 | - |
+| Soul-blast | 24" | 2 | 3+ | 8 | -2 | 3 | [ASSAULT] |
+| Soulmason's Staff | Melee | 3 | 4+ | 5 | -1 | 1 | - |
 
 Keywords: INFANTRY, CHARACTER, MORTISAN, SOULMASON. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
@@ -261,7 +261,7 @@ Unit composition: 1 Mortisan Soulreaper.
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
 | Soulshard Blast | 24" | 3 | 3+ | 6 | -1 | 2 | [ASSAULT] |
-| Mortisan's Staff | Melee | 3 | 4+ | 4 | 0 | 1 | - |
+| Soulreaper Scythe | Melee | 4 | 3+ | 6 | -2 | 2 | - |
 
 Keywords: INFANTRY, CHARACTER, MORTISAN, SOULREAPER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
@@ -281,8 +281,8 @@ Unit composition: 1 Mortisan Ossifector.
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Soulshard Blast | 24" | 3 | 3+ | 6 | -1 | 2 | [ASSAULT] |
-| Mortisan's Staff | Melee | 3 | 4+ | 4 | 0 | 1 | - |
+| Ossified Bolt | 24" | 2 | 3+ | 7 | -2 | 2 | [ASSAULT], [LETHAL HITS] |
+| Ossifector's Mace | Melee | 3 | 4+ | 7 | -1 | 2 | - |
 
 Keywords: INFANTRY, CHARACTER, MORTISAN, OSSIFECTOR. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
@@ -647,6 +647,10 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   the Herald's Territorial Subjugation simply extends his to 8".
 - Ossiarch Herald, The Conquered Serve: "each time an attack targets an enemy unit within 12"" read as every friendly
   attack in the army; it now covers the unit the Herald leads, as its "while leading a unit" suggests.
+- Each character has its own weapons (the Mortisans, Herald and Collector shared identical profiles): Herald keeps the
+  Soulshard Gaze; Collector is the close-quarters one (Tithe Repeater, Tithe-reaper Blade); Boneshaper has the
+  Shard-storm (many small hits), Soulmason the Soul-blast (few heavy shots), Soulreaper a scythe, Ossifector the
+  Ossified Bolt and Mace. Points unchanged.
 - Mortisan Boneshaper, Reconstitution: up to three heals per phase, like the Bone-tithe Collector.
 - Bone-tithe Collector, Collection of the Tithe: up to three heals per phase ("regains 1 lost wound" is "heals 1" in
   11e, which revives models), like the other healing caps.
