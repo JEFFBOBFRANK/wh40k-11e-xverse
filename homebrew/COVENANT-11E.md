@@ -231,8 +231,8 @@ The two dropships' stat lines were the wrong way round for their models: the Pha
 
 | | M | T | Sv | W | Ld | OC | SP (regen) | Transport Space | Pts |
 |---|---|---|---|---|---|---|---|---|---|
-| Phantom | 14" | 11 | 3+ | 16 | 7+ | 5 | 6 (D3+2, Phantom Shield) | 30, at most 2 VEHICLE | 160 |
-| Spirit (Dedicated Transport, revision 46) | 16" | 9 | 3+ | 10 | 7+ | 4 | 4 (D3+1) | 24, at most 1 VEHICLE and 2 MOUNTED | 120 |
+| Phantom | 14" | 11 | 3+ | 16 | 7+ | 0 | 6 (D3+2, Phantom Shield) | 30, at most 2 VEHICLE | 160 |
+| Spirit (Dedicated Transport, revision 46) | 16" | 9 | 3+ | 10 | 7+ | 0 | 4 (D3+1) | 24, at most 1 VEHICLE and 2 MOUNTED | 120 |
 
 Each keeps its own weapons and abilities (Phantom: 3x Medium Plasma Cannon, Suppressive Barrage; Spirit: Heavy Plasma
 Cannon, Gravity-Lift Screen). Revision 46: the Spirit is the Dedicated Transport (it must start the battle with a
@@ -249,7 +249,9 @@ ingress move, and go back to strategic reserves at the end of your opponent's tu
   up more than 6" from all enemy units, and can still charge that turn.
 - **Rapid Aerial Insertion:** after its ingress move, the ship can make a normal move of up to 8", even though it is an
   AIRCRAFT, but not end it within 6" of an enemy model.
-- Because they start in strategic reserves, a Phantom can no longer start the battle inside a Lich or Kraken.
+- OC 0 (revision 49), like other aircraft.
+- A Phantom can still start the battle inside a Lich or Kraken, and get out of it, even though it is an AIRCRAFT
+  (written on the Lich and Kraken).
 - Fleetborne Invasion's Drop Assault and Hot Drop add nothing for these two any more (Dropship Assault already gives
   the assault disembark and the charge); they still matter for the Lich.
 
