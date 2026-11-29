@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 78,
+    "revision": 79,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -35887,6 +35887,79 @@
                     ]
                   },
                   {
+                    "name": "Sangheili Close Combat Weapon",
+                    "id": "eea8-abf1-bd1c-ab0f",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "02be-7ab8-85d6-38da",
+                        "name": "Sangheili Close Combat Weapon",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "3+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "4"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "-1"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "bcdc-889a-e79f-7ae4",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "90d1-26d2-34f4-186b",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  },
+                  {
                     "name": "Zealot Personal Shield",
                     "id": "939e-ad2d-0eec-3956",
                     "type": "upgrade",
@@ -36011,164 +36084,6 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 10
-                  }
-                ],
-                "selectionEntryGroups": [
-                  {
-                    "name": "Melee weapon",
-                    "id": "8454-305a-00c5-b9e7",
-                    "hidden": false,
-                    "selectionEntries": [
-                      {
-                        "name": "Sangheili Close Combat Weapon",
-                        "id": "c846-660d-e997-9b27",
-                        "type": "upgrade",
-                        "hidden": false,
-                        "import": true,
-                        "profiles": [
-                          {
-                            "id": "dc92-e4ba-0cfe-6fc7",
-                            "name": "Sangheili Close Combat Weapon",
-                            "hidden": false,
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "characteristics": [
-                              {
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132",
-                                "$text": "Melee"
-                              },
-                              {
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110",
-                                "$text": "3"
-                              },
-                              {
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6",
-                                "$text": "3+"
-                              },
-                              {
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba",
-                                "$text": "4"
-                              },
-                              {
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2",
-                                "$text": "-1"
-                              },
-                              {
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e",
-                                "$text": "1"
-                              },
-                              {
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e",
-                                "$text": "-"
-                              }
-                            ]
-                          }
-                        ],
-                        "constraints": [
-                          {
-                            "id": "0c61-139d-921a-5b68",
-                            "type": "max",
-                            "value": 1,
-                            "scope": "parent",
-                            "field": "selections",
-                            "shared": true,
-                            "includeChildSelections": false
-                          }
-                        ]
-                      },
-                      {
-                        "name": "Energy Sword",
-                        "id": "dde4-861e-710c-1349",
-                        "type": "upgrade",
-                        "hidden": false,
-                        "import": true,
-                        "profiles": [
-                          {
-                            "id": "8274-e19d-b35d-11f9",
-                            "name": "Energy Sword",
-                            "hidden": false,
-                            "typeId": "8a40-4aaa-c780-9046",
-                            "typeName": "Melee Weapons",
-                            "characteristics": [
-                              {
-                                "name": "Range",
-                                "typeId": "914c-b413-91e3-a132",
-                                "$text": "Melee"
-                              },
-                              {
-                                "name": "A",
-                                "typeId": "2337-daa1-6682-b110",
-                                "$text": "2"
-                              },
-                              {
-                                "name": "WS",
-                                "typeId": "95d1-95f-45b4-11d6",
-                                "$text": "3+"
-                              },
-                              {
-                                "name": "S",
-                                "typeId": "ab33-d393-96ce-ccba",
-                                "$text": "8"
-                              },
-                              {
-                                "name": "AP",
-                                "typeId": "41a0-1301-112a-e2f2",
-                                "$text": "-3"
-                              },
-                              {
-                                "name": "D",
-                                "typeId": "3254-9fe6-d824-513e",
-                                "$text": "3"
-                              },
-                              {
-                                "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e",
-                                "$text": "-"
-                              }
-                            ]
-                          }
-                        ],
-                        "constraints": [
-                          {
-                            "id": "b0df-4c44-8b76-ee6b",
-                            "type": "max",
-                            "value": 1,
-                            "scope": "parent",
-                            "field": "selections",
-                            "shared": true,
-                            "includeChildSelections": false
-                          }
-                        ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "251e-381c-bfc7-39f7",
-                        "type": "min",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      },
-                      {
-                        "id": "19c0-4baf-fa91-ad7d",
-                        "type": "max",
-                        "value": 1,
-                        "scope": "parent",
-                        "field": "selections",
-                        "shared": true,
-                        "includeChildSelections": false
-                      }
-                    ],
-                    "defaultSelectionEntryId": "c846-660d-e997-9b27"
                   }
                 ],
                 "constraints": [
@@ -36596,7 +36511,7 @@
           {
             "type": "add",
             "field": "error",
-            "value": "At most 1 Sangheili Close Combat Weapon or Energy Sword for every 5 models.",
+            "value": "At most 1 Fuel Rod for every 5 models.",
             "conditionGroups": [
               {
                 "type": "or",

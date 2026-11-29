@@ -379,8 +379,8 @@ The points steps (revision 23) apply on top of these prices.
 
 Sangheili Zealots (revision 72) can add up to 2 Unggoy Auxiliaries for every 5 Zealots (up to 4 in a unit of 10).
 Revision 77 reworks them as the shielded sword fanatics: a Zealot Personal Shield (SP 3) on every model, any number
-can take an Energy Sword in place of the Storm Rifle and Close Combat Weapon, the 1-in-5 Fuel Rod Zealot (+10) can also
-take an Energy Sword, and Fanatical Assault (charge after advancing) replaces Sacrificial Advance. Vengeful Pursuit
+can take an Energy Sword in place of the Storm Rifle and Close Combat Weapon, 1 in 5 can take a Fuel Rod (+10; it
+keeps its Close Combat Weapon, not an Energy Sword, since revision 79), and Fanatical Assault (charge after advancing) replaces Sacrificial Advance. Vengeful Pursuit
 and the 125/250 points stay. Revision 78 drops the 2 Plasma Rifles option.
 
 ## Yanme'e expansion (revision 69)

@@ -189,8 +189,7 @@ UNITS = {
     "Sangheili Zealots": U(
         [M("Sangheili Zealot", (5, 10), ["Storm Rifle", "Plasma Pistol", SANG_CCW], gear=["Zealot Personal Shield"],
            variants=[
-            V("Sangheili Zealot with Fuel Rod", ["Fuel Rod", "Plasma Pistol"], per=5, count=1, cost=10,
-              choice=C("Melee weapon", [SANG_CCW, "Energy Sword"])),
+            V("Sangheili Zealot with Fuel Rod", ["Fuel Rod", "Plasma Pistol", SANG_CCW], per=5, count=1, cost=10),
             V("Sangheili Zealot with Energy Sword", ["Plasma Pistol", "Energy Sword"])])],
         sizes=[5, 10], prices=[125, 250], exact=False, sergeants=["Sangheili Ultra"],
         aux=[Pool(lists=["Unggoy"], per=5, slots=2)]),
