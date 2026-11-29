@@ -82,6 +82,10 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   unit within 6" (affected as though it contained that Sergeant); one Doctrine per unit at a time. Alpha's Roar
   (Jiralhanae Warpack) now lets JIRALHANAE Sergeants issue their Doctrines each player's turn, and Opportunists (Yig-Yar
   Hunting Talon) affects the unit the Doctrines are issued to.
+- **Jiralhanae Feel No Pain** (revision 67, points unchanged): every JIRALHANAE infantry unit, the Pack Alpha, the
+  Jiralhanae Auxiliary and the Brute Chopper have Feel No Pain 5+; Tartarus and the Jiralhanae Chieftain 4+. The
+  Marauder and Prowler Command Barge (vehicles) have none. Tartarus's Chieftain of the Rukt Clan keeps only Sv 3+ for
+  the unit he leads (its Feel No Pain 5+ is now what the unit has anyway).
 - Army Rules and References: Caste Hierarchy, Shielding Trait, Chosen of the Hierarchs, Caste Doctrines (how they
   are issued), then one rule per species: Sangheili, Sangheili Special Operations, Jiralhanae, Yig-Yar, Unggoy and
   Yanme'e Doctrines (revision 40), then Plasma, Conversion, Gravity Slam, Siegebreaker, Wargear Costs and Transport
