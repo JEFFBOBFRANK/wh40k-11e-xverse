@@ -5878,7 +5878,7 @@
     "AP": "-2",
     "D": "2",
     "keywords": [
-     "Blast 1",
+     "Blast",
      "Indirect Fire"
     ]
    }
@@ -5902,15 +5902,15 @@
    },
    {
     "name": "Rapid Aerial Insertion",
-    "text": "After this model makes an ingress move, it can make a normal move of up to 8\", but cannot end that move within 6\" of any enemy model."
+    "text": "After this model makes an ingress move, it can make a normal move of up to 8\", but it cannot end that move within 6\" of any enemy model."
    },
    {
     "name": "Rapid Deployment",
-    "text": "After this model makes a normal or advance move, one embarked unit can disembark. If this model made an advance move, that unit counts as having made an advance move. It cannot declare a charge or embark within a Transport this turn."
+    "text": "Units can disembark from this model after it has made an advance move this phase. They must use the rapid disembark mode."
    },
    {
     "name": "Raider Extraction",
-    "text": "At the end of your opponent's Fight phase, select one friendly JACKAL INFANTRY unit wholly within 6\". If neither unit is engaged and it fits within this model, that unit can embark."
+    "text": "At the end of your opponent's Fight phase, select one friendly JACKAL INFANTRY unit wholly within 6\" of this model. If both units are unengaged and that unit fits within this model, it can embark within this model."
    }
   ],
   "keywords": [
@@ -6915,7 +6915,8 @@
   "sergeant": [],
   "auxiliary": [],
   "wargear_options": [
-   "This model can take a Brute Shot or Brute Heavy Melee Weapon for free; a Gravity Hammer for +10pts; or an Officer Shield Generator for +20pts. A model with a Gravity Hammer can retain only its Mangler in addition to that weapon."
+   "Replace the Spiker and Brute Close Combat Weapon with a Brute Shot and a Brute Heavy Melee Weapon for free, or with a Gravity Hammer for +10pts (it keeps its Mangler).",
+   "This model can take an Officer Shield Generator for +20pts, unless it has a Gravity Hammer."
   ],
   "leader": [],
   "transport": [],
@@ -8497,17 +8498,21 @@
     "keywords": []
    }
   ],
-  "abilities": [
-   {
-    "name": "Core",
-    "text": "Scouts 8 inches"
-   },
+  "abilities": [],
+  "specialist_abilities": [
    {
     "name": "Targeting Relay",
-    "text": "Once per battle round, when this model's unit is selected to shoot, select one enemy unit visible to this model. Until the end of the phase, ranged attacks made by this model's unit against that enemy have [IGNORES COVER]."
+    "points": 0,
+    "text": "Once per battle round, when this model's unit is selected to shoot, select one enemy unit visible to this model. Until the end of the phase, ranged attacks made by this model's unit against that enemy have [IGNORES COVER].",
+    "source": "Yanme'e Drone"
+   },
+   {
+    "name": "Forward Swarm",
+    "points": 10,
+    "text": "Models in this model's unit have Scouts 8\".",
+    "source": "Yanme'e Drone"
    }
   ],
-  "specialist_abilities": [],
   "keywords": [
    "Yanme'e",
    "Infantry",

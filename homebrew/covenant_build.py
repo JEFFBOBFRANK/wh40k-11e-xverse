@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 57
+REVISION = 58
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -49,6 +49,8 @@ WARLORD_CP = {"Prophet of Truth", "Prophet of Regret", "Prophet of Mercy", "Thel
 # Units listed here would instead show Auxiliaries as counters, one model type per loadout, as the Emperor's Children
 # Tormentors (the Jiralhanae Assault Pack used this until revision 35).
 TORMENTOR_STYLE = set()
+# Units whose optional wargear sits at the bottom, below the models and Auxiliaries (as the Skaven units).
+GEAR_AT_BOTTOM = {name for name, unit in UNITS.items() if unit.get("counted")}
 # Species keyword -> unit keyword (designation). A unit never takes Auxiliaries of its own species.
 UNIT_KEYWORD = {"Sangheili": "Elite", "Unggoy": "Grunt", "Jiralhanae": "Brute", "Yig-Yar": "Jackal",
                 "T'vaoan": "Jackal", "Yanme'e": "Drone", "Huragok": "Engineer", "Mgalekgolo": "Hunter"}
@@ -662,17 +664,18 @@ class Builder:
         span = f"{low}-{high}" if low != high else str(high)
         gid = nid(unit_id + ":family:" + id_name)
         group = dict(name=f"{span} {plural}", id=gid, hidden=False, defaultSelectionEntryId=base["id"],
-                     **({"sortIndex": 1} if node["name"] in TORMENTOR_STYLE else {}),
+                     **({"sortIndex": 1} if node["name"] in TORMENTOR_STYLE | GEAR_AT_BOTTOM else {}),
                      selectionEntries=[base] + variants,
                      constraints=[constraint(nid(gid + ":min"), "min", low), constraint(nid(gid + ":max"), "max", high)])
         node["selectionEntryGroups"].append(group)
         node.setdefault("modifiers", []).extend(errors)
         for counted in spec.get("counted", []):
-            self.counted_option(node, ds, counted, cat_id, high, variants)
+            self.counted_option(node, ds, counted, cat_id, high, [base] + variants)
         return dict(cat=cat_id, plural=plural, low=low, high=high)
 
     def counted_option(self, node, ds, spec, family_cat, high, variants):
-        """Wargear any number of models can take, shown as a count on the unit (e.g. 3x Wrist Shield)."""
+        """Wargear any number of models can take, counted on the unit (e.g. 3x Wrist Shield). As the Skaven
+        optional wargear, it sits at the bottom of the unit and names the model types that carry it."""
         oid = nid(node["id"] + ":counted:" + spec["name"])
         opt = self.gear_entry(node["id"] + ":counted", spec["name"], ds, cost=spec["cost"])
         opt["id"] = oid
@@ -686,6 +689,14 @@ class Builder:
                     dict(childId=v["id"], field="selections", scope=node["id"], shared=True,
                          includeChildSelections=True, value=1, repeats=1, roundUp=False)]))
         opt["name"] = spec["name"]
+        bearers = [v for v in variants if v["name"] not in spec["exclude"]]
+        opt["associations"] = [dict(
+            name="Carried by", id=nid(oid + ":bearer"), action="group", childId="model", childName="model",
+            includeChildSelections=True, label="Carried by", min=0, max=1, scope=node["id"],
+            defaultSelectionEntryId="none", conditionGroups=[dict(type="or", conditions=[
+                dict(childId=b["id"], childName=b["name"], field="selections", scope="self", type="instanceOf",
+                     value=1, shared=True) for b in bearers])])]
+        opt["sortIndex"] = 50
         node["selectionEntries"].append(opt)
 
     # ------------------------------------------------------------ Sergeants and Auxiliaries
@@ -699,7 +710,7 @@ class Builder:
         if auxiliary:
             node["costs"].append(dict(name="Auxiliary Slots", typeId=self.aux_slot, value=1))
         self.add_abilities(node, ds)
-        node["profiles"].append(self.ability_profile(nid(mid + ":keywords"), "Model Keywords",
+        node["profiles"].append(self.ability_profile(nid(mid + ":keywords"), name + " Keywords",
                                                      ", ".join(ds["keywords"]) + ". These keywords belong to this "
                                                      "model only, not to its unit (Caste Hierarchy)."))
         if name in SERGEANT_DOCTRINES:  # the Doctrines themselves replace the "can issue X, Y or Z" ability
@@ -715,8 +726,6 @@ class Builder:
                         text, hidden = prof["characteristics"][0]["$text"], prof.get("hidden", False)
                         prof.update(self.text_profile(self.auxiliary_type, prof["id"], prof["name"], text),
                                     hidden=hidden)
-                        if prof["name"] == "Model Keywords":
-                            prof["name"] = name + " Keywords"
         self.link_weapon_rules(node)
         self.shared_models[name] = node
         return node
@@ -891,7 +900,7 @@ class Builder:
             else:
                 types = []
             group = dict(name=label, id=gid, hidden=False, entryLinks=links, constraints=[cap], selectionEntries=types,
-                         **({"sortIndex": 2} if node["name"] in TORMENTOR_STYLE else {}))
+                         **({"sortIndex": 2} if node["name"] in TORMENTOR_STYLE | GEAR_AT_BOTTOM else {}))
             if pool["per"] and family:
                 group["modifiers"] = [dict(field=cap["id"], type="increment", value=pool["slots"], repeats=[
                     dict(childId=family["cat"], field="selections", scope=node["id"], shared=True,

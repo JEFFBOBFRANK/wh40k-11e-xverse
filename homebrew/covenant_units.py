@@ -120,7 +120,7 @@ UNITS = {
             V("Yig-Yar Marauder with Plasma Rifle", ["Plasma Rifle", YY_CCW], per=4, count=1)])],
         sizes=[8], prices=[55], sergeants=["Jiralhanae Pack Alpha", "Sangheili Ultra", "Yig-Yar Talon"],
         aux=[Pool(lists=["Unggoy"], per=4, slots=2)],
-        counted=[Counted("Wrist Shield", 5, exclude=["Yig-Yar Marauder with Covenant Carbine"])]),
+        counted=[Counted("Wrist Shield", 5, exclude=["Yig-Yar Marauder with Covenant Carbine"])]),  # bearer picked
     "Grunt Cadre": U(
         [M("Unggoy Warrior", (5, 20), ["Plasma Pistol", UNG_CCW], variants=[
             V("Unggoy Warrior with Plasma Rifle", ["Plasma Rifle", UNG_CCW], per=5, count=1, key="special"),
@@ -289,6 +289,10 @@ TV_RANGED = ["2 Plasma Rifles", "Plasma Rifle", "Covenant Carbine + Plasma Rifle
              "Brute Shot", "2 Needlers", "Fuel Rod", "Skewer"]
 
 
+# Yig-Yar Talon [PRECISION] weapons (each comes with a Plasma Pistol and Yig-Yar Close Combat Weapon).
+TALON_PRECISION = ["Covenant Carbine", "Needle Rifle", "Particle Beam Rifle", "Stalker Rifle"]
+
+
 def tv_except(*keep):
     return [o for o in TV_RANGED if o not in keep]
 
@@ -308,20 +312,33 @@ MODELS = {
         C("Sidearm", ["Plasma Pistol"]),
         C("Melee weapon", ["Energy Sword", "Twin-linked Energy Swords"], costs={"Twin-linked Energy Swords": 10})],
         empties=[("2 Plasma Rifles", ["Sidearm"]), ("Twin-linked Energy Swords", ["Ranged weapon", "Sidearm"])]),
-    "Jiralhanae Pack Alpha": S(weapons=["Mangler"], choices=[
+    "Jiralhanae Pack Alpha": S(weapons=[], choices=[
         C("Ranged weapon", ["Spiker", "Brute Shot"]),
+        C("Sidearm", ["Mangler"]),
         C("Melee weapon", ["Brute Close Combat Weapon", "Brute Heavy Melee Weapon", "Gravity Hammer"],
           costs={"Gravity Hammer": 10}),
         C("Wargear", ["Officer Shield Generator"], minimum=0, costs={"Officer Shield Generator": 20})],
         empties=[("Gravity Hammer", ["Ranged weapon"])],
-        exclude=[("Brute Shot", ["Brute Heavy Melee Weapon"])]),
-    "Yig-Yar Talon": S(weapons=[], gear=[], choices=[C("Weapons", [
-        "Needler + Wrist Shield + Yig-Yar Plasma Sabre", f"Covenant Carbine + Plasma Pistol + {YY_CCW}",
-        f"Needle Rifle + Plasma Pistol + {YY_CCW}", f"Particle Beam Rifle + Plasma Pistol + {YY_CCW}",
-        f"Stalker Rifle + Plasma Pistol + {YY_CCW}"])]),
-    "Unggoy Ultra": S(weapons=[UNG_CCW], choices=[C("Ranged weapon", [
-        "Plasma Rifle", "Needler", "Storm Rifle", "Plasma Repeater", "Fuel Rod"], costs={"Fuel Rod": 10})]),
-    "Yanme'e Major": S(),
+        exclude=[("Brute Shot", ["Brute Close Combat Weapon"], "A Brute Shot is carried with a Brute Heavy Melee Weapon."),
+                 ("Spiker", ["Brute Heavy Melee Weapon"], "A Spiker is carried with a Brute Close Combat Weapon."),
+                 ("Officer Shield Generator", ["Gravity Hammer"],
+                  "A Pack Alpha can take a Gravity Hammer or an Officer Shield Generator, not both.")]),
+    # The codex's two loadouts as slots: Needler, Wrist Shield and Plasma Sabre; or a [PRECISION] weapon,
+    # Plasma Pistol and Yig-Yar Close Combat Weapon. The pairings are New Recruit errors.
+    "Yig-Yar Talon": S(weapons=[], gear=[], choices=[
+        C("Ranged weapon", ["Needler"] + TALON_PRECISION),
+        C("Sidearm", ["Plasma Pistol"], minimum=0),
+        C("Melee weapon", ["Yig-Yar Plasma Sabre", YY_CCW]),
+        C("Wargear", ["Wrist Shield"])],
+        empties=[(o, ["Wargear"]) for o in TALON_PRECISION],
+        exclude=[("Plasma Pistol", ["Needler"], "A Plasma Pistol is only carried with a [PRECISION] weapon."),
+                 (YY_CCW, ["Needler"], f"A {YY_CCW} is only carried with a [PRECISION] weapon."),
+                 ("Yig-Yar Plasma Sabre", TALON_PRECISION, "A Yig-Yar Plasma Sabre is only carried with a Needler.")]),
+    "Unggoy Ultra": S(weapons=[], choices=[
+        C("Ranged weapon", ["Plasma Rifle", "Needler", "Storm Rifle", "Plasma Repeater", "Fuel Rod"],
+          costs={"Fuel Rod": 10}),
+        C("Melee weapon", [UNG_CCW])]),
+    "Yanme'e Major": S(weapons=[], choices=[C("Ranged weapon", ["Needler"]), C("Melee weapon", ["Drone Claws"])]),
     # One Auxiliary entry per species. Each model can take one Specialist ability (datasheets.json).
     "Sangheili Auxiliary": S(weapons=[], choices=[
         C("Ranged weapon", ["Storm Rifle", "Covenant Carbine", "Plasma Repeater", "Needler", "Fuel Rod",
@@ -343,10 +360,11 @@ MODELS = {
                  ("Bolt Spiker", ["Brute Close Combat Weapon", "Gravity Hammer"]),
                  ("Brute Shot", ["Brute Close Combat Weapon", "Gravity Hammer"]),
                  ("Skewer", ["Brute Close Combat Weapon", "Gravity Hammer"])]),
-    "Yig-Yar Auxiliary": S(weapons=[YY_CCW], gear=[], choices=[
+    "Yig-Yar Auxiliary": S(weapons=[], gear=[], choices=[
         C("Ranged weapon", ["Plasma Rifle", "Needler", "Covenant Carbine", "Needle Rifle", "Particle Beam Rifle",
                             "Stalker Rifle"],
           costs={"Needle Rifle": 10, "Particle Beam Rifle": 10, "Stalker Rifle": 10}),
+        C("Melee weapon", [YY_CCW]),
         C("Wargear", ["Wrist Shield"], minimum=0, costs={"Wrist Shield": 5})],
         exclude=[("Wrist Shield", ["Covenant Carbine", "Needle Rifle", "Particle Beam Rifle", "Stalker Rifle"])]),
     # The codex's loadout packages as weapon slots, like the other Auxiliaries; the pairings are New Recruit errors.
@@ -373,8 +391,8 @@ MODELS = {
     "Unggoy Auxiliary": S(weapons=[], choices=[
         C("Ranged weapon", ["Plasma Pistol", "Plasma Rifle", "Needler", "Fuel Rod"], costs={"Fuel Rod": 10}),
         C("Melee weapon", [UNG_CCW])]),
-    "Huragok Auxiliary": S(),
-    # no options in the codex, but weapon slots like the other Auxiliaries so it is added with "+" too
+    "Huragok Auxiliary": S(weapons=[], choices=[C("Melee weapon", ["Delicate Manipulators"])]),
+    # no weapon options in the codex, but weapon slots like the other Auxiliaries so it is added with "+" too
     "Yanme'e Auxiliary": S(weapons=[], choices=[C("Ranged weapon", ["Plasma Rifle"]), C("Melee weapon", ["Drone Claws"])]),
 }
 

@@ -33,7 +33,7 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   | T'vaoan | 20 | Trailblazer +10, Break from the Pack +10 |
   | Unggoy | 15 | Ammunition Runner free, Forward Infiltration +10, Proximity Detonation +5 |
   | Huragok | 25 | Biological Restoration free, Shield Maintenance +5 |
-  | Yanme'e | 20 | none to choose: Targeting Relay and Scouts 8" are built in |
+  | Yanme'e | 10 | Targeting Relay free, Forward Swarm (its unit has Scouts 8") +10 (revision 58) |
 
   The Unggoy Auxiliary's ranged weapon is a Plasma Pistol, Plasma Rifle, Needler or Fuel Rod (+10); the Storm Rifle
   is no longer an option (revision 55).
@@ -91,6 +91,8 @@ Checked against the 11e core rules; meaning unchanged unless noted.
   ending within engagement range. A surge move cannot be made while battle-shocked.
 - **Actions** (core 16) are started and completed: Rangers' Forward Operatives lets them start an action after an
   advance move, and starting one does not stop them shooting.
+- **Raider-Skiff** (revision 58, 11e): Rapid Deployment lets units disembark after it advanced, using the rapid
+  disembark mode (so they cannot charge); Raider Extraction needs both units unengaged; Fuel Rod Bombard is [BLAST].
 - **Ingress**: Rapid Aerial Insertion (Spirit, Phantom, Lich, Raider-Skiff) triggers after the model makes an ingress
   move.
 - **InSv**: wargear and rules that gave "a 4+ invulnerable save" give an InSv characteristic of 4+ (Combat Shield,
@@ -207,8 +209,17 @@ Sergeants and Auxiliaries in other units, including a change to how that species
 ## Sergeant and Auxiliary weapons (revision 8)
 
 Sergeants and Auxiliaries pick their weapons one slot at a time, as the Emperor's Children Obsessionist ("Melee weapon",
-"Sidearm"): "Ranged weapon", "Sidearm", "Melee weapon" and "Wargear", one weapon per option. Weapons that never change
-are fixed (the Pack Alpha's Mangler, the Unggoy Ultra's Close Combat Weapon).
+"Sidearm"): "Ranged weapon", "Sidearm", "Melee weapon" and "Wargear", one weapon per option. Since revision 58 every
+Sergeant and Auxiliary uses these slots, even for a weapon that never changes (the Pack Alpha's Mangler as its
+Sidearm; the Unggoy Ultra's, Yig-Yar Auxiliary's, Yanme'e Major's and Huragok's melee weapons), and their keyword
+box is named after the model ("Yig-Yar Talon Keywords"), as the Auxiliaries' are.
+
+- Yig-Yar Talon (revision 58): Ranged weapon (Needler, or a [PRECISION] weapon: Covenant Carbine, Needle Rifle,
+  Particle Beam Rifle or Stalker Rifle), Sidearm (Plasma Pistol), Melee weapon (Yig-Yar Plasma Sabre or Close Combat
+  Weapon) and Wargear (Wrist Shield). A [PRECISION] weapon clears the Wrist Shield slot; the Plasma Pistol and Close
+  Combat Weapon go with a [PRECISION] weapon and the Plasma Sabre with the Needler (New Recruit errors).
+- Jiralhanae Pack Alpha (revision 58): a Brute Shot is carried with a Brute Heavy Melee Weapon and a Spiker with a
+  Brute Close Combat Weapon; it takes a Gravity Hammer or an Officer Shield Generator, not both.
 
 - Swaps that replace more than one weapon follow the codex: 2 Plasma Pistols, 2 Plasma Rifles or 2 Needlers replace the
   Plasma Pistol too; Twin-linked Energy Swords replace every weapon; an Energy Sword (Sangheili Auxiliary) replaces the
@@ -451,7 +462,10 @@ D3+X and random attacks become fixed, with [BLAST 1] or [BLAST 2].
 - Sergeants are optional (0-1). "Add 1 model from the ... Auxiliary lists" is up to 1.
 - "Add up to N additional models - X pts" adds X points for any number of extra models; "Add N additional
   models - X pts" (no "up to") allows only the two sizes.
-- Marauders' Wrist Shields are counted on the unit ("3x Wrist Shield", +5 pts each, not on Carbine models).
+- Marauders' Wrist Shields are counted on the unit ("3x Wrist Shield", +5 pts each, not on Carbine models). Since
+  revision 58 they sit at the bottom of the unit, as the Skaven optional wargear, with a "Carried by" pick of the
+  Marauder types that carry them. New Recruit multiplies a pick's limits by the number of shields, so the pick is
+  optional.
 - T'vaoan Skirmishers pick their loadout package as a model type for each model.
 - A Plasma Rifle swapped onto Special Operations Team and T'vaoan models uses the Sangheili BS 3+ profile.
 - Sworn Protector's "A unit cannot contain more than one Jiralhanae Bodyguard" now reads "more than one model with

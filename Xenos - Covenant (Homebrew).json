@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 57,
+    "revision": 58,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -21474,7 +21474,57 @@
                   }
                 ]
               }
-            ]
+            ],
+            "associations": [
+              {
+                "name": "Carried by",
+                "id": "1bc3-bc35-068f-94c9",
+                "action": "group",
+                "childId": "model",
+                "childName": "model",
+                "includeChildSelections": true,
+                "label": "Carried by",
+                "min": 0,
+                "max": 1,
+                "scope": "ad54-5dcf-2efb-a761",
+                "defaultSelectionEntryId": "none",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "2575-9223-4c4a-2c2a",
+                        "childName": "Yig-Yar Marauder",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true
+                      },
+                      {
+                        "childId": "09ee-620d-de8c-e413",
+                        "childName": "Yig-Yar Marauder with Needler",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true
+                      },
+                      {
+                        "childId": "e222-992e-a452-2d69",
+                        "childName": "Yig-Yar Marauder with Plasma Rifle",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "sortIndex": 50
           }
         ],
         "selectionEntryGroups": [
@@ -21483,6 +21533,7 @@
             "id": "1db3-5dee-1507-e6f8",
             "hidden": false,
             "defaultSelectionEntryId": "2575-9223-4c4a-2c2a",
+            "sortIndex": 1,
             "selectionEntries": [
               {
                 "name": "Yig-Yar Marauder",
@@ -22621,6 +22672,7 @@
               }
             ],
             "selectionEntries": [],
+            "sortIndex": 2,
             "modifiers": [
               {
                 "field": "7704-c8e4-3969-7d5e",
@@ -59858,7 +59910,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "After this model makes an ingress move, it can make a normal move of up to 8\", but cannot end that move within 6\" of any enemy model."
+                "$text": "After this model makes an ingress move, it can make a normal move of up to 8\", but it cannot end that move within 6\" of any enemy model."
               }
             ]
           },
@@ -59872,7 +59924,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "After this model makes a normal or advance move, one embarked unit can disembark. If this model made an advance move, that unit counts as having made an advance move. It cannot declare a charge or embark within a Transport this turn."
+                "$text": "Units can disembark from this model after it has made an advance move this phase. They must use the rapid disembark mode."
               }
             ]
           },
@@ -59886,7 +59938,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the end of your opponent's Fight phase, select one friendly JACKAL INFANTRY unit wholly within 6\". If neither unit is engaged and it fits within this model, that unit can embark."
+                "$text": "At the end of your opponent's Fight phase, select one friendly JACKAL INFANTRY unit wholly within 6\" of this model. If both units are unengaged and that unit fits within this model, it can embark within this model."
               }
             ]
           },
@@ -60344,7 +60396,7 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Blast 1, Indirect Fire"
+                        "$text": "Blast, Indirect Fire"
                       }
                     ]
                   }
@@ -65116,7 +65168,7 @@
           },
           {
             "id": "caed-0950-9db2-30c3",
-            "name": "Model Keywords",
+            "name": "Jiralhanae Pack Alpha Keywords",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -65171,97 +65223,7 @@
             ]
           }
         ],
-        "selectionEntries": [
-          {
-            "name": "Mangler",
-            "id": "71f0-5132-089a-40ff",
-            "type": "upgrade",
-            "hidden": false,
-            "import": true,
-            "profiles": [
-              {
-                "id": "5a75-2e02-71ff-bc6e",
-                "name": "Mangler",
-                "hidden": false,
-                "typeId": "f77d-b953-8fa4-b762",
-                "typeName": "Ranged Weapons",
-                "characteristics": [
-                  {
-                    "name": "Range",
-                    "typeId": "9896-9419-16a1-92fc",
-                    "$text": "12\""
-                  },
-                  {
-                    "name": "A",
-                    "typeId": "3bb-c35f-f54-fb08",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "BS",
-                    "typeId": "94d-8a98-cf90-183e",
-                    "$text": "4+"
-                  },
-                  {
-                    "name": "S",
-                    "typeId": "2229-f494-25db-c5d3",
-                    "$text": "5"
-                  },
-                  {
-                    "name": "AP",
-                    "typeId": "9ead-8a10-520-de15",
-                    "$text": "0"
-                  },
-                  {
-                    "name": "D",
-                    "typeId": "a354-c1c8-a745-f9e3",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "Keywords",
-                    "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Devastating Wounds, Pistol"
-                  }
-                ]
-              }
-            ],
-            "constraints": [
-              {
-                "id": "2188-e101-5445-7ec5",
-                "type": "min",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              },
-              {
-                "id": "ffbd-eeb9-69c8-6914",
-                "type": "max",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              }
-            ],
-            "infoLinks": [
-              {
-                "id": "0b11-929f-0ee5-be2c",
-                "name": "Devastating Wounds",
-                "targetId": "be1e-ac8e-1e2c-3528",
-                "type": "rule",
-                "hidden": false
-              },
-              {
-                "id": "0ae1-e2e2-f512-0de5",
-                "name": "Pistol",
-                "targetId": "8bf7-8812-923d-29e4",
-                "type": "rule",
-                "hidden": false
-              }
-            ]
-          }
-        ],
+        "selectionEntries": [],
         "selectionEntryGroups": [
           {
             "name": "Ranged weapon",
@@ -65477,6 +65439,114 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Sidearm",
+            "id": "dfc6-c767-cf8b-b774",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Mangler",
+                "id": "ac83-6457-3ca3-9ef6",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "4010-7609-50b2-7a26",
+                    "name": "Mangler",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Devastating Wounds, Pistol"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "cc1a-7b61-53f6-dfc2",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "d8a2-fe6e-0a59-646a",
+                    "name": "Devastating Wounds",
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "4f33-e9d1-f4ad-ef3b",
+                    "name": "Pistol",
+                    "targetId": "8bf7-8812-923d-29e4",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "8940-8603-2fe1-9895",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "f298-010f-ae51-6791",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "defaultSelectionEntryId": "ac83-6457-3ca3-9ef6"
           },
           {
             "name": "Melee weapon",
@@ -65847,7 +65917,7 @@
           {
             "type": "add",
             "field": "error",
-            "value": "Brute Shot cannot be taken with a Brute Heavy Melee Weapon.",
+            "value": "A Brute Shot is carried with a Brute Heavy Melee Weapon.",
             "conditionGroups": [
               {
                 "type": "and",
@@ -65867,7 +65937,81 @@
                     "type": "or",
                     "conditions": [
                       {
+                        "childId": "d0e7-cc78-d6ef-fe20",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "A Spiker is carried with a Brute Close Combat Weapon.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "ad2f-e0b7-f81b-3213",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
                         "childId": "6ab6-b42a-a6b7-7dd6",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "A Pack Alpha can take a Gravity Hammer or an Officer Shield Generator, not both.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a964-1960-40b5-590f",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "1340-b918-d0f3-2291",
                         "field": "selections",
                         "scope": "self",
                         "shared": true,
@@ -66014,7 +66158,7 @@
           },
           {
             "id": "e152-2f52-5313-f021",
-            "name": "Model Keywords",
+            "name": "Sangheili Ultra Keywords",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -68747,7 +68891,7 @@
           },
           {
             "id": "4ff0-24fe-3528-9aa0",
-            "name": "Model Keywords",
+            "name": "Yig-Yar Talon Keywords",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -68805,19 +68949,19 @@
         "selectionEntries": [],
         "selectionEntryGroups": [
           {
-            "name": "Weapons",
-            "id": "12ff-b5d0-c7f2-5af1",
+            "name": "Ranged weapon",
+            "id": "5454-fec0-5969-6233",
             "hidden": false,
             "selectionEntries": [
               {
-                "name": "Needler, Wrist Shield and Yig-Yar Plasma Sabre",
-                "id": "5ffb-5b3e-9dc3-4b6e",
+                "name": "Needler",
+                "id": "39dc-4767-9a25-50e7",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "3407-8cb9-893d-0ad7",
+                    "id": "4c5b-aa56-00ce-03eb",
                     "name": "Needler",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -68859,37 +69003,521 @@
                         "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
                       }
                     ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "e7c8-2a2d-ef4d-f436",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "e3c1-ee96-55e8-b61b",
+                    "name": "Anti",
+                    "targetId": "4111-82e3-9444-e942",
+                    "type": "rule",
+                    "hidden": false
                   },
                   {
-                    "id": "0bd8-6696-908f-a1f3",
-                    "name": "Wrist Shield",
-                    "hidden": false,
-                    "typeId": "9cc3-6d83-4dd3-9b64",
-                    "typeName": "Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
-                      }
-                    ]
+                    "id": "391b-728e-ad01-559f",
+                    "name": "Sustained Hits",
+                    "targetId": "1897-c22c-9597-12b1",
+                    "type": "rule",
+                    "hidden": false
                   },
                   {
-                    "id": "a4f6-2c52-3f66-71fd",
-                    "name": "Wrist Shield",
+                    "id": "a838-5118-7ce0-2939",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Covenant Carbine",
+                "id": "4814-cd6d-b5dc-25bb",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "b2c4-d70b-ceab-5768",
+                    "name": "Covenant Carbine",
                     "hidden": false,
-                    "typeId": "6f69-e28a-7643-db6f",
-                    "typeName": "Shields",
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
                     "characteristics": [
                       {
-                        "name": "SP",
-                        "typeId": "de31-d72e-cbc6-9c6e",
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "48\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
                         "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Lethal Hits, Precision"
                       }
                     ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "800d-81c9-3c69-10e6",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "31dd-8322-f458-6e95",
+                    "name": "Precision",
+                    "targetId": "9143-31ae-e0a6-6007",
+                    "type": "rule",
+                    "hidden": false
                   },
                   {
-                    "id": "c0ff-eb33-cb2a-f7c2",
+                    "id": "3bcc-3314-803c-a38d",
+                    "name": "Lethal Hits",
+                    "targetId": "d1d1-611e-5191-1095",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Needle Rifle",
+                "id": "6dd4-4e64-751a-df98",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "7d84-0c78-54c3-9d7c",
+                    "name": "Needle Rifle",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "60\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Anti-Infantry 2+, Precision, Supercombine, Sustained Hits 3"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "bf60-cdf3-e815-81d1",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "a5a0-3b58-c031-3731",
+                    "name": "Anti",
+                    "targetId": "4111-82e3-9444-e942",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "99e6-a1e3-c4c9-f033",
+                    "name": "Sustained Hits",
+                    "targetId": "1897-c22c-9597-12b1",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "be4e-12b3-5802-e041",
+                    "name": "Precision",
+                    "targetId": "9143-31ae-e0a6-6007",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "63c2-faec-02bf-e390",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Particle Beam Rifle",
+                "id": "bea5-9541-14ad-6de7",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "87ba-8095-d754-60dd",
+                    "name": "Particle Beam Rifle",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "60\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "8"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Conversion, Precision, Sustained Hits 1"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "d129-ba68-536b-b233",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "9be9-d9dc-4511-0dd2",
+                    "name": "Sustained Hits",
+                    "targetId": "1897-c22c-9597-12b1",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "ea2e-6448-292a-d2f2",
+                    "name": "Precision",
+                    "targetId": "9143-31ae-e0a6-6007",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "bf2e-aa0a-21bc-54e9",
+                    "name": "Conversion",
+                    "targetId": "8d7f-7dc8-effc-fbf8",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Stalker Rifle",
+                "id": "910d-c990-6109-ac6a",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "0c2c-9d70-0f32-87ea",
+                    "name": "Stalker Rifle",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "60\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "2+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "8"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-3"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Precision"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "8ff6-f3b9-5793-ba98",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "a99d-607e-ada3-aeb9",
+                    "name": "Precision",
+                    "targetId": "9143-31ae-e0a6-6007",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "4faf-3132-f925-39ba",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "4939-3834-74c0-4720",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "defaultSelectionEntryId": "39dc-4767-9a25-50e7"
+          },
+          {
+            "name": "Sidearm",
+            "id": "0d91-749e-768a-46cb",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Plasma Pistol",
+                "id": "6a13-8f05-1143-bd89",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "8a86-0347-8566-70c1",
+                    "name": "Plasma Pistol",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Pistol, Plasma (AP1)"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "f60b-0e3d-decb-dca1",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "d2d4-0da5-c95a-ae64",
+                    "name": "Pistol",
+                    "targetId": "8bf7-8812-923d-29e4",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "7c8b-76e6-52e3-cfee",
+                    "name": "Plasma",
+                    "targetId": "96fc-ca3e-b5fb-a002",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "e422-5e43-0927-b0ea",
+                "type": "min",
+                "value": 0,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "b31a-3c79-3112-b7c8",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          },
+          {
+            "name": "Melee weapon",
+            "id": "f385-a668-49bd-e04a",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Yig-Yar Plasma Sabre",
+                "id": "d572-ccee-d069-66fe",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "0fc2-c1bc-ad2c-d280",
                     "name": "Yig-Yar Plasma Sabre",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -68935,7 +69563,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "ffff-5158-02eb-48fa",
+                    "id": "2f72-0360-9c96-a829",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -68946,28 +69574,7 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "f504-38b8-3653-7491",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "c0f0-bf20-707e-0f3b",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "2cb1-3f2d-8f07-153d",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "aea9-2c65-687c-62a6",
+                    "id": "7a1c-875a-09dd-ea71",
                     "name": "Plasma",
                     "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
@@ -68976,102 +69583,14 @@
                 ]
               },
               {
-                "name": "Covenant Carbine, Plasma Pistol and Yig-Yar Close Combat Weapon",
-                "id": "7393-a086-1255-35da",
+                "name": "Yig-Yar Close Combat Weapon",
+                "id": "f752-d773-954c-25c9",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "726b-3c8a-6e63-3d4b",
-                    "name": "Covenant Carbine",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "48\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Lethal Hits, Precision"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "1b74-2a16-171a-0f6a",
-                    "name": "Plasma Pistol",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "07f5-f90b-d192-08e6",
+                    "id": "d7ba-c3c8-8e31-f5cd",
                     "name": "Yig-Yar Close Combat Weapon",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -69117,610 +69636,20 @@
                 ],
                 "constraints": [
                   {
-                    "id": "5cbb-b6ba-1177-5b13",
+                    "id": "1621-6527-9359-46c1",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
                     "field": "selections",
                     "shared": true,
                     "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "d297-f847-4122-91d3",
-                    "name": "Precision",
-                    "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "5b42-2ed5-254b-6af3",
-                    "name": "Lethal Hits",
-                    "targetId": "d1d1-611e-5191-1095",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "8f7f-2e8f-98f4-2c81",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "6f1e-d069-7198-2da7",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Needle Rifle, Plasma Pistol and Yig-Yar Close Combat Weapon",
-                "id": "16ac-6a6b-88bb-4efe",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "77ff-277d-4bef-0333",
-                    "name": "Needle Rifle",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "60\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "0"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Anti-Infantry 2+, Precision, Supercombine, Sustained Hits 3"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "839a-8ab0-4055-f5f6",
-                    "name": "Plasma Pistol",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "e0cd-7027-a0e3-89c7",
-                    "name": "Yig-Yar Close Combat Weapon",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "0"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "-"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "6ddc-91f9-7edc-bbeb",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "50d4-524e-8137-e405",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "33b4-23ad-24b3-76a8",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "52cb-b424-a9b0-1a58",
-                    "name": "Precision",
-                    "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "8722-6426-501e-1f8a",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "333f-7125-95ef-0a71",
-                    "name": "Supercombine",
-                    "targetId": "0b56-995d-14f8-c61c",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "663c-0f13-db39-d788",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Particle Beam Rifle, Plasma Pistol and Yig-Yar Close Combat Weapon",
-                "id": "c984-8268-2ba4-056b",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "146e-fe62-3620-8f48",
-                    "name": "Particle Beam Rifle",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "60\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "8"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-3"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Conversion, Precision, Sustained Hits 1"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "d002-0e78-dd59-37aa",
-                    "name": "Plasma Pistol",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "7a08-9e72-229f-a0a9",
-                    "name": "Yig-Yar Close Combat Weapon",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "0"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "-"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "89b6-9a46-aca7-941a",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "4bae-a8a3-4337-6b97",
-                    "name": "Sustained Hits",
-                    "targetId": "1897-c22c-9597-12b1",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "26b9-bb3b-9ed9-cd0c",
-                    "name": "Precision",
-                    "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "8073-3408-973d-e34e",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "69c0-cfbb-2bb0-fd29",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "8760-4eea-67d1-4ca8",
-                    "name": "Conversion",
-                    "targetId": "8d7f-7dc8-effc-fbf8",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Stalker Rifle, Plasma Pistol and Yig-Yar Close Combat Weapon",
-                "id": "ec0e-575a-bb72-517d",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "de95-cbdf-bc1a-04c2",
-                    "name": "Stalker Rifle",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "60\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "8"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-3"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Precision"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "aec3-fc82-f779-1277",
-                    "name": "Plasma Pistol",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol, Plasma (AP1)"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "9ffa-b5c5-e8e7-3708",
-                    "name": "Yig-Yar Close Combat Weapon",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "4+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "0"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "-"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "3369-1f55-a89a-559e",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "acbd-ac2a-2d11-3107",
-                    "name": "Precision",
-                    "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "2d7e-e3e4-fe29-59c1",
-                    "name": "Pistol",
-                    "targetId": "8bf7-8812-923d-29e4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "1a1e-3d9c-277d-4cdf",
-                    "name": "Plasma",
-                    "targetId": "96fc-ca3e-b5fb-a002",
-                    "type": "rule",
-                    "hidden": false
                   }
                 ]
               }
             ],
             "constraints": [
               {
-                "id": "b8c5-48a4-2539-52c7",
+                "id": "e782-2022-9fea-ab83",
                 "type": "min",
                 "value": 1,
                 "scope": "parent",
@@ -69729,7 +69658,7 @@
                 "includeChildSelections": false
               },
               {
-                "id": "0585-050b-48b5-f3cf",
+                "id": "35e2-0201-5e69-0c1a",
                 "type": "max",
                 "value": 1,
                 "scope": "parent",
@@ -69738,7 +69667,501 @@
                 "includeChildSelections": false
               }
             ],
-            "defaultSelectionEntryId": "5ffb-5b3e-9dc3-4b6e"
+            "defaultSelectionEntryId": "d572-ccee-d069-66fe"
+          },
+          {
+            "name": "Wargear",
+            "id": "a780-82da-6526-e22b",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Wrist Shield",
+                "id": "0dfe-6372-3e96-c1d6",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "877d-6303-c6af-b260",
+                    "name": "Wrist Shield",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b8f-694b-e5e-b573",
+                        "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "dc95-e4df-e238-4fcc",
+                    "name": "Wrist Shield",
+                    "hidden": false,
+                    "typeId": "6f69-e28a-7643-db6f",
+                    "typeName": "Shields",
+                    "characteristics": [
+                      {
+                        "name": "SP",
+                        "typeId": "de31-d72e-cbc6-9c6e",
+                        "$text": "6"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "2bec-4a0e-0a3e-f455",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "e170-11d6-55c1-4c8a",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "e0cf-283a-589c-be71",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "defaultSelectionEntryId": "0dfe-6372-3e96-c1d6",
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "e170-11d6-55c1-4c8a",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "4814-cd6d-b5dc-25bb",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e0cf-283a-589c-be71",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "4814-cd6d-b5dc-25bb",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e170-11d6-55c1-4c8a",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "6dd4-4e64-751a-df98",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e0cf-283a-589c-be71",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "6dd4-4e64-751a-df98",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e170-11d6-55c1-4c8a",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "bea5-9541-14ad-6de7",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e0cf-283a-589c-be71",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "bea5-9541-14ad-6de7",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e170-11d6-55c1-4c8a",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "910d-c990-6109-ac6a",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e0cf-283a-589c-be71",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "910d-c990-6109-ac6a",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "add",
+            "field": "error",
+            "value": "A Plasma Pistol is only carried with a [PRECISION] weapon.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "6a13-8f05-1143-bd89",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "39dc-4767-9a25-50e7",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "A Yig-Yar Close Combat Weapon is only carried with a [PRECISION] weapon.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f752-d773-954c-25c9",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "39dc-4767-9a25-50e7",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "A Yig-Yar Plasma Sabre is only carried with a Needler.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "d572-ccee-d069-66fe",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "4814-cd6d-b5dc-25bb",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "6dd4-4e64-751a-df98",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bea5-9541-14ad-6de7",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "910d-c990-6109-ac6a",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Covenant Carbine replaces the wargear: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4814-cd6d-b5dc-25bb",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0dfe-6372-3e96-c1d6",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Needle Rifle replaces the wargear: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "6dd4-4e64-751a-df98",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0dfe-6372-3e96-c1d6",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Particle Beam Rifle replaces the wargear: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "bea5-9541-14ad-6de7",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0dfe-6372-3e96-c1d6",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Stalker Rifle replaces the wargear: remove it.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "910d-c990-6109-ac6a",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0dfe-6372-3e96-c1d6",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "costs": [
@@ -69802,7 +70225,7 @@
           },
           {
             "id": "74c8-e6e9-cd9f-8728",
-            "name": "Model Keywords",
+            "name": "Unggoy Ultra Keywords",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -69857,90 +70280,7 @@
             ]
           }
         ],
-        "selectionEntries": [
-          {
-            "name": "Unggoy Close Combat Weapon",
-            "id": "c0d1-9de8-095a-9c7b",
-            "type": "upgrade",
-            "hidden": false,
-            "import": true,
-            "profiles": [
-              {
-                "id": "9ccf-b2c3-ce69-9924",
-                "name": "Unggoy Close Combat Weapon",
-                "hidden": false,
-                "typeId": "8a40-4aaa-c780-9046",
-                "typeName": "Melee Weapons",
-                "characteristics": [
-                  {
-                    "name": "Range",
-                    "typeId": "914c-b413-91e3-a132",
-                    "$text": "Melee"
-                  },
-                  {
-                    "name": "A",
-                    "typeId": "2337-daa1-6682-b110",
-                    "$text": "3"
-                  },
-                  {
-                    "name": "WS",
-                    "typeId": "95d1-95f-45b4-11d6",
-                    "$text": "5+"
-                  },
-                  {
-                    "name": "S",
-                    "typeId": "ab33-d393-96ce-ccba",
-                    "$text": "3"
-                  },
-                  {
-                    "name": "AP",
-                    "typeId": "41a0-1301-112a-e2f2",
-                    "$text": "0"
-                  },
-                  {
-                    "name": "D",
-                    "typeId": "3254-9fe6-d824-513e",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e",
-                    "$text": "Lethal Hits"
-                  }
-                ]
-              }
-            ],
-            "constraints": [
-              {
-                "id": "7428-6c90-22d4-b974",
-                "type": "min",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              },
-              {
-                "id": "b45c-589b-1b0c-1c1e",
-                "type": "max",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              }
-            ],
-            "infoLinks": [
-              {
-                "id": "d747-07d6-9c17-ad78",
-                "name": "Lethal Hits",
-                "targetId": "d1d1-611e-5191-1095",
-                "type": "rule",
-                "hidden": false
-              }
-            ]
-          }
-        ],
+        "selectionEntries": [],
         "selectionEntryGroups": [
           {
             "name": "Ranged weapon",
@@ -70383,6 +70723,107 @@
               }
             ],
             "defaultSelectionEntryId": "aee6-249c-edf1-18d8"
+          },
+          {
+            "name": "Melee weapon",
+            "id": "f8e9-ae5c-9424-3c52",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Unggoy Close Combat Weapon",
+                "id": "443f-1fd0-9de4-5e7a",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "d0ca-bd4d-a720-9928",
+                    "name": "Unggoy Close Combat Weapon",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6",
+                        "$text": "5+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": "Lethal Hits"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "fa4f-c8d2-6de8-c077",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "5172-4b50-e8fe-9c73",
+                    "name": "Lethal Hits",
+                    "targetId": "d1d1-611e-5191-1095",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "0876-2d38-7f24-3974",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "6c5d-d0d3-877e-e8ec",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "defaultSelectionEntryId": "443f-1fd0-9de4-5e7a"
           }
         ],
         "costs": [
@@ -73578,81 +74019,7 @@
             ]
           }
         ],
-        "selectionEntries": [
-          {
-            "name": "Yig-Yar Close Combat Weapon",
-            "id": "6280-5f8d-7024-1ba2",
-            "type": "upgrade",
-            "hidden": false,
-            "import": true,
-            "profiles": [
-              {
-                "id": "fd78-e0f6-4a2c-98ce",
-                "name": "Yig-Yar Close Combat Weapon",
-                "hidden": false,
-                "typeId": "8a40-4aaa-c780-9046",
-                "typeName": "Melee Weapons",
-                "characteristics": [
-                  {
-                    "name": "Range",
-                    "typeId": "914c-b413-91e3-a132",
-                    "$text": "Melee"
-                  },
-                  {
-                    "name": "A",
-                    "typeId": "2337-daa1-6682-b110",
-                    "$text": "2"
-                  },
-                  {
-                    "name": "WS",
-                    "typeId": "95d1-95f-45b4-11d6",
-                    "$text": "4+"
-                  },
-                  {
-                    "name": "S",
-                    "typeId": "ab33-d393-96ce-ccba",
-                    "$text": "3"
-                  },
-                  {
-                    "name": "AP",
-                    "typeId": "41a0-1301-112a-e2f2",
-                    "$text": "0"
-                  },
-                  {
-                    "name": "D",
-                    "typeId": "3254-9fe6-d824-513e",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e",
-                    "$text": "-"
-                  }
-                ]
-              }
-            ],
-            "constraints": [
-              {
-                "id": "dbff-8109-4009-0d00",
-                "type": "min",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              },
-              {
-                "id": "d720-7cc7-5830-fe8c",
-                "type": "max",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              }
-            ]
-          }
-        ],
+        "selectionEntries": [],
         "selectionEntryGroups": [
           {
             "name": "Ranged weapon",
@@ -74210,6 +74577,98 @@
               }
             ],
             "defaultSelectionEntryId": "1de2-5845-6630-7521"
+          },
+          {
+            "name": "Melee weapon",
+            "id": "556c-1b9c-d7be-ce3a",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Yig-Yar Close Combat Weapon",
+                "id": "a724-a68c-a931-f5d0",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "6ca4-7651-5f1c-8a2d",
+                    "name": "Yig-Yar Close Combat Weapon",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6",
+                        "$text": "4+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "da3f-9bce-fef4-d281",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "fa59-dfe0-36ec-a3e3",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "4b68-9d7f-2c48-c363",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "defaultSelectionEntryId": "a724-a68c-a931-f5d0"
           },
           {
             "name": "Wargear",
@@ -77880,7 +78339,7 @@
           },
           {
             "id": "641d-4f95-f7ee-cea6",
-            "name": "Model Keywords",
+            "name": "Yanme'e Major Keywords",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -77935,62 +78394,104 @@
             ]
           }
         ],
-        "selectionEntries": [
+        "selectionEntries": [],
+        "selectionEntryGroups": [
           {
-            "name": "Needler",
-            "id": "c287-d2e2-27c9-a720",
-            "type": "upgrade",
+            "name": "Ranged weapon",
+            "id": "9687-b57f-b024-56e2",
             "hidden": false,
-            "import": true,
-            "profiles": [
+            "selectionEntries": [
               {
-                "id": "3d0a-a1bf-8e94-3583",
                 "name": "Needler",
+                "id": "e7e5-33d0-31e1-d441",
+                "type": "upgrade",
                 "hidden": false,
-                "typeId": "f77d-b953-8fa4-b762",
-                "typeName": "Ranged Weapons",
-                "characteristics": [
+                "import": true,
+                "profiles": [
                   {
-                    "name": "Range",
-                    "typeId": "9896-9419-16a1-92fc",
-                    "$text": "14\""
+                    "id": "0a12-f7f6-8bc9-608c",
+                    "name": "Needler",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "14\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "2c52-edaf-d103-1458",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "a749-ed27-5196-987a",
+                    "name": "Anti",
+                    "targetId": "4111-82e3-9444-e942",
+                    "type": "rule",
+                    "hidden": false
                   },
                   {
-                    "name": "A",
-                    "typeId": "3bb-c35f-f54-fb08",
-                    "$text": "4"
+                    "id": "b056-0986-73d6-fb8c",
+                    "name": "Sustained Hits",
+                    "targetId": "1897-c22c-9597-12b1",
+                    "type": "rule",
+                    "hidden": false
                   },
                   {
-                    "name": "BS",
-                    "typeId": "94d-8a98-cf90-183e",
-                    "$text": "3+"
-                  },
-                  {
-                    "name": "S",
-                    "typeId": "2229-f494-25db-c5d3",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "AP",
-                    "typeId": "9ead-8a10-520-de15",
-                    "$text": "0"
-                  },
-                  {
-                    "name": "D",
-                    "typeId": "a354-c1c8-a745-f9e3",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "Keywords",
-                    "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Anti-Infantry 2+, Supercombine, Sustained Hits 4"
+                    "id": "c095-3a12-570e-b1b2",
+                    "name": "Supercombine",
+                    "targetId": "0b56-995d-14f8-c61c",
+                    "type": "rule",
+                    "hidden": false
                   }
                 ]
               }
             ],
             "constraints": [
               {
-                "id": "1e52-623b-f05a-361f",
+                "id": "8e45-198d-279c-994a",
                 "type": "min",
                 "value": 1,
                 "scope": "parent",
@@ -77999,7 +78500,7 @@
                 "includeChildSelections": false
               },
               {
-                "id": "6702-b5d4-9ca8-ab30",
+                "id": "f0aa-0c6b-b8d4-d98f",
                 "type": "max",
                 "value": 1,
                 "scope": "parent",
@@ -78008,85 +78509,81 @@
                 "includeChildSelections": false
               }
             ],
-            "infoLinks": [
-              {
-                "id": "421a-a79e-e1ad-8968",
-                "name": "Anti",
-                "targetId": "4111-82e3-9444-e942",
-                "type": "rule",
-                "hidden": false
-              },
-              {
-                "id": "ef24-4a43-3bdf-d588",
-                "name": "Sustained Hits",
-                "targetId": "1897-c22c-9597-12b1",
-                "type": "rule",
-                "hidden": false
-              },
-              {
-                "id": "a207-6d70-345a-1206",
-                "name": "Supercombine",
-                "targetId": "0b56-995d-14f8-c61c",
-                "type": "rule",
-                "hidden": false
-              }
-            ]
+            "defaultSelectionEntryId": "e7e5-33d0-31e1-d441"
           },
           {
-            "name": "Drone Claws",
-            "id": "3267-53b3-162a-4807",
-            "type": "upgrade",
+            "name": "Melee weapon",
+            "id": "eca6-a8af-e89f-be41",
             "hidden": false,
-            "import": true,
-            "profiles": [
+            "selectionEntries": [
               {
-                "id": "91d6-9663-943f-1945",
                 "name": "Drone Claws",
+                "id": "3500-38d9-040f-3272",
+                "type": "upgrade",
                 "hidden": false,
-                "typeId": "8a40-4aaa-c780-9046",
-                "typeName": "Melee Weapons",
-                "characteristics": [
+                "import": true,
+                "profiles": [
                   {
-                    "name": "Range",
-                    "typeId": "914c-b413-91e3-a132",
-                    "$text": "Melee"
-                  },
+                    "id": "893d-f29d-4cdc-6f74",
+                    "name": "Drone Claws",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
                   {
-                    "name": "A",
-                    "typeId": "2337-daa1-6682-b110",
-                    "$text": "3"
-                  },
-                  {
-                    "name": "WS",
-                    "typeId": "95d1-95f-45b4-11d6",
-                    "$text": "3+"
-                  },
-                  {
-                    "name": "S",
-                    "typeId": "ab33-d393-96ce-ccba",
-                    "$text": "3"
-                  },
-                  {
-                    "name": "AP",
-                    "typeId": "41a0-1301-112a-e2f2",
-                    "$text": "0"
-                  },
-                  {
-                    "name": "D",
-                    "typeId": "3254-9fe6-d824-513e",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e",
-                    "$text": "-"
+                    "id": "0888-b92e-c354-5c16",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
                   }
                 ]
               }
             ],
             "constraints": [
               {
-                "id": "87ab-b606-3c0a-d32b",
+                "id": "62be-81b0-8dda-65f9",
                 "type": "min",
                 "value": 1,
                 "scope": "parent",
@@ -78095,7 +78592,7 @@
                 "includeChildSelections": false
               },
               {
-                "id": "5796-f67e-afdc-31d7",
+                "id": "7aa3-ab86-178f-880d",
                 "type": "max",
                 "value": 1,
                 "scope": "parent",
@@ -78103,10 +78600,10 @@
                 "shared": true,
                 "includeChildSelections": false
               }
-            ]
+            ],
+            "defaultSelectionEntryId": "3500-38d9-040f-3272"
           }
         ],
-        "selectionEntryGroups": [],
         "costs": [
           {
             "name": "pts",
@@ -78191,7 +78688,7 @@
           },
           {
             "id": "c53b-c11d-e560-3f55",
-            "name": "Model Keywords",
+            "name": "Sangheili Shadowmaster Keywords",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -79136,20 +79633,6 @@
             ]
           },
           {
-            "id": "4efe-9adf-77ac-66d7",
-            "name": "Targeting Relay",
-            "typeId": "703f-1e32-e9bc-f54f",
-            "typeName": "Auxiliary",
-            "hidden": false,
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "e2d4-dc8c-d7b0-19ec",
-                "$text": "Once per battle round, when this model's unit is selected to shoot, select one enemy unit visible to this model. Until the end of the phase, ranged attacks made by this model's unit against that enemy have [IGNORES COVER]."
-              }
-            ]
-          },
-          {
             "id": "0b88-50c5-39ab-3a4a",
             "name": "Yanme'e Auxiliary Keywords",
             "hidden": false,
@@ -79372,6 +79855,108 @@
               }
             ],
             "defaultSelectionEntryId": "be59-b88f-3b0d-aba7"
+          },
+          {
+            "name": "Specialist ability",
+            "id": "8598-61f4-0819-9571",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Targeting Relay",
+                "id": "7809-bae9-8e23-8add",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "413e-c6ca-496e-8339",
+                    "name": "Targeting Relay",
+                    "hidden": false,
+                    "typeId": "703f-1e32-e9bc-f54f",
+                    "typeName": "Auxiliary",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "e2d4-dc8c-d7b0-19ec",
+                        "$text": "Once per battle round, when this model's unit is selected to shoot, select one enemy unit visible to this model. Until the end of the phase, ranged attacks made by this model's unit against that enemy have [IGNORES COVER]."
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "2495-169c-180c-7545",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
+              },
+              {
+                "name": "Forward Swarm",
+                "id": "3eda-8e3e-4e4d-4481",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "8e88-6d7b-e507-7bc1",
+                    "name": "Forward Swarm",
+                    "hidden": false,
+                    "typeId": "703f-1e32-e9bc-f54f",
+                    "typeName": "Auxiliary",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "e2d4-dc8c-d7b0-19ec",
+                        "$text": "Models in this model's unit have Scouts 8\"."
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "f809-3229-0ed0-f900",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "97f7-a5de-8c2f-4433",
+                "type": "min",
+                "value": 0,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "cc48-a319-c346-88eb",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
           }
         ],
         "costs": [
@@ -79384,15 +79969,6 @@
             "name": "Auxiliary Slots",
             "typeId": "e9ed-377d-8449-4036",
             "value": 1
-          }
-        ],
-        "infoLinks": [
-          {
-            "id": "67b0-f6e5-d965-2b17",
-            "name": "Scouts 8\"",
-            "targetId": "a5f4-4af8-4735-7384",
-            "type": "rule",
-            "hidden": false
           }
         ]
       },
@@ -79462,62 +80038,81 @@
             ]
           }
         ],
-        "selectionEntries": [
+        "selectionEntries": [],
+        "selectionEntryGroups": [
           {
-            "name": "Delicate Manipulators",
-            "id": "d38d-71ec-1553-1122",
-            "type": "upgrade",
+            "name": "Melee weapon",
+            "id": "3fd5-b1cf-8365-265a",
             "hidden": false,
-            "import": true,
-            "profiles": [
+            "selectionEntries": [
               {
-                "id": "81ea-7834-2e59-c4c5",
                 "name": "Delicate Manipulators",
+                "id": "1aa8-a796-67e1-3be0",
+                "type": "upgrade",
                 "hidden": false,
-                "typeId": "8a40-4aaa-c780-9046",
-                "typeName": "Melee Weapons",
-                "characteristics": [
+                "import": true,
+                "profiles": [
                   {
-                    "name": "Range",
-                    "typeId": "914c-b413-91e3-a132",
-                    "$text": "Melee"
-                  },
+                    "id": "34d0-8676-e486-b0f8",
+                    "name": "Delicate Manipulators",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "914c-b413-91e3-a132",
+                        "$text": "Melee"
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "2337-daa1-6682-b110",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "WS",
+                        "typeId": "95d1-95f-45b4-11d6",
+                        "$text": "6+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "ab33-d393-96ce-ccba",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "41a0-1301-112a-e2f2",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "3254-9fe6-d824-513e",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
                   {
-                    "name": "A",
-                    "typeId": "2337-daa1-6682-b110",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "WS",
-                    "typeId": "95d1-95f-45b4-11d6",
-                    "$text": "6+"
-                  },
-                  {
-                    "name": "S",
-                    "typeId": "ab33-d393-96ce-ccba",
-                    "$text": "2"
-                  },
-                  {
-                    "name": "AP",
-                    "typeId": "41a0-1301-112a-e2f2",
-                    "$text": "0"
-                  },
-                  {
-                    "name": "D",
-                    "typeId": "3254-9fe6-d824-513e",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e",
-                    "$text": "-"
+                    "id": "7730-7f57-9a0d-23d2",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
                   }
                 ]
               }
             ],
             "constraints": [
               {
-                "id": "13a2-6ba8-bbae-817d",
+                "id": "81c5-adfc-735b-4697",
                 "type": "min",
                 "value": 1,
                 "scope": "parent",
@@ -79526,7 +80121,7 @@
                 "includeChildSelections": false
               },
               {
-                "id": "0d50-2190-bd91-f8a4",
+                "id": "5550-de5c-26b7-be8f",
                 "type": "max",
                 "value": 1,
                 "scope": "parent",
@@ -79534,10 +80129,9 @@
                 "shared": true,
                 "includeChildSelections": false
               }
-            ]
-          }
-        ],
-        "selectionEntryGroups": [
+            ],
+            "defaultSelectionEntryId": "1aa8-a796-67e1-3be0"
+          },
           {
             "name": "Specialist ability",
             "id": "f312-d171-671f-80ab",
