@@ -35,8 +35,8 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 If your Army Faction is LEGIONS OF THE DEAD, each friendly LEGIONS OF THE DEAD CHARACTER model and each objective marker
 you control has an area of Dominion that extends 6" from it, unless a rule says otherwise.
 
-**Death's Harvest:** Each time a model is destroyed within your Dominion, Death's Harvest triggers, and you can resolve
-one Death's Harvest ability that can harvest that death.
+**Death's Harvest:** Each time an enemy model is destroyed within your Dominion, Death's Harvest triggers, and you can
+resolve one Death's Harvest ability that can harvest that death.
 
 ### II. The Edicts of Nagash
 
@@ -50,8 +50,8 @@ At the start of each battle round, you can burn one Active Edict. Its Burning ef
 battle round, and that Edict becomes Suspended.
 
 **Edict of Resurrection**
-- *Passive — The Dead Shall Rise (Death's Harvest: an enemy model):* Select one friendly unit within your Dominion; that
-  unit heals 1.
+- *Passive — The Dead Shall Rise (Death's Harvest: any death in your Dominion):* Select one friendly unit within your
+  Dominion; that unit heals 1.
 - *Burning — Legion Reborn:* Select up to three friendly units that were destroyed within your Dominion, excluding
   CHARACTER, MONSTER and VEHICLE units. For each of those units, add a new unit to your army that is identical to it,
   at its starting strength and with the same wargear, excluding any attached CHARACTER models. Place those new units
@@ -59,8 +59,8 @@ battle round, and that Edict becomes Suspended.
 
 **Edict of Soul Dominion**
 - *Passive — Tithe of Souls:* At the start of your Command phase, you gain 1CP.
-- *Burning — Will Overridden:* Until the end of the battle round, friendly units within your Dominion cannot be
-  affected by aura abilities of enemy models.
+- *Burning — Will Overridden:* Until the end of the battle round, each time your opponent uses a Stratagem that targets
+  one or more of their units within your Dominion, increase the CP cost of that use by 1CP.
 
 **Edict of the Grave**
 - *Passive — Grave's Embrace:* Each time a friendly unit makes an Unbinding Hazard roll, you can re-roll a result of 1.
@@ -510,7 +510,7 @@ Unit composition: 1 Gothizzar Harvester.
 | 8" | 9 | 2+ | 12 | 6+ | 3 | 4+ |
 
 - **Indomitable** (Ossiarch universal ability).
-- **Bone Harvest (Death's Harvest: an enemy model destroyed within 12" of this unit):** This unit gains 1 Bone token.
+- **Bone Harvest (Death's Harvest: a model destroyed within 12" of this unit):** This unit gains 1 Bone token.
   It can hold at most 6 Bone tokens; any more are lost.
 - **Reconstitute the Legion:** At the end of your Command phase, you can spend Bone tokens. For each one, select one
   friendly OSSIARCH INFANTRY unit within 12" of this unit; that unit heals 1.
@@ -632,9 +632,11 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 - **OSSIARCH keyword:** OSSIARCH units heal at most 3 wounds a phase, from every source together (Death's Harvest
   abilities, Invocation of Life, Gothizzar tokens...). Death's Harvest itself is not capped, so Legions
   with 1-wound models get a model back per death.
-- **Death's Harvest triggers on each death** in your Dominion, at once, and resolves one Death's Harvest ability that can
-  harvest that death (so the abilities compete). Nothing is counted or stored. The buffs (Mortek Liege, Soulmason, Ossifector) are Death's
+- **Death's Harvest triggers on each enemy death** in your Dominion, at once, and resolves one Death's Harvest ability that
+  can harvest that death (so the abilities compete). Nothing is counted or stored. Your own losses do not trigger it. The buffs (Mortek Liege, Soulmason, Ossifector) are Death's
   Harvest abilities too, used once per phase, and The Dead Shall Rise competes like the others.
+- Edicts: Tithe of Souls stays a flat +1CP; Will Overridden taxes your opponent's Stratagems on their units in your
+  Dominion (+1CP); the Edict of the Grave stays as written, for the Legions without Indomitable.
 - Held until play testing: Legion Reborn returning up to three units; a mounted
   leader for the Kavalos Deathriders.
 - The Liege-Kavalos is renamed Mortek Liege (MORTEK, not KAVALOS: an infantry lord at M6" who leads Mortek Wardens
