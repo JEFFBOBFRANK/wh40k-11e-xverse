@@ -50,7 +50,7 @@ WARLORD_CP = {"Prophet of Truth", "Prophet of Regret", "Prophet of Mercy", "Thel
 # Tormentors (the Jiralhanae Assault Pack used this until revision 35).
 TORMENTOR_STYLE = set()
 # Units whose optional wargear sits at the bottom, below the models and Auxiliaries (as the Skaven units).
-GEAR_AT_BOTTOM = {name for name, unit in UNITS.items() if unit.get("counted")}
+GEAR_AT_BOTTOM = {name for name, unit in UNITS.items() if unit.get("counted") or unit.get("unit_gear")}
 # Species keyword -> unit keyword (designation). A unit never takes Auxiliaries of its own species.
 UNIT_KEYWORD = {"Sangheili": "Elite", "Unggoy": "Grunt", "Jiralhanae": "Brute", "Yig-Yar": "Jackal",
                 "T'vaoan": "Jackal", "Yanme'e": "Drone", "Huragok": "Engineer", "Mgalekgolo": "Hunter"}
