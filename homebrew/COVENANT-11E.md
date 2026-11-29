@@ -443,8 +443,8 @@ Shield regeneration (lost SP) is not healing and is unchanged.
 FRAME (core rules 17.02) is for models without a base and some other large models. It is on the vehicles and
 mounted models, the Scarab, Lich, Kraken, Deployable Turret and Barricade, and now also the Locust and the
 Mgalekgolo Goliath. The Goblin Battlesuit is a based walker, like a Dreadnought, and has no FRAME. The game system
-has the keyword but no rule text, so every FRAME unit links a short Frame rule (measure to and from the closest
-point of the model; a model without a base turns any amount around its central axis).
+has the keyword but no rule text. FRAME is a keyword only (revision 61): the short Frame rule that revisions 15-60
+linked on every FRAME unit is gone, so it no longer shows among the unit's rules.
 
 ## House weapon standard (revision 6)
 
