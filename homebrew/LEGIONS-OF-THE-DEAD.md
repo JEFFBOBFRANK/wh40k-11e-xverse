@@ -33,12 +33,10 @@ Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 ### I. Dominion of Death
 
 If your Army Faction is LEGIONS OF THE DEAD, each friendly LEGIONS OF THE DEAD CHARACTER model and each objective marker
-you control has an area of Dominion that extends 6" from it, unless a rule says otherwise. A model destroyed while
-within one or more of these areas is destroyed within your Dominion.
+you control has an area of Dominion that extends 6" from it, unless a rule says otherwise.
 
-**Death's Harvest:** Every model destroyed within your Dominion is a death, whatever kind of model it is. Abilities
-marked (Death's Harvest) trigger once for each death they count (each says which deaths it counts). To keep play fast,
-count those deaths during the phase and resolve the abilities at the end of the phase, once per death counted.
+**Death's Harvest:** Each model destroyed within your Dominion is a death. At the end of each phase, each Death's
+Harvest ability triggers once for every death it counts from that phase.
 
 ### II. The Edicts of Nagash
 
