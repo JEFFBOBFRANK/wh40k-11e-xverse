@@ -2170,8 +2170,9 @@
   },
   "page": 61,
   "unit_composition": [
-   "5 Yanme'e Drones",
-   "Add up to 5 additional Yanme'e Drones - 40pts."
+   "5 Yanme'e Drones - 40pts",
+   "6-10 Yanme'e Drones - 80pts",
+   "11-15 Yanme'e Drones - 120pts"
   ],
   "equipped": [
    "2 Plasma Pistols",
@@ -2183,7 +2184,9 @@
   "auxiliary": [
    "This unit cannot include Auxiliary models."
   ],
-  "wargear_options": [],
+  "wargear_options": [
+   "For every 5 models, 1 can replace its 2 Plasma Pistols with a Needler or a Plasma Rifle."
+  ],
   "leader": [],
   "transport": [],
   "rules_notes": [],
@@ -2198,6 +2201,35 @@
     "AP": "-2",
     "D": "1",
     "keywords": [
+     "Close-Quarters",
+     "Plasma (AP1)"
+    ]
+   },
+   {
+    "name": "Needler",
+    "range": "18\"",
+    "A": "5",
+    "BS_WS": "4+",
+    "S": "3",
+    "AP": "0",
+    "D": "1",
+    "keywords": [
+     "Anti-Infantry 2+",
+     "Assault",
+     "Ignores Cover",
+     "Supercombine"
+    ]
+   },
+   {
+    "name": "Plasma Rifle",
+    "range": "15\"",
+    "A": "3",
+    "BS_WS": "4+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Assault",
      "Close-Quarters",
      "Plasma (AP1)"
     ]
@@ -2221,12 +2253,12 @@
     "text": "Scouts 8 inches"
    },
    {
-    "name": "Synaptic Host",
-    "text": "While this unit contains a Yanme'e Major, improve the BS and WS characteristics of weapons equipped by Yanme'e Drone models in this unit by 1."
+    "name": "Swarm Cover",
+    "text": "While this unit contains more than 6 models, models in this unit, and models (excluding JIRALHANAE and MGALEKGOLO models) in friendly COVENANT INFANTRY units within 3\" of this unit, have the Stealth ability."
    },
    {
     "name": "Swarming Flight",
-    "text": "While this unit contains 6 or more models, it can move through friendly INFANTRY models as though they were not there, but cannot end a move on top of another model."
+    "text": "Each time this unit takes to the skies, do not subtract 2\" from the maximum distance of that move."
    }
   ],
   "keywords": [

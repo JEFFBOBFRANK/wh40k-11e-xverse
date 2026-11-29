@@ -370,7 +370,7 @@ paid, but cheap.
 | Sergeants | Sangheili Ultra 15, Shadowmaster 20, Yig-Yar Talon 10, Pack Alpha 10, Unggoy Ultra 5, Yanme'e Major 5 |
 | Auxiliaries | Unggoy 5, Yig-Yar 5, T'vaoan 15, Sangheili 15, Jiralhanae 20, Yanme'e 5 (revision 80), Huragok 15 (revision 36: every price is a multiple of 5) |
 | Sangheili infantry | Warrior Cadre 50/100, Swordmasters 55/110, Zealots 125/250, Honor Guard 100, Rangers 45, Assassins 75/150, Special Operations Team 110 |
-| Other infantry | Drone Swarm 40/80, Raider Swarm 55/110 and Strike Swarm 55/110 (revision 69), Marauders 55, Shock Pack 90/180, Entourage 80, Butchers 65/120, Skirmishers 150, Corsairs 65/130, Marksmen 90/170, Unggoy Heavy Weapons Team 75/150; Grunt Cadre, Assault Pack, Heavy Weapons Pack, Linebreakers, Unggoy Zealots, Suicide Grunts unchanged |
+| Other infantry | Drone Swarm 40/80/120 (revision 81), Raider Swarm 55/110 and Strike Swarm 55/110 (revision 69), Marauders 55, Shock Pack 90/180, Entourage 80, Butchers 65/120, Skirmishers 150, Corsairs 65/130, Marksmen 90/170, Unggoy Heavy Weapons Team 75/150; Grunt Cadre, Assault Pack, Heavy Weapons Pack, Linebreakers, Unggoy Zealots, Suicide Grunts unchanged |
 | Mgalekgolo | Bond-Brother Pair 200, Assault Pair 180, Artillery Pair 190, Goliath 300 |
 | Characters | Chieftain 100, Blademaster 80, Headtaker 60, Yanme'e Hive Leader 60 (revision 69); Prophets of Truth 130, Regret 110, Mercy 95; Thel 'Vadam 150, Tartarus 150, Champions of the Arbiter 160 |
 | Vehicles | Wraith 170, Spirit 120 (revision 45), Shadow 85, Banshee 100, Seraph 220, Vampire 150, Blisterback 200, Goblin 160, Locust 140, Marauder 130, Prowler 150, Raider-Skiff 80, Ghost 40, Revenant 75, Spectre 70, Brute Chopper 70 each, Scarab 700, Lich 700; Phantom 160 (revision 45), Kraken 2000 unchanged |
@@ -382,6 +382,19 @@ Revision 77 reworks them as the shielded sword fanatics: a Zealot Personal Shiel
 can take an Energy Sword in place of the Storm Rifle and Close Combat Weapon, 1 in 5 can take a Fuel Rod (+10; it
 keeps its Close Combat Weapon, not an Energy Sword, since revision 79), and Fanatical Assault (charge after advancing) replaces Sacrificial Advance. Vengeful Pursuit
 and the 125/250 points stay. Revision 78 drops the 2 Plasma Rifles option.
+
+## Yanme'e Drone Swarm (revision 81)
+
+The cheap, fast, hard-to-hit Battleline screen (the Raider Swarm is the assault drones, the Strike Swarm the guns):
+
+- 5-15 models: 40 / 80 / 120 points (6-10 models 80, 11-15 models 120). OC 1.
+- For every 5 models, 1 can replace its 2 Plasma Pistols with a Needler or a Plasma Rifle (one limit for both).
+- **Swarm Cover** (replaces Synaptic Host, which repeated the Major's Control Node): while the unit has more than 6
+  models, its models, and the models (excluding JIRALHANAE and MGALEKGOLO models) of friendly COVENANT INFANTRY units
+  within 3", have Stealth. Stealth works only when every model in a unit has it, so a unit with a Jiralhanae or
+  Mgalekgolo model in it does not benefit.
+- **Swarming Flight** (11e): each time the unit takes to the skies, it does not subtract 2" from the move.
+- The Yanme'e Major still gives +1 BS and WS through Control Node.
 
 ## Yanme'e expansion (revision 69)
 

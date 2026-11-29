@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 80,
+    "revision": 81,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -292,6 +292,11 @@
       {
         "name": "Count: Yanme'e Drone Swarm - Yanme'e Drone",
         "id": "b8ab-0b58-9038-81d5",
+        "hidden": true
+      },
+      {
+        "name": "Count: Yanme'e Drone Swarm - special",
+        "id": "45fb-e124-fc0c-9237",
         "hidden": true
       },
       {
@@ -26031,8 +26036,8 @@
         "import": true,
         "profiles": [
           {
-            "id": "86b0-09e6-4ebb-60cb",
-            "name": "Synaptic Host",
+            "id": "97b6-f838-1420-fb05",
+            "name": "Swarm Cover",
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "hidden": false,
@@ -26040,7 +26045,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While this unit contains a Yanme'e Major, improve the BS and WS characteristics of weapons equipped by Yanme'e Drone models in this unit by 1."
+                "$text": "While this unit contains more than 6 models, models in this unit, and models (excluding JIRALHANAE and MGALEKGOLO models) in friendly COVENANT INFANTRY units within 3\" of this unit, have the Stealth ability."
               }
             ]
           },
@@ -26054,7 +26059,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While this unit contains 6 or more models, it can move through friendly INFANTRY models as though they were not there, but cannot end a move on top of another model."
+                "$text": "Each time this unit takes to the skies, do not subtract 2\" from the maximum distance of that move."
               }
             ]
           },
@@ -26075,7 +26080,7 @@
         ],
         "selectionEntryGroups": [
           {
-            "name": "5-10 Yanme'e Drones",
+            "name": "5-15 Yanme'e Drones",
             "id": "9aec-ed7c-21d6-c2db",
             "hidden": false,
             "defaultSelectionEntryId": "9e56-bce4-6448-17d6",
@@ -26318,14 +26323,631 @@
                   {
                     "id": "4e48-81ce-1d33-55b9",
                     "type": "max",
-                    "value": 10,
+                    "value": 15,
                     "scope": "parent",
                     "field": "selections",
                     "shared": true,
                     "includeChildSelections": false
                   }
                 ],
-                "defaultAmount": 5
+                "defaultAmount": 5,
+                "modifiers": [
+                  {
+                    "field": "fed1-3983-657d-e73e",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "405a-a17f-acd9-e7f3",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  },
+                  {
+                    "field": "4e48-81ce-1d33-55b9",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "405a-a17f-acd9-e7f3",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  },
+                  {
+                    "field": "fed1-3983-657d-e73e",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "669a-084b-6821-9d11",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  },
+                  {
+                    "field": "4e48-81ce-1d33-55b9",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "669a-084b-6821-9d11",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Yanme'e Drone with Needler",
+                "id": "405a-a17f-acd9-e7f3",
+                "type": "model",
+                "hidden": false,
+                "import": true,
+                "selectionEntries": [
+                  {
+                    "name": "Needler",
+                    "id": "7203-90ce-60a7-a9c4",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "d101-b82e-ae94-84a8",
+                        "name": "Needler",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc",
+                            "$text": "18\""
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08",
+                            "$text": "5"
+                          },
+                          {
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Anti-Infantry 2+, Assault, Ignores Cover, Supercombine"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "d98d-c3b4-ff2c-024e",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "3a6d-f01f-cd2c-8a72",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "id": "2bdd-4d96-f4df-af46",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "3a98-611e-8f49-271a",
+                        "name": "Anti",
+                        "targetId": "4111-82e3-9444-e942",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "3a38-471b-ccb8-28e2",
+                        "name": "Ignores Cover",
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "159c-47ef-acd2-1776",
+                        "name": "Supercombine",
+                        "targetId": "0b56-995d-14f8-c61c",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Drone Claws",
+                    "id": "c74e-f6ad-82f9-bec5",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "ea54-78df-371a-490b",
+                        "name": "Drone Claws",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9e18-906a-f44c-8d2e",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "3403-a9b6-8378-25c4",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "id": "4b3a-d76c-7a8a-b2ee",
+                    "name": "Yanme'e Drone with Needler",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "typeId": "e703-ecb6-5ce7-aec1",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "T",
+                        "typeId": "d29d-cf75-fc2d-34a4",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Sv",
+                        "typeId": "450-a17e-9d5e-29da",
+                        "$text": "6+"
+                      },
+                      {
+                        "name": "W",
+                        "typeId": "750a-a2ec-90d3-21fe",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "LD",
+                        "typeId": "58d2-b879-49c7-43bc",
+                        "$text": "8+"
+                      },
+                      {
+                        "name": "OC",
+                        "typeId": "bef7-942a-1a23-59f8",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "InSv",
+                        "typeId": "55a7-5b54-c60d-11dc",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "count",
+                    "id": "f5e3-85c4-ca71-46b2",
+                    "targetId": "b8ab-0b58-9038-81d5",
+                    "primary": false,
+                    "hidden": false
+                  },
+                  {
+                    "name": "count",
+                    "id": "abc4-7592-2665-026b",
+                    "targetId": "45fb-e124-fc0c-9237",
+                    "primary": false,
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "ef8e-76fa-04e5-79ae",
+                    "type": "max",
+                    "value": 0,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "ef8e-76fa-04e5-79ae",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 5,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Yanme'e Drone with Plasma Rifle",
+                "id": "669a-084b-6821-9d11",
+                "type": "model",
+                "hidden": false,
+                "import": true,
+                "selectionEntries": [
+                  {
+                    "name": "Plasma Rifle",
+                    "id": "f2fe-52a6-106f-db84",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "62f8-3833-5a85-3e0d",
+                        "name": "Plasma Rifle",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "9896-9419-16a1-92fc",
+                            "$text": "15\""
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "3bb-c35f-f54-fb08",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "BS",
+                            "typeId": "94d-8a98-cf90-183e",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "2229-f494-25db-c5d3",
+                            "$text": "6"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "9ead-8a10-520-de15",
+                            "$text": "-2"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "a354-c1c8-a745-f9e3",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Assault, Close-Quarters, Plasma (AP1)"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9d60-2b05-3578-aef7",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "374a-1a3f-1d98-519b",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "id": "750f-2162-b1dc-4495",
+                        "name": "Assault",
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "53ba-754e-7818-dce7",
+                        "name": "Close-quarters",
+                        "targetId": "5238-5ad4-52f7-6eb4",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "07cf-ecfe-f401-e6cd",
+                        "name": "Plasma",
+                        "targetId": "96fc-ca3e-b5fb-a002",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Drone Claws",
+                    "id": "ec9b-c0d5-fd7a-3853",
+                    "type": "upgrade",
+                    "hidden": false,
+                    "import": true,
+                    "profiles": [
+                      {
+                        "id": "41df-f9b2-33fb-d534",
+                        "name": "Drone Claws",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "typeId": "914c-b413-91e3-a132",
+                            "$text": "Melee"
+                          },
+                          {
+                            "name": "A",
+                            "typeId": "2337-daa1-6682-b110",
+                            "$text": "2"
+                          },
+                          {
+                            "name": "WS",
+                            "typeId": "95d1-95f-45b4-11d6",
+                            "$text": "4+"
+                          },
+                          {
+                            "name": "S",
+                            "typeId": "ab33-d393-96ce-ccba",
+                            "$text": "3"
+                          },
+                          {
+                            "name": "AP",
+                            "typeId": "41a0-1301-112a-e2f2",
+                            "$text": "0"
+                          },
+                          {
+                            "name": "D",
+                            "typeId": "3254-9fe6-d824-513e",
+                            "$text": "1"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": "-"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "21d3-6459-77d4-b2d8",
+                        "type": "min",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      },
+                      {
+                        "id": "afb0-16f7-adff-fc23",
+                        "type": "max",
+                        "value": 1,
+                        "scope": "parent",
+                        "field": "selections",
+                        "shared": true,
+                        "includeChildSelections": false
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "id": "1cd3-374d-a411-0a8d",
+                    "name": "Yanme'e Drone with Plasma Rifle",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "typeId": "e703-ecb6-5ce7-aec1",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "T",
+                        "typeId": "d29d-cf75-fc2d-34a4",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "Sv",
+                        "typeId": "450-a17e-9d5e-29da",
+                        "$text": "6+"
+                      },
+                      {
+                        "name": "W",
+                        "typeId": "750a-a2ec-90d3-21fe",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "LD",
+                        "typeId": "58d2-b879-49c7-43bc",
+                        "$text": "8+"
+                      },
+                      {
+                        "name": "OC",
+                        "typeId": "bef7-942a-1a23-59f8",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "InSv",
+                        "typeId": "55a7-5b54-c60d-11dc",
+                        "$text": "-"
+                      }
+                    ]
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "count",
+                    "id": "a190-8be2-da02-79a0",
+                    "targetId": "b8ab-0b58-9038-81d5",
+                    "primary": false,
+                    "hidden": false
+                  },
+                  {
+                    "name": "count",
+                    "id": "48e6-3e5d-fbb9-1794",
+                    "targetId": "45fb-e124-fc0c-9237",
+                    "primary": false,
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "71e5-be77-209a-a812",
+                    "type": "max",
+                    "value": 0,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "71e5-be77-209a-a812",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 5,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "constraints": [
@@ -26341,7 +26963,7 @@
               {
                 "id": "3d88-58d6-c2d6-ec78",
                 "type": "max",
-                "value": 10,
+                "value": 15,
                 "scope": "parent",
                 "field": "selections",
                 "shared": true,
@@ -26434,6 +27056,271 @@
         ],
         "modifiers": [
           {
+            "type": "add",
+            "field": "error",
+            "value": "At most 1 Needler or Plasma Rifle for every 5 models.",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 5,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 2,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 6,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 2,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 7,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 2,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 8,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 2,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 9,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 2,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 10,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 11,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 12,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 13,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 14,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 3,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b8ab-0b58-9038-81d5",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "equalTo",
+                        "value": 15,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "45fb-e124-fc0c-9237",
+                        "field": "selections",
+                        "scope": "78dc-5a3f-2ee3-d5fa",
+                        "type": "atLeast",
+                        "value": 4,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
             "value": 40,
@@ -26444,6 +27331,22 @@
                 "scope": "78dc-5a3f-2ee3-d5fa",
                 "type": "atLeast",
                 "value": 6,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 40,
+            "conditions": [
+              {
+                "childId": "b8ab-0b58-9038-81d5",
+                "field": "selections",
+                "scope": "78dc-5a3f-2ee3-d5fa",
+                "type": "atLeast",
+                "value": 11,
                 "shared": true,
                 "includeChildSelections": true
               }

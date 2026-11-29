@@ -134,8 +134,10 @@ UNITS = {
         aux=[Pool(lists=["Sangheili", "Jiralhanae", "Yig-Yar"], per=5, slots=1,
                   weights={"Sangheili": 1, "Jiralhanae": 1, "Yig-Yar": 0.5})]),  # 1 per 5; a Yig-Yar is half
     "Yanme'e Drone Swarm": U(
-        [M("Yanme'e Drone", (5, 10), ["2 Plasma Pistols", "Drone Claws"])], sizes=[5, 10], prices=[40, 80], exact=False,
-        sergeants=["Yanme'e Major"]),
+        [M("Yanme'e Drone", (5, 15), ["2 Plasma Pistols", "Drone Claws"], variants=[
+            V("Yanme'e Drone with Needler", ["Needler", "Drone Claws"], per=5, count=1, key="special"),
+            V("Yanme'e Drone with Plasma Rifle", ["Plasma Rifle", "Drone Claws"], per=5, count=1, key="special")])],
+        sizes=[5, 10, 15], prices=[40, 80, 120], exact=False, sergeants=["Yanme'e Major"]),
     "Yanme'e Raider Swarm": U(
         [M("Yanme'e Raider", (5, 10), ["Plasma Pistol", "Raider Claws"])], sizes=[5, 10], prices=[55, 110], exact=False,
         sergeants=["Yanme'e Major"]),
