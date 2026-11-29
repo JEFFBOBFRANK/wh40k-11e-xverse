@@ -131,7 +131,7 @@
    {
     "name": "Drop Assault",
     "text": [
-     "Each time a unit disembarks from an Invasion Vessel that did not make an ingress move this turn, it can make an Assault Disembark move."
+     "Each time a unit disembarks from an Invasion Vessel from your army, you can re-roll charge rolls made for that unit this turn. Each time a unit disembarks from a Lich from your army, it makes an assault disembark move and is still eligible to declare a charge this turn."
     ]
    },
    {
@@ -148,7 +148,7 @@
     "upgrade": false,
     "restriction": null,
     "text": [
-     "Once per battle, when an Invasion Vessel from your army makes an ingress move while the bearer is on the battlefield, it can be set up wholly within 9\" of the bearer instead of within 6\" of a battlefield edge. All other ingress rules still apply."
+     "Once per battle, when an Invasion Vessel from your army makes an ingress move while the bearer is on the battlefield, it can be set up wholly within 8\" of the bearer instead of within 6\" of a battlefield edge. All other ingress rules still apply."
     ]
    },
    {
@@ -181,20 +181,22 @@
   ],
   "stratagems": [
    {
-    "name": "Hot Drop",
-    "cp": 2,
-    "type": "Strategic Ploy Stratagem",
-    "when": "Your Movement phase, just before a unit from your army disembarks from an Invasion Vessel that made an ingress move this turn.",
-    "target": "That unit.",
-    "effect": "Your unit can make an Assault Disembark move."
-   },
-   {
-    "name": "Gravity-Lift Insertion",
+    "name": "Danger Close",
     "cp": 1,
     "type": "Strategic Ploy Stratagem",
-    "when": "Your Movement phase, just after an Invasion Vessel from your army makes an advance move.",
-    "target": "One unit embarked within that Invasion Vessel.",
-    "effect": "Your unit can make a Shock Disembark move from it this phase."
+    "when": "Your Movement phase, just before a unit from your army disembarks from an Invasion Vessel.",
+    "target": "That unit.",
+    "effect": "When your unit disembarks, it can be set up more than 3\" horizontally from all enemy units, instead of more than 6\".",
+    "restrictions": null
+   },
+   {
+    "name": "Covering Fire",
+    "cp": 1,
+    "type": "Strategic Ploy Stratagem",
+    "when": "Your Movement phase, just after one or more units from your army disembark from an Invasion Vessel.",
+    "target": "That Invasion Vessel.",
+    "effect": "Until the start of your next turn, your Invasion Vessel can be targeted with the Fire Overwatch Stratagem for 0CP.",
+    "restrictions": null
    },
    {
     "name": "Strafing Run",

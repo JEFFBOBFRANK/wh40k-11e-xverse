@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 50,
+    "revision": 51,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -834,7 +834,7 @@
                     "name": "Drop Assault",
                     "id": "6bf4-b638-138c-1a19",
                     "hidden": false,
-                    "description": "\n\nEach time a unit disembarks from an Invasion Vessel that did not make an ingress move this turn, it can make an Assault Disembark move."
+                    "description": "\n\nEach time a unit disembarks from an Invasion Vessel from your army, you can re-roll charge rolls made for that unit this turn. Each time a unit disembarks from a Lich from your army, it makes an assault disembark move and is still eligible to declare a charge this turn."
                   },
                   {
                     "name": "Beachhead",
@@ -2184,9 +2184,9 @@
             ]
           },
           {
-            "name": "Fleetborne Invasion — Hot Drop / 2 CP",
-            "id": "ab81-fb74-b4f6-2449",
-            "targetId": "a75e-18ae-606a-49bd",
+            "name": "Fleetborne Invasion — Danger Close / 1 CP",
+            "id": "84b1-607a-c58f-62b2",
+            "targetId": "a7d4-5c42-ceed-7374",
             "type": "rule",
             "hidden": true,
             "modifiers": [
@@ -2209,9 +2209,9 @@
             ]
           },
           {
-            "name": "Fleetborne Invasion — Gravity-Lift Insertion / 1 CP",
-            "id": "60f7-7cc2-1d29-f3b9",
-            "targetId": "6487-1623-efed-8fe7",
+            "name": "Fleetborne Invasion — Covering Fire / 1 CP",
+            "id": "cd1c-a742-a725-ce62",
+            "targetId": "2deb-5fc2-58cd-75bb",
             "type": "rule",
             "hidden": true,
             "modifiers": [
@@ -80135,7 +80135,7 @@
             "name": "Orbital Homing Beacon",
             "id": "821b-96cb-fd81-57a7",
             "hidden": false,
-            "description": "Once per battle, when an Invasion Vessel from your army makes an ingress move while the bearer is on the battlefield, it can be set up wholly within 9\" of the bearer instead of within 6\" of a battlefield edge. All other ingress rules still apply."
+            "description": "Once per battle, when an Invasion Vessel from your army makes an ingress move while the bearer is on the battlefield, it can be set up wholly within 8\" of the bearer instead of within 6\" of a battlefield edge. All other ingress rules still apply."
           }
         ]
       },
@@ -83523,16 +83523,16 @@
         "description": "\n\n*Epic Deed Stratagem*\n\n**When**<br>Just after a GRUNT unit from your army within 6\" of a SAN'SHYUUM model from your army fails a battle-shock roll.\n\n**Target**<br>That GRUNT unit.\n\n**Effect**<br>Your unit suffers D3 mortal wounds, and that battle-shock roll is treated as passed."
       },
       {
-        "name": "Fleetborne Invasion — Hot Drop / 2 CP",
-        "id": "a75e-18ae-606a-49bd",
+        "name": "Fleetborne Invasion — Danger Close / 1 CP",
+        "id": "a7d4-5c42-ceed-7374",
         "hidden": false,
-        "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Your Movement phase, just before a unit from your army disembarks from an Invasion Vessel that made an ingress move this turn.\n\n**Target**<br>That unit.\n\n**Effect**<br>Your unit can make an Assault Disembark move."
+        "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Your Movement phase, just before a unit from your army disembarks from an Invasion Vessel.\n\n**Target**<br>That unit.\n\n**Effect**<br>When your unit disembarks, it can be set up more than 3\" horizontally from all enemy units, instead of more than 6\"."
       },
       {
-        "name": "Fleetborne Invasion — Gravity-Lift Insertion / 1 CP",
-        "id": "6487-1623-efed-8fe7",
+        "name": "Fleetborne Invasion — Covering Fire / 1 CP",
+        "id": "2deb-5fc2-58cd-75bb",
         "hidden": false,
-        "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Your Movement phase, just after an Invasion Vessel from your army makes an advance move.\n\n**Target**<br>One unit embarked within that Invasion Vessel.\n\n**Effect**<br>Your unit can make a Shock Disembark move from it this phase."
+        "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Your Movement phase, just after one or more units from your army disembark from an Invasion Vessel.\n\n**Target**<br>That Invasion Vessel.\n\n**Effect**<br>Until the start of your next turn, your Invasion Vessel can be targeted with the Fire Overwatch Stratagem for 0CP."
       },
       {
         "name": "Fleetborne Invasion — Strafing Run / 1 CP",

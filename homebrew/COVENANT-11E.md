@@ -254,8 +254,11 @@ ingress move, and go back to strategic reserves at the end of your opponent's tu
 - OC 0 (revision 49), like other aircraft.
 - A Phantom can still start the battle inside a Lich or Kraken, and get out of it, even though it is an AIRCRAFT
   (written on the Lich and Kraken).
-- Fleetborne Invasion's Drop Assault and Hot Drop add nothing for these two any more (Dropship Assault already gives
-  the assault disembark and the charge); they still matter for the Lich.
+- Fleetborne Invasion reworked for them (revision 51): Drop Assault lets units re-roll charges the turn they disembark
+  from an Invasion Vessel, and gives units leaving a Lich the assault disembark and charge the dropships already have;
+  Danger Close (1CP, replaces Hot Drop) sets a disembarking unit up more than 3" from enemies instead of 6"; Covering
+  Fire (1CP, replaces Gravity-Lift Insertion) lets the vessel use Fire Overwatch for 0CP until your next turn; the
+  Orbital Homing Beacon sets a vessel up within 8" of the bearer, like the Shipmaster.
 
 ## Counted weapons (revision 41)
 
