@@ -153,6 +153,52 @@ Nadirite Command Blade with a Nadirite War Glaive or Twin Nadirite Blades.
 
 Keywords: INFANTRY, CHARACTER, KAVALOS, LIEGE-KAVALOS. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 
+## Ossiarch Herald (Character) — 65 pts
+
+Unit composition: 1 Ossiarch Herald.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 5 | 4+ | 3 | 6+ | 1 | 5+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Territorial Subjugation:** This model has Necromantic Dominion; its area of Dominion extends 8" from it.
+- **Proclamation of Subjugation:** While this model is leading a unit, add 1 to the OC characteristic of models in that
+  unit.
+- **The Conquered Serve:** While this model is leading a unit, each time a model in that unit makes an attack that
+  targets an enemy unit within 12" of this model, you can re-roll the hit roll if it is a 1.
+- **Imperial Decree:** Once per battle round, when you use a Stratagem, if this model is on the battlefield, reduce the
+  CP cost of that Stratagem by 1CP.
+- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTEK SENTINELS
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Soulshard Gaze | 24" | 4 | 3+ | 6 | -2 | 2 | [ASSAULT] |
+| Bone Staff | Melee | 2 | 4+ | 3 | 0 | 1 | - |
+
+Keywords: INFANTRY, CHARACTER, HERALD. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
+## Bone-tithe Collector (Character) — 65 pts
+
+Unit composition: 1 Bone-tithe Collector.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 5 | 4+ | 3 | 6+ | 1 | 5+ |
+
+- **Indomitable** (Ossiarch universal ability).
+- **Collection of the Tithe:** Up to three times per phase, when a model is destroyed within your Dominion (Death's
+  Harvest) within 6" of this model, the unit this model is leading heals 1.
+- **Unpaid Tithe:** While this model is leading a unit, add 1 to the OC characteristic of models in that unit.
+- **Leader:** This model can be attached to the following units: ■ MORTEK WARDENS ■ MORTIS REAPERS
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Tithe Repeater | 24" | 4 | 3+ | 6 | -2 | 2 | [ASSAULT] |
+| Bone-tithe Implements | Melee | 2 | 4+ | 3 | 0 | 1 | - |
+
+Keywords: INFANTRY, CHARACTER, BONE-TITHE COLLECTOR. Faction: LEGIONS OF THE DEAD, OSSIARCH.
+
 ## Mortek Wardens (Battleline) — 250 pts
 
 Unit composition: 4 Mortek Wardens and 1 Mortek Hekatos.
@@ -480,10 +526,11 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   Deathriders 3–4, Morghasts 2 or 4, Gothizzar Harvester 1; say if any others can be larger.
 - Kavalos Deathriders' bike-mounted weapon: built as a choice of the three profiles for each model (default
   Soulshard Repeaters) until you settle it.
-- Leaders so far: the Liege-Kavalos leads Mortek Wardens or Immortis Guard.
-- Only Nagash has Necromantic Dominion so far, so Death's Harvest (and Lord of the Harvest, Reaping tokens) works
-  near Nagash, around objectives you control and around Crawler markers. Say if characters such as the Liege-Kavalos
-  should also be sources.
+- Leaders so far: Liege-Kavalos (Mortek Wardens, Immortis Guard), Ossiarch Herald (Mortek Wardens, Mortek Sentinels),
+  Bone-tithe Collector (Mortek Wardens, Mortis Reapers). One Leader per unit.
+- Dominion sources so far: Nagash (18"), the Ossiarch Herald (8"), objectives you control (6") and Crawler markers
+  (12"). Say if the Liege-Kavalos should also be one.
+- Imperial Decree works once per battle round for each Herald, so two Heralds give two 1CP discounts a round.
 - Sentinels can field two Nadirite Annihilators (one Sentinel and the Hekatos); the Hekatos' Annihilator is BS 3+ as
   printed, not 2+ like his other weapons. Kept as written.
 
@@ -501,6 +548,12 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
   different rules cannot share a name in New Recruit).
 - Reaping tokens are capped at 3 per unit: uncapped, a unit near a big kill (or Nagash's 18" Dominion) gained a
   token per model destroyed, friendly or enemy, and added that many attacks to every model.
+- Ossiarch Herald, Territorial Subjugation: written as "this model's Dominion extends 8"", but the Herald had no
+  Dominion to extend, so it now has Necromantic Dominion at 8".
+- Ossiarch Herald, The Conquered Serve: "each time an attack targets an enemy unit within 12"" read as every friendly
+  attack in the army; it now covers the unit the Herald leads, as its "while leading a unit" suggests.
+- Bone-tithe Collector, Collection of the Tithe: up to three heals per phase ("regains 1 lost wound" is "heals 1" in
+  11e, which revives models), like the other healing caps.
 - Immortis Guard's Soulbound Guardians gives Feel No Pain 5+ to a CHARACTER unit within 3"; with a Liege-Kavalos
   attached, the whole attached unit is a CHARACTER unit, so the Immortis Guard themselves get it too (on top of -1
   Damage, T8, 2+/4+). Kept as written.
