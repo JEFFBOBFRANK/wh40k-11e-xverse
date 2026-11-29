@@ -362,6 +362,8 @@ paid, but cheap.
 
 The points steps (revision 23) apply on top of these prices.
 
+Sangheili Zealots (revision 72) can add up to 2 Unggoy Auxiliaries for every 5 Zealots (up to 4 in a unit of 10).
+
 ## Yanme'e expansion (revision 69)
 
 Three new DRONE datasheets join the Drone Swarm, and the Yanme'e Auxiliary gets weapon choices and a third Specialist

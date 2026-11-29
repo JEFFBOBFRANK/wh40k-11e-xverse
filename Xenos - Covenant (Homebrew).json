@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 71,
+    "revision": 72,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -36506,6 +36506,52 @@
               }
             ],
             "sortIndex": 0
+          },
+          {
+            "name": "Auxiliary",
+            "id": "46e0-0880-c94e-0e4f",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Unggoy Auxiliary",
+                "id": "84f7-2450-bec1-9e60",
+                "targetId": "c8ef-252b-3a09-842e",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "89fd-8eac-8056-4a31",
+                "type": "max",
+                "value": 0,
+                "scope": "parent",
+                "field": "e9ed-377d-8449-4036",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "selectionEntries": [],
+            "modifiers": [
+              {
+                "field": "89fd-8eac-8056-4a31",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "f5ec-2b29-7bac-9d91",
+                    "field": "selections",
+                    "scope": "1fc3-2a18-c94e-3393",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "value": 5,
+                    "repeats": 1,
+                    "roundUp": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -36822,6 +36868,27 @@
                 "value": 6,
                 "shared": true,
                 "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "category",
+            "value": "9d39-77db-45a5-1e16",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "c8ef-252b-3a09-842e",
+                    "field": "selections",
+                    "scope": "1fc3-2a18-c94e-3393",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
