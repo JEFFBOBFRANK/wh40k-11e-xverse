@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 55,
+    "revision": 56,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -27005,6 +27005,13 @@
                             "includeChildSelections": false
                           }
                         ],
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ],
                         "infoLinks": [
                           {
                             "id": "12dc-24cf-555f-6214",
@@ -34374,7 +34381,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While a CHARACTER model is part of this unit, improve that model's Sv characteristic by 1 and worsen the AP characteristic of attacks allocated to it by 1."
+                "$text": "While a CHARACTER model is part of this unit, worsen the AP characteristic of attacks allocated to models in this unit by 1."
               }
             ]
           },
@@ -66268,6 +66275,13 @@
                     "field": "selections",
                     "shared": true,
                     "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 5
                   }
                 ],
                 "infoLinks": [

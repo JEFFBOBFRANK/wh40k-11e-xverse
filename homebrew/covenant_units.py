@@ -145,7 +145,7 @@ UNITS = {
                  choice=C("Ranged weapon", ["Covenant Carbine", "Needler"]),
                  id_name="Sangheili Warrior with Carbine or Needler"),
                V("Sangheili Major", ["Plasma Pistol", SANG_CCW], per=3, count=1, key="heavy",
-                 choice=C("Ranged weapon", ["Plasma Repeater", "Fuel Rod"], costs={"Fuel Rod": 10}),
+                 choice=C("Ranged weapon", ["Plasma Repeater", "Fuel Rod"], costs={"Plasma Repeater": 5, "Fuel Rod": 10}),
                  id_name="Sangheili Warrior with Repeater or Fuel Rod")])],
         sizes=[3, 6], prices=[50, 100], exact=False, sergeants=["Sangheili Ultra"],
         aux=[Pool(lists=["Unggoy", "Yig-Yar", "Jiralhanae"], per=3, slots=2, weights={"Jiralhanae": 2})]),
@@ -288,7 +288,7 @@ MODELS = {
     "Sangheili Ultra": S(weapons=[], choices=[
         C("Ranged weapon", ["Storm Rifle", "Plasma Repeater", "Covenant Carbine", "Needle Rifle", "Particle Beam Rifle",
                             "Stalker Rifle", "Fuel Rod", "2 Plasma Pistols", "2 Plasma Rifles", "2 Needlers"],
-          costs={"Fuel Rod": 10, "2 Needlers": 10}),
+          costs={"Plasma Repeater": 5, "Fuel Rod": 10, "2 Needlers": 10}),
         C("Sidearm", ["Plasma Pistol"]),
         C("Melee weapon", [SANG_CCW, "Twin-linked Energy Swords"], costs={"Twin-linked Energy Swords": 10})],
         empties=[("2 Plasma Pistols", ["Sidearm"]), ("2 Plasma Rifles", ["Sidearm"]), ("2 Needlers", ["Sidearm"]),
