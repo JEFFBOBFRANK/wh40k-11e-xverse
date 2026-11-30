@@ -209,7 +209,9 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
-- Swords of Sanghelios: New Recruit shows an error on each JIRALHANAE or SAN'SHYUUM unit, Sergeant or Auxiliary.
+- Swords of Sanghelios: once it is chosen, New Recruit hides every JIRALHANAE and SAN'SHYUUM unit, and the Jiralhanae
+  Pack Alpha and Jiralhanae Auxiliary options in other units (revision 96; before, they were offered and showed an
+  error). One already in the army before the detachment was chosen still shows the error.
 - Upgrades that name unit types (VEHICLE, WALKER, TITANIC with Shields, Banshee/Vampire/Seraph, SPECIAL OPERATIONS,
   RANGER or ASSASSIN INFANTRY...) carry an `eligible` rule in `detachments.json`: `all` keywords, `any` keywords,
   datasheet `names` and `sp` (needs Shields). Upgrades never go on CHARACTER, Sergeant or Auxiliary entries.

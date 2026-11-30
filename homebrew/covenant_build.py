@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 95
+REVISION = 96
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -1137,8 +1137,12 @@ class Builder:
                 for t in targets:
                     ds = self.data.get(t.get("_source") or t["name"])
                     if ds and banned & set(ds["keywords"]):
-                        t.setdefault("modifiers", []).append(dict(type="add", field="error", value=message,
-                                                                  conditions=[selected(det_id, scope="roster")]))
+                        # hidden from the unit list and from Sergeant and Auxiliary options; the error stays for
+                        # one already in the army before the detachment was chosen
+                        when = [selected(det_id, scope="roster")]
+                        t.setdefault("modifiers", []).extend([
+                            dict(type="set", field="hidden", value=True, conditions=when),
+                            dict(type="add", field="error", value=message, conditions=when)])
             for e in det["enhancements"]:
                 enhancements.append(self.enhancement(det, det_id, e, units))
             for s in det["stratagems"]:

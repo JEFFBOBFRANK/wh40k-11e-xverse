@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 95,
+    "revision": 96,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -4404,6 +4404,22 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "type": "add",
             "field": "error",
             "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
@@ -4840,6 +4856,22 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "type": "add",
             "field": "error",
             "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
@@ -5275,6 +5307,22 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
           {
             "type": "add",
             "field": "error",
@@ -8062,6 +8110,22 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "type": "add",
             "field": "error",
             "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
@@ -8502,6 +8566,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           },
@@ -14734,6 +14814,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           },
@@ -22595,6 +22691,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           },
@@ -39851,6 +39963,22 @@
             ]
           },
           {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "type": "add",
             "field": "error",
             "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
@@ -40743,6 +40871,22 @@
             ]
           },
           {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "type": "add",
             "field": "error",
             "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
@@ -41274,6 +41418,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           },
@@ -42064,6 +42224,22 @@
           }
         ],
         "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
           {
             "type": "add",
             "field": "error",
@@ -54648,6 +54824,22 @@
         ],
         "modifiers": [
           {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "type": "add",
             "field": "error",
             "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
@@ -57240,6 +57432,22 @@
             ]
           },
           {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "type": "add",
             "field": "error",
             "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
@@ -57882,6 +58090,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           },
@@ -70865,6 +71089,22 @@
             ]
           },
           {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
             "type": "add",
             "field": "error",
             "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
@@ -78725,6 +78965,22 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           },

@@ -59,6 +59,9 @@ Courts) and Tomb Guard (Nehekhara).
 - Faction keywords: LEGIONS OF THE DEAD on every datasheet; OSSIARCH as a second faction keyword on every Ossiarch
   datasheet (shown in New Recruit as "Faction: Legions of the Dead" and "Faction: Ossiarch", as Space Marine chapters
   are). The Army Faction stays LEGIONS OF THE DEAD.
+- Vyrkhan Court datasheets have VYRKHAN as a second faction keyword, and a kingdom's own units add the kingdom as a
+  third (SYLVANIA; later LAHMIA and MOURKAIN). Units the whole Court shares (Skeleton infantry, Corpse Cart, Mortis
+  Engine) have VYRKHAN only.
 - Plus the usual keywords (INFANTRY, BATTLELINE, CHARACTER...) and the datasheet name. No GRENADES.
 - Family keywords, so rules can target a whole family: MORTEK (Wardens, Sentinels, Crawler, Mortek Liege), KAVALOS
   (Deathriders, Assault Carrier), MORTIS (Reapers, Vulture), MORGHAST (Archai, Harbingers), MORTISAN (Boneshaper,
@@ -640,6 +643,85 @@ Transport: this model has a transport capacity of 10 OSSIARCH INFANTRY models.
 
 Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT CARRIER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 (As a Dedicated Transport it must start the battle with a unit embarked.)
+
+## Sylvania (Vyrkhan Court) — draft datasheets
+
+Your designs, reworked (lore: homebrew/LEGIONS-OF-THE-DEAD-LORE.md, "Sylvania"). Points are provisional. Calibration
+against 11e: Poxwalkers 65 pts for 10 (regrow only from kills), Necron Warriors 85 for 10 (heal D3 a turn),
+Intercessors 80 for 5.
+
+### Necrotech Thralls — 65 pts (10 models), 130 pts (20 models)
+
+Mass-produced, self-replicating undead infantry made by the Necrotech Virus.
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 5" | 4 | 6+ | 1 | 7+ | 1 |
+
+| Melee weapon | Range | A | WS | S | AP | D |
+|---|---|---|---|---|---|---|
+| Improvised weapons | Melee | 2 | 5+ | 3 | 0 | 1 |
+
+- **Necrotech Virus:** At the end of your Command phase, this unit heals 1 for every 2 models in it (rounding up).
+  (11e healing returns destroyed models, up to the unit's Starting Strength: 20 cut to 9 comes back to 14, then 20.)
+- **Uncontrolled Proliferation:** Each time an attack made by a NECROTECH THRALL model in this unit destroys the last
+  model of an enemy INFANTRY unit, you can add a new unit of 10 Necrotech Thralls to your army. Set it up in Unit
+  Coherency, wholly within 6" of this unit and more than 3" horizontally from all enemy models; if you cannot, it is
+  not added. You can add no more than one unit this way per battle round.
+
+Unit Composition: 10–20 Necrotech Thralls.
+Keywords: INFANTRY, BATTLELINE, ZOMBIE, NECROTECH THRALLS. Faction: LEGIONS OF THE DEAD, VYRKHAN, SYLVANIA.
+
+Changed from your draft: the virus heals half the surviving models' worth a turn instead of a full refill (a full
+refill meant the unit had to be wiped in one turn or the damage was undone); Proliferation adds a fixed 10-model unit,
+at most once per battle round, from the Thralls' own attacks ("an exact copy" left open the size, an attached Leader,
+an Enhancement, and copies making copies); 50 pts per 10 became 65. Under A State of Undeath a failed battle-shock
+test costs a 20-model unit about 7 models (one Unbinding Hazard roll each).
+
+### Grave Guard — 130 pts (10 models)
+
+Elite ranged undead infantry made with a stable, modified strain of the Necrotech Virus. They are both skeletons and
+zombies.
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 6" | 3 | 4+ | 1 | 7+ | 1 |
+
+| Ranged weapon | Range | A | BS | S | AP | D | Keywords |
+|---|---|---|---|---|---|---|---|
+| Coil rifle | 24" | 2 | 3+ | 5 | -1 | 1 | – |
+| Plasma rifle | 24" | 1 | 3+ | 7 | -2 | 2 | [RAPID FIRE 1] |
+| Heavy coilgun | 30" | 3 | 3+ | 6 | -1 | 1 | [HEAVY] |
+| Precision coilgun | 30" | 1 | 3+ | 6 | -2 | 3 | [HEAVY], [PRECISION] |
+| Plasma pistol | 12" | 1 | 3+ | 7 | -2 | 1 | [CLOSE-QUARTERS] |
+
+| Melee weapon | Range | A | WS | S | AP | D |
+|---|---|---|---|---|---|---|
+| Combat weapons | Melee | 2 | 4+ | 3 | 0 | 1 |
+| Power weapon | Melee | 3 | 3+ | 5 | -2 | 1 |
+
+Wargear options:
+- Every model is equipped with a coil rifle and combat weapons.
+- Up to 2 Grave Guard models can each replace their coil rifle with a plasma rifle, heavy coilgun or precision coilgun.
+- The Grave Guard Sentinel can replace its coil rifle with a plasma pistol, and its combat weapons with a power weapon.
+
+- **Grave Guard Discipline:** Each time this unit is selected to shoot, you can select one enemy unit visible to it as
+  its priority target. Until the end of the phase, each time a model in this unit makes a ranged attack that targets
+  that unit, you can re-roll a Hit roll of 1.
+- **Modified Necrotech Virus:** At the end of your Command phase, this unit heals 1. Then you can select one friendly
+  NECROTECH THRALLS unit within 6" of it: destroy up to 2 models in that unit, and this unit heals 1 for each model
+  destroyed this way.
+
+Unit Composition: 1 Grave Guard Sentinel and 9 Grave Guard.
+Keywords: INFANTRY, SKELETON, ZOMBIE, GRAVE GUARD. Faction: LEGIONS OF THE DEAD, VYRKHAN, SYLVANIA.
+
+Changed from your draft: no BATTLELINE (the shared Skeleton infantry is the elite ranged Battleline); SKELETON added
+beside ZOMBIE; the virus heals instead of the 6+ roll (on a 1-wound model, that roll was the same as Feel No Pain 6+);
+heavy coilgun A3 with [HEAVY] (it was barely better than the coil rifle); precision coilgun gets [HEAVY, PRECISION] and
+D3; plasma rifle [RAPID FIRE 1]; a plasma pistol profile; power weapon S5.
+
+Open: should Grave Guard be BATTLELINE after all? Should a Vampire leading Thralls trigger Proliferation with its own
+kills? Do Nehekhara and the Vyrkhan Court both field skeleton infantry?
 
 ## Open points
 
