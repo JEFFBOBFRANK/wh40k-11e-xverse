@@ -18,33 +18,41 @@ Ossiarch units play like 10th-edition Custodes: few, elite, very durable models.
 
 Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 
-## Subfactions (proposed roles, to be confirmed)
+## Subfactions (proposed game roles, to be confirmed)
 
-The Legions of the Dead are five subfactions. Each owns one way of using Death's Harvest and suits one Edict, so
-mixing them stays interesting without one doing everything.
+The lore is in homebrew/LEGIONS-OF-THE-DEAD-LORE.md. Nagash's empire is six distinct powers; none is a branch of
+another. Each should own one way of using Death's Harvest and suit one Edict, so mixing them stays interesting without
+one doing everything.
 
-| Subfaction | Source | Identity | Death's Harvest flavour | Edict that suits it |
+| Power | From the lore | Proposed game role | Death's Harvest flavour | Edict that suits it |
 |---|---|---|---|---|
-| **Ossiarch** | Ossiarch Bonereapers | Elite bone war-machines: few models, very durable, slow (drafted below) | Buffs and slow repairs (healing capped at 3 a phase) | Soul Dominion |
-| **The Court** | Flesh-eater Courts | Ghoul hordes and flying monsters led by mad Abhorrant kings | Feeding: kills become attacks and healing | Grave |
-| **The Vyrkhan** | Vampire Counts | Vampire lords and necromancers with their raised dead: zombies, Grave Guard, ghosts, bats, wolves, Black Knights, Coven Throne, Mortis Engine | Necromancy: raise zombies, vampires drink to heal | Resurrection |
-| **Nehekarans** | Tomb Kings | Disciplined skeleton legions (archers, spears, chariots, horsemen), priests and curses, animated statues | Rebuild skeleton ranks | Resurrection |
-| **Dread Fleet** | Count Noctilus's fleet | Undead pirates: reserves, deep strike, deadships, cannons, sea-mist cover | Terror: kills spread fear | Soul Dominion or Grave |
+| **Ossiarch Bonereapers** | Nagash's perfected constructs: an imperial institution that protects Nagash and the Great Black Pyramid, directs campaigns, administers and enforces; Mortisans build and repair | Elite core: few, very durable, slow constructs (drafted below) | Buffs and slow repairs (healing capped at 3 a phase) | Soul Dominion (the tithe) |
+| **Nehekhara** (Nehekharans) | Human dynasties of the Ghoul Stars, technologically advanced since the Age of Technology; living when Nagash arrives, transformed into his human undead | Disciplined undead legions with old high technology: skeleton infantry and chariots, priests and curses, animated statues | Rebuild the ranks | Resurrection |
+| **Vyrkhan Courts** | Vampire kingdoms of the Sangrathi, a xenos species (Vyrkhan is their people and civilization): Sylvania, Lahmia, Strigos, Mourkain and the Necrarch domains; aristocratic, blood and lineage | Vampire lords and their houses, necromancers and the raised dead (zombies, Grave Guard), bats and wolves, Black Knights; each kingdom a detachment | Blood and necromancy: vampires drink to heal, necromancers raise zombies | Resurrection |
+| **Dreadfleet** | Independent undead naval power, founded by a Vyrkhan granted vampirism who became Grand Admiral; draws on Nehekhara and the Vyrkhan Courts | Reserves, deep strike, deadships, broadside guns, sea-mist cover | Terror: kills spread fear | Soul Dominion or Grave |
+| **Nighthaunt** | The spectral dead: manifestations of Shyish itself, not daemons; Shyish drains psychic energy and emotion and is anathema to daemons | Ghosts, wraiths, banshees: ethereal units that pass through terrain and models, hunt psykers and daemons | Souls drawn to the Nadir | Grave |
+| **Flesh-eater Courts** | A distinct undead power within Nagash's dominion | Ghoul hordes and flying monsters led by mad Abhorrant kings | Feeding: kills become attacks and healing | Grave |
 
-Proposed splits of the units the old Vampire Counts shared:
+Proposed splits of units the old Vampire Counts shared with the others:
 
-- The Court takes everything Flesh-eater Courts has in Age of Sigmar: Crypt Ghouls, Crypt Horrors, Crypt Flayers, the
-  Varghulf, the Terrorgheist and the Zombie Dragon.
-- The Vyrkhan keep what only vampires do: vampires and Blood Knights, necromancers, zombies, Grave Guard, ghosts
-  (Spirit Hosts, Cairn Wraiths, Banshees, the Black Coach), Vargheists, Fell Bats, Dire Wolves, the Corpse Cart, the
-  Coven Throne, the Mortis Engine and Black Knights.
-- The Nehekarans keep the regular Skeleton Warriors; the Vyrkhan's cheap troops are zombies, and their skeletons are
+- Flesh-eater Courts take Crypt Ghouls, Crypt Horrors, Crypt Flayers, the Varghulf, the Terrorgheist and the Zombie
+  Dragon (all Flesh-eater Courts in Age of Sigmar).
+- Nighthaunt take every spirit: Spirit Hosts, Cairn Wraiths, Banshees and the Black Coach (spectral beings are Shyish
+  itself in this lore).
+- Nehekhara keep the regular Skeleton Warriors; the Vyrkhan Courts' cheap troops are zombies, and their skeletons are
   only the elite Grave Guard.
-- Noctilus and his vampire captains stay in the Dread Fleet, so "vampire character" means the Vyrkhan elsewhere.
+- The Vyrkhan Courts keep vampires and Blood Knights, necromancers, zombies, Grave Guard, Vargheists, Fell Bats, Dire
+  Wolves, the Corpse Cart, the Coven Throne, the Mortis Engine and Black Knights.
+- The Dreadfleet's Grand Admiral and captains are Vyrkhan vampires, but they belong to the Dreadfleet; elsewhere
+  "vampire character" means the Vyrkhan Courts.
 
-Name clashes to settle before these are built: Mortis Engine (Vyrkhan) and the Ossiarch Mortis units; Necropolis
-Stalkers (Ossiarch) and Necropolis Knights (Nehekarans); Immortis Guard (Ossiarch), Grave Guard (Vyrkhan) and Tomb
-Guard (Nehekarans).
+Lore hooks worth a rule later: Shyish is anathema to daemons and drains psychic energy, so Dominion (or the
+Nighthaunt) could hurt DAEMON units and enemy psykers; the Great Black Pyramid anchors Shyish (a Fortification or an
+objective rule for Nagash).
+
+Name clashes to settle before these are built: Mortis Engine (Vyrkhan Courts) and the Ossiarch Mortis units;
+Necropolis Stalkers (Ossiarch) and Necropolis Knights (Nehekhara); Immortis Guard (Ossiarch), Grave Guard (Vyrkhan
+Courts) and Tomb Guard (Nehekhara).
 
 ## Keywords
 
