@@ -119,6 +119,7 @@ Weapon exchanges are free, except: Fuel Rod, Skewer, two Needlers, Gravity Hamme
 Each model takes up the following Transport Space:
 
 ■ INFANTRY: 1
+■ JIRALHANAE LINEBREAKER models: 3
 ■ HUNTER INFANTRY: 5
 ■ MOUNTED: 4
 ■ VEHICLE: 8

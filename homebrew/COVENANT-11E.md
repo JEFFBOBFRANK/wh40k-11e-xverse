@@ -445,7 +445,9 @@ Doctrines cover them.
 | Lich | 48 | at most 4 VEHICLE; can carry 1 Phantom with its embarked units |
 | Kraken | 264 | at most 8 VEHICLE; can carry 1 Phantom with its embarked units |
 
-The Revenant, Spectre, Raider-Skiff and Prowler Command Barge keep their infantry capacities.
+The Revenant, Spectre, Raider-Skiff and Prowler Command Barge keep their infantry capacities. Since revision 91,
+each Jiralhanae Linebreaker model takes up 3 Transport Space (a full unit of 4 Linebreakers, a Pack Alpha and an
+Auxiliary takes 14); every other INFANTRY model takes 1.
 
 ## Shipmaster and Fieldmaster (revision 21)
 
