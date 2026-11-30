@@ -389,9 +389,9 @@ and the 125/250 points stay. Revision 78 drops the 2 Plasma Rifles option.
   such an enemy unit is selected to make a fall-back move, roll a D6: on a 3+ it cannot make that move this phase.
 - **Yanme'e Bombardier Swarm** (new, 55/110 for 5-10, Sergeant: Yanme'e Major, no Auxiliaries; M12" T3 Sv6+ W1 Ld8+
   OC1; GRENADES). Revision 86: Drone Grenade Launcher 18" A D3 BS4+ S6 AP-1 D1 [BLAST] Plasma (AP1) and Drone Claws;
-  **Bombardier Payload**: it can use the Explosives Stratagem for 0CP, and that use does not count toward the
-  once-per-phase limit for that Stratagem, so Explosives can still be used on another unit (another Bombardier Swarm
-  included) in the same phase (revision 88). The revision 85 Plasma Bombing Run is gone. The Hive
+  **Bombardier Payload** (revision 89, worded as the Cerastus Knight Lancer's Shock Charge): "You can target this
+  unit with the Explosives Stratagem for 0CP, and can do so even if you have already targeted a different unit with
+  that Stratagem this phase." The revision 85 Plasma Bombing Run is gone. The Hive
   Leader can lead it.
 
 ## Yanme'e Drone Swarm (revision 81)
