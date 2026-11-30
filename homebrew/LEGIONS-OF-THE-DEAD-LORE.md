@@ -221,3 +221,217 @@ The Nehekharans and Sangrathi are caught up in this struggle, their ancient civi
 The Ghoul Stars become the heartland of this new empire, where the influence of Shyish spreads and the dead begin to challenge the living.
 
 Chaos wants to consume the soul. Nagash wants to own it.
+
+
+────────────────────────────────────────
+
+LEGIONS OF THE DEAD — Vyrkhan Court: Latest Lore
+
+The Vyrkhan Court
+
+The Sangrathi are a xenos species whose vampiric civilization is represented by the Vyrkhan, a sub-faction of the Legions of the Dead.
+
+The Vyrkhan Court is the collective union of the three principal Sangrathi kingdoms:
+
+* Sylvania
+* Lahmia
+* Mourkain
+
+The Court takes its name from Vyrkhan, the Sangrathi who founded the union and rallied the kingdoms to war against Nagash. Vyrkhan formed an alliance with the God-Pharaoh of Nehekhara to oppose Nagash and his forces.
+
+The Three Kingdoms
+
+Sylvania
+
+* The largest of the three kingdoms.
+* The second oldest, after Mourkain.
+* Ruled by the aristocratic Von Carstiens dynasty.
+* Renowned for biotechnology, particularly cloning.
+* Its specialties include genetic engineering, biological manufacturing, regenerative medicine, engineered organisms and other forms of advanced biological science.
+* These technologies predate vampirism and were subsequently adapted to the Sangrathi’s vampiric and undead existence.
+
+Lahmia
+
+* Renowned for aristocratic sophistication, courtly culture and political intrigue.
+* Specializes in espionage, intelligence, political manipulation, covert operations and psychological influence.
+
+Mourkain
+
+* The oldest of the three kingdoms.
+* Renowned for religious fanaticism and its infamous Dragons.
+* The Dragons are immense pieces of archeotech with deep religious significance to the Vyrkhan.
+* The Blood Dragons are a religious order of Sangrathi who mastered the Dragons.
+
+Other Vyrkhan Organizations
+
+Necrarchs
+
+* A social class of scholars and priests.
+* Functioned as a shadow government that controlled the Vyrkhan Court shortly after the Sangrathi became vampires.
+* Founded by Nagash and Vyrkhish.
+
+Strigoi
+
+* Pirates and religious fanatics operating throughout Vyrkhan space.
+* A distinct organization within the wider Vyrkhan civilization, not one of its three kingdoms.
+
+Blood Dragons
+
+* A religious order of Sangrathi who mastered the ancient archeotech Dragons.
+
+Sylvania — Army Development
+
+The Sylvania army will draw from the modern Vampire Counts and Soulblight Gravelords unit ranges of Warhammer Fantasy, The Old World and Age of Sigmar.
+
+We will skip the separate design of a pre-vampiric Sangrathi roster. Instead, we will adapt the units as they exist in their modern vampiric and undead forms.
+
+The source rosters will serve as the foundation for identifying and developing Sylvania’s 40K units. Their names, battlefield functions and recognizable identities will be preserved where appropriate, with adaptations for the 40K setting.
+
+────────────────────────────────────────
+
+LEGIONS OF THE DEAD — SYLVANIA
+
+Faction Design Overview
+
+1. Faction Identity
+
+Sylvania is one of the three principal kingdoms of the Vyrkhan Court, the collective union of the Sangrathi vampire civilization.
+
+The Sangrathi are a xenos species, and the Vyrkhan represent their vampiric civilization within the Legions of the Dead.
+
+Sylvania is:
+
+* The largest of the three Vyrkhan kingdoms.
+* The second oldest, after Mourkain.
+* Ruled by the aristocratic Von Carstiens dynasty.
+* Renowned for biotechnology, cloning and the development of Necrotech.
+
+Sylvania’s military identity revolves around the combination of advanced biological sciences and necromantic Shyish psyker powers.
+
+2. Technological Identity — Necrotech
+
+Before vampirism, Sylvania was renowned for its biotechnology, particularly cloning.
+
+Following the Sangrathi’s transformation into vampires and their eventual undead existence, these sciences were adapted to their new civilization.
+
+Their biological sciences include:
+
+* Cloning and artificial biological replication.
+* Genetic engineering.
+* Biological manufacturing.
+* Regenerative medicine.
+* Engineered organisms.
+* Biomechanical integration.
+
+Necrotech
+
+Necrotech is the integration of Sylvania’s biological sciences with necromantic Shyish psyker powers.
+
+Rather than simply reanimating corpses, Necrotech allows Sylvania to manufacture and manipulate undead biological organisms.
+
+Necrotech Virus
+
+Developed by Sylvanian scientists after vampirism, the Necrotech Virus is an engineered virus that combines cloning mechanisms with necromantic Shyish powers.
+
+It incorporates cloning directly into the cells of its biological hosts, allowing them to replicate their own biological material while Shyish sustains their undead existence.
+
+The virus is the foundation of Sylvania’s Zombie creations.
+
+Specialized modifications of the virus can also be developed for different applications, as demonstrated by the Grave Guard.
+
+3. Military Identity
+
+Sylvania fields a military built around undead infantry, specialized biological creations, monsters and vampiric aristocracy.
+
+Its forces include:
+
+* Mass-produced Necrotech organisms.
+* Elite undead military formations.
+* Engineered beasts and monsters.
+* Vampiric warriors and aristocrats.
+* Undead commanders and military leaders.
+
+Sylvania’s forces should not be understood as conventional skeletons and zombies in the literal sense. These names originate from the historical military designations used during the M35 era.
+
+The Skeletons, for example, are undead Sangrathi thralls rather than necessarily being literal skeletons.
+
+4. Current Unit Development
+
+Necrotech Thralls
+
+Faction: Sylvania
+
+Unit identity: Mass-produced, self-replicating undead infantry.
+
+Necrotech Thralls are created through the Necrotech Virus, combining cloning technology and necromantic Shyish powers.
+
+Their individual physical capabilities are extremely poor, but their numbers and ability to reproduce make them dangerous.
+
+Their defining abilities are:
+
+Necrotech Virus
+At the end of your Command phase, return up to the number of destroyed models needed to bring this unit back to its Starting Strength.
+
+Uncontrolled Proliferation
+Each time an enemy INFANTRY unit is destroyed by an attack made by this unit, you can create a new unit of Necrotech Thralls that is an exact copy of this unit. Set up the new unit with all models within 6” of this unit and more than 3” from all enemy models. The new unit must be set up in Unit Coherency.
+
+Grave Guard
+
+Faction: Sylvania
+
+Unit identity: Elite ranged undead infantry.
+
+Grave Guard are created using a modified strain of the Necrotech Virus.
+
+Unlike Necrotech Thralls, they are specialized military formations equipped with advanced weapons and equipment.
+
+Their physical bodies remain relatively weak, but their military equipment and combat capabilities make them dangerous elite infantry.
+
+Current design direction:
+
+* Fixed squads of 10 models.
+* Advanced ranged weaponry.
+* High ballistic skill.
+* Better equipment and armour than mass-produced Necrotech Thralls.
+* Modified Necrotech Virus as a defining feature.
+
+The modified virus’s exact tabletop effect remains undecided.
+
+5. Shared Vyrkhan Military Assets
+
+Not everything in the undead military belongs exclusively to Sylvania.
+
+The following are broader Vyrkhan military assets:
+
+* Skeleton infantry: General-purpose ranged undead infantry, elite even at Battleline level.
+* Corpse Cart: Vyrkhan-wide unit.
+* Mortis Engine: Vyrkhan-wide unit.
+
+Zombies, by contrast, are uniquely associated with Sylvania.
+
+6. Other Sylvania Units to Develop
+
+The following unit families are intended for consideration using the modern Vampire Counts and Soulblight Gravelords rosters as inspiration:
+
+* Zombies and Necrotech creations.
+* Grave Guard.
+* Monsters and beasts.
+* Vampiric characters.
+* Undead commanders.
+
+Vampiric infantry will be revisited separately.
+
+Dragons are deliberately being left for later development.
+
+7. Design Principles
+
+Sylvania’s identity should be built around the following principles:
+
+1. Biotechnology and Necromancy: The combination of cloning science and Shyish powers defines Sylvania’s approach to undeath.
+2. Distinctive Undead: Zombies and other Necrotech creations are manufactured biological abominations, not simply reanimated corpses.
+3. Mass and Elite Forces: Sylvania fields both expendable self-replicating hordes and advanced elite formations.
+4. Monsters and Beasts: Engineered and necromantically sustained creatures form an important part of its military.
+5. Vampiric Aristocracy: The Von Carstiens and other vampire characters represent the ruling military elite.
+6. Shared Vyrkhan Identity: Sylvania remains part of the wider Vyrkhan Court, with some military assets shared across its kingdoms.
+
+The overall goal is to translate the recognizable identities and battlefield functions of Vampire Counts and Soulblight Gravelords into a coherent Warhammer 40,000 faction, while giving Sylvania its own technological and military character.

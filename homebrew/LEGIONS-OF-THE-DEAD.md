@@ -28,29 +28,29 @@ one doing everything.
 |---|---|---|---|---|
 | **Ossiarch Bonereapers** | Nagash's perfected constructs: an imperial institution that protects Nagash and the Great Black Pyramid, directs campaigns, administers and enforces; Mortisans build and repair | Elite core: few, very durable, slow constructs (drafted below) | Buffs and slow repairs (healing capped at 3 a phase) | Soul Dominion (the tithe) |
 | **Nehekhara** (Nehekharans) | Human dynasties of the Ghoul Stars, technologically advanced since the Age of Technology; living when Nagash arrives, transformed into his human undead | Disciplined undead legions with old high technology: skeleton infantry and chariots, priests and curses, animated statues | Rebuild the ranks | Resurrection |
-| **Vyrkhan Courts** | Vampire kingdoms of the Sangrathi, a xenos species (Vyrkhan is their people and civilization): Sylvania, Lahmia, Strigos, Mourkain and the Necrarch domains; aristocratic, blood and lineage | Vampire lords and their houses, necromancers and the raised dead (zombies, Grave Guard), bats and wolves, Black Knights; each kingdom a detachment | Blood and necromancy: vampires drink to heal, necromancers raise zombies | Resurrection |
-| **Dreadfleet** | Independent undead naval power, founded by a Vyrkhan granted vampirism who became Grand Admiral; draws on Nehekhara and the Vyrkhan Courts | Reserves, deep strike, deadships, broadside guns, sea-mist cover | Terror: kills spread fear | Soul Dominion or Grave |
+| **Vyrkhan Court** | The vampire civilization of the Sangrathi, a xenos species: the union of three kingdoms, Sylvania (largest; Von Carstiens; biotechnology and cloning, now Necrotech), Lahmia (intrigue and espionage) and Mourkain (oldest; religious fanatics; the archeotech Dragons), named for its founder Vyrkhan; also the Necrarchs (scholar-priest class, once a shadow government), the Strigoi (pirates and fanatics) and the Blood Dragons (Mourkain's order that masters the Dragons). Later lore: homebrew/LEGIONS-OF-THE-DEAD-LORE.md, "Vyrkhan Court: Latest Lore" and "Sylvania" | Each kingdom its own force. Sylvania first: self-replicating Necrotech zombies, Grave Guard, engineered beasts and monsters, Von Carstien vampires. Shared by the Court: Skeleton infantry, the Corpse Cart and the Mortis Engine | Blood and necromancy: vampires drink to heal, necromancers raise zombies | Resurrection |
+| **Dreadfleet** | Independent undead naval power, founded by a Vyrkhan granted vampirism who became Grand Admiral; draws on Nehekhara and the Vyrkhan Court | Reserves, deep strike, deadships, broadside guns, sea-mist cover | Terror: kills spread fear | Soul Dominion or Grave |
 | **Nighthaunt** | The spectral dead: manifestations of Shyish itself, not daemons; Shyish drains psychic energy and emotion and is anathema to daemons | Ghosts, wraiths, banshees: ethereal units that pass through terrain and models, hunt psykers and daemons | Souls drawn to the Nadir | Grave |
 | **Flesh-eater Courts** | A distinct undead power within Nagash's dominion | Ghoul hordes and flying monsters led by mad Abhorrant kings | Feeding: kills become attacks and healing | Grave |
 
 Proposed splits of units the old Vampire Counts shared with the others:
 
-- Flesh-eater Courts take Crypt Ghouls, Crypt Horrors, Crypt Flayers, the Varghulf, the Terrorgheist and the Zombie
-  Dragon (all Flesh-eater Courts in Age of Sigmar).
+- Flesh-eater Courts take Crypt Ghouls, Crypt Horrors, Crypt Flayers, the Varghulf and the Terrorgheist (all
+  Flesh-eater Courts in Age of Sigmar). Dragons are Mourkain's (the Vyrkhan Court lore), left for later.
 - Nighthaunt take every spirit: Spirit Hosts, Cairn Wraiths, Banshees and the Black Coach (spectral beings are Shyish
   itself in this lore).
-- Nehekhara keep the regular Skeleton Warriors; the Vyrkhan Courts' cheap troops are zombies, and their skeletons are
-  only the elite Grave Guard.
-- The Vyrkhan Courts keep vampires and Blood Knights, necromancers, zombies, Grave Guard, Vargheists, Fell Bats, Dire
-  Wolves, the Corpse Cart, the Coven Throne, the Mortis Engine and Black Knights.
+- Vyrkhan Court, shared by all three kingdoms: Skeleton infantry (general-purpose ranged infantry, elite even as
+  Battleline; undead Sangrathi thralls, not literal skeletons), the Corpse Cart and the Mortis Engine. Sylvania only:
+  zombies (Necrotech Thralls) and Grave Guard (a modified Necrotech Virus strain). Not yet placed: Blood Knights,
+  Black Knights, the Coven Throne, Vargheists, Fell Bats, Dire Wolves; vampire infantry comes later.
 - The Dreadfleet's Grand Admiral and captains are Vyrkhan vampires, but they belong to the Dreadfleet; elsewhere
-  "vampire character" means the Vyrkhan Courts.
+  "vampire character" means the Vyrkhan Court.
 
 Lore hooks worth a rule later: Shyish is anathema to daemons and drains psychic energy, so Dominion (or the
 Nighthaunt) could hurt DAEMON units and enemy psykers; the Great Black Pyramid anchors Shyish (a Fortification or an
 objective rule for Nagash).
 
-Name clashes to settle before these are built: Mortis Engine (Vyrkhan Courts) and the Ossiarch Mortis units;
+Name clashes to settle before these are built: Mortis Engine (Vyrkhan Court) and the Ossiarch Mortis units;
 Necropolis Stalkers (Ossiarch) and Necropolis Knights (Nehekhara); Immortis Guard (Ossiarch), Grave Guard (Vyrkhan
 Courts) and Tomb Guard (Nehekhara).
 
