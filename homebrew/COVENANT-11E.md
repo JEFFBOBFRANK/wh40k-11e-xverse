@@ -447,7 +447,9 @@ Doctrines cover them.
 
 The Revenant, Spectre, Raider-Skiff and Prowler Command Barge keep their infantry capacities. Since revision 91,
 each Jiralhanae Linebreaker model takes up 3 Transport Space (a full unit of 4 Linebreakers, a Pack Alpha and an
-Auxiliary takes 14); every other INFANTRY model takes 1.
+Auxiliary takes 14); every other INFANTRY model takes 1. Every transport counts Transport Space, so this applies to all
+of them; the Raider-Skiff's own "SANGHEILI or JIRALHANAE take 2" now adds "each Jiralhanae Linebreaker 3" (revision 92),
+and the Prowler Command Barge still cannot carry Linebreakers.
 
 ## Shipmaster and Fieldmaster (revision 21)
 
