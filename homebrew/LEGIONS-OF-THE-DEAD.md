@@ -18,6 +18,34 @@ Ossiarch units play like 10th-edition Custodes: few, elite, very durable models.
 
 Catalogue: "Xenos - Legions of the Dead (Homebrew)", beside the Covenant.
 
+## Subfactions (proposed roles, to be confirmed)
+
+The Legions of the Dead are five subfactions. Each owns one way of using Death's Harvest and suits one Edict, so
+mixing them stays interesting without one doing everything.
+
+| Subfaction | Source | Identity | Death's Harvest flavour | Edict that suits it |
+|---|---|---|---|---|
+| **Ossiarch** | Ossiarch Bonereapers | Elite bone war-machines: few models, very durable, slow (drafted below) | Buffs and slow repairs (healing capped at 3 a phase) | Soul Dominion |
+| **The Court** | Flesh-eater Courts | Ghoul hordes and flying monsters led by mad Abhorrant kings | Feeding: kills become attacks and healing | Grave |
+| **The Vyrkhan** | Vampire Counts | Vampire lords and necromancers with their raised dead: zombies, Grave Guard, ghosts, bats, wolves, Black Knights, Coven Throne, Mortis Engine | Necromancy: raise zombies, vampires drink to heal | Resurrection |
+| **Nehekarans** | Tomb Kings | Disciplined skeleton legions (archers, spears, chariots, horsemen), priests and curses, animated statues | Rebuild skeleton ranks | Resurrection |
+| **Dread Fleet** | Count Noctilus's fleet | Undead pirates: reserves, deep strike, deadships, cannons, sea-mist cover | Terror: kills spread fear | Soul Dominion or Grave |
+
+Proposed splits of the units the old Vampire Counts shared:
+
+- The Court takes everything Flesh-eater Courts has in Age of Sigmar: Crypt Ghouls, Crypt Horrors, Crypt Flayers, the
+  Varghulf, the Terrorgheist and the Zombie Dragon.
+- The Vyrkhan keep what only vampires do: vampires and Blood Knights, necromancers, zombies, Grave Guard, ghosts
+  (Spirit Hosts, Cairn Wraiths, Banshees, the Black Coach), Vargheists, Fell Bats, Dire Wolves, the Corpse Cart, the
+  Coven Throne, the Mortis Engine and Black Knights.
+- The Nehekarans keep the regular Skeleton Warriors; the Vyrkhan's cheap troops are zombies, and their skeletons are
+  only the elite Grave Guard.
+- Noctilus and his vampire captains stay in the Dread Fleet, so "vampire character" means the Vyrkhan elsewhere.
+
+Name clashes to settle before these are built: Mortis Engine (Vyrkhan) and the Ossiarch Mortis units; Necropolis
+Stalkers (Ossiarch) and Necropolis Knights (Nehekarans); Immortis Guard (Ossiarch), Grave Guard (Vyrkhan) and Tomb
+Guard (Nehekarans).
+
 ## Keywords
 
 - Faction keywords: LEGIONS OF THE DEAD on every datasheet; OSSIARCH as a second faction keyword on every Ossiarch
