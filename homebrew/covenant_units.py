@@ -93,18 +93,19 @@ UNITS = {
     "Sangheili Shipmaster": S(),
     "Sangheili Fieldmaster": S(),
     "Sangheili Blademaster": S(),
-    "Jiralhanae Chieftain": S(weapons=[], gear=["Chieftain Shield"], choices=[C("Weapons", [
-        "Spiker + Chieftain's War Blade", "Bolt Spiker + Chieftain's War Blade",
-        "Brute Shot + Chieftain's War Blade", "Skewer + Chieftain's War Blade", "Mangler + Chieftain's Gravity Hammer"],
-        costs={"Skewer + Chieftain's War Blade": 10, "Mangler + Chieftain's Gravity Hammer": 10})]),
+    # Primary and Secondary weapon picked independently, as the Emperor's Children Lord Exultant
+    "Jiralhanae Chieftain": S(weapons=[], gear=["Chieftain Shield"], choices=[
+        C("Primary weapon", ["Chieftain's War Blade", "Chieftain's Gravity Hammer"],
+          costs={"Chieftain's Gravity Hammer": 10}),
+        C("Secondary weapon", ["Spiker", "Bolt Spiker", "Brute Shot", "Skewer", "Mangler"], costs={"Skewer": 10})]),
     "Yig-Yar Corsair-Talon": S(),
-    "Yig-Yar Headtaker": S(weapons=["Plasma Pistol", YY_CCW], choices=[C("Precision weapon", [
+    "Yig-Yar Headtaker": S(weapons=["Plasma Pistol", YY_CCW], choices=[C("Primary weapon", [
         "Covenant Carbine", "Needle Rifle", "Particle Beam Rifle", "Stalker Rifle"])]),
     "T'vaoan Raider": S(),
     "Unggoy Deacon": S(),
     "Huragok Engineer": S(),
     "Yanme'e Hive Leader": S(weapons=["Hive Leader's Talons"], choices=[
-        C("Ranged weapon", ["Hive Leader's Plasma Rifle", "Needler"])]),
+        C("Primary weapon", ["Hive Leader's Plasma Rifle", "Needler"])]),
 
     # Battleline
     "Jiralhanae Assault Pack": U(

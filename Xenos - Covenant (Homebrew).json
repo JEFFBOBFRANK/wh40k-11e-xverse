@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 94,
+    "revision": 95,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -13302,7 +13302,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model is treated as a JIRALHANAE Sergeant for the purpose of issuing Jiralhanae Caste Doctrines to its own unit."
+                "$text": "This model is a JIRALHANAE Sergeant model for the purpose of issuing Caste Doctrines: each battle round, it can issue up to 2 Jiralhanae Caste Doctrines, each to its own unit or to one other friendly COVENANT INFANTRY unit within 6\" of it."
               }
             ]
           },
@@ -13331,6 +13331,48 @@
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
                 "$text": "This model can be attached to the following units:\n\n■ JIRALHANAE ASSAULT PACK\n■ JIRALHANAE LINEBREAKERS\n■ YIG-YAR MARAUDERS\n■ GRUNT CADRE"
+              }
+            ]
+          },
+          {
+            "id": "ff5e-22c9-3e66-3fae",
+            "name": "Relentless Charge",
+            "hidden": false,
+            "typeId": "15b2-0140-fd17-7025",
+            "typeName": "Caste Doctrines",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "2eac-1f1c-7490-94b9",
+                "$text": "At the start of your Charge phase, until the end of the phase, add 1 to charge rolls made for this unit."
+              }
+            ]
+          },
+          {
+            "id": "3f28-c380-737f-c2e1",
+            "name": "Savage Momentum",
+            "hidden": false,
+            "typeId": "15b2-0140-fd17-7025",
+            "typeName": "Caste Doctrines",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "2eac-1f1c-7490-94b9",
+                "$text": "At the start of the Fight phase, until the end of the phase, add 2 to the S characteristic of melee weapons equipped by models in this unit if this unit made a charge move this turn."
+              }
+            ]
+          },
+          {
+            "id": "59f8-2046-fbf6-7e05",
+            "name": "Unyielding Fury",
+            "hidden": false,
+            "typeId": "15b2-0140-fd17-7025",
+            "typeName": "Caste Doctrines",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "2eac-1f1c-7490-94b9",
+                "$text": "At the start of your opponent's Shooting phase or at the start of the Fight phase, until the end of the phase, subtract 1 from wound rolls for attacks that target this unit."
               }
             ]
           },
@@ -13410,63 +13452,19 @@
         ],
         "selectionEntryGroups": [
           {
-            "name": "Weapons",
-            "id": "1e4d-1328-8443-7494",
+            "name": "Primary weapon",
+            "id": "18dd-9783-bdba-2886",
             "hidden": false,
             "selectionEntries": [
               {
-                "name": "Spiker and Chieftain's War Blade",
-                "id": "89d9-3ece-c9c1-a7fb",
+                "name": "Chieftain's War Blade",
+                "id": "9b38-4ac2-90f4-c097",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "06aa-e15f-dd84-c972",
-                    "name": "Spiker",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "24\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Devastating Wounds"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "8bb5-a742-5fe8-4228",
+                    "id": "3564-528a-038c-3488",
                     "name": "Chieftain's War Blade",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -13512,7 +13510,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "bd3b-cccf-6d2b-6e02",
+                    "id": "8c60-d06e-604f-ba69",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -13523,21 +13521,14 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "3c4e-fae7-0ff2-00fb",
-                    "name": "Devastating Wounds",
-                    "targetId": "be1e-ac8e-1e2c-3528",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "fd35-109c-542f-472b",
+                    "id": "050e-2192-a35d-9836",
                     "name": "Lethal Hits",
                     "targetId": "d1d1-611e-5191-1095",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "83ab-3c0c-df1e-13f5",
+                    "id": "fce8-b115-cdba-aea0",
                     "name": "Cleave",
                     "targetId": "bf16-5d16-4725-f912",
                     "type": "rule",
@@ -13546,472 +13537,14 @@
                 ]
               },
               {
-                "name": "Bolt Spiker and Chieftain's War Blade",
-                "id": "a453-319e-dac9-cce9",
+                "name": "Chieftain's Gravity Hammer",
+                "id": "6506-09b2-7b3a-cb6f",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "80dc-38ca-32f1-7733",
-                    "name": "Bolt Spiker",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "24\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Devastating Wounds, Rapid Fire 3"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "c081-4bbc-553c-920f",
-                    "name": "Chieftain's War Blade",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Lethal Hits, Cleave 1"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "a24f-879a-ea2d-53fe",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "7788-f8ad-c5f5-4f87",
-                    "name": "Devastating Wounds",
-                    "targetId": "be1e-ac8e-1e2c-3528",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "d594-8140-366a-c14d",
-                    "name": "Lethal Hits",
-                    "targetId": "d1d1-611e-5191-1095",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "814b-146b-a197-32c6",
-                    "name": "Rapid Fire",
-                    "targetId": "c5c8-8b58-b8b6-7786",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "7620-917a-68d1-c636",
-                    "name": "Cleave",
-                    "targetId": "bf16-5d16-4725-f912",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Brute Shot and Chieftain's War Blade",
-                "id": "4f23-6761-440c-2267",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "bd1c-9aca-9c06-c94f",
-                    "name": "Brute Shot",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Blast, Ignores Cover"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "ead2-9106-9bf8-8128",
-                    "name": "Chieftain's War Blade",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Lethal Hits, Cleave 1"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "de39-2e16-1898-fda1",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "4b4a-4326-15b2-0f58",
-                    "name": "Blast",
-                    "targetId": "6c1f-1cf7-ff25-c99e",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "be66-1980-8e43-1cc9",
-                    "name": "Lethal Hits",
-                    "targetId": "d1d1-611e-5191-1095",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "7d72-6e28-7847-aef9",
-                    "name": "Ignores Cover",
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "bc4e-d0ae-1e56-6d1c",
-                    "name": "Cleave",
-                    "targetId": "bf16-5d16-4725-f912",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Skewer and Chieftain's War Blade",
-                "id": "695f-f894-a161-fc36",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "027f-9e8d-b5a0-e7bb",
-                    "name": "Skewer",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "48\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "12"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-4"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Devastating Wounds"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "3ae3-3a3f-8aba-01f4",
-                    "name": "Chieftain's War Blade",
-                    "hidden": false,
-                    "typeId": "8a40-4aaa-c780-9046",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "914c-b413-91e3-a132",
-                        "$text": "Melee"
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "2337-daa1-6682-b110",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "WS",
-                        "typeId": "95d1-95f-45b4-11d6",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "41a0-1301-112a-e2f2",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "3254-9fe6-d824-513e",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e",
-                        "$text": "Lethal Hits, Cleave 1"
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "e2ef-c4d3-ee7c-21e9",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "04c5-0f22-1361-bce6",
-                    "name": "Devastating Wounds",
-                    "targetId": "be1e-ac8e-1e2c-3528",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "d848-0582-f8c4-36f6",
-                    "name": "Lethal Hits",
-                    "targetId": "d1d1-611e-5191-1095",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "2d85-b6d1-6f39-d664",
-                    "name": "Cleave",
-                    "targetId": "bf16-5d16-4725-f912",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Mangler and Chieftain's Gravity Hammer",
-                "id": "3e2d-5cc7-fbe7-7bbc",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "81e8-3b08-00c5-5b03",
-                    "name": "Mangler",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "12\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "3+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "0"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Devastating Wounds, Close-Quarters"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "0045-f624-045b-4355",
+                    "id": "fee4-1736-1f81-7cf3",
                     "name": "Chieftain's Gravity Hammer",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -14057,7 +13590,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "e9cb-5bf9-15e0-c1a0",
+                    "id": "06a8-0fdf-96df-dee3",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -14075,28 +13608,21 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "2cb4-3edb-9d28-270b",
+                    "id": "fa50-08a7-1b18-ec7c",
                     "name": "Devastating Wounds",
                     "targetId": "be1e-ac8e-1e2c-3528",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "19c4-8fdb-82ba-9be5",
+                    "id": "f950-3e26-9c23-f8e0",
                     "name": "Cleave",
                     "targetId": "bf16-5d16-4725-f912",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "c368-ac45-1c55-a988",
-                    "name": "Close-quarters",
-                    "targetId": "5238-5ad4-52f7-6eb4",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "396d-adea-8cb3-a277",
+                    "id": "1d07-2e9e-b489-32b4",
                     "name": "Gravity Slam",
                     "targetId": "a2be-2f11-50f3-e77c",
                     "type": "rule",
@@ -14107,7 +13633,7 @@
             ],
             "constraints": [
               {
-                "id": "8d0c-a756-33cb-a129",
+                "id": "5ffb-29f9-affc-88cc",
                 "type": "min",
                 "value": 1,
                 "scope": "parent",
@@ -14116,7 +13642,7 @@
                 "includeChildSelections": false
               },
               {
-                "id": "0624-bd5c-a681-cd27",
+                "id": "44aa-04de-9e42-4f10",
                 "type": "max",
                 "value": 1,
                 "scope": "parent",
@@ -14125,7 +13651,428 @@
                 "includeChildSelections": false
               }
             ],
-            "defaultSelectionEntryId": "89d9-3ece-c9c1-a7fb"
+            "defaultSelectionEntryId": "9b38-4ac2-90f4-c097"
+          },
+          {
+            "name": "Secondary weapon",
+            "id": "4cab-4647-3ab0-d32d",
+            "hidden": false,
+            "selectionEntries": [
+              {
+                "name": "Spiker",
+                "id": "e5f7-e47b-49ef-6d7c",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "dea5-d25b-d427-4779",
+                    "name": "Spiker",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "24\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Devastating Wounds"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "b2b8-43a6-7206-22cc",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "8811-14be-cf07-2d62",
+                    "name": "Devastating Wounds",
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Bolt Spiker",
+                "id": "7297-7842-1f86-7c49",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "5bbb-0e82-0f32-7ed3",
+                    "name": "Bolt Spiker",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "24\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-1"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Devastating Wounds, Rapid Fire 3"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "cd9e-86b7-7caa-621a",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "7214-ea28-1019-3889",
+                    "name": "Devastating Wounds",
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "49fc-1927-f8e6-2663",
+                    "name": "Rapid Fire",
+                    "targetId": "c5c8-8b58-b8b6-7786",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Brute Shot",
+                "id": "b45a-f80e-8469-cad9",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "a388-90ed-91ec-9f92",
+                    "name": "Brute Shot",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "3"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "6"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-2"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "2"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Blast, Ignores Cover"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "ec1d-5183-0ef9-be2d",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "7a0f-7522-d819-1e0c",
+                    "name": "Blast",
+                    "targetId": "6c1f-1cf7-ff25-c99e",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "60ad-5fac-4a3a-c62f",
+                    "name": "Ignores Cover",
+                    "targetId": "4640-43e7-30b-215a",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Skewer",
+                "id": "1dd0-01a9-3317-d0b9",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "2308-3059-7868-461e",
+                    "name": "Skewer",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "48\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "12"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "-4"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "4"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Devastating Wounds"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "4787-4fd8-0fb8-c83c",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 10
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "53f4-20ae-79aa-f42b",
+                    "name": "Devastating Wounds",
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Mangler",
+                "id": "1306-a5c1-9775-3118",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "1cda-826f-eed9-39df",
+                    "name": "Mangler",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "typeId": "9896-9419-16a1-92fc",
+                        "$text": "12\""
+                      },
+                      {
+                        "name": "A",
+                        "typeId": "3bb-c35f-f54-fb08",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "BS",
+                        "typeId": "94d-8a98-cf90-183e",
+                        "$text": "3+"
+                      },
+                      {
+                        "name": "S",
+                        "typeId": "2229-f494-25db-c5d3",
+                        "$text": "5"
+                      },
+                      {
+                        "name": "AP",
+                        "typeId": "9ead-8a10-520-de15",
+                        "$text": "0"
+                      },
+                      {
+                        "name": "D",
+                        "typeId": "a354-c1c8-a745-f9e3",
+                        "$text": "1"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Devastating Wounds, Close-Quarters"
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9baf-1d9b-72b4-63eb",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "8c86-040f-c69d-3a48",
+                    "name": "Devastating Wounds",
+                    "targetId": "be1e-ac8e-1e2c-3528",
+                    "type": "rule",
+                    "hidden": false
+                  },
+                  {
+                    "id": "f94c-21a1-c135-2af9",
+                    "name": "Close-quarters",
+                    "targetId": "5238-5ad4-52f7-6eb4",
+                    "type": "rule",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "65cc-3bd1-0a9c-9503",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "111d-d693-50bb-cd4b",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "defaultSelectionEntryId": "e5f7-e47b-49ef-6d7c"
           },
           {
             "name": "Enhancements and Upgrades",
@@ -16177,19 +16124,19 @@
         ],
         "selectionEntryGroups": [
           {
-            "name": "Precision weapon",
-            "id": "4856-27ed-a483-5bdc",
+            "name": "Primary weapon",
+            "id": "8910-b566-628d-f71d",
             "hidden": false,
             "selectionEntries": [
               {
                 "name": "Covenant Carbine",
-                "id": "0443-4909-5928-dca0",
+                "id": "a7f4-f6b0-f9ee-0e36",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "7b43-9aba-de0c-f77c",
+                    "id": "51c7-2630-f68f-2747",
                     "name": "Covenant Carbine",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -16235,7 +16182,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "3f71-0905-524b-45e4",
+                    "id": "0d6c-ce24-35a3-bd09",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -16246,14 +16193,14 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "3980-ad68-b2aa-12b2",
+                    "id": "fbca-e65c-b236-1908",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "18ec-d2a6-e6a8-0ee3",
+                    "id": "7800-acda-a486-5e23",
                     "name": "Lethal Hits",
                     "targetId": "d1d1-611e-5191-1095",
                     "type": "rule",
@@ -16263,13 +16210,13 @@
               },
               {
                 "name": "Needle Rifle",
-                "id": "e41e-ec2a-1e78-11b1",
+                "id": "1c26-837d-7d3d-bb79",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "a4c5-e81c-62c3-b35b",
+                    "id": "a969-8ce5-e2d2-a682",
                     "name": "Needle Rifle",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -16315,7 +16262,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "01de-e582-2a18-3213",
+                    "id": "5720-78eb-e0c8-a68a",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -16326,21 +16273,21 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "0f23-e210-e7b2-cdf0",
+                    "id": "5234-9a56-46d0-a7a9",
                     "name": "Anti",
                     "targetId": "4111-82e3-9444-e942",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "8a61-3fe2-02c4-50dd",
+                    "id": "4c49-8cec-755a-959b",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "ac0d-c25d-2a64-9d2e",
+                    "id": "51b2-5c46-93b9-8584",
                     "name": "Supercombine",
                     "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
@@ -16350,13 +16297,13 @@
               },
               {
                 "name": "Particle Beam Rifle",
-                "id": "2745-379e-4d4b-5dd1",
+                "id": "256c-05f7-8c1c-d600",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "5463-f6dd-5509-ef80",
+                    "id": "4655-c1e9-946e-3faa",
                     "name": "Particle Beam Rifle",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -16402,7 +16349,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "98d5-1b19-f734-8b27",
+                    "id": "db3e-e297-889b-85a2",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -16413,21 +16360,21 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "38d2-ea43-1979-88e5",
+                    "id": "91f0-53da-5e43-ad50",
                     "name": "Sustained Hits",
                     "targetId": "1897-c22c-9597-12b1",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "3e8e-05a9-8c9a-d188",
+                    "id": "49c2-fb31-2905-2282",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "0ec4-1702-0f38-0e1a",
+                    "id": "c0f2-44b6-f584-a59a",
                     "name": "Conversion",
                     "targetId": "8d7f-7dc8-effc-fbf8",
                     "type": "rule",
@@ -16437,13 +16384,13 @@
               },
               {
                 "name": "Stalker Rifle",
-                "id": "9168-7735-4bd9-bcf5",
+                "id": "d9e3-048c-8135-af88",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "ad94-321a-a413-0627",
+                    "id": "6d4a-2d86-01df-b8e3",
                     "name": "Stalker Rifle",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -16489,7 +16436,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "4ef9-dc54-6ac2-7998",
+                    "id": "27c2-b2e1-b743-89f1",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -16500,7 +16447,7 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "f23e-801a-ed33-0ebc",
+                    "id": "faff-4209-d69a-16ef",
                     "name": "Precision",
                     "targetId": "9143-31ae-e0a6-6007",
                     "type": "rule",
@@ -16511,7 +16458,7 @@
             ],
             "constraints": [
               {
-                "id": "9d05-06fb-452a-5395",
+                "id": "4434-e4da-7f0b-b86b",
                 "type": "min",
                 "value": 1,
                 "scope": "parent",
@@ -16520,7 +16467,7 @@
                 "includeChildSelections": false
               },
               {
-                "id": "c69b-d317-2665-f64f",
+                "id": "f18f-aff3-6d04-6d45",
                 "type": "max",
                 "value": 1,
                 "scope": "parent",
@@ -16529,7 +16476,7 @@
                 "includeChildSelections": false
               }
             ],
-            "defaultSelectionEntryId": "0443-4909-5928-dca0"
+            "defaultSelectionEntryId": "a7f4-f6b0-f9ee-0e36"
           },
           {
             "name": "Enhancements and Upgrades",
@@ -19952,19 +19899,19 @@
         ],
         "selectionEntryGroups": [
           {
-            "name": "Ranged weapon",
-            "id": "4a9f-8478-7ae3-7aa4",
+            "name": "Primary weapon",
+            "id": "ff0f-e96c-b268-6cd2",
             "hidden": false,
             "selectionEntries": [
               {
                 "name": "Hive Leader's Plasma Rifle",
-                "id": "4e72-8e71-05d5-5d98",
+                "id": "e8ef-f13c-f376-6385",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "829f-ded7-963b-d20a",
+                    "id": "e189-9c8b-010e-edc9",
                     "name": "Hive Leader's Plasma Rifle",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -20010,7 +19957,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "ea3b-028f-2a12-7749",
+                    "id": "838c-eea1-2f6e-9c75",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -20021,21 +19968,21 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "9225-6aa8-e273-4a4d",
+                    "id": "d7b6-3ae5-1704-4f2b",
                     "name": "Assault",
                     "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "959b-b2e1-bc36-43c4",
+                    "id": "d17b-d350-43eb-6dad",
                     "name": "Close-quarters",
                     "targetId": "5238-5ad4-52f7-6eb4",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "05b1-ccbc-bc67-4f2e",
+                    "id": "7bed-e15a-6789-82c3",
                     "name": "Plasma",
                     "targetId": "96fc-ca3e-b5fb-a002",
                     "type": "rule",
@@ -20045,13 +19992,13 @@
               },
               {
                 "name": "Needler",
-                "id": "e2cd-c328-a613-120e",
+                "id": "eaef-f97d-4a58-c2ae",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "194e-8a3c-b763-f051",
+                    "id": "6f6f-b6f7-b67e-5c6d",
                     "name": "Needler",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -20097,7 +20044,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "41ce-71ba-e15f-36e4",
+                    "id": "dcc1-ae4a-2939-863c",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -20108,28 +20055,28 @@
                 ],
                 "infoLinks": [
                   {
-                    "id": "721f-39c8-24d1-ad40",
+                    "id": "8b6e-e6a4-ac45-2227",
                     "name": "Assault",
                     "targetId": "fc8a-8c24-bae9-cc1c",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "ded9-584e-b5fc-8ba8",
+                    "id": "667c-bd5c-a73b-6485",
                     "name": "Anti",
                     "targetId": "4111-82e3-9444-e942",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "439a-2dac-e76c-be8a",
+                    "id": "2f67-c86c-626f-08d8",
                     "name": "Ignores Cover",
                     "targetId": "4640-43e7-30b-215a",
                     "type": "rule",
                     "hidden": false
                   },
                   {
-                    "id": "ea76-0ae4-2603-b57c",
+                    "id": "12a9-9a07-4c22-5b1f",
                     "name": "Supercombine",
                     "targetId": "0b56-995d-14f8-c61c",
                     "type": "rule",
@@ -20140,7 +20087,7 @@
             ],
             "constraints": [
               {
-                "id": "2bab-b98e-c5e3-fdaf",
+                "id": "51e9-9afc-c974-1c31",
                 "type": "min",
                 "value": 1,
                 "scope": "parent",
@@ -20149,7 +20096,7 @@
                 "includeChildSelections": false
               },
               {
-                "id": "bf6c-12f2-aa67-5d51",
+                "id": "6d3a-bef7-29fb-f34b",
                 "type": "max",
                 "value": 1,
                 "scope": "parent",
@@ -20158,7 +20105,7 @@
                 "includeChildSelections": false
               }
             ],
-            "defaultSelectionEntryId": "4e72-8e71-05d5-5d98"
+            "defaultSelectionEntryId": "e8ef-f13c-f376-6385"
           },
           {
             "name": "Enhancements and Upgrades",

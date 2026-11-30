@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 94
+REVISION = 95
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -41,7 +41,7 @@ SERGEANT_DOCTRINES = {"Sangheili Ultra": ["Sangheili Doctrines"],
                       "Jiralhanae Pack Alpha": ["Jiralhanae Doctrines"], "Yig-Yar Talon": ["Yig-Yar Doctrines"],
                       "Unggoy Ultra": ["Unggoy Doctrines"], "Yanme'e Major": ["Yanme'e Doctrines"]}
 # Characters that issue Caste Doctrines as a Sergeant show those Doctrines in their own box too.
-CHARACTER_DOCTRINES = {"Yanme'e Hive Leader": ["Yanme'e Doctrines"]}
+CHARACTER_DOCTRINES = {"Yanme'e Hive Leader": ["Yanme'e Doctrines"], "Jiralhanae Chieftain": ["Jiralhanae Doctrines"]}
 WEAPON_RULES = {"Supercombine": r"\bSupercombine\b", "Plasma": r"\bPlasma \((?:D|AP)[\dD+]+\)",
                 "Conversion": r"\bConversion\b", "Gravity Slam": r"\bGravity Slam\b", "Siegebreaker": r"\bSiegebreaker\b"}
 # Commanders with Chosen of the Hierarchs (+1CP each battle round while your Warlord), as EC's Sublime Strategist.

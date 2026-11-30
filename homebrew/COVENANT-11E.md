@@ -87,6 +87,14 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   Hunting Talon) affects the unit the Doctrines are issued to.
 - **[CLOSE-QUARTERS]** (revision 77): every weapon that had [PISTOL] has [CLOSE-QUARTERS] instead (11e treats them as
   identical) and links the game system's Close-quarters rule.
+- **Character weapon choices** (revision 95), as the Emperor's Children Lord Exultant: the Jiralhanae Chieftain picks
+  a Primary weapon (Chieftain's War Blade, or Chieftain's Gravity Hammer +10) and a Secondary weapon (Spiker, Bolt
+  Spiker, Brute Shot, Mangler, or Skewer +10) independently, instead of fixed packages; the Yig-Yar Headtaker's
+  precision rifle and the Yanme'e Hive Leader's gun are their Primary weapon. The Pack Alpha and Jiralhanae Auxiliary
+  keep their Brute Shot and Spiker pairings.
+- **Caste Doctrine Master** (Jiralhanae Chieftain, revision 95) now reads as a full Jiralhanae Sergeant: each battle
+  round it issues up to 2 Jiralhanae Caste Doctrines, each to its own unit or to another friendly COVENANT INFANTRY unit
+  within 6" (it used to say "to its own unit"). Its datasheet shows the Jiralhanae Doctrines, as the Hive Leader's does.
 - **Unbroken Discipline** (Sangheili Warhost, Shields of the Sangheili; revision 94): with Sangheili Sergeants issuing
   3 Doctrines a round under the army rule, Doctrines no longer last the turn. Instead, while a unit is affected by a
   Doctrine from a SANGHEILI Sergeant, its attacks against your Worthy Foe re-roll hit rolls of 1.
