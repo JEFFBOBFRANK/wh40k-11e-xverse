@@ -139,14 +139,14 @@ UNITS = {
             V("Yanme'e Drone with Plasma Rifle", ["Plasma Rifle", "Drone Claws"], per=5, count=1, key="special")])],
         sizes=[5, 10, 15], prices=[40, 80, 120], exact=False, sergeants=["Yanme'e Major"]),
     "Yanme'e Raider Swarm": U(
-        [M("Yanme'e Raider", (5, 10), ["Plasma Pistol", "Raider Claws"])], sizes=[5, 10], prices=[55, 110], exact=False,
+        [M("Yanme'e Raider", (5, 10), ["Plasma Pistol", "Raider Claws"])], sizes=[5, 10], prices=[60, 120], exact=False,
         sergeants=["Yanme'e Major"]),
     "Yanme'e Strike Swarm": U(
         [M("Yanme'e Striker", (5, 10), ["Plasma Rifle", "Drone Claws"], variants=[
             V("Yanme'e Striker with Needler", ["Needler", "Drone Claws"], per=5, count=2)])],
-        sizes=[5, 10], prices=[55, 110], exact=False, sergeants=["Yanme'e Major"]),
+        sizes=[5, 10], prices=[65, 130], exact=False, sergeants=["Yanme'e Major"]),
     "Yanme'e Bombardier Swarm": U(
-        [M("Yanme'e Bombardier", (5, 10), ["Drone Grenade Launcher", "Drone Claws"])], sizes=[5, 10], prices=[55, 110],
+        [M("Yanme'e Bombardier", (5, 10), ["Drone Grenade Launcher", "Drone Claws"])], sizes=[5, 10], prices=[80, 135],
         exact=False, sergeants=["Yanme'e Major"]),
 
     # Infantry
