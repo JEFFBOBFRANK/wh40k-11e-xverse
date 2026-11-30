@@ -190,7 +190,7 @@ other units; where the species has Sergeants, that rule changes how they issue D
 
 | DP | Detachment | Disposition | Core of the rules |
 |---|---|---|---|
-| 3 | The Great Journey | Take and Hold | Fanatical Doctrines from SAN'SHYUUM; GRUNT units shoot and charge after advancing |
+| 3 | The Great Journey | Take and Hold or Purge the Foe | Purge the Foe added in revision 97. Fanatical Doctrines from SAN'SHYUUM; GRUNT units shoot and charge after advancing |
 | 2 | Fleetborne Invasion | Take and Hold | Assault Disembark from Spirits, Phantoms and Liches; +1 OC near a vessel; Glassing Beam Stratagem (2CP, once per battle, a Shipmaster calls it: 3D6 mortal wounds on a 3+, revision 22) |
 | 2 | Sangheili Warhost | Priority Assets | Worthy Foe (+1 to wound); SANGHEILI Doctrines last the turn |
 | 2 | Jiralhanae Warpack | Purge the Foe | +1 A after a charge; JIRALHANAE Sergeants issue a Doctrine in each player's turn |
@@ -225,7 +225,7 @@ Spearhead, Grunt Levy, Drone Hive Swarm, Bonded Colony, Engineer Reclamation Det
 detachment has a rule for its unit keyword and one for its species keyword, which also reaches that species'
 Sergeants and Auxiliaries in other units, including a change to how that species' Sergeants issue Doctrines.
 
-- **The Great Journey (3DP, GRUNT, Take and Hold).** Fanatical Doctrines: once per turn each SAN'SHYUUM model gives
+- **The Great Journey (3DP, GRUNT, Take and Hold; Purge the Foe added in revision 97).** Fanatical Doctrines: once per turn each SAN'SHYUUM model gives
   one COVENANT INFANTRY unit within 6" a Fanatical Doctrine until the end of the turn (Shielded by Faith 4+
   invulnerable save, Claim the Sacred Path +2 OC, Wrath of the Prophets [SUSTAINED HITS 1]; Armour of the Faithful
   is gone). Fevered Pilgrimage: GRUNT units can shoot and charge after advancing. Devoted: UNGGOY Sergeants issue a
