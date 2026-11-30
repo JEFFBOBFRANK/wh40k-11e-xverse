@@ -194,7 +194,7 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 2 | Fleetborne Invasion | Take and Hold | Assault Disembark from Spirits, Phantoms and Liches; +1 OC near a vessel; Glassing Beam Stratagem (2CP, once per battle, a Shipmaster calls it: 2D6 mortal wounds on a 3+; 3D6 until revision 98). Covering Fire cut in revision 98, leaving six Stratagems |
 | 2 | Sangheili Warhost | Priority Assets | Worthy Foe (+1 to wound); SANGHEILI Doctrines last the turn |
 | 2 | Jiralhanae Warpack | Purge the Foe | +1 A after a charge; JIRALHANAE Sergeants issue a Doctrine in each player's turn |
-| 2 | Covenant Expeditionary Force | Priority Assets or Purge the Foe | 2DP since revision 66. Chain of Command (revision 66): Sergeants can also issue Caste Doctrines to VEHICLE and MOUNTED units within 6" (its old 3/2 Doctrines to units within 6" is now the army rule); units within 6" of a friendly unit with another designation (ELITE, BRUTE... or VEHICLE) re-roll hit rolls of 1 |
+| 2 | Covenant Expeditionary Force | Priority Assets | 2DP since revision 66; one disposition since revision 99 (Purge the Foe dropped). Chain of Command (revision 66): Sergeants can also issue Caste Doctrines to VEHICLE and MOUNTED units within 6" (its old 3/2 Doctrines to units within 6" is now the army rule); units within 6" of a friendly unit with another designation (ELITE, BRUTE... or VEHICLE) re-roll hit rolls of 1 |
 | 2 | Armored Spearhead | Purge the Foe | VEHICLE Plasma weapons score critical hits on 5+; shoot after advancing or falling back; +1 SP regeneration |
 | 2 | Swords of Sanghelios | Take and Hold | No JIRALHANAE or SAN'SHYUUM models. Revision 98: ELITE re-roll hit rolls against units within range of an objective; SANGHEILI Sergeants issue Doctrines to GRUNT units within 12"; a GRUNT unit under a Sangheili Doctrine gets +1 OC and re-rolls hit rolls of 1 |
 | 1 | Yig-Yar Hunting Talon | Reconnaissance | JACKAL re-roll hit rolls against units below starting strength; Talons issue two Doctrines at once |
@@ -209,6 +209,8 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- Force Dispositions follow the DP (revision 99): a 1DP or 2DP detachment has one, a 3DP detachment two. The
+  validator checks it, so a detachment whose DP changes must have its dispositions changed with it.
 - Swords of Sanghelios: once it is chosen, New Recruit hides every JIRALHANAE and SAN'SHYUUM unit, and the Jiralhanae
   Pack Alpha and Jiralhanae Auxiliary options in other units (revision 96; before, they were offered and showed an
   error). One already in the army before the detachment was chosen still shows the error.

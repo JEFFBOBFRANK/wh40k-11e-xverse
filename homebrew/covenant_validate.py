@@ -173,8 +173,11 @@ def main():
             continue
         check(o["costs"][0]["value"] == d["dp"], f"{d['name']}: DP")
         cats = {c["name"] for c in o["categoryLinks"]}
-        for disp in (d["disposition"] if isinstance(d["disposition"], list) else [d["disposition"]]):
+        disps = d["disposition"] if isinstance(d["disposition"], list) else [d["disposition"]]
+        for disp in disps:
             check(disp in cats, f"{d['name']}: disposition {disp} missing")
+        # standard: 1DP and 2DP detachments have one Force Disposition, 3DP detachments two
+        check(len(disps) == (2 if d["dp"] == 3 else 1), f"{d['name']}: {d['dp']}DP with {len(disps)} dispositions")
         if d["unique"]:
             check(f"Unique: {d['unique'].upper()}" in cats, f"{d['name']}: unique tag missing")
         check({r["name"] for r in o["rules"]} == {r["name"] for r in d["rules"]}, f"{d['name']}: rules differ")
