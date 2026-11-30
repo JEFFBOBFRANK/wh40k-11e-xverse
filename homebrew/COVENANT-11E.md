@@ -87,6 +87,9 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   Hunting Talon) affects the unit the Doctrines are issued to.
 - **[CLOSE-QUARTERS]** (revision 77): every weapon that had [PISTOL] has [CLOSE-QUARTERS] instead (11e treats them as
   identical) and links the game system's Close-quarters rule.
+- **Unbroken Discipline** (Sangheili Warhost, Shields of the Sangheili; revision 94): with Sangheili Sergeants issuing
+  3 Doctrines a round under the army rule, Doctrines no longer last the turn. Instead, while a unit is affected by a
+  Doctrine from a SANGHEILI Sergeant, its attacks against your Worthy Foe re-roll hit rolls of 1.
 - **Enhancements on the datasheet** (revision 93): while a stat-changing Enhancement or Upgrade is taken, the unit's
   datasheet in New Recruit shows the changed values: Stabilised Platform, Brood of the Queen and Elder Colony (+1 A),
   Blade of the Kaidon (+1 A, [PRECISION]), Blade of Sanghelios (+1 S and D), Ace Pilot (+1 BS), Consecrated War
