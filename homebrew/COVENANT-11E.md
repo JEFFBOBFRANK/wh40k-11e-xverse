@@ -191,16 +191,16 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | DP | Detachment | Disposition | Core of the rules |
 |---|---|---|---|
 | 3 | The Great Journey | Take and Hold or Purge the Foe | Purge the Foe added in revision 97. Fanatical Doctrines from SAN'SHYUUM; GRUNT units shoot and charge after advancing |
-| 2 | Fleetborne Invasion | Take and Hold | Assault Disembark from Spirits, Phantoms and Liches; +1 OC near a vessel; Glassing Beam Stratagem (2CP, once per battle, a Shipmaster calls it: 3D6 mortal wounds on a 3+, revision 22) |
+| 2 | Fleetborne Invasion | Take and Hold | Assault Disembark from Spirits, Phantoms and Liches; +1 OC near a vessel; Glassing Beam Stratagem (2CP, once per battle, a Shipmaster calls it: 2D6 mortal wounds on a 3+; 3D6 until revision 98). Covering Fire cut in revision 98, leaving six Stratagems |
 | 2 | Sangheili Warhost | Priority Assets | Worthy Foe (+1 to wound); SANGHEILI Doctrines last the turn |
 | 2 | Jiralhanae Warpack | Purge the Foe | +1 A after a charge; JIRALHANAE Sergeants issue a Doctrine in each player's turn |
 | 2 | Covenant Expeditionary Force | Priority Assets or Purge the Foe | 2DP since revision 66. Chain of Command (revision 66): Sergeants can also issue Caste Doctrines to VEHICLE and MOUNTED units within 6" (its old 3/2 Doctrines to units within 6" is now the army rule); units within 6" of a friendly unit with another designation (ELITE, BRUTE... or VEHICLE) re-roll hit rolls of 1 |
 | 2 | Armored Spearhead | Purge the Foe | VEHICLE Plasma weapons score critical hits on 5+; shoot after advancing or falling back; +1 SP regeneration |
-| 2 | Swords of Sanghelios | Take and Hold | No JIRALHANAE or SAN'SHYUUM models; ELITE re-roll hit and wound rolls of 1; GRUNT near ELITE re-roll hit rolls of 1, +1 OC |
+| 2 | Swords of Sanghelios | Take and Hold | No JIRALHANAE or SAN'SHYUUM models. Revision 98: ELITE re-roll hit rolls against units within range of an objective; SANGHEILI Sergeants issue Doctrines to GRUNT units within 12"; a GRUNT unit under a Sangheili Doctrine gets +1 OC and re-rolls hit rolls of 1 |
 | 1 | Yig-Yar Hunting Talon | Reconnaissance | JACKAL re-roll hit rolls against units below starting strength; Talons issue two Doctrines at once |
 | 1 | Drone Hive Swarm | Reconnaissance | DRONE units shoot and charge after advancing or falling back; a Major's Doctrine also reaches another DRONE unit |
 | 1 | Bonded Colony | Priority Assets | HUNTER models regain D3 wounds each Command phase; MGALEKGOLO re-roll wound rolls of 1 against VEHICLES and MONSTERS |
-| 1 | Engineer Reclamation Detail | Take and Hold | Repair and Refit restores infantry shields; +1 SP regeneration within 3" of a HURAGOK |
+| 1 | Engineer Reclamation Detail | Take and Hold | Revision 98: every COVENANT unit regains +1 SP when it regenerates shields (+2 within 6" of a HURAGOK); Repair and Refit can restore D3+1 SP to a shielded unit within 6" |
 | 1 | Grunt Levy | Take and Hold | +1 A for GRUNT units of 10+ models; Unggoy Sergeants' Doctrines reach GRUNT units within 6" |
 | 1 | Siege Engines | Disruption | WALKERS shoot after advancing (no charge since revision 70), cross terrain up to 4", [IGNORES COVER] |
 | 1 | Engines of Purification | Purge the Foe | TITANIC models ignore the Damaged penalty and re-roll hit rolls of 1; +D3 SP regeneration |

@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 97,
+    "revision": 98,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -1134,13 +1134,13 @@
                     "name": "Freed from the Lie",
                     "id": "b2b5-e7f5-7301-ffff",
                     "hidden": false,
-                    "description": "\n\nEach time a model in an ELITE unit from your army makes an attack, re-roll a hit roll of 1 and re-roll a wound roll of 1."
+                    "description": "\n\nEach time a model in an ELITE unit from your army makes an attack that targets an enemy unit within range of an objective marker, you can re-roll the hit roll."
                   },
                   {
                     "name": "Brothers in Arms",
                     "id": "8af2-2f63-20fe-7821",
                     "hidden": false,
-                    "description": "\n\nWhile a GRUNT unit from your army is within 6\" of an ELITE unit from your army, each time a model in that GRUNT unit makes an attack, re-roll a hit roll of 1, and add 1 to the OC characteristic of models in that GRUNT unit."
+                    "description": "\n\nSANGHEILI Sergeant models from your army can issue Caste Doctrines to friendly GRUNT units within 12\" of them, instead of 6\". While a GRUNT unit from your army is affected by a Sangheili Doctrine, add 1 to the OC characteristic of models in that unit, and each time a model in that unit makes an attack, re-roll a hit roll of 1."
                   }
                 ],
                 "categoryLinks": [
@@ -1308,7 +1308,7 @@
                     "name": "Mending the Fleet",
                     "id": "68ca-50ce-ea8d-f314",
                     "hidden": false,
-                    "description": "​<br><br>**ENGINEER units:**<br>Each time an ENGINEER model from your army uses Repair and Refit, it can select a friendly COVENANT unit with Shields within 3\" of it instead of a VEHICLE or FORTIFICATION model. That unit regains D3+1 lost SP.\n\n**HURAGOK models:**<br>While a friendly COVENANT unit is within 3\" of one or more HURAGOK models from your army, each time it resolves Regenerating Shields, it regains 1 additional lost SP."
+                    "description": "​<br><br>**Shield Harmonics:**<br>Each time a COVENANT unit from your army resolves Regenerating Shields, it regains 1 additional lost SP, or 2 additional lost SP if it is within 6\" of one or more HURAGOK models from your army.\n\n**Field Repairs:**<br>Each time a HURAGOK model from your army uses Repair and Refit, it can select a friendly COVENANT unit with Shields within 6\" of it instead of a VEHICLE or FORTIFICATION model. That unit regains D3+1 lost SP."
                   }
                 ],
                 "categoryLinks": [
@@ -2227,31 +2227,6 @@
             "name": "Fleetborne Invasion — Danger Close / 1 CP",
             "id": "84b1-607a-c58f-62b2",
             "targetId": "a7d4-5c42-ceed-7374",
-            "type": "rule",
-            "hidden": true,
-            "modifiers": [
-              {
-                "field": "hidden",
-                "value": false,
-                "type": "set",
-                "conditions": [
-                  {
-                    "childId": "2335-cecb-78db-38cf",
-                    "field": "selections",
-                    "scope": "force",
-                    "type": "atLeast",
-                    "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Fleetborne Invasion — Covering Fire / 1 CP",
-            "id": "cd1c-a742-a725-ce62",
-            "targetId": "2deb-5fc2-58cd-75bb",
             "type": "rule",
             "hidden": true,
             "modifiers": [
@@ -89380,12 +89355,6 @@
         "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Your Movement phase, just before a unit from your army disembarks from an Invasion Vessel.\n\n**Target**<br>That unit.\n\n**Effect**<br>When your unit disembarks, it can be set up more than 3\" horizontally from all enemy units, instead of more than 6\"."
       },
       {
-        "name": "Fleetborne Invasion — Covering Fire / 1 CP",
-        "id": "2deb-5fc2-58cd-75bb",
-        "hidden": false,
-        "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Your Movement phase, just after one or more units from your army disembark from an Invasion Vessel.\n\n**Target**<br>That Invasion Vessel.\n\n**Effect**<br>Until the start of your next turn, your Invasion Vessel can be targeted with the Fire Overwatch Stratagem for 0CP."
-      },
-      {
         "name": "Fleetborne Invasion — Strafing Run / 1 CP",
         "id": "9143-18c4-c979-fdda",
         "hidden": false,
@@ -89413,7 +89382,7 @@
         "name": "Fleetborne Invasion — Glassing Beam / 2 CP",
         "id": "834a-3f9b-a6ab-d29b",
         "hidden": false,
-        "description": "\n\n*Battle Tactic Stratagem*\n\n**When**<br>Your Shooting phase.\n\n**Target**<br>One Sangheili Shipmaster model from your army.\n\n**Effect**<br>Your fleet answers the Shipmaster's call. Select one enemy unit within 48\" of and visible to your model, then roll one D6. On a 3+, that enemy unit suffers 3D6 mortal wounds.\n\n**Restrictions**<br>You can only use this Stratagem once per battle."
+        "description": "\n\n*Battle Tactic Stratagem*\n\n**When**<br>Your Shooting phase.\n\n**Target**<br>One Sangheili Shipmaster model from your army.\n\n**Effect**<br>Your fleet answers the Shipmaster's call. Select one enemy unit within 48\" of and visible to your model, then roll one D6. On a 3+, that enemy unit suffers 2D6 mortal wounds.\n\n**Restrictions**<br>You can only use this Stratagem once per battle."
       },
       {
         "name": "Sangheili Warhost — The Killing Stroke / 1 CP",

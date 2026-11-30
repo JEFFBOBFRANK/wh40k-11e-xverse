@@ -193,15 +193,6 @@
     "restrictions": null
    },
    {
-    "name": "Covering Fire",
-    "cp": 1,
-    "type": "Strategic Ploy Stratagem",
-    "when": "Your Movement phase, just after one or more units from your army disembark from an Invasion Vessel.",
-    "target": "That Invasion Vessel.",
-    "effect": "Until the start of your next turn, your Invasion Vessel can be targeted with the Fire Overwatch Stratagem for 0CP.",
-    "restrictions": null
-   },
-   {
     "name": "Strafing Run",
     "cp": 1,
     "type": "Battle Tactic Stratagem",
@@ -239,7 +230,7 @@
     "type": "Battle Tactic Stratagem",
     "when": "Your Shooting phase.",
     "target": "One Sangheili Shipmaster model from your army.",
-    "effect": "Your fleet answers the Shipmaster's call. Select one enemy unit within 48\" of and visible to your model, then roll one D6. On a 3+, that enemy unit suffers 3D6 mortal wounds.",
+    "effect": "Your fleet answers the Shipmaster's call. Select one enemy unit within 48\" of and visible to your model, then roll one D6. On a 3+, that enemy unit suffers 2D6 mortal wounds.",
     "restriction": "You can only use this Stratagem once per battle."
    }
   ],
@@ -725,13 +716,13 @@
    {
     "name": "Freed from the Lie",
     "text": [
-     "Each time a model in an ELITE unit from your army makes an attack, re-roll a hit roll of 1 and re-roll a wound roll of 1."
+     "Each time a model in an ELITE unit from your army makes an attack that targets an enemy unit within range of an objective marker, you can re-roll the hit roll."
     ]
    },
    {
     "name": "Brothers in Arms",
     "text": [
-     "While a GRUNT unit from your army is within 6\" of an ELITE unit from your army, each time a model in that GRUNT unit makes an attack, re-roll a hit roll of 1, and add 1 to the OC characteristic of models in that GRUNT unit."
+     "SANGHEILI Sergeant models from your army can issue Caste Doctrines to friendly GRUNT units within 12\" of them, instead of 6\". While a GRUNT unit from your army is affected by a Sangheili Doctrine, add 1 to the OC characteristic of models in that unit, and each time a model in that unit makes an attack, re-roll a hit roll of 1."
     ]
    }
   ],
@@ -1038,8 +1029,8 @@
    {
     "name": "Mending the Fleet",
     "text": [
-     "**ENGINEER units:** Each time an ENGINEER model from your army uses Repair and Refit, it can select a friendly COVENANT unit with Shields within 3\" of it instead of a VEHICLE or FORTIFICATION model. That unit regains D3+1 lost SP.",
-     "**HURAGOK models:** While a friendly COVENANT unit is within 3\" of one or more HURAGOK models from your army, each time it resolves Regenerating Shields, it regains 1 additional lost SP."
+     "**Shield Harmonics:** Each time a COVENANT unit from your army resolves Regenerating Shields, it regains 1 additional lost SP, or 2 additional lost SP if it is within 6\" of one or more HURAGOK models from your army.",
+     "**Field Repairs:** Each time a HURAGOK model from your army uses Repair and Refit, it can select a friendly COVENANT unit with Shields within 6\" of it instead of a VEHICLE or FORTIFICATION model. That unit regains D3+1 lost SP."
     ]
    }
   ],
