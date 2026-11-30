@@ -87,6 +87,14 @@ printed in the codex. The layout follows the Emperor's Children and Skaven catal
   Hunting Talon) affects the unit the Doctrines are issued to.
 - **[CLOSE-QUARTERS]** (revision 77): every weapon that had [PISTOL] has [CLOSE-QUARTERS] instead (11e treats them as
   identical) and links the game system's Close-quarters rule.
+- **Enhancements on the datasheet** (revision 93): while a stat-changing Enhancement or Upgrade is taken, the unit's
+  datasheet in New Recruit shows the changed values: Stabilised Platform, Brood of the Queen and Elder Colony (+1 A),
+  Blade of the Kaidon (+1 A, [PRECISION]), Blade of Sanghelios (+1 S and D), Ace Pilot (+1 BS), Consecrated War
+  Harnesses (Unggoy Sv and Ld), Veteran Riders (+1 OC), Boosted Thrusters (+2" M), Ancestral Armour and Gravity Throne
+  Shield (InSv 4+ and SP), Overcharged Shield Emitters and Shield Amplifier Array (SP). Changes that depend on the
+  battle (Berserker's Rage while wounded; Trophy Standard and Rallying Sermon for the unit led) stay as text, and a
+  Sergeant's or Auxiliary's own stat line is not changed. Stabilised Platform can no longer go on a TITANIC walker
+  (the Scarab).
 - **Yig-Yar Auxiliary Covenant Carbine** (revision 76): BS 3+ (was 2+), as the Marauders'.
 - **Shipmaster and Fieldmaster** (revision 75) no longer do the same thing with Doctrines. The Shipmaster's Fleet
   Command (replacing Shipmaster's Command): once per turn, one friendly COVENANT VEHICLE or MOUNTED unit (excluding

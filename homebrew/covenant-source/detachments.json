@@ -1185,13 +1185,16 @@
     "name": "Stabilised Platform",
     "points": 15,
     "upgrade": true,
-    "restriction": "Upgrade - COVENANT WALKER unit only.",
+    "restriction": "Upgrade - COVENANT WALKER unit (excluding TITANIC units) only.",
     "text": [
      "If this unit remained stationary this turn, add 1 to the A characteristic of ranged weapons equipped by models in this unit."
     ],
     "eligible": {
      "all": [
       "Walker"
+     ],
+     "none": [
+      "Titanic"
      ]
     }
    }

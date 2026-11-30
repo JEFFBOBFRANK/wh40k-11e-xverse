@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 92,
+    "revision": 93,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -8138,6 +8138,24 @@
                 "typeId": "55a7-5b54-c60d-11dc",
                 "$text": "-"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "55a7-5b54-c60d-11dc",
+                "type": "set",
+                "value": "4+",
+                "conditions": [
+                  {
+                    "childId": "92e0-6c8c-32b6-f648",
+                    "field": "selections",
+                    "scope": "1e0e-490b-9d06-3ba8",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
             ]
           },
           {
@@ -9113,6 +9131,24 @@
                 "typeId": "55a7-5b54-c60d-11dc",
                 "$text": "-"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "55a7-5b54-c60d-11dc",
+                "type": "set",
+                "value": "4+",
+                "conditions": [
+                  {
+                    "childId": "3ea6-f1f0-1ad9-7828",
+                    "field": "selections",
+                    "scope": "a654-55fb-e663-c87f",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
             ]
           },
           {
@@ -9400,6 +9436,72 @@
                     "typeId": "893f-9000-ccf7-648e",
                     "$text": "-"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "2337-daa1-6682-b110",
+                    "type": "set",
+                    "value": "6",
+                    "conditions": [
+                      {
+                        "childId": "166c-1ee1-7e88-93ec",
+                        "field": "selections",
+                        "scope": "a654-55fb-e663-c87f",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "field": "893f-9000-ccf7-648e",
+                    "type": "set",
+                    "value": "Precision",
+                    "conditions": [
+                      {
+                        "childId": "166c-1ee1-7e88-93ec",
+                        "field": "selections",
+                        "scope": "a654-55fb-e663-c87f",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "field": "ab33-d393-96ce-ccba",
+                    "type": "set",
+                    "value": "9",
+                    "conditions": [
+                      {
+                        "childId": "98e9-f836-1495-9c34",
+                        "field": "selections",
+                        "scope": "a654-55fb-e663-c87f",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "field": "3254-9fe6-d824-513e",
+                    "type": "set",
+                    "value": "4",
+                    "conditions": [
+                      {
+                        "childId": "98e9-f836-1495-9c34",
+                        "field": "selections",
+                        "scope": "a654-55fb-e663-c87f",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -9456,6 +9558,24 @@
                     "name": "SP",
                     "typeId": "de31-d72e-cbc6-9c6e",
                     "$text": "4"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "de31-d72e-cbc6-9c6e",
+                    "type": "set",
+                    "value": "6",
+                    "conditions": [
+                      {
+                        "childId": "3ea6-f1f0-1ad9-7828",
+                        "field": "selections",
+                        "scope": "a654-55fb-e663-c87f",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -10502,6 +10622,24 @@
                 "typeId": "55a7-5b54-c60d-11dc",
                 "$text": "-"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "55a7-5b54-c60d-11dc",
+                "type": "set",
+                "value": "4+",
+                "conditions": [
+                  {
+                    "childId": "3ea6-f1f0-1ad9-7828",
+                    "field": "selections",
+                    "scope": "4d66-a95e-2bf0-ca09",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
             ]
           },
           {
@@ -10796,6 +10934,72 @@
                     "typeId": "893f-9000-ccf7-648e",
                     "$text": "-"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "2337-daa1-6682-b110",
+                    "type": "set",
+                    "value": "6",
+                    "conditions": [
+                      {
+                        "childId": "166c-1ee1-7e88-93ec",
+                        "field": "selections",
+                        "scope": "4d66-a95e-2bf0-ca09",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "field": "893f-9000-ccf7-648e",
+                    "type": "set",
+                    "value": "Precision",
+                    "conditions": [
+                      {
+                        "childId": "166c-1ee1-7e88-93ec",
+                        "field": "selections",
+                        "scope": "4d66-a95e-2bf0-ca09",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "field": "ab33-d393-96ce-ccba",
+                    "type": "set",
+                    "value": "9",
+                    "conditions": [
+                      {
+                        "childId": "98e9-f836-1495-9c34",
+                        "field": "selections",
+                        "scope": "4d66-a95e-2bf0-ca09",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "field": "3254-9fe6-d824-513e",
+                    "type": "set",
+                    "value": "4",
+                    "conditions": [
+                      {
+                        "childId": "98e9-f836-1495-9c34",
+                        "field": "selections",
+                        "scope": "4d66-a95e-2bf0-ca09",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -10852,6 +11056,24 @@
                     "name": "SP",
                     "typeId": "de31-d72e-cbc6-9c6e",
                     "$text": "4"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "de31-d72e-cbc6-9c6e",
+                    "type": "set",
+                    "value": "6",
+                    "conditions": [
+                      {
+                        "childId": "3ea6-f1f0-1ad9-7828",
+                        "field": "selections",
+                        "scope": "4d66-a95e-2bf0-ca09",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -11870,6 +12092,24 @@
                 "typeId": "55a7-5b54-c60d-11dc",
                 "$text": "-"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "55a7-5b54-c60d-11dc",
+                "type": "set",
+                "value": "4+",
+                "conditions": [
+                  {
+                    "childId": "3ea6-f1f0-1ad9-7828",
+                    "field": "selections",
+                    "scope": "b31b-1dca-640f-b688",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
             ]
           },
           {
@@ -11951,6 +12191,56 @@
                     "typeId": "893f-9000-ccf7-648e",
                     "$text": "Precision, Twin-linked, Lethal Hits"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "2337-daa1-6682-b110",
+                    "type": "set",
+                    "value": "9",
+                    "conditions": [
+                      {
+                        "childId": "166c-1ee1-7e88-93ec",
+                        "field": "selections",
+                        "scope": "b31b-1dca-640f-b688",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "field": "ab33-d393-96ce-ccba",
+                    "type": "set",
+                    "value": "9",
+                    "conditions": [
+                      {
+                        "childId": "98e9-f836-1495-9c34",
+                        "field": "selections",
+                        "scope": "b31b-1dca-640f-b688",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "field": "3254-9fe6-d824-513e",
+                    "type": "set",
+                    "value": "4",
+                    "conditions": [
+                      {
+                        "childId": "98e9-f836-1495-9c34",
+                        "field": "selections",
+                        "scope": "b31b-1dca-640f-b688",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -12030,6 +12320,24 @@
                     "name": "SP",
                     "typeId": "de31-d72e-cbc6-9c6e",
                     "$text": "3"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "de31-d72e-cbc6-9c6e",
+                    "type": "set",
+                    "value": "5",
+                    "conditions": [
+                      {
+                        "childId": "3ea6-f1f0-1ad9-7828",
+                        "field": "selections",
+                        "scope": "b31b-1dca-640f-b688",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -24488,6 +24796,40 @@
                         "typeId": "55a7-5b54-c60d-11dc",
                         "$text": "-"
                       }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "450-a17e-9d5e-29da",
+                        "type": "set",
+                        "value": "5+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "3061-7f0c-158d-dac7",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      },
+                      {
+                        "field": "58d2-b879-49c7-43bc",
+                        "type": "set",
+                        "value": "7+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "3061-7f0c-158d-dac7",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
                     ]
                   }
                 ],
@@ -24821,6 +25163,40 @@
                         "typeId": "55a7-5b54-c60d-11dc",
                         "$text": "-"
                       }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "450-a17e-9d5e-29da",
+                        "type": "set",
+                        "value": "5+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "3061-7f0c-158d-dac7",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      },
+                      {
+                        "field": "58d2-b879-49c7-43bc",
+                        "type": "set",
+                        "value": "7+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "3061-7f0c-158d-dac7",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
                     ]
                   }
                 ],
@@ -25106,6 +25482,40 @@
                         "name": "InSv",
                         "typeId": "55a7-5b54-c60d-11dc",
                         "$text": "-"
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "450-a17e-9d5e-29da",
+                        "type": "set",
+                        "value": "5+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "3061-7f0c-158d-dac7",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      },
+                      {
+                        "field": "58d2-b879-49c7-43bc",
+                        "type": "set",
+                        "value": "7+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "3061-7f0c-158d-dac7",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
                       }
                     ]
                   }
@@ -26160,6 +26570,24 @@
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Close-Quarters, Plasma (AP1)"
                           }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "2",
+                            "conditions": [
+                              {
+                                "childId": "cdd7-cffa-3a7c-5721",
+                                "field": "selections",
+                                "scope": "78dc-5a3f-2ee3-d5fa",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
                         ]
                       }
                     ],
@@ -26477,6 +26905,24 @@
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Anti-Infantry 2+, Assault, Ignores Cover, Supercombine"
                           }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "6",
+                            "conditions": [
+                              {
+                                "childId": "cdd7-cffa-3a7c-5721",
+                                "field": "selections",
+                                "scope": "78dc-5a3f-2ee3-d5fa",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
                         ]
                       }
                     ],
@@ -26753,6 +27199,24 @@
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Assault, Close-Quarters, Plasma (AP1)"
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "4",
+                            "conditions": [
+                              {
+                                "childId": "cdd7-cffa-3a7c-5721",
+                                "field": "selections",
+                                "scope": "78dc-5a3f-2ee3-d5fa",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           }
                         ]
                       }
@@ -27592,6 +28056,24 @@
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Close-Quarters, Plasma (AP1)"
                           }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "2",
+                            "conditions": [
+                              {
+                                "childId": "cdd7-cffa-3a7c-5721",
+                                "field": "selections",
+                                "scope": "b2c4-212f-4ac2-62bb",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
                         ]
                       }
                     ],
@@ -28091,6 +28573,24 @@
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Assault, Close-Quarters, Plasma (AP1)"
                           }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "4",
+                            "conditions": [
+                              {
+                                "childId": "cdd7-cffa-3a7c-5721",
+                                "field": "selections",
+                                "scope": "fc87-81b7-2e1a-66d4",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
                         ]
                       }
                     ],
@@ -28380,6 +28880,24 @@
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Anti-Infantry 2+, Assault, Ignores Cover, Supercombine"
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "6",
+                            "conditions": [
+                              {
+                                "childId": "cdd7-cffa-3a7c-5721",
+                                "field": "selections",
+                                "scope": "fc87-81b7-2e1a-66d4",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           }
                         ]
                       }
@@ -29059,6 +29577,24 @@
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Blast, Plasma (AP1)"
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "D3+1",
+                            "conditions": [
+                              {
+                                "childId": "cdd7-cffa-3a7c-5721",
+                                "field": "selections",
+                                "scope": "699e-70eb-577d-ae61",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           }
                         ]
                       }
@@ -50683,6 +51219,40 @@
                         "typeId": "55a7-5b54-c60d-11dc",
                         "$text": "-"
                       }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "450-a17e-9d5e-29da",
+                        "type": "set",
+                        "value": "2+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "e60d-ddcb-3639-324d",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      },
+                      {
+                        "field": "58d2-b879-49c7-43bc",
+                        "type": "set",
+                        "value": "7+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "e60d-ddcb-3639-324d",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
                     ]
                   }
                 ],
@@ -51277,6 +51847,40 @@
                         "typeId": "55a7-5b54-c60d-11dc",
                         "$text": "-"
                       }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "450-a17e-9d5e-29da",
+                        "type": "set",
+                        "value": "5+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "ed40-19a8-ae39-885e",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      },
+                      {
+                        "field": "58d2-b879-49c7-43bc",
+                        "type": "set",
+                        "value": "6+",
+                        "conditions": [
+                          {
+                            "childId": "9cb1-0111-fa5b-debb",
+                            "field": "selections",
+                            "scope": "ed40-19a8-ae39-885e",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
                     ]
                   }
                 ],
@@ -51725,6 +52329,24 @@
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Assault, Blast 1"
                           }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "5",
+                            "conditions": [
+                              {
+                                "childId": "8996-77d0-c797-1577",
+                                "field": "selections",
+                                "scope": "298f-8f9c-bc1f-7f8c",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
                         ]
                       }
                     ],
@@ -51813,6 +52435,24 @@
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e",
                             "$text": "-"
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "2337-daa1-6682-b110",
+                            "type": "set",
+                            "value": "5",
+                            "conditions": [
+                              {
+                                "childId": "8996-77d0-c797-1577",
+                                "field": "selections",
+                                "scope": "298f-8f9c-bc1f-7f8c",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           }
                         ]
                       }
@@ -52322,6 +52962,24 @@
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Assault"
                           }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "5",
+                            "conditions": [
+                              {
+                                "childId": "8996-77d0-c797-1577",
+                                "field": "selections",
+                                "scope": "87c6-9c41-08e9-bea5",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
                         ]
                       }
                     ],
@@ -52403,6 +53061,24 @@
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e",
                             "$text": "Cleave 1"
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "2337-daa1-6682-b110",
+                            "type": "set",
+                            "value": "6",
+                            "conditions": [
+                              {
+                                "childId": "8996-77d0-c797-1577",
+                                "field": "selections",
+                                "scope": "87c6-9c41-08e9-bea5",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           }
                         ]
                       }
@@ -52921,6 +53597,24 @@
                             "typeId": "7f1b-8591-2fcf-d01c",
                             "$text": "Blast 1, Heavy, Indirect Fire, Plasma (AP1)"
                           }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "3bb-c35f-f54-fb08",
+                            "type": "set",
+                            "value": "6",
+                            "conditions": [
+                              {
+                                "childId": "8996-77d0-c797-1577",
+                                "field": "selections",
+                                "scope": "344c-10e6-dabc-1b7b",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
+                          }
                         ]
                       }
                     ],
@@ -53023,6 +53717,24 @@
                             "name": "Keywords",
                             "typeId": "893f-9000-ccf7-648e",
                             "$text": "-"
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "2337-daa1-6682-b110",
+                            "type": "set",
+                            "value": "5",
+                            "conditions": [
+                              {
+                                "childId": "8996-77d0-c797-1577",
+                                "field": "selections",
+                                "scope": "344c-10e6-dabc-1b7b",
+                                "type": "atLeast",
+                                "value": 1,
+                                "shared": true,
+                                "includeChildSelections": true
+                              }
+                            ]
                           }
                         ]
                       }
@@ -53705,6 +54417,40 @@
                         "typeId": "55a7-5b54-c60d-11dc",
                         "$text": "-"
                       }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "bef7-942a-1a23-59f8",
+                        "type": "set",
+                        "value": "2",
+                        "conditions": [
+                          {
+                            "childId": "0c32-4af0-f13b-bbc8",
+                            "field": "selections",
+                            "scope": "2e66-c39e-1977-a0c3",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      },
+                      {
+                        "field": "e703-ecb6-5ce7-aec1",
+                        "type": "set",
+                        "value": "12\"",
+                        "conditions": [
+                          {
+                            "childId": "ca4a-8e98-c171-09c9",
+                            "field": "selections",
+                            "scope": "2e66-c39e-1977-a0c3",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
                     ]
                   }
                 ],
@@ -54020,6 +54766,40 @@
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
                 "$text": "-"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "bef7-942a-1a23-59f8",
+                "type": "set",
+                "value": "2",
+                "conditions": [
+                  {
+                    "childId": "0c32-4af0-f13b-bbc8",
+                    "field": "selections",
+                    "scope": "ebf8-112f-8378-1bad",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              },
+              {
+                "field": "e703-ecb6-5ce7-aec1",
+                "type": "set",
+                "value": "18\"",
+                "conditions": [
+                  {
+                    "childId": "ca4a-8e98-c171-09c9",
+                    "field": "selections",
+                    "scope": "ebf8-112f-8378-1bad",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -54451,6 +55231,40 @@
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
                 "$text": "-"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "bef7-942a-1a23-59f8",
+                "type": "set",
+                "value": "3",
+                "conditions": [
+                  {
+                    "childId": "0c32-4af0-f13b-bbc8",
+                    "field": "selections",
+                    "scope": "070c-d3d9-145f-8daa",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              },
+              {
+                "field": "e703-ecb6-5ce7-aec1",
+                "type": "set",
+                "value": "16\"",
+                "conditions": [
+                  {
+                    "childId": "ca4a-8e98-c171-09c9",
+                    "field": "selections",
+                    "scope": "070c-d3d9-145f-8daa",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -54938,6 +55752,40 @@
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
                 "$text": "-"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "bef7-942a-1a23-59f8",
+                "type": "set",
+                "value": "3",
+                "conditions": [
+                  {
+                    "childId": "0c32-4af0-f13b-bbc8",
+                    "field": "selections",
+                    "scope": "a3f7-bb6b-e7e8-119e",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              },
+              {
+                "field": "e703-ecb6-5ce7-aec1",
+                "type": "set",
+                "value": "16\"",
+                "conditions": [
+                  {
+                    "childId": "ca4a-8e98-c171-09c9",
+                    "field": "selections",
+                    "scope": "a3f7-bb6b-e7e8-119e",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -55542,6 +56390,24 @@
                     "typeId": "893f-9000-ccf7-648e",
                     "$text": "-"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "2337-daa1-6682-b110",
+                    "type": "set",
+                    "value": "7",
+                    "conditions": [
+                      {
+                        "childId": "8996-77d0-c797-1577",
+                        "field": "selections",
+                        "scope": "7687-734d-1f8c-89bc",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -55585,6 +56451,24 @@
                     "name": "Keywords",
                     "typeId": "893f-9000-ccf7-648e",
                     "$text": "Cleave 2"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "2337-daa1-6682-b110",
+                    "type": "set",
+                    "value": "13",
+                    "conditions": [
+                      {
+                        "childId": "8996-77d0-c797-1577",
+                        "field": "selections",
+                        "scope": "7687-734d-1f8c-89bc",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -55977,6 +56861,24 @@
                 "name": "SP",
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "4"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "7",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "604b-98c5-da88-6eb3",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -56638,6 +57540,24 @@
                 "name": "SP",
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "6"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "9",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "c936-b8cf-1cdc-9919",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -57357,6 +58277,24 @@
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Blast 2, Ignores Cover"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "3bb-c35f-f54-fb08",
+                    "type": "set",
+                    "value": "10",
+                    "conditions": [
+                      {
+                        "childId": "f80c-5411-8357-d3d3",
+                        "field": "selections",
+                        "scope": "107d-a9f0-85eb-dfe4",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -57445,6 +58383,24 @@
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Blast 1"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "3bb-c35f-f54-fb08",
+                    "type": "set",
+                    "value": "6",
+                    "conditions": [
+                      {
+                        "childId": "f80c-5411-8357-d3d3",
+                        "field": "selections",
+                        "scope": "107d-a9f0-85eb-dfe4",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -57658,6 +58614,24 @@
                     "typeId": "de31-d72e-cbc6-9c6e",
                     "$text": "4"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "de31-d72e-cbc6-9c6e",
+                    "type": "set",
+                    "value": "7",
+                    "conditions": [
+                      {
+                        "childId": "3670-1013-39a8-78ea",
+                        "field": "selections",
+                        "scope": "107d-a9f0-85eb-dfe4",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -57737,6 +58711,24 @@
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
                         "$text": "Anti-Infantry 2+, Ignores Cover, Supercombine"
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "3bb-c35f-f54-fb08",
+                        "type": "set",
+                        "value": "11",
+                        "conditions": [
+                          {
+                            "childId": "f80c-5411-8357-d3d3",
+                            "field": "selections",
+                            "scope": "107d-a9f0-85eb-dfe4",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
                       }
                     ]
                   }
@@ -57824,6 +58816,24 @@
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
                         "$text": "Heavy, Plasma (AP1)"
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "3bb-c35f-f54-fb08",
+                        "type": "set",
+                        "value": "4",
+                        "conditions": [
+                          {
+                            "childId": "f80c-5411-8357-d3d3",
+                            "field": "selections",
+                            "scope": "107d-a9f0-85eb-dfe4",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
                       }
                     ]
                   }
@@ -58266,6 +59276,24 @@
                 "name": "SP",
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "6"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "9",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "c6b0-11a0-8e54-665e",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -58939,6 +59967,24 @@
                 "name": "SP",
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "4"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "7",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "4c20-d4ba-0c14-a3b9",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -59873,6 +60919,24 @@
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Anti-Fortification 2+, Anti-Vehicle 4+, Heavy, Plasma (AP1), Siegebreaker"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "3bb-c35f-f54-fb08",
+                    "type": "set",
+                    "value": "4",
+                    "conditions": [
+                      {
+                        "childId": "f80c-5411-8357-d3d3",
+                        "field": "selections",
+                        "scope": "f557-6920-5ed8-2b0b",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -60032,6 +61096,24 @@
                     "name": "SP",
                     "typeId": "de31-d72e-cbc6-9c6e",
                     "$text": "4"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "de31-d72e-cbc6-9c6e",
+                    "type": "set",
+                    "value": "7",
+                    "conditions": [
+                      {
+                        "childId": "3670-1013-39a8-78ea",
+                        "field": "selections",
+                        "scope": "f557-6920-5ed8-2b0b",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -60456,6 +61538,24 @@
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "4"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "7",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "e847-2552-c5ee-7696",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
             ]
           },
           {
@@ -60551,6 +61651,24 @@
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Assault, Plasma (AP1)"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "94d-8a98-cf90-183e",
+                    "type": "set",
+                    "value": "3+",
+                    "conditions": [
+                      {
+                        "childId": "6af1-8b75-036b-78ba",
+                        "field": "selections",
+                        "scope": "e847-2552-c5ee-7696",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -60639,6 +61757,24 @@
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Anti-Vehicle 4+, Blast"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "94d-8a98-cf90-183e",
+                    "type": "set",
+                    "value": "3+",
+                    "conditions": [
+                      {
+                        "childId": "6af1-8b75-036b-78ba",
+                        "field": "selections",
+                        "scope": "e847-2552-c5ee-7696",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -61188,6 +62324,24 @@
                 "name": "SP",
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "4"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "7",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "aa4c-6dd3-54dd-0ba0",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -61838,6 +62992,24 @@
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Anti-Fly 2+, Devastating Wounds"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "94d-8a98-cf90-183e",
+                    "type": "set",
+                    "value": "2+",
+                    "conditions": [
+                      {
+                        "childId": "6af1-8b75-036b-78ba",
+                        "field": "selections",
+                        "scope": "883d-4535-4520-8a06",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -61926,6 +63098,24 @@
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Anti-Fly 3+, Plasma (AP1)"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "94d-8a98-cf90-183e",
+                    "type": "set",
+                    "value": "2+",
+                    "conditions": [
+                      {
+                        "childId": "6af1-8b75-036b-78ba",
+                        "field": "selections",
+                        "scope": "883d-4535-4520-8a06",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -62145,6 +63335,24 @@
                     "name": "SP",
                     "typeId": "de31-d72e-cbc6-9c6e",
                     "$text": "4"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "de31-d72e-cbc6-9c6e",
+                    "type": "set",
+                    "value": "7",
+                    "conditions": [
+                      {
+                        "childId": "3670-1013-39a8-78ea",
+                        "field": "selections",
+                        "scope": "883d-4535-4520-8a06",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -62620,6 +63828,24 @@
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "6"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "9",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "9cf5-af26-779f-ea50",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
             ]
           },
           {
@@ -62715,6 +63941,24 @@
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Anti-Fly 3+, Plasma (AP1)"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "94d-8a98-cf90-183e",
+                    "type": "set",
+                    "value": "2+",
+                    "conditions": [
+                      {
+                        "childId": "6af1-8b75-036b-78ba",
+                        "field": "selections",
+                        "scope": "9cf5-af26-779f-ea50",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -62804,6 +64048,24 @@
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Anti-Fly 3+"
                   }
+                ],
+                "modifiers": [
+                  {
+                    "field": "94d-8a98-cf90-183e",
+                    "type": "set",
+                    "value": "2+",
+                    "conditions": [
+                      {
+                        "childId": "6af1-8b75-036b-78ba",
+                        "field": "selections",
+                        "scope": "9cf5-af26-779f-ea50",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -62885,6 +64147,24 @@
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
                     "$text": "Blast 2, One Shot, Plasma (D3)"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "94d-8a98-cf90-183e",
+                    "type": "set",
+                    "value": "2+",
+                    "conditions": [
+                      {
+                        "childId": "6af1-8b75-036b-78ba",
+                        "field": "selections",
+                        "scope": "9cf5-af26-779f-ea50",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -63621,6 +64901,24 @@
                     "name": "SP",
                     "typeId": "de31-d72e-cbc6-9c6e",
                     "$text": "5"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "de31-d72e-cbc6-9c6e",
+                    "type": "set",
+                    "value": "8",
+                    "conditions": [
+                      {
+                        "childId": "3670-1013-39a8-78ea",
+                        "field": "selections",
+                        "scope": "9ce5-29b3-640b-acac",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -64368,6 +65666,24 @@
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "4"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "7",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "8657-e4bb-b367-58f9",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
             ]
           },
           {
@@ -64914,6 +66230,24 @@
                 "name": "SP",
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "6"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "9",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "48cb-ac70-8cc7-121e",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -65503,6 +66837,40 @@
                 "name": "SP",
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "20"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "23",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "53b2-dee5-02e8-b108",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              },
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "24",
+                "conditions": [
+                  {
+                    "childId": "bd75-90d4-2db3-57f9",
+                    "field": "selections",
+                    "scope": "53b2-dee5-02e8-b108",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -66301,43 +67669,6 @@
                 "import": true
               },
               {
-                "name": "Stabilised Platform [Upgrade]",
-                "id": "1a05-132c-59dc-3dce",
-                "targetId": "f80c-5411-8357-d3d3",
-                "type": "selectionEntry",
-                "hidden": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "value": false,
-                    "type": "set",
-                    "conditions": [
-                      {
-                        "childId": "a0ba-2d65-0b7b-a951",
-                        "field": "selections",
-                        "scope": "force",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "17e2-c084-4425-874a",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "import": true
-              },
-              {
                 "name": "Holy Gunnery Crew [Upgrade]",
                 "id": "e9ed-3d43-5d58-bac2",
                 "targetId": "a712-0bd7-619d-fe61",
@@ -66488,6 +67819,40 @@
                 "name": "SP",
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "12"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "15",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "5aec-6071-71e2-f2dd",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              },
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "16",
+                "conditions": [
+                  {
+                    "childId": "bd75-90d4-2db3-57f9",
+                    "field": "selections",
+                    "scope": "5aec-6071-71e2-f2dd",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -67292,6 +68657,40 @@
                 "typeId": "de31-d72e-cbc6-9c6e",
                 "$text": "24"
               }
+            ],
+            "modifiers": [
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "27",
+                "conditions": [
+                  {
+                    "childId": "3670-1013-39a8-78ea",
+                    "field": "selections",
+                    "scope": "136a-d562-5697-1ab3",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              },
+              {
+                "field": "de31-d72e-cbc6-9c6e",
+                "type": "set",
+                "value": "28",
+                "conditions": [
+                  {
+                    "childId": "bd75-90d4-2db3-57f9",
+                    "field": "selections",
+                    "scope": "136a-d562-5697-1ab3",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
             ]
           },
           {
@@ -67924,43 +69323,6 @@
                 "constraints": [
                   {
                     "id": "1851-9465-f87d-83c1",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "import": true
-              },
-              {
-                "name": "Stabilised Platform [Upgrade]",
-                "id": "dd05-f0e1-12ff-4208",
-                "targetId": "f80c-5411-8357-d3d3",
-                "type": "selectionEntry",
-                "hidden": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "value": false,
-                    "type": "set",
-                    "conditions": [
-                      {
-                        "childId": "a0ba-2d65-0b7b-a951",
-                        "field": "selections",
-                        "scope": "force",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "4e64-71ea-fc3d-011a",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -86271,7 +87633,7 @@
             "name": "Stabilised Platform",
             "id": "98c3-40c9-767b-718f",
             "hidden": false,
-            "description": "Upgrade - COVENANT WALKER unit only.\n\nIf this unit remained stationary this turn, add 1 to the A characteristic of ranged weapons equipped by models in this unit."
+            "description": "Upgrade - COVENANT WALKER unit (excluding TITANIC units) only.\n\nIf this unit remained stationary this turn, add 1 to the A characteristic of ranged weapons equipped by models in this unit."
           }
         ],
         "modifiers": [

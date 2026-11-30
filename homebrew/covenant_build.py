@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 92
+REVISION = 93
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -87,6 +87,77 @@ def entry(eid, name, kind="upgrade", **extra):
     node["import"] = True
     node.update(extra)
     return node
+
+
+# Enhancements and Upgrades whose effect is a stat change: while taken, the unit's datasheet shows the changed
+# value (as the Skaven builder's STAT_EFFECTS). (profile type, characteristic, change[, profile name filter]):
+# a number adds to it, a negative change to BS/WS/Sv/LD improves the roll, a string sets it (InSv only if better).
+# Stat changes that depend on the battle (while wounded, while leading) are left to the rules text.
+ENH_STAT_EFFECTS = {
+    "Stabilised Platform": [("Ranged Weapons", "A", 1)],
+    "Brood of the Queen": [("Ranged Weapons", "A", 1)],
+    "Elder Colony": [("Ranged Weapons", "A", 1), ("Melee Weapons", "A", 1)],
+    "Blade of the Kaidon": [("Melee Weapons", "A", 1), ("Melee Weapons", "Keywords", "Precision")],
+    "Blade of Sanghelios": [("Melee Weapons", "S", 1), ("Melee Weapons", "D", 1)],
+    "Ace Pilot": [("Ranged Weapons", "BS", -1)],
+    "Consecrated War Harnesses": [("Unit", "Sv", -1, "Unggoy"), ("Unit", "LD", -1, "Unggoy")],
+    "Veteran Riders": [("Unit", "OC", 1)],
+    "Boosted Thrusters": [("Unit", "M", 2)],
+    "Ancestral Armour": [("Unit", "InSv", "4+"), ("Shields", "SP", 2)],
+    "Gravity Throne Shield": [("Unit", "InSv", "4+"), ("Shields", "SP", "3")],
+    "Overcharged Shield Emitters": [("Shields", "SP", 3)],
+    "Shield Amplifier Array": [("Shields", "SP", 4)],
+}
+
+
+def changed_stat(char, text, change):
+    """The value a characteristic shows after an Enhancement's change, or None if it cannot be shown."""
+    if isinstance(change, str):
+        if char == "InSv":
+            current = re.match(r"^(\d)\+$", text)
+            return change if not current or int(current.group(1)) > int(change[0]) else None
+        return change
+    if char in ("BS", "WS", "Sv", "LD"):
+        m = re.match(r"^(\d)\+$", text)
+        return f"{max(2, int(m.group(1)) + change)}+" if m else None
+    if char == "M":
+        m = re.match(r'^(\d+)"$', text)
+        return f'{int(m.group(1)) + change}"' if m else None
+    if text.isdigit():
+        return str(int(text) + change)
+    m = re.match(r"^(\d*D\d)(?:\+(\d+))?$", text)  # D3, D3+1, 2D6
+    return f"{m.group(1)}+{int(m.group(2) or 0) + change}" if m else None
+
+
+def apply_enhancement_stats(units, enhancements):
+    """Show each stat-changing Enhancement or Upgrade on the datasheet of the unit that takes it."""
+    ids = {e["name"].replace(" [Upgrade]", ""): e["id"] for e in enhancements}
+    for name, effects in ENH_STAT_EFFECTS.items():
+        eid = ids[name]
+        for unit in units:
+            if not any(isinstance(n, dict) and n.get("targetId") == eid for n in walk(unit)):
+                continue
+            condition = [selected(eid, scope=unit["id"])]
+            for kind, char, change, *only in effects:
+                for sub in list(walk(unit)):
+                    for profile in sub.get("profiles", []) if isinstance(sub, dict) else []:
+                        if profile.get("typeName") != kind or (only and only[0] not in profile["name"]):
+                            continue
+                        for c in profile["characteristics"]:
+                            if c["name"] != char:
+                                continue
+                            text = c.get("$text", "-")
+                            if char == "Keywords":
+                                if change.upper() not in text.upper():
+                                    kind_ = "set" if text in ("-", "") else "append"
+                                    profile.setdefault("modifiers", []).append(dict(
+                                        field=c["typeId"], type=kind_, value=change if kind_ == "set" else ", " + change,
+                                        conditions=condition))
+                                continue
+                            new = changed_stat(char, text, change)
+                            if new and new != text:
+                                profile.setdefault("modifiers", []).append(dict(
+                                    field=c["typeId"], type="set", value=new, conditions=condition))
 
 
 def walk(node):
@@ -998,6 +1069,7 @@ class Builder:
                 return False
             return ((not spec.get("names") or ds["name"] in spec["names"])
                     and all(k in kws for k in spec.get("all", []))
+                    and not kws & set(spec.get("none", []))
                     and (not spec.get("any") or bool(kws & set(spec["any"])))
                     and (not spec.get("sp") or bool(ds["profile"].get("SP"))))
         if not enh["upgrade"]:
@@ -1177,6 +1249,7 @@ def build(source, system_path):
             b.shared_model(n, auxiliary=d["category"] == "AUXILIARY")
     b.associations(units)
     det_entry, enhancements, strat_links = b.detachments(units)
+    apply_enhancement_stats(units, enhancements)
     for unit in units:  # an Attached Unit has at most one Enhancement or Upgrade
         unit.setdefault("constraints", []).append(dict(
             id=nid(unit["id"] + ":attached-enhancement"), childId="any", field=b.enh_count, type="max", value=1,
