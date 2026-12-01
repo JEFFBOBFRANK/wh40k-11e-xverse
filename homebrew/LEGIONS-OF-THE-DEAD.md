@@ -656,6 +656,15 @@ VYRKHAN, SYLVANIA. Points are provisional, set against 11e units: Poxwalkers 65 
 Fenrisian Wolves 45 for 5, Chaos Lord 90, Captain 80, Librarian 70, Maulerfiend 130, Winged Hive Tyrant 185, Daemon
 Prince with wings 190, Tyrannofex 170, Land Raider 220, Harridan 610, Hierophant 810.
 
+Psykers use the 11e psychic format of the Skaven and Emperor's Children homebrews: each PSYKER has a Psyker Level
+(the combined Psychic Level of the spells it can use each battle round) and knows one or more lores, each of three
+spells (the lores are still to be written). Spells unique to a datasheet are written on it as "Name (Psychic Level N)".
+Using a spell means a psychic roll of one D6; on a 1 the unit becomes battle-shocked, which for the Legions means
+Unbinding Hazard rolls instead (A State of Undeath). Damaging spells deal spell hits (no hit roll; wound rolls and saves
+as normal). The Legions psychic army rule that defines all this is still to be written.
+
+Healing follows the standard: an ability that heals more than once in a phase says "at most X wounds per phase".
+
 Decided: Sylvania has no Epic Heroes; Black Knights belong to the whole Court (VYRKHAN, not SYLVANIA); Grave Guard are
 not BATTLELINE; only Necrotech Thrall models' attacks trigger Uncontrolled Proliferation (a Vampire leading the unit
 does not). Later: vampire infantry (Vargheists among them), Dragons (Mourkain), and whether Nehekhara and the Vyrkhan
@@ -666,11 +675,11 @@ Cart and the Mortis Engine.
 
 | Role | Datasheet | Pts |
 |---|---|---|
-| Character | Vampire Lord | 110 |
+| Character | Vampire Lord | 135 |
 | Character | Vampire | 70 |
 | Character (Support) | Necromancer | 60 |
 | Character | Wight King | 75 |
-| Character, Monster | Vampire Lord on Abyssal Terror | 220 |
+| Character, Monster | Vampire Lord on Abyssal Terror | 240 |
 | Character, Monster | Vengorian Lord | 190 |
 | Battleline | Necrotech Thralls | 65 (10), 130 (20) |
 | Infantry | Grave Guard | 130 (10) |
@@ -688,28 +697,42 @@ Cart and the Mortis Engine.
 | Grave Guard | Vampire Lord, Vampire, Wight King | Necromancer |
 | Kosargi Nightguard | Vampire Lord, Wight King | – |
 
-### Vampire Lord — 110 pts
+### Vampire Lord — 135 pts
 
-A Von Carstein noble: a Shyish psyker, and a duellist who feeds to heal.
+A Von Carstein noble: a monstrous duellist with a vampire's strength and speed, who feeds on what he kills.
 
 | M | T | Sv | W | Ld | OC | InSv |
 |---|---|---|---|---|---|---|
-| 6" | 5 | 3+ | 6 | 5+ | 1 | 4+ |
+| 7" | 6 | 2+ | 7 | 5+ | 1 | 4+ |
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Shyish Hex | 18" | 3 | 3+ | 6 | -2 | 2 | [PSYCHIC] |
-| Von Carstein blade | Melee | 6 | 2+ | 6 | -2 | 2 | – |
+| Von Carstein blade | Melee | 7 | 2+ | 7 | -3 | 2 | [PRECISION] |
+| Deathly greatblade | Melee | 5 | 2+ | 10 | -3 | 3 | – |
+| Vampiric fangs | Melee | 3 | 2+ | 5 | -1 | 1 | [EXTRA ATTACKS], [LETHAL HITS] |
+
+Wargear options:
+- This model is equipped with a Von Carstein blade and vampiric fangs.
+- This model can replace its Von Carstein blade with a deathly greatblade.
 
 - **Core:** Leader.
 - **Leader:** This model can lead Necrotech Thralls, Grave Guard and Kosargi Nightguard units.
-- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested, up to 3 each
-  turn.
-- **Master of the Dead:** While this model is leading a unit, you can re-roll Unbinding Hazard rolls made for that
-  unit.
+- **Psyker:** Level 1. This model knows the Lore of Vampires.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
+  wounds per phase).
+- **Lord of the Von Carsteins:** While this model is leading a unit, add 1 to the A characteristic of melee weapons
+  equipped by models in that unit, and you can re-roll Unbinding Hazard rolls made for that unit.
+- **Quickblood (Psychic Level 1):** At the start of the Fight phase, if this unit is not battle-shocked, you can make a
+  psychic roll. On a 1, this unit becomes battle-shocked. Regardless of the result, until the end of the phase, this
+  model's unit has Fights First.
 
-Unit composition: 1 Vampire Lord, equipped with a Shyish Hex and a Von Carstein blade.
+Unit composition: 1 Vampire Lord.
 Keywords: INFANTRY, CHARACTER, PSYKER, VAMPIRE, VAMPIRE LORD.
+
+Against the 11e Lord Exultant (95 pts: T5 3+ W5 4++, spear A5 S7 AP-2 D2 and a second weapon, Lethal Hits for its
+unit), the Vampire Lord is tougher (T6 2+ W7), deals about half as much again in melee (blade and fangs: about 6.5
+damage to Intercessors, against about 4.5), heals as it kills, can strike first, and gives its unit +1 attack. The
+Shyish Hex is gone; its spells come from the Lore of Vampires.
 
 ### Vampire — 70 pts
 
@@ -725,8 +748,8 @@ A lesser noble of the dynasty, set over the Thrall levies.
 
 - **Core:** Leader.
 - **Leader:** This model can lead Necrotech Thralls and Grave Guard units.
-- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested, up to 2 each
-  turn.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 2
+  wounds per phase).
 - **Blood Drinkers:** While this model is leading a unit, melee weapons equipped by models in that unit have
   [LETHAL HITS].
 
@@ -743,19 +766,26 @@ A Necrotech scientist: the Shyish psyker who keeps Sylvania's clone-dead standin
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Shyish bolt | 18" | 2 | 3+ | 5 | -1 | 2 | [PSYCHIC] |
 | Necrotech staff | Melee | 2 | 4+ | 4 | 0 | 1 | – |
 
 - **Core:** Support.
 - **Support:** This model can support Necrotech Thralls and Grave Guard units.
+- **Psyker:** Level 2. This model knows the Lore of Necromancy.
 - **Reanimate (Death's Harvest within 12" of this model):** Select one friendly NECROTECH THRALLS or GRAVE GUARD unit
   within 12" of this model. That unit heals 1 for each model harvested.
-- **Danse Macabre (Psychic):** Once per battle round, at the start of your Movement phase, select one friendly ZOMBIE
-  unit within 12" of this model. Until the end of the turn, add 2" to the M characteristic of models in that unit, and
-  it is eligible to declare a charge in a turn in which it made an advance move.
+- **Shyish Bolt (Psychic Level 1):** In your Shooting phase, if this unit is not battle-shocked, you can select one
+  enemy unit within 18" of and visible to this model and make a psychic roll. On a 1, this unit becomes battle-shocked.
+  Regardless of the result, that enemy unit takes 4 spell hits: S5, AP-1, D2.
+- **Danse Macabre (Psychic Level 1):** At the start of your Movement phase, if this unit is not battle-shocked, you can
+  select one friendly ZOMBIE unit within 12" of this model and make a psychic roll. On a 1, this unit becomes
+  battle-shocked. Regardless of the result, until the end of the turn, add 2" to the M characteristic of models in
+  that unit, and it is eligible to declare a charge in a turn in which it made an advance move.
 
-Unit composition: 1 Necromancer, equipped with a Shyish bolt and a Necrotech staff.
+Unit composition: 1 Necromancer.
 Keywords: INFANTRY, CHARACTER, PSYKER, NECROMANCER.
+
+Reanimate stays uncapped, like The Dead Shall Rise: Death's Harvest is not capped, so 1-wound units get a model back
+per death.
 
 ### Wight King — 75 pts
 
@@ -780,7 +810,7 @@ A champion of the old Sangrathi wars, rebuilt on Grave Guard stock to command th
 Unit composition: 1 Wight King, equipped with a baleful tomb blade.
 Keywords: INFANTRY, CHARACTER, SKELETON, ZOMBIE, WIGHT KING.
 
-### Vampire Lord on Abyssal Terror — 220 pts
+### Vampire Lord on Abyssal Terror — 240 pts
 
 A Von Carstein lord riding a vat-grown flying horror.
 
@@ -790,19 +820,21 @@ A Von Carstein lord riding a vat-grown flying horror.
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Shyish Hex | 18" | 3 | 3+ | 6 | -2 | 2 | [PSYCHIC] |
-| Von Carstein blade | Melee | 6 | 2+ | 6 | -2 | 2 | – |
+| Von Carstein blade | Melee | 7 | 2+ | 7 | -3 | 2 | [PRECISION] |
 | Abyssal claws and maw | Melee | 6 | 3+ | 8 | -2 | 3 | [EXTRA ATTACKS] |
 
 - **Core:** Deadly Demise D3, Damaged 5.
-- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested, up to 3 each
-  turn.
+- **Psyker:** Level 1. This model knows the Lore of Vampires.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
+  wounds per phase).
 - **Abyssal Shriek:** At the end of your Movement phase, select one enemy unit within 9" of this model. That unit must
   make a battle-shock roll, subtracting 1 from the result.
 
-Unit composition: 1 Vampire Lord on Abyssal Terror, equipped with a Shyish Hex, a Von Carstein blade, and abyssal claws
-and maw.
+Unit composition: 1 Vampire Lord on Abyssal Terror.
 Keywords: MONSTER, CHARACTER, FLY, PSYKER, VAMPIRE, VAMPIRE LORD, ABYSSAL TERROR.
+
+The rider uses the Vampire Lord's Von Carstein blade (was A6 S6 AP-2); the Shyish Hex is gone, its spells come from the
+Lore of Vampires.
 
 ### Vengorian Lord — 190 pts
 
@@ -818,11 +850,14 @@ A vampire whose body Necrotech surgeons rebuilt into a winged monster.
 | Barbed tail | Melee | 3 | 3+ | 6 | -1 | 1 | [EXTRA ATTACKS] |
 
 - **Core:** Deadly Demise D3, Damaged 4.
-- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested, up to 3 each
-  turn.
+- **Psyker:** Level 1. This model knows the Lore of Vampires.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
+  wounds per phase).
 - **Monstrous Grafts:** This model is eligible to declare a charge in a turn in which it made an advance move.
-- **Mesmerising Gaze (Psychic):** At the start of the Fight phase, select one enemy unit engaged with this model. Until
-  the end of the phase, subtract 1 from hit rolls for melee attacks made by models in that unit.
+- **Mesmerising Gaze (Psychic Level 1):** At the start of the Fight phase, if this unit is not battle-shocked, you can
+  select one enemy unit engaged with this model and make a psychic roll. On a 1, this unit becomes battle-shocked.
+  Regardless of the result, until the end of the phase, subtract 1 from hit rolls for melee attacks made by models in
+  that unit.
 
 Unit composition: 1 Vengorian Lord, equipped with grafted talons and a barbed tail.
 Keywords: MONSTER, CHARACTER, FLY, PSYKER, VAMPIRE, VENGORIAN LORD.
@@ -944,7 +979,7 @@ Gene-forged bat-beasts that hunt in flocks and feed as they fight.
 
 - **Core:** Deep Strike.
 - **Blood-gorged:** Each time a model in this unit makes an attack that destroys an enemy model, after this unit has
-  resolved its attacks, this unit heals 1 (up to 3 each phase).
+  resolved its attacks, this unit heals 1 (at most 3 wounds per phase).
 
 Unit composition: 3–6 Fell Bats, each equipped with elongated fangs.
 Keywords: BEASTS, FLY, FELL BATS.
@@ -1054,9 +1089,9 @@ Keywords: MONSTER, TITANIC, ZOMBIE, CHARNEL COLOSSUS.
 
 ## Open points
 
-- Psychic Level 8 (Nagash): the 11e core only says a psychic ability with a psychic level cannot be used twice in a
-  phase. It does nothing yet; when the army's spells arrive it gets a rule (as the Skaven Psyker Level), otherwise
-  it is dropped.
+- Psychic Level 8 (Nagash): the Legions use the Skaven-style system (a Psyker Level per PSYKER, lores of three spells,
+  datasheet spells as "Name (Psychic Level N)"; see the Sylvania section), so Nagash becomes Psyker Level 8 once the
+  Legions psychic army rule and lores are written.
 - Unit sizes: Wardens 5, Sentinels 3, Immortis Guard 3, Necropolis Stalkers 4, Mortis Reapers 5, Kavalos
   Deathriders 3–4, Morghasts 2 or 4, Gothizzar Harvester 1; say if any others can be larger.
 - Kavalos Deathriders' bike-mounted weapon: built as a choice of the three profiles for each model (default
