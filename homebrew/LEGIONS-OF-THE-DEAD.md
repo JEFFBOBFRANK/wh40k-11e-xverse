@@ -673,7 +673,7 @@ Cart and the Mortis Engine.
 | Infantry | Kosargi Nightguard | 100 (2), 200 (4) |
 | Beasts | Dire Wolves | 50 (5), 100 (10) |
 | Beasts | Fell Bats | 55 (3), 110 (6) |
-| Swarm | Bat Swarms | 30 (3), 60 (6) |
+| Swarm | Bat Swarms | 40 (3), 75 (6) |
 | Monster | Vargskyr | 110 |
 | Monster | Necrotech Warbeast | 230 |
 | Monster, Titanic | Charnel Colossus | 520 |
@@ -945,9 +945,10 @@ Gene-forged bat-beasts that hunt in flocks and feed as they fight.
 Unit composition: 3–6 Fell Bats, each equipped with elongated fangs.
 Keywords: BEASTS, FLY, FELL BATS.
 
-### Bat Swarms — 30 pts (3 models), 60 pts (6 models)
+### Bat Swarms — 40 pts (3 models), 75 pts (6 models)
 
-Clouds of engineered bats that blind and smother the enemy.
+Clouds of engineered bats: the vampires' familiars, carrying Nagash's Dominion ahead of the army and hunting out
+hidden prey for Sylvania's guns.
 
 | M | T | Sv | W | Ld | OC |
 |---|---|---|---|---|---|
@@ -958,15 +959,20 @@ Clouds of engineered bats that blind and smother the enemy.
 | Tiny fangs | Melee | 4 | 5+ | 2 | 0 | 1 | – |
 
 - **Core:** Stealth.
+- **Carrion Familiars:** Your area of Dominion also extends 6" from this unit.
+- **Echolocation:** While an enemy unit is within 12" of this unit, it cannot be hidden, and ranged attacks made by
+  friendly SYLVANIA models that target it ignore its Stealth.
 - **Blinding Swarm:** Each time a model in an enemy unit (excluding TITANIC units) engaged with this unit makes a melee
   attack, subtract 1 from the hit roll.
 
 Unit composition: 3–6 Bat Swarms, each equipped with tiny fangs.
 Keywords: SWARM, FLY, BAT SWARMS. (A SWARM unit, like Ripper Swarms and Nurglings: not BEASTS.)
 
-Points: 11e Ripper Swarms cost 30 for 1 swarm, 40 for 2 and 50 for 3, with more attacks ([SUSTAINED HITS 1]), Deep
-Strike and an aura that halves the OC of engaged enemies. Bat Swarms do almost no damage and have OC 0; they pay for
-12" flight, Stealth and Blinding Swarm, so 30 for 3 (was 40) and 60 for 6 (was 80).
+Why take them: Death's Harvest only triggers when enemies die in your Dominion, which otherwise comes only from
+characters and objectives you control. A 12" flying swarm carries it to the enemy line, so The Hunger, Reanimate and The
+Dead Shall Rise trigger far from your characters; Echolocation finds hidden and Stealth targets for the Grave Guard, the
+Necrotech Warbeast and the psykers. Points: 11e Ripper Swarms are 30 for 1, 40 for 2, 50 for 3; the Bat Swarms pay for
+their army-wide effects rather than their fighting, and 6 models add bodies but no more Dominion, so 75 for 6.
 
 ### Vargskyr — 110 pts
 
