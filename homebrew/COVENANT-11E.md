@@ -209,6 +209,10 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- **Wraith, Shared Targeting Data** (revision 100): under 11e indirect shooting (10.07) hit rolls cannot be re-rolled,
+  so the old re-roll did nothing for the mortar. Now, against a target another friendly COVENANT unit can see, its
+  indirect attacks fail only on an unmodified 1-3 even after a normal move (the core rule needs it to stay
+  stationary); its other shooting still re-rolls the hit roll. Advancing still rules out indirect shooting.
 - Force Dispositions follow the DP (revision 99): a 1DP or 2DP detachment has one, a 3DP detachment two. The
   validator checks it, so a detachment whose DP changes must have its dispositions changed with it.
 - Swords of Sanghelios: once it is chosen, New Recruit hides every JIRALHANAE and SAN'SHYUUM unit, and the Jiralhanae
