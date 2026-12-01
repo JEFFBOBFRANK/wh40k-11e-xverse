@@ -44,7 +44,7 @@ Proposed splits of units the old Vampire Counts shared with the others:
 - Vyrkhan Court, shared by all three kingdoms: Skeleton Warriors (general-purpose ranged infantry, elite even as
   Battleline; undead Sangrathi thralls, not literal skeletons), Grave Guard, Black Knights, the Corpse Cart, the Shyish
   Reliquary (the Mortis Engine, renamed), the Black Coach and the vampire and necromancer characters; see the generic
-  and Sylvania sections. Sylvania: zombies (Thralls, Kosargi, Vargheists, Varghulf, Terrorgheist), beasts and the Vengorian Lord. Not yet placed: Blood Knights, the Coven Throne; vampire infantry
+  and Sylvania sections. Sylvania: zombies (Thralls, Kosargi, Vargheists, Varghulf, Terrorgheist), beasts and the Vengorian Lord. Lahmia: support and assassin characters, the Coven Throne and elite vampire units. Not yet placed: Blood Knights; vampire infantry
   comes later.
 - The Dreadfleet's Grand Admiral and captains are Vyrkhan vampires, but they belong to the Dreadfleet; elsewhere
   "vampire character" means the Vyrkhan Court.
@@ -682,7 +682,7 @@ take them; generic characters can lead and support kingdom units (a Vampire can 
 provisional, set against 11e units (Necron Warriors 85 for 10, Thunderwolf Cavalry 100 for 3, the Lord Exultant 95,
 Captain 80, Librarian 70).
 
-Court limits: generic 10 (all made), Sylvania 9 (all made), Lahmia 5, Mourkain 4, Blood Dragons 3 (still to settle),
+Court limits: generic 10 (all made), Sylvania 9 (all made), Lahmia 5 (all made), Mourkain 4, Blood Dragons 3 (still to settle),
 Necrarchs and Strigoi detachments only. No Epic Heroes in the Court.
 
 Psykers use the 11e psychic format of the Skaven and Emperor's Children homebrews: each PSYKER has a Psyker Level
@@ -710,11 +710,12 @@ SKELETON units share Deathless Ranks: within your Dominion they slowly rebuild.
 
 | Bodyguard unit | Leader | Support |
 |---|---|---|
-| Skeleton Warriors | Vampire Lord, Vampire, Wight King | Necromancer |
-| Grave Guard | Vampire Lord, Vampire, Wight King | Necromancer |
+| Skeleton Warriors | Vampire Lord, Vampire, Wight King | Necromancer, Lahmian Courtesan |
+| Grave Guard | Vampire Lord, Vampire, Wight King | Necromancer, Lahmian Courtesan |
 | Black Knights | Wight King on a Skeletal Steed | – |
 | Necrotech Thralls (Sylvania) | Vampire Lord, Vampire | Necromancer |
 | Kosargi Nightguard (Sylvania) | Vampire Lord, Wight King | – |
+| Lahmian Handmaidens (Lahmia) | Vampire Lord, Vampire, Lahmian Spymistress | Lahmian Courtesan |
 
 ### Vampire Lord — 135 pts (240 pts on an Abyssal Terror)
 
@@ -736,8 +737,8 @@ Wargear options:
 
 - **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Leader.
-- **Leader:** While on foot, this model can lead Skeleton Warriors, Grave Guard, Necrotech Thralls and Kosargi
-  Nightguard units.
+- **Leader:** While on foot, this model can lead Skeleton Warriors, Grave Guard, Necrotech Thralls, Kosargi
+  Nightguard and Lahmian Handmaidens units.
 - **Psyker:** Level 1. This model knows the Lore of Vampires.
 - **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
   wounds per phase).
@@ -788,7 +789,7 @@ A lesser vampire noble, set over the undead levies.
 
 - **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Leader.
-- **Leader:** This model can lead Skeleton Warriors, Grave Guard and Necrotech Thralls units.
+- **Leader:** This model can lead Skeleton Warriors, Grave Guard, Necrotech Thralls and Lahmian Handmaidens units.
 - **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 2
   wounds per phase).
 - **Blood Drinkers:** While this model is leading a unit, melee weapons equipped by models in that unit have
@@ -1293,6 +1294,153 @@ Unit composition: 1 Terrorgheist, equipped with a death shriek, skeletal talons 
 Keywords: MONSTER, FLY, ZOMBIE, TERRORGHEIST.
 
 Sylvania's big monster now the Charnel Colossus is gone: 11e Bloodthirster 320 (T11 3+ W18, 4+ invulnerable).
+
+## Lahmia (Vyrkhan Court) — draft datasheets
+
+Lore: homebrew/LEGIONS-OF-THE-DEAD-LORE.md, "Vyrkhan Court: Latest Lore". Lahmia is the kingdom of courtly
+sophistication and intrigue: espionage, intelligence, manipulation, covert operations and psychological influence. Its
+own units are support and assassin characters and elite vampire units; the generic Vyrkhan units (Skeleton Warriors,
+Black Knights, the Black Coach...) fill out its army. Every datasheet below has Faction: LEGIONS OF THE DEAD, VYRKHAN,
+LAHMIA. They are all vampires, so none has Indomitable. No Epic Heroes (so no Neferata; the Coven Throne is the closest
+thing to her); the Bloodseeker Palanquin is left out, as it overlaps the Coven Throne.
+
+| Role | Datasheet | Pts |
+|---|---|---|
+| Character | Lahmian Spymistress | 85 |
+| Character (Support) | Lahmian Courtesan | 70 |
+| Character, Vehicle | Coven Throne | 200 |
+| Infantry | Lahmian Handmaidens | 120 (3), 240 (6) |
+| Infantry | Blood-veiled | 110 (3), 220 (6) |
+
+| Bodyguard unit | Leader | Support |
+|---|---|---|
+| Lahmian Handmaidens | Lahmian Spymistress, Vampire Lord, Vampire | Lahmian Courtesan |
+| Blood-veiled | Lahmian Spymistress | Lahmian Courtesan |
+| Skeleton Warriors, Grave Guard (generic) | (generic Leaders) | Lahmian Courtesan, Necromancer |
+
+### Lahmian Spymistress — 85 pts
+
+A Lahmian assassin and spymaster, who learns everything about her target before she strikes.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 7" | 5 | 3+ | 5 | 5+ | 1 | 4+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Needle pistol | 12" | 2 | 2+ | 4 | -1 | 1 | [CLOSE-QUARTERS], [PRECISION] |
+| Poisoned blades | Melee | 6 | 2+ | 5 | -2 | 2 | [PRECISION] |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Infiltrators, Leader, Lone Operative.
+- **Leader:** This model can lead Lahmian Handmaidens and Blood-veiled units.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
+  wounds per phase).
+- **Marked for Death:** At the start of the first battle round, select one enemy CHARACTER model. Each time this model
+  makes an attack that targets that model's unit, you can re-roll the hit roll and you can re-roll the wound roll.
+- **Vanish into the Court:** At the end of your opponent's Fight phase, if this model is not leading a unit and is
+  unengaged, you can place it into strategic reserves.
+
+Unit composition: 1 Lahmian Spymistress, equipped with a needle pistol and poisoned blades.
+Keywords: INFANTRY, CHARACTER, VAMPIRE, SPYMISTRESS.
+
+### Lahmian Courtesan — 70 pts
+
+A courtly manipulator and Shyish psyker, who turns the enemy's commanders against their own plans.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 4 | 5+ | 4 | 5+ | 1 | 4+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Jewelled dagger | Melee | 4 | 2+ | 4 | -1 | 1 | [LETHAL HITS] |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Support.
+- **Support:** This model can support Lahmian Handmaidens, Blood-veiled, Skeleton Warriors and Grave Guard units.
+- **Psyker:** Level 1. This model knows the Lore of Vampires.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 2
+  wounds per phase).
+- **Court Intrigue:** Once per battle round, after your opponent uses a Stratagem that targets one or more of their units
+  within 12" of this model, increase the CP cost of that use by 1CP.
+- **Beguile (Psychic Level 1):** In your Shooting phase, if this unit is not battle-shocked, you can select one enemy
+  unit within 18" of and visible to this model and make a psychic roll. On a 1, this unit becomes battle-shocked.
+  Regardless of the result, that enemy unit must make a battle-shock roll, subtracting 1 from the result.
+
+Unit composition: 1 Lahmian Courtesan, equipped with a jewelled dagger.
+Keywords: INFANTRY, CHARACTER, PSYKER, VAMPIRE, COURTESAN.
+
+### Coven Throne — 200 pts
+
+A Lahmian queen on a throne borne by a spectral host, with her handmaidens around her and a scrying pool at her feet.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 8" | 9 | 4+ | 12 | 5+ | 3 | 5+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Queen's blade | Melee | 5 | 2+ | 6 | -2 | 2 | [PRECISION] |
+| Handmaidens and spectral host | Melee | 10 | 4+ | 4 | -1 | 1 | [EXTRA ATTACKS] |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Deadly Demise D3, Damaged 4.
+- **Psyker:** Level 2. This model knows the Lore of Vampires.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
+  wounds per phase).
+- **Scrying Pool:** After both players have deployed their armies, select up to two friendly VYRKHAN units and redeploy
+  them. When doing so, you can set any of them up in strategic reserves, regardless of how many units are already in
+  strategic reserves.
+- **Tactical Insight:** While a friendly LAHMIA unit is within 6" of this model, each time a model in that unit makes
+  an attack, re-roll a hit roll of 1.
+
+Unit composition: 1 Coven Throne, equipped with a queen's blade, and handmaidens and spectral host.
+Keywords: VEHICLE, FLY, CHARACTER, PSYKER, VAMPIRE, COVEN THRONE.
+
+### Lahmian Handmaidens — 120 pts (3 models), 240 pts (6 models)
+
+The vampire handmaidens of the Lahmian court: duellists, bodyguards and spies in one.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 7" | 5 | 3+ | 3 | 6+ | 1 | 4+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Duelling blades | Melee | 4 | 2+ | 5 | -2 | 2 | – |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **The Hunger (Death's Harvest within 6" of this unit):** This unit heals 1 for each model harvested (at most 3 wounds
+  per phase).
+- **Veil of Grace:** While a CHARACTER model is leading this unit, each time an attack targets this unit, subtract 1
+  from the wound roll.
+
+Unit composition: 3–6 Lahmian Handmaidens, each equipped with duelling blades.
+Keywords: INFANTRY, VAMPIRE, LAHMIAN HANDMAIDENS.
+
+Elite vampire bodyguards: 11e Custodian Guard are about 40 pts a model at T6 2+ W3 with a 4+ invulnerable save.
+
+### Blood-veiled — 110 pts (3 models), 220 pts (6 models)
+
+Lahmia's covert killers: vampires who slip into an enemy's lines unseen and are gone again before the alarm is raised.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 7" | 5 | 4+ | 3 | 6+ | 1 | 5+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Needle pistols | 12" | 2 | 3+ | 4 | -1 | 1 | [CLOSE-QUARTERS] |
+| Veiled blades | Melee | 4 | 2+ | 5 | -2 | 2 | [PRECISION] |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Infiltrators, Stealth.
+- **Silent Kills:** Each time this unit destroys an enemy unit, after this unit has resolved its attacks, if it is not
+  engaged with any other enemy units, it can make a normal move of up to 6".
+
+Unit composition: 1 Veiled Mistress and 2–5 Blood-veiled, each equipped with needle pistols and veiled blades.
+Keywords: INFANTRY, VAMPIRE, BLOOD-VEILED.
 
 ## Open points
 
