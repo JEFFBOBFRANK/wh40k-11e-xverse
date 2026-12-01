@@ -42,9 +42,9 @@ Proposed splits of units the old Vampire Counts shared with the others:
 - The Black Coach is not Nighthaunt: it is a generic Vyrkhan unit, the Court's mass transport for its undead rank and
   file.
 - Vyrkhan Court, shared by all three kingdoms: Skeleton Warriors (general-purpose ranged infantry, elite even as
-  Battleline; undead Sangrathi thralls, not literal skeletons), Black Knights, the Corpse Cart, the Shyish Reliquary
-  (the Mortis Engine, renamed) and the vampire and necromancer characters; see the generic and Sylvania sections.
-  Sylvania: zombies, beasts and monsters. Not yet placed: Blood Knights, the Coven Throne, Vargheists; vampire infantry
+  Battleline; undead Sangrathi thralls, not literal skeletons), Grave Guard, Black Knights, the Corpse Cart, the Shyish
+  Reliquary (the Mortis Engine, renamed), the Black Coach and the vampire and necromancer characters; see the generic
+  and Sylvania sections. Sylvania: zombies, beasts and the Vengorian Lord. Not yet placed: Blood Knights, the Coven Throne, Vargheists; vampire infantry
   comes later.
 - The Dreadfleet's Grand Admiral and captains are Vyrkhan vampires, but they belong to the Dreadfleet; elsewhere
   "vampire character" means the Vyrkhan Court.
@@ -130,9 +130,9 @@ every OSSIARCH unit.)
 ### Indomitable (datasheet ability)
 
 **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit. Every OSSIARCH datasheet has it,
-and so do the disciplined, firmly bound Vyrkhan dead: Skeleton Warriors, Black Knights, Grave Guard, Kosargi Nightguard
-and the Wight King. The unstable (Necrotech Thralls), the bestial (beasts, swarms, monsters), the vampires and their
-necromancers do not; a Vampire Lord's Master of the Dead gives the unit it leads the same re-roll. Every Legions
+and so do the disciplined, firmly bound Vyrkhan dead: Skeleton Warriors, Grave Guard, Black Knights, the Wight King,
+and Sylvania's stable Kosargi Nightguard. The unstable (Necrotech Thralls), the bestial (beasts, swarms, the Vengorian
+Lord), the vampires and their necromancers do not; a Vampire Lord's Master of the Dead gives the unit it leads the same re-roll. Every Legions
 datasheet lists the army rules on a Faction line: Dominion of Death, The Edicts of Nagash, A State of Undeath.
 (Indomitable is built as one shared rule, linked on each unit that has it.)
 
@@ -678,12 +678,189 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 ## Vyrkhan Court (generic) — draft datasheets
 
 The units every kingdom fields. Faction: LEGIONS OF THE DEAD, VYRKHAN (no kingdom keyword), so any Vyrkhan army can
-take them. Points are provisional. Planned limit for the Court: generic 9 (with the Black Coach), Sylvania 9, Lahmia 5, Mourkain 4, Blood
-Dragons 3 (still to settle), Necrarchs and Strigoi detachments only. The four characters (Vampire Lord, Vampire,
-Necromancer, Wight King) are drafted in the Sylvania section and move here, with Skeleton Warriors added to their
-Leader and Support lists and a Skeletal Steed option for the Wight King to lead Black Knights.
+take them; generic characters can lead and support kingdom units (a Vampire can lead Sylvanian Thralls). Points are
+provisional, set against 11e units (Necron Warriors 85 for 10, Thunderwolf Cavalry 100 for 3, the Lord Exultant 95,
+Captain 80, Librarian 70).
 
-SKELETON units share **Deathless Ranks**: within your Dominion they slowly rebuild.
+Court limits: generic 10 (all made), Sylvania 9 (6 made), Lahmia 5, Mourkain 4, Blood Dragons 3 (still to settle),
+Necrarchs and Strigoi detachments only. No Epic Heroes in the Court.
+
+Psykers use the 11e psychic format of the Skaven and Emperor's Children homebrews: each PSYKER has a Psyker Level
+(the combined Psychic Level of the spells it can use each battle round) and knows one or more lores, each of three
+spells (the lores are still to be written). Spells unique to a datasheet are written on it as "Name (Psychic Level N)".
+Using a spell means a psychic roll of one D6; on a 1 the unit becomes battle-shocked, which for the Legions means
+Unbinding Hazard rolls instead (A State of Undeath). Damaging spells deal spell hits (no hit roll; wound rolls and saves
+as normal). The Legions psychic army rule that defines all this is still to be written.
+
+Healing follows the standard: an ability that heals more than once in a phase says "at most X wounds per phase".
+SKELETON units share Deathless Ranks: within your Dominion they slowly rebuild.
+
+| Role | Datasheet | Pts |
+|---|---|---|
+| Character | Vampire Lord | 135 (240 on an Abyssal Terror) |
+| Character | Vampire | 70 |
+| Character (Support) | Necromancer | 60 |
+| Character | Wight King | 75 (90 on a Skeletal Steed) |
+| Battleline | Skeleton Warriors | 90 (10), 180 (20) |
+| Infantry | Grave Guard | 150 (10) |
+| Mounted | Black Knights | 95 (3), 190 (6) |
+| Vehicle | Corpse Cart | 70 |
+| Vehicle | Shyish Reliquary | 140 |
+| Transport | Black Coach | 140 |
+
+| Bodyguard unit | Leader | Support |
+|---|---|---|
+| Skeleton Warriors | Vampire Lord, Vampire, Wight King | Necromancer |
+| Grave Guard | Vampire Lord, Vampire, Wight King | Necromancer |
+| Black Knights | Wight King on a Skeletal Steed | – |
+| Necrotech Thralls (Sylvania) | Vampire Lord, Vampire | Necromancer |
+| Kosargi Nightguard (Sylvania) | Vampire Lord, Wight King | – |
+
+### Vampire Lord — 135 pts (240 pts on an Abyssal Terror)
+
+A vampire noble of the Court (in Sylvania, a Von Carstein): a monstrous duellist with a vampire's strength and speed, who feeds on what he kills.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 7" | 6 | 2+ | 7 | 5+ | 1 | 4+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Ancestral blade | Melee | 7 | 2+ | 7 | -3 | 2 | [PRECISION] |
+| Deathly greatblade | Melee | 5 | 2+ | 10 | -3 | 3 | – |
+| Vampiric fangs | Melee | 3 | 2+ | 5 | -1 | 1 | [EXTRA ATTACKS], [LETHAL HITS] |
+
+Wargear options:
+- This model is equipped with an Ancestral blade and vampiric fangs.
+- This model can replace its Ancestral blade with a deathly greatblade.
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Leader.
+- **Leader:** While on foot, this model can lead Skeleton Warriors, Grave Guard, Necrotech Thralls and Kosargi
+  Nightguard units.
+- **Psyker:** Level 1. This model knows the Lore of Vampires.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
+  wounds per phase).
+- **Lord of the Court:** While this model is leading a unit, add 1 to the A characteristic of melee weapons
+  equipped by models in that unit, and you can re-roll Unbinding Hazard rolls made for that unit.
+- **Quickblood (Psychic Level 1):** At the start of the Fight phase, if this unit is not battle-shocked, you can make a
+  psychic roll. On a 1, this unit becomes battle-shocked. Regardless of the result, until the end of the phase, this
+  model's unit has Fights First.
+
+**Abyssal Terror:** This model can ride an Abyssal Terror, a vat-grown flying horror (+105 pts). If it does:
+- Use this profile instead:
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 14" | 10 | 3+ | 14 | 5+ | 4 | 4+ |
+
+- Replace its vampiric fangs with abyssal claws and maw:
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Abyssal claws and maw | Melee | 6 | 3+ | 8 | -2 | 3 | [EXTRA ATTACKS] |
+
+- It loses the Leader ability; its INFANTRY keyword is replaced with MONSTER, FLY and ABYSSAL TERROR.
+- It gains **Core:** Deadly Demise D3, Damaged 5, and **Abyssal Shriek:** At the end of your Movement phase, select one
+  enemy unit within 9" of this model. That unit must make a battle-shock roll, subtracting 1 from the result.
+
+Unit composition: 1 Vampire Lord.
+Keywords: INFANTRY, CHARACTER, PSYKER, VAMPIRE, VAMPIRE LORD.
+
+Against the 11e Lord Exultant (95 pts: T5 3+ W5 4++, spear A5 S7 AP-2 D2 and a second weapon, Lethal Hits for its
+unit), the Vampire Lord is tougher (T6 2+ W7), deals about half as much again in melee (blade and fangs: about 6.5
+damage to Intercessors, against about 4.5), heals as it kills, can strike first, and gives its unit +1 attack. The
+Shyish Hex is gone; its spells come from the Lore of Vampires. The Abyssal Terror, its own datasheet before, is now
+this mount option (same 240 pts mounted). The Ancestral blade was the Von Carstein blade (the generic lord is not
+always Sylvanian).
+
+### Vampire — 70 pts
+
+A lesser vampire noble, set over the undead levies.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 5 | 3+ | 5 | 6+ | 1 | 5+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Vampiric blade | Melee | 5 | 3+ | 5 | -2 | 2 | – |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Leader.
+- **Leader:** This model can lead Skeleton Warriors, Grave Guard and Necrotech Thralls units.
+- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 2
+  wounds per phase).
+- **Blood Drinkers:** While this model is leading a unit, melee weapons equipped by models in that unit have
+  [LETHAL HITS].
+
+Unit composition: 1 Vampire, equipped with a vampiric blade.
+Keywords: INFANTRY, CHARACTER, VAMPIRE.
+
+### Necromancer — 60 pts
+
+A Necrarch-trained necromancer: the Shyish psyker who keeps the Court's dead standing.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 6" | 4 | 6+ | 4 | 6+ | 1 | 5+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Necrotech staff | Melee | 2 | 4+ | 4 | 0 | 1 | – |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Support.
+- **Support:** This model can support Skeleton Warriors, Grave Guard and Necrotech Thralls units.
+- **Psyker:** Level 2. This model knows the Lore of Necromancy.
+- **Reanimate (Death's Harvest within 12" of this model):** Select one friendly SKELETON or ZOMBIE unit within 12" of
+  this model. That unit heals 1 for each model harvested.
+- **Shyish Bolt (Psychic Level 1):** In your Shooting phase, if this unit is not battle-shocked, you can select one
+  enemy unit within 18" of and visible to this model and make a psychic roll. On a 1, this unit becomes battle-shocked.
+  Regardless of the result, that enemy unit takes 4 spell hits: S5, AP-1, D2.
+- **Danse Macabre (Psychic Level 1):** At the start of your Movement phase, if this unit is not battle-shocked, you can
+  select one friendly SKELETON or ZOMBIE unit within 12" of this model and make a psychic roll. On a 1, this unit becomes
+  battle-shocked. Regardless of the result, until the end of the turn, add 2" to the M characteristic of models in
+  that unit, and it is eligible to declare a charge in a turn in which it made an advance move.
+
+Unit composition: 1 Necromancer.
+Keywords: INFANTRY, CHARACTER, PSYKER, NECROMANCER.
+
+Reanimate stays uncapped, like The Dead Shall Rise: Death's Harvest is not capped, so 1-wound units get a model back
+per death.
+
+### Wight King — 75 pts (90 pts on a Skeletal Steed)
+
+A champion of the old Sangrathi wars, raised to command the skeleton legions.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 5" | 5 | 3+ | 5 | 6+ | 1 | 4+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Baleful tomb blade | Melee | 5 | 2+ | 6 | -2 | 2 | [DEVASTATING WOUNDS] |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
+- **Core:** Leader.
+- **Leader:** On foot, this model can lead Skeleton Warriors, Grave Guard and Kosargi Nightguard units. On a
+  Skeletal Steed, it can lead Black Knights units only.
+- **Lord of the Grave Guard:** While this model is leading a unit, each time a model in that unit makes an attack,
+  re-roll a wound roll of 1.
+- **Undying Commander:** The first time this model is destroyed, roll one D6. On a 4+, set it back up on the
+  battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with
+  D3 wounds remaining.
+
+**Skeletal Steed:** This model can ride a Skeletal Steed (+15 pts). If it does, its M characteristic is 12", its
+INFANTRY keyword is replaced with MOUNTED, and it gains this weapon:
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Skeletal steed | Melee | 2 | 4+ | 4 | 0 | 1 | [EXTRA ATTACKS] |
+
+Unit composition: 1 Wight King, equipped with a baleful tomb blade.
+Keywords: INFANTRY, CHARACTER, SKELETON, WIGHT KING. (ZOMBIE dropped with the Grave Guard.)
 
 ### Skeleton Warriors — 90 pts (10 models), 180 pts (20 models)
 
@@ -719,6 +896,45 @@ Keywords: INFANTRY, BATTLELINE, SKELETON, SKELETON WARRIORS.
 Against 11e Necron Warriors (85 for 10: T4 4+ W1 OC2, heal D3 a turn), Skeleton Warriors trade some reach for more
 shots (A2 S4 AP-1), a heavy weapon per 10, and heal only inside your Dominion. Grave Guard are Sylvania's elite version
 (BS3+, coil rifles); the Thralls are its horde.
+
+### Grave Guard — 150 pts (10 models)
+
+The Court's elite skeleton guard: slow, disciplined, and the best equipped of the Vyrkhan dead.
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 5" | 4 | 3+ | 1 | 6+ | 1 |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Coil rifle | 24" | 2 | 3+ | 5 | -1 | 1 | – |
+| Plasma rifle | 24" | 1 | 3+ | 7 | -2 | 2 | [RAPID FIRE 1] |
+| Heavy coilgun | 30" | 3 | 3+ | 6 | -1 | 1 | [HEAVY] |
+| Precision coilgun | 30" | 1 | 3+ | 6 | -2 | 3 | [HEAVY], [PRECISION] |
+| Plasma pistol | 12" | 1 | 3+ | 7 | -2 | 1 | [CLOSE-QUARTERS] |
+| Combat weapons | Melee | 2 | 4+ | 3 | 0 | 1 | – |
+| Power weapon | Melee | 3 | 3+ | 5 | -2 | 1 | – |
+
+Wargear options:
+- Every model is equipped with a coil rifle and combat weapons.
+- Up to 2 Grave Guard models can each replace their coil rifle with a plasma rifle, heavy coilgun or precision coilgun.
+- The Grave Guard Sentinel can replace its coil rifle with a plasma pistol, and its combat weapons with a power weapon.
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
+- **Grave Guard Discipline:** Each time this unit is selected to shoot, you can select one enemy unit visible to it as
+  its priority target. Until the end of the phase, each time a model in this unit makes a ranged attack that targets
+  that unit, you can re-roll a hit roll of 1.
+- **Deathless Ranks:** At the end of your Command phase, if this unit is within your Dominion, it heals D3.
+
+Unit composition: 1 Grave Guard Sentinel and 9 Grave Guard.
+Keywords: INFANTRY, SKELETON, GRAVE GUARD.
+
+Changed from your draft: generic Vyrkhan now (no SYLVANIA) and SKELETON only (ZOMBIE dropped). The Modified
+Necrotech Virus, a Sylvanian zombie rule that fed on Thralls, is replaced by the skeletons' Deathless Ranks. M5" T4 3+
+Ld6+ (was M6" T3 4+ Ld7+), to fit the skeletons' slow, disciplined, better-equipped identity and sit above Skeleton
+Warriors (T4 4+, BS4+); 150 pts (was 130). Kept from before: no BATTLELINE; heavy coilgun A3 [HEAVY]; precision
+coilgun [HEAVY], [PRECISION] and D3; plasma rifle [RAPID FIRE 1]; a plasma pistol profile; power weapon S5.
 
 ### Black Knights — 95 pts (3 models), 190 pts (6 models)
 
@@ -826,196 +1042,25 @@ A transport for the pawns only: 20 Thralls or Skeleton Warriors (or two units of
 
 ## Sylvania (Vyrkhan Court) — draft datasheets
 
-Lore: homebrew/LEGIONS-OF-THE-DEAD-LORE.md, "Sylvania". Every datasheet below has Faction: LEGIONS OF THE DEAD,
-VYRKHAN, SYLVANIA. Points are provisional, set against 11e units: Poxwalkers 65 for 10, Necron Warriors 85 for 10,
-Fenrisian Wolves 45 for 5, Chaos Lord 90, Captain 80, Librarian 70, Maulerfiend 130, Winged Hive Tyrant 185, Daemon
-Prince with wings 190, Tyrannofex 170, Land Raider 220, Harridan 610, Hierophant 810.
+Lore: homebrew/LEGIONS-OF-THE-DEAD-LORE.md, "Sylvania". Sylvania's own units are its zombies (Necrotech), beasts and
+monsters; everything else comes from the generic Vyrkhan section above, including the characters that lead its units.
+Every datasheet below has Faction: LEGIONS OF THE DEAD, VYRKHAN, SYLVANIA.
 
-Psykers use the 11e psychic format of the Skaven and Emperor's Children homebrews: each PSYKER has a Psyker Level
-(the combined Psychic Level of the spells it can use each battle round) and knows one or more lores, each of three
-spells (the lores are still to be written). Spells unique to a datasheet are written on it as "Name (Psychic Level N)".
-Using a spell means a psychic roll of one D6; on a 1 the unit becomes battle-shocked, which for the Legions means
-Unbinding Hazard rolls instead (A State of Undeath). Damaging spells deal spell hits (no hit roll; wound rolls and saves
-as normal). The Legions psychic army rule that defines all this is still to be written.
-
-Healing follows the standard: an ability that heals more than once in a phase says "at most X wounds per phase".
-
-Decided: Sylvania has no Epic Heroes; Black Knights belong to the whole Court (VYRKHAN, not SYLVANIA); Grave Guard are
-not BATTLELINE; only Necrotech Thrall models' attacks trigger Uncontrolled Proliferation (a Vampire leading the unit
-does not). Later: vampire infantry (Vargheists among them), Dragons (Mourkain), and whether Nehekhara and the Vyrkhan
-Court both field skeleton infantry. Shared by the Court, not listed here: Skeleton infantry, Black Knights, the Corpse
-Cart and the Mortis Engine.
-
-### Roster
+Decided: Sylvania has no Epic Heroes; Black Knights and Grave Guard belong to the whole Court (Grave Guard lost ZOMBIE);
+only Necrotech Thrall models' attacks trigger Uncontrolled Proliferation (a Vampire leading the unit does not); the
+Necrotech Warbeast and Charnel Colossus are dropped; the Vargskyr is the Dire Wolves' pack leader. Later: vampire
+infantry (Vargheists among them), and whether Nehekhara and the Vyrkhan Court both field skeleton infantry.
 
 | Role | Datasheet | Pts |
 |---|---|---|
-| Character | Vampire Lord | 135 |
-| Character | Vampire | 70 |
-| Character (Support) | Necromancer | 60 |
-| Character | Wight King | 75 |
-| Character, Monster | Vampire Lord on Abyssal Terror | 240 |
 | Character, Monster | Vengorian Lord | 190 |
 | Battleline | Necrotech Thralls | 65 (10), 130 (20) |
-| Infantry | Grave Guard | 130 (10) |
 | Infantry | Kosargi Nightguard | 100 (2), 200 (4) |
-| Beasts | Dire Wolves | 50 (5), 100 (10) |
+| Beasts | Dire Wolves | 50 (5), 100 (10); +70 for a Vargskyr |
 | Beasts | Fell Bats | 55 (3), 110 (6) |
 | Swarm | Bat Swarms | 40 (3), 75 (6) |
-| Monster | Vargskyr | 110 |
-| Monster | Necrotech Warbeast | 230 |
-| Monster, Titanic | Charnel Colossus | 520 |
 
-| Bodyguard unit | Leader | Support |
-|---|---|---|
-| Necrotech Thralls | Vampire Lord, Vampire | Necromancer |
-| Grave Guard | Vampire Lord, Vampire, Wight King | Necromancer |
-| Kosargi Nightguard | Vampire Lord, Wight King | – |
-
-### Vampire Lord — 135 pts
-
-A Von Carstein noble: a monstrous duellist with a vampire's strength and speed, who feeds on what he kills.
-
-| M | T | Sv | W | Ld | OC | InSv |
-|---|---|---|---|---|---|---|
-| 7" | 6 | 2+ | 7 | 5+ | 1 | 4+ |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Von Carstein blade | Melee | 7 | 2+ | 7 | -3 | 2 | [PRECISION] |
-| Deathly greatblade | Melee | 5 | 2+ | 10 | -3 | 3 | – |
-| Vampiric fangs | Melee | 3 | 2+ | 5 | -1 | 1 | [EXTRA ATTACKS], [LETHAL HITS] |
-
-Wargear options:
-- This model is equipped with a Von Carstein blade and vampiric fangs.
-- This model can replace its Von Carstein blade with a deathly greatblade.
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Core:** Leader.
-- **Leader:** This model can lead Necrotech Thralls, Grave Guard and Kosargi Nightguard units.
-- **Psyker:** Level 1. This model knows the Lore of Vampires.
-- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
-  wounds per phase).
-- **Lord of the Von Carsteins:** While this model is leading a unit, add 1 to the A characteristic of melee weapons
-  equipped by models in that unit, and you can re-roll Unbinding Hazard rolls made for that unit.
-- **Quickblood (Psychic Level 1):** At the start of the Fight phase, if this unit is not battle-shocked, you can make a
-  psychic roll. On a 1, this unit becomes battle-shocked. Regardless of the result, until the end of the phase, this
-  model's unit has Fights First.
-
-Unit composition: 1 Vampire Lord.
-Keywords: INFANTRY, CHARACTER, PSYKER, VAMPIRE, VAMPIRE LORD.
-
-Against the 11e Lord Exultant (95 pts: T5 3+ W5 4++, spear A5 S7 AP-2 D2 and a second weapon, Lethal Hits for its
-unit), the Vampire Lord is tougher (T6 2+ W7), deals about half as much again in melee (blade and fangs: about 6.5
-damage to Intercessors, against about 4.5), heals as it kills, can strike first, and gives its unit +1 attack. The
-Shyish Hex is gone; its spells come from the Lore of Vampires.
-
-### Vampire — 70 pts
-
-A lesser noble of the dynasty, set over the Thrall levies.
-
-| M | T | Sv | W | Ld | OC | InSv |
-|---|---|---|---|---|---|---|
-| 6" | 5 | 3+ | 5 | 6+ | 1 | 5+ |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Vampiric blade | Melee | 5 | 3+ | 5 | -2 | 2 | – |
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Core:** Leader.
-- **Leader:** This model can lead Necrotech Thralls and Grave Guard units.
-- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 2
-  wounds per phase).
-- **Blood Drinkers:** While this model is leading a unit, melee weapons equipped by models in that unit have
-  [LETHAL HITS].
-
-Unit composition: 1 Vampire, equipped with a vampiric blade.
-Keywords: INFANTRY, CHARACTER, VAMPIRE.
-
-### Necromancer — 60 pts
-
-A Necrotech scientist: the Shyish psyker who keeps Sylvania's clone-dead standing.
-
-| M | T | Sv | W | Ld | OC | InSv |
-|---|---|---|---|---|---|---|
-| 6" | 4 | 6+ | 4 | 6+ | 1 | 5+ |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Necrotech staff | Melee | 2 | 4+ | 4 | 0 | 1 | – |
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Core:** Support.
-- **Support:** This model can support Necrotech Thralls and Grave Guard units.
-- **Psyker:** Level 2. This model knows the Lore of Necromancy.
-- **Reanimate (Death's Harvest within 12" of this model):** Select one friendly NECROTECH THRALLS or GRAVE GUARD unit
-  within 12" of this model. That unit heals 1 for each model harvested.
-- **Shyish Bolt (Psychic Level 1):** In your Shooting phase, if this unit is not battle-shocked, you can select one
-  enemy unit within 18" of and visible to this model and make a psychic roll. On a 1, this unit becomes battle-shocked.
-  Regardless of the result, that enemy unit takes 4 spell hits: S5, AP-1, D2.
-- **Danse Macabre (Psychic Level 1):** At the start of your Movement phase, if this unit is not battle-shocked, you can
-  select one friendly ZOMBIE unit within 12" of this model and make a psychic roll. On a 1, this unit becomes
-  battle-shocked. Regardless of the result, until the end of the turn, add 2" to the M characteristic of models in
-  that unit, and it is eligible to declare a charge in a turn in which it made an advance move.
-
-Unit composition: 1 Necromancer.
-Keywords: INFANTRY, CHARACTER, PSYKER, NECROMANCER.
-
-Reanimate stays uncapped, like The Dead Shall Rise: Death's Harvest is not capped, so 1-wound units get a model back
-per death.
-
-### Wight King — 75 pts
-
-A champion of the old Sangrathi wars, rebuilt on Grave Guard stock to command them.
-
-| M | T | Sv | W | Ld | OC | InSv |
-|---|---|---|---|---|---|---|
-| 5" | 5 | 3+ | 5 | 6+ | 1 | 4+ |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Baleful tomb blade | Melee | 5 | 2+ | 6 | -2 | 2 | [DEVASTATING WOUNDS] |
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
-- **Core:** Leader.
-- **Leader:** This model can lead Grave Guard and Kosargi Nightguard units.
-- **Lord of the Grave Guard:** While this model is leading a unit, each time a model in that unit makes an attack,
-  re-roll a wound roll of 1.
-- **Undying Commander:** The first time this model is destroyed, roll one D6. On a 4+, set it back up on the
-  battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with
-  D3 wounds remaining.
-
-Unit composition: 1 Wight King, equipped with a baleful tomb blade.
-Keywords: INFANTRY, CHARACTER, SKELETON, ZOMBIE, WIGHT KING.
-
-### Vampire Lord on Abyssal Terror — 240 pts
-
-A Von Carstein lord riding a vat-grown flying horror.
-
-| M | T | Sv | W | Ld | OC | InSv |
-|---|---|---|---|---|---|---|
-| 14" | 10 | 3+ | 14 | 5+ | 4 | 4+ |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Von Carstein blade | Melee | 7 | 2+ | 7 | -3 | 2 | [PRECISION] |
-| Abyssal claws and maw | Melee | 6 | 3+ | 8 | -2 | 3 | [EXTRA ATTACKS] |
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Core:** Deadly Demise D3, Damaged 5.
-- **Psyker:** Level 1. This model knows the Lore of Vampires.
-- **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
-  wounds per phase).
-- **Abyssal Shriek:** At the end of your Movement phase, select one enemy unit within 9" of this model. That unit must
-  make a battle-shock roll, subtracting 1 from the result.
-
-Unit composition: 1 Vampire Lord on Abyssal Terror.
-Keywords: MONSTER, CHARACTER, FLY, PSYKER, VAMPIRE, VAMPIRE LORD, ABYSSAL TERROR.
-
-The rider uses the Vampire Lord's Von Carstein blade (was A6 S6 AP-2); the Shyish Hex is gone, its spells come from the
-Lore of Vampires.
+Three of Sylvania's nine slots are open.
 
 ### Vengorian Lord — 190 pts
 
@@ -1074,49 +1119,9 @@ at most once per battle round, from the Thralls' own attacks ("an exact copy" le
 an Enhancement, and copies making copies); 50 pts per 10 became 65. Under A State of Undeath a failed battle-shock roll
 costs a 20-model unit about 7 models (one Unbinding Hazard roll each).
 
-### Grave Guard — 130 pts (10 models)
-
-Elite ranged undead infantry made with a stable, modified strain of the Necrotech Virus: both skeletons and zombies.
-
-| M | T | Sv | W | Ld | OC |
-|---|---|---|---|---|---|
-| 6" | 3 | 4+ | 1 | 7+ | 1 |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Coil rifle | 24" | 2 | 3+ | 5 | -1 | 1 | – |
-| Plasma rifle | 24" | 1 | 3+ | 7 | -2 | 2 | [RAPID FIRE 1] |
-| Heavy coilgun | 30" | 3 | 3+ | 6 | -1 | 1 | [HEAVY] |
-| Precision coilgun | 30" | 1 | 3+ | 6 | -2 | 3 | [HEAVY], [PRECISION] |
-| Plasma pistol | 12" | 1 | 3+ | 7 | -2 | 1 | [CLOSE-QUARTERS] |
-| Combat weapons | Melee | 2 | 4+ | 3 | 0 | 1 | – |
-| Power weapon | Melee | 3 | 3+ | 5 | -2 | 1 | – |
-
-Wargear options:
-- Every model is equipped with a coil rifle and combat weapons.
-- Up to 2 Grave Guard models can each replace their coil rifle with a plasma rifle, heavy coilgun or precision coilgun.
-- The Grave Guard Sentinel can replace its coil rifle with a plasma pistol, and its combat weapons with a power weapon.
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
-- **Grave Guard Discipline:** Each time this unit is selected to shoot, you can select one enemy unit visible to it as
-  its priority target. Until the end of the phase, each time a model in this unit makes a ranged attack that targets
-  that unit, you can re-roll a hit roll of 1.
-- **Modified Necrotech Virus:** At the end of your Command phase, this unit heals 1. Then you can select one friendly
-  NECROTECH THRALLS unit within 6" of it: destroy up to 2 models in that unit, and this unit heals 1 for each model
-  destroyed this way.
-
-Unit composition: 1 Grave Guard Sentinel and 9 Grave Guard.
-Keywords: INFANTRY, SKELETON, ZOMBIE, GRAVE GUARD.
-
-Changed from your draft: no BATTLELINE (the shared Skeleton infantry is the elite ranged Battleline); SKELETON added
-beside ZOMBIE; the virus heals instead of the 6+ roll (on a 1-wound model, that roll was the same as Feel No Pain 6+);
-heavy coilgun A3 with [HEAVY] (it was barely better than the coil rifle); precision coilgun gets [HEAVY], [PRECISION]
-and D3; plasma rifle [RAPID FIRE 1]; a plasma pistol profile; power weapon S5.
-
 ### Kosargi Nightguard — 100 pts (2 models), 200 pts (4 models)
 
-Ogre-sized guards grown from a heavy Grave Guard strain: bodyguards to the Von Carstein lords.
+Ogre-sized guards grown in Sylvania's vats from a heavy Necrotech strain: bodyguards to the vampire lords.
 
 | M | T | Sv | W | Ld | OC |
 |---|---|---|---|---|---|
@@ -1138,21 +1143,29 @@ Keywords: INFANTRY, SKELETON, ZOMBIE, KOSARGI NIGHTGUARD.
 
 Engineered hunting packs, bred lean and fast in the Sylvanian vats.
 
-| M | T | Sv | W | Ld | OC |
-|---|---|---|---|---|---|
-| 10" | 4 | 6+ | 1 | 8+ | 1 |
+| Model | M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|---|
+| Dire Wolf | 10" | 4 | 6+ | 1 | 8+ | 1 |
+| Vargskyr | 10" | 8 | 4+ | 10 | 7+ | 3 |
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
 | Rotting fangs | Melee | 3 | 4+ | 4 | -1 | 1 | – |
+| Rending claws (Vargskyr) | Melee | 6 | 3+ | 7 | -1 | 2 | – |
+| Gaping maw (Vargskyr) | Melee | 2 | 3+ | 8 | -2 | 3 | [EXTRA ATTACKS] |
 
 - **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Scouts 6".
 - **Slavering Charge:** Each time a model in this unit makes a melee attack, if this unit made a charge move this turn,
   add 1 to the wound roll.
+- **Pack Leader:** While this unit contains a Vargskyr, you can re-roll charge rolls made for it.
 
-Unit composition: 5–10 Dire Wolves, each equipped with rotting fangs.
-Keywords: BEASTS, DIRE WOLVES.
+Unit composition: 5–10 Dire Wolves, each equipped with rotting fangs; and up to 1 Vargskyr (+70 pts), equipped with
+rending claws and a gaping maw.
+Keywords: BEASTS, DIRE WOLVES (the Vargskyr model: BEASTS, VARGSKYR).
+
+The Vargskyr, a failed Von Carstein experiment, is no longer its own datasheet: it runs with the wolves as their pack
+leader, a BEASTS model rather than a MONSTER (no Deadly Demise, Bestial Hunger or Feral Regeneration).
 
 ### Fell Bats — 55 pts (3 models), 110 pts (6 models)
 
@@ -1191,7 +1204,7 @@ hidden prey for Sylvania's guns.
 - **Core:** Stealth.
 - **Carrion Familiars:** Your area of Dominion also extends 6" from this unit.
 - **Echolocation:** While an enemy unit is within 12" of this unit, it cannot be hidden, and ranged attacks made by
-  friendly SYLVANIA models that target it ignore its Stealth.
+  friendly VYRKHAN models that target it ignore its Stealth.
 - **Blinding Swarm:** Each time a model in an enemy unit (excluding TITANIC units) engaged with this unit makes a melee
   attack, subtract 1 from the hit roll.
 
@@ -1200,86 +1213,9 @@ Keywords: SWARM, FLY, BAT SWARMS. (A SWARM unit, like Ripper Swarms and Nurgling
 
 Why take them: Death's Harvest only triggers when enemies die in your Dominion, which otherwise comes only from
 characters and objectives you control. A 12" flying swarm carries it to the enemy line, so The Hunger, Reanimate and The
-Dead Shall Rise trigger far from your characters; Echolocation finds hidden and Stealth targets for the Grave Guard, the
-Necrotech Warbeast and the psykers. Points: 11e Ripper Swarms are 30 for 1, 40 for 2, 50 for 3; the Bat Swarms pay for
+Dead Shall Rise trigger far from your characters; Echolocation finds hidden and Stealth targets for the Grave Guard, Skeleton
+Warriors and other Vyrkhan guns. Points: 11e Ripper Swarms are 30 for 1, 40 for 2, 50 for 3; the Bat Swarms pay for
 their army-wide effects rather than their fighting, and 6 models add bodies but no more Dominion, so 75 for 6.
-
-### Vargskyr — 110 pts
-
-A failed Von Carstein experiment, kept on a leash for the hunt.
-
-| M | T | Sv | W | Ld | OC |
-|---|---|---|---|---|---|
-| 10" | 8 | 4+ | 10 | 7+ | 3 |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Rending claws | Melee | 6 | 3+ | 7 | -1 | 2 | – |
-| Gaping maw | Melee | 2 | 3+ | 8 | -2 | 3 | [EXTRA ATTACKS] |
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Core:** Deadly Demise D3.
-- **Bestial Hunger:** Each time this model makes a melee attack that targets a unit below its starting strength, you
-  can re-roll the wound roll.
-- **Feral Regeneration:** At the end of your Command phase, this model heals 1.
-
-Unit composition: 1 Vargskyr, equipped with rending claws and a gaping maw.
-Keywords: MONSTER, VARGSKYR.
-
-### Necrotech Warbeast — 230 pts
-
-An engineered beast fitted with Grave Guard weapons and armour grown into its hide: a living tank steered through
-neural grafts.
-
-| M | T | Sv | W | Ld | OC |
-|---|---|---|---|---|---|
-| 9" | 11 | 2+ | 16 | 7+ | 4 |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Grafted coil battery | 36" | 8 | 3+ | 7 | -1 | 2 | – |
-| Necroplasma lance | 48" | 2 | 3+ | 14 | -4 | D3+4 | [HEAVY] |
-| Flank coilguns | 24" | 4 | 3+ | 5 | -1 | 1 | – |
-| Crushing jaws and limbs | Melee | 5 | 3+ | 9 | -2 | 3 | – |
-
-Wargear options:
-- This model is equipped with a grafted coil battery, flank coilguns, and crushing jaws and limbs.
-- This model can replace its grafted coil battery with a necroplasma lance.
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Core:** Deadly Demise D3, Damaged 5.
-- **Biomechanical Plating:** Each time an attack targets this model, if the S characteristic of that attack is greater
-  than this model's T characteristic, subtract 1 from the wound roll.
-- **Neural Fire-control:** This model is eligible to shoot in a turn in which it made an advance move.
-- **Grown Armour:** At the end of your Command phase, this model heals D3.
-
-Unit composition: 1 Necrotech Warbeast.
-Keywords: MONSTER, NECROTECH WARBEAST. (A MONSTER, not a VEHICLE, so anti-vehicle weapons get no bonus against it.)
-
-### Charnel Colossus — 520 pts
-
-A walking mountain grown in Sylvania's deepest vats from the merged flesh of thousands of Thralls, kept alive by
-Shyish.
-
-| M | T | Sv | W | Ld | OC |
-|---|---|---|---|---|---|
-| 9" | 13 | 3+ | 30 | 6+ | 10 |
-
-| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
-|---|---|---|---|---|---|---|---|
-| Grave-bile deluge | 12" | 7 | N/A | 6 | -1 | 1 | [IGNORES COVER], [TORRENT], [BLAST 2] |
-| Colossal fists – strike | Melee | 6 | 3+ | 16 | -3 | D3+6 | – |
-| Colossal fists – sweep | Melee | 16 | 3+ | 8 | -1 | 2 | – |
-
-- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
-- **Core:** Deadly Demise D3, Damaged 10, Super-heavy Walker. (Super-heavy Walker, 24.35, is the 11e core ability for
-  moving through models and low terrain; it replaces the custom Colossal Stride.)
-- **Vat-grown Regeneration:** At the end of your Command phase, this model heals D3+1.
-- **Sloughing Biomass:** Once per turn, after this model loses one or more wounds, select one friendly NECROTECH THRALLS
-  unit within 6" of it. That unit heals D3: the flesh it sheds gets up and walks.
-
-Unit composition: 1 Charnel Colossus, equipped with grave-bile deluge and colossal fists.
-Keywords: MONSTER, TITANIC, ZOMBIE, CHARNEL COLOSSUS.
 
 ## Open points
 
