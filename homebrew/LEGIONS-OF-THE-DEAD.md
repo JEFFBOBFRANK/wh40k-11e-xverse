@@ -39,8 +39,8 @@ Proposed splits of units the old Vampire Counts shared with the others:
   Flesh-eater Courts in Age of Sigmar). Dragons are Mourkain's (the Vyrkhan Court lore), left for later.
 - Nighthaunt take every spirit: Spirit Hosts, Cairn Wraiths and Banshees (spectral beings are Shyish
   itself in this lore).
-- The Black Coach is not Nighthaunt: it belongs to the Vyrkhan Court as a generic unit (planned, not made; it would
-  fill the Court's missing transport role).
+- The Black Coach is not Nighthaunt: it is a generic Vyrkhan unit, the Court's mass transport for its undead rank and
+  file.
 - Vyrkhan Court, shared by all three kingdoms: Skeleton Warriors (general-purpose ranged infantry, elite even as
   Battleline; undead Sangrathi thralls, not literal skeletons), Black Knights, the Corpse Cart, the Shyish Reliquary
   (the Mortis Engine, renamed) and the vampire and necromancer characters; see the generic and Sylvania sections.
@@ -664,12 +664,13 @@ SKELETON units share **Deathless Ranks**: within your Dominion they slowly rebui
 
 ### Skeleton Warriors — 90 pts (10 models), 180 pts (20 models)
 
-General-purpose ranged undead infantry, elite even at Battleline: undead Sangrathi thralls (the name is their M35
+General-purpose ranged undead infantry, elite even at Battleline: slow (5") but disciplined and better equipped than
+the faster, cruder, melee-only zombies. They are undead Sangrathi thralls (the name is their M35
 military designation, not a literal description).
 
 | M | T | Sv | W | Ld | OC |
 |---|---|---|---|---|---|
-| 6" | 4 | 4+ | 1 | 7+ | 2 |
+| 5" | 4 | 4+ | 1 | 7+ | 2 |
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
@@ -765,6 +766,33 @@ not clash with the Ossiarch Mortis Reapers and Mortis Vulture.)
 
 Unit composition: 1 Shyish Reliquary.
 Keywords: VEHICLE, FLY, SHYISH RELIQUARY.
+
+### Black Coach — 140 pts
+
+A spectral carriage drawn by nightmares and driven by a wraith: the Court's mass transport, ferrying the undead rank
+and file to the front and raising the fallen among them on the way.
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 10" | 9 | 3+ | 14 | 7+ | 3 | 5+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Wraith's scythe | Melee | 4 | 3+ | 6 | -2 | 2 | – |
+| Nightmares' hooves | Melee | 6 | 4+ | 5 | -1 | 1 | [EXTRA ATTACKS] |
+
+- **Core:** Deadly Demise D3, Damaged 5.
+- **Transport:** This model has a transport capacity of 20 SKELETON or ZOMBIE INFANTRY models. It cannot transport
+  CHARACTER models (so a unit with an attached Leader or Support cannot embark).
+- **Death's Ferry:** Each time a unit disembarks from this model, it can make an assault disembark move instead, and
+  it is still eligible to declare a charge this turn.
+- **Restock the Ranks:** At the end of your Command phase, select one SKELETON or ZOMBIE unit embarked within this
+  model. That unit heals D3.
+
+Unit composition: 1 Black Coach.
+Keywords: VEHICLE, TRANSPORT, FLY, BLACK COACH.
+
+A transport for the pawns only: 20 Thralls or Skeleton Warriors (or two units of 10), not their vampire masters.
 
 ## Sylvania (Vyrkhan Court) — draft datasheets
 
@@ -981,11 +1009,12 @@ Keywords: MONSTER, CHARACTER, FLY, PSYKER, VAMPIRE, VENGORIAN LORD.
 
 ### Necrotech Thralls — 65 pts (10 models), 130 pts (20 models)
 
-Mass-produced, self-replicating undead infantry made by the Necrotech Virus.
+Mass-produced, self-replicating undead infantry made by the Necrotech Virus: a little faster than skeletons (6"),
+cruder, and built for melee.
 
 | M | T | Sv | W | Ld | OC |
 |---|---|---|---|---|---|
-| 5" | 4 | 6+ | 1 | 7+ | 1 |
+| 6" | 4 | 6+ | 1 | 7+ | 1 |
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
