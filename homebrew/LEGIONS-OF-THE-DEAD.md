@@ -37,8 +37,10 @@ Proposed splits of units the old Vampire Counts shared with the others:
 
 - Flesh-eater Courts take Crypt Ghouls, Crypt Horrors, Crypt Flayers, the Varghulf and the Terrorgheist (all
   Flesh-eater Courts in Age of Sigmar). Dragons are Mourkain's (the Vyrkhan Court lore), left for later.
-- Nighthaunt take every spirit: Spirit Hosts, Cairn Wraiths, Banshees and the Black Coach (spectral beings are Shyish
+- Nighthaunt take every spirit: Spirit Hosts, Cairn Wraiths and Banshees (spectral beings are Shyish
   itself in this lore).
+- The Black Coach is not Nighthaunt: it belongs to the Vyrkhan Court as a generic unit (planned, not made; it would
+  fill the Court's missing transport role).
 - Vyrkhan Court, shared by all three kingdoms: Skeleton infantry (general-purpose ranged infantry, elite even as
   Battleline; undead Sangrathi thralls, not literal skeletons), Black Knights, the Corpse Cart and the Mortis Engine.
   Sylvania only:
@@ -653,7 +655,7 @@ Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT
 ## Vyrkhan Court (generic) — draft datasheets
 
 The units every kingdom fields. Faction: LEGIONS OF THE DEAD, VYRKHAN (no kingdom keyword), so any Vyrkhan army can
-take them. Points are provisional. Planned limit for the Court: generic 8, Sylvania 9, Lahmia 5, Mourkain 4, Blood
+take them. Points are provisional. Planned limit for the Court: generic 9 (with the Black Coach), Sylvania 9, Lahmia 5, Mourkain 4, Blood
 Dragons 3 (still to settle), Necrarchs and Strigoi detachments only. The four characters (Vampire Lord, Vampire,
 Necromancer, Wight King) are drafted in the Sylvania section and move here, with Skeleton Warriors added to their
 Leader and Support lists and a Skeletal Steed option for the Wight King to lead Black Knights.
