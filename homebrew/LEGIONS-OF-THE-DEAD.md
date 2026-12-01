@@ -131,8 +131,9 @@ every OSSIARCH unit.)
 
 **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit. Every OSSIARCH datasheet has it,
 and so do the disciplined, firmly bound Vyrkhan dead: Skeleton Warriors, Grave Guard, Black Knights, the Wight King,
-and Sylvania's stable Kosargi Nightguard. The unstable (Necrotech Thralls), the bestial (beasts, swarms, the Vengorian
-Lord), the vampires and their necromancers do not; a Vampire Lord's Master of the Dead gives the unit it leads the same re-roll. Every Legions
+and Sylvania's stable Kosargi Nightguard. The unstable Necrotech zombies (Thralls, Vargheists, Varghulf,
+Terrorgheist), the beasts and swarms, the vampires (the Vengorian Lord and all of Lahmia among them) and the
+necromancers do not; a Vampire Lord's Lord of the Court gives the unit it leads the same re-roll. Every Legions
 datasheet lists the army rules on a Faction line: Dominion of Death, The Edicts of Nagash, A State of Undeath.
 (Indomitable is built as one shared rule, linked on each unit that has it.)
 
