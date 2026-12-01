@@ -35,8 +35,8 @@ one doing everything.
 
 Proposed splits of units the old Vampire Counts shared with the others:
 
-- Flesh-eater Courts take Crypt Ghouls, Crypt Horrors, Crypt Flayers, the Varghulf and the Terrorgheist (all
-  Flesh-eater Courts in Age of Sigmar). Dragons are Mourkain's (the Vyrkhan Court lore), left for later.
+- Flesh-eater Courts take Crypt Ghouls, Crypt Horrors and Crypt Flayers (Flesh-eater Courts in Age of Sigmar). The
+  Varghulf and Terrorgheist are Sylvanian Necrotech zombies instead, with the Vargheists. Dragons are Mourkain's (the Vyrkhan Court lore), left for later.
 - Nighthaunt take every spirit: Spirit Hosts, Cairn Wraiths and Banshees (spectral beings are Shyish
   itself in this lore).
 - The Black Coach is not Nighthaunt: it is a generic Vyrkhan unit, the Court's mass transport for its undead rank and
@@ -44,7 +44,7 @@ Proposed splits of units the old Vampire Counts shared with the others:
 - Vyrkhan Court, shared by all three kingdoms: Skeleton Warriors (general-purpose ranged infantry, elite even as
   Battleline; undead Sangrathi thralls, not literal skeletons), Grave Guard, Black Knights, the Corpse Cart, the Shyish
   Reliquary (the Mortis Engine, renamed), the Black Coach and the vampire and necromancer characters; see the generic
-  and Sylvania sections. Sylvania: zombies, beasts and the Vengorian Lord. Not yet placed: Blood Knights, the Coven Throne, Vargheists; vampire infantry
+  and Sylvania sections. Sylvania: zombies (Thralls, Kosargi, Vargheists, Varghulf, Terrorgheist), beasts and the Vengorian Lord. Not yet placed: Blood Knights, the Coven Throne; vampire infantry
   comes later.
 - The Dreadfleet's Grand Admiral and captains are Vyrkhan vampires, but they belong to the Dreadfleet; elsewhere
   "vampire character" means the Vyrkhan Court.
@@ -682,7 +682,7 @@ take them; generic characters can lead and support kingdom units (a Vampire can 
 provisional, set against 11e units (Necron Warriors 85 for 10, Thunderwolf Cavalry 100 for 3, the Lord Exultant 95,
 Captain 80, Librarian 70).
 
-Court limits: generic 10 (all made), Sylvania 9 (6 made), Lahmia 5, Mourkain 4, Blood Dragons 3 (still to settle),
+Court limits: generic 10 (all made), Sylvania 9 (all made), Lahmia 5, Mourkain 4, Blood Dragons 3 (still to settle),
 Necrarchs and Strigoi detachments only. No Epic Heroes in the Court.
 
 Psykers use the 11e psychic format of the Skaven and Emperor's Children homebrews: each PSYKER has a Psyker Level
@@ -1049,7 +1049,7 @@ Every datasheet below has Faction: LEGIONS OF THE DEAD, VYRKHAN, SYLVANIA.
 Decided: Sylvania has no Epic Heroes; Black Knights and Grave Guard belong to the whole Court (Grave Guard lost ZOMBIE);
 only Necrotech Thrall models' attacks trigger Uncontrolled Proliferation (a Vampire leading the unit does not); the
 Necrotech Warbeast and Charnel Colossus are dropped; the Vargskyr is the Dire Wolves' pack leader. Later: vampire
-infantry (Vargheists among them), and whether Nehekhara and the Vyrkhan Court both field skeleton infantry.
+infantry, and whether Nehekhara and the Vyrkhan Court both field skeleton infantry.
 
 | Role | Datasheet | Pts |
 |---|---|---|
@@ -1059,8 +1059,12 @@ infantry (Vargheists among them), and whether Nehekhara and the Vyrkhan Court bo
 | Beasts | Dire Wolves | 50 (5), 100 (10); +70 for a Vargskyr |
 | Beasts | Fell Bats | 55 (3), 110 (6) |
 | Swarm | Bat Swarms | 40 (3), 75 (6) |
+| Infantry | Vargheists | 90 (3), 180 (6) |
+| Monster | Varghulf | 140 |
+| Monster | Terrorgheist | 260 |
 
-Three of Sylvania's nine slots are open.
+All nine of Sylvania's slots are filled. The Vargheists, Varghulf and Terrorgheist are Necrotech zombies, not ghouls,
+so they are Sylvania's rather than the Flesh-eater Courts'.
 
 ### Vengorian Lord — 190 pts
 
@@ -1216,6 +1220,79 @@ characters and objectives you control. A 12" flying swarm carries it to the enem
 Dead Shall Rise trigger far from your characters; Echolocation finds hidden and Stealth targets for the Grave Guard, Skeleton
 Warriors and other Vyrkhan guns. Points: 11e Ripper Swarms are 30 for 1, 40 for 2, 50 for 3; the Bat Swarms pay for
 their army-wide effects rather than their fighting, and 6 models add bodies but no more Dominion, so 75 for 6.
+
+### Vargheists — 90 pts (3 models), 180 pts (6 models)
+
+Vampires gone feral, caught and rebuilt in the Sylvanian vats: Necrotech zombies with a vampire's hunger and wings.
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 12" | 5 | 5+ | 3 | 7+ | 1 |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Murderous talons | Melee | 4 | 3+ | 6 | -2 | 2 | – |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Deep Strike, Feel No Pain 6+.
+- **Frenzied Charge:** Each time this unit makes a charge move, until the end of the turn, add 1 to the A
+  characteristic of melee weapons equipped by models in this unit.
+
+Unit composition: 1 Vargoyle and 2–5 Vargheists, each equipped with murderous talons.
+Keywords: INFANTRY, FLY, ZOMBIE, VARGHEISTS.
+
+Fast, deep-striking melee: 11e Warp Talons are 125 for 5 (T4 3+ W2, 5+ invulnerable), Death Company with Jump Packs 115
+for 5.
+
+### Varghulf — 140 pts
+
+A vampire degenerated into a hulking bat-wolf beast, its flesh kept knitting by the Necrotech Virus.
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 10" | 9 | 4+ | 12 | 7+ | 3 |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Immense claws | Melee | 7 | 3+ | 8 | -2 | 2 | – |
+| Gaping maw | Melee | 2 | 3+ | 10 | -3 | 3 | [EXTRA ATTACKS] |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Deadly Demise D3, Damaged 4.
+- **Bestial Fury:** Each time this model makes a melee attack that targets a unit below its starting strength, you can
+  re-roll the wound roll.
+- **Necrotech Regeneration:** At the end of your Command phase, this model heals D3.
+
+Unit composition: 1 Varghulf, equipped with immense claws and a gaping maw.
+Keywords: MONSTER, ZOMBIE, VARGHULF.
+
+A fast melee monster that finishes off damaged units: 11e Maulerfiend 130 (T10 W12).
+
+### Terrorgheist — 260 pts
+
+A colossal bat-thing grown and stitched together in the deepest vats: Sylvania's flying centrepiece. Its shriek kills,
+and when it falls, the bats nesting in its carcass burst free.
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 14" | 11 | 4+ | 18 | 7+ | 5 |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Death shriek | 18" | 6 | 3+ | 6 | -2 | 2 | [ASSAULT], [IGNORES COVER] |
+| Skeletal talons | Melee | 6 | 3+ | 12 | -2 | 3 | – |
+| Fanged maw | Melee | 3 | 3+ | 8 | -2 | 3 | [EXTRA ATTACKS], [DEVASTATING WOUNDS] |
+
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Core:** Deadly Demise D3, Damaged 6.
+- **Necrotech Regeneration:** At the end of your Command phase, this model heals D3.
+- **Infested:** When this model is destroyed, you can add a unit of 3 Bat Swarms to your army. Set it up wholly within
+  6" of this model and not within Engagement Range of any enemy units, before this model is removed.
+
+Unit composition: 1 Terrorgheist, equipped with a death shriek, skeletal talons and a fanged maw.
+Keywords: MONSTER, FLY, ZOMBIE, TERRORGHEIST.
+
+Sylvania's big monster now the Charnel Colossus is gone: 11e Bloodthirster 320 (T11 3+ W18, 4+ invulnerable).
 
 ## Open points
 
