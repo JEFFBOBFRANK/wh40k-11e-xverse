@@ -51,7 +51,8 @@ Lore hooks worth a rule later: Shyish is anathema to daemons and drains psychic 
 Nighthaunt) could hurt DAEMON units and enemy psykers; the Great Black Pyramid anchors Shyish (a Fortification or an
 objective rule for Nagash).
 
-Name clashes to settle before these are built: Mortis Engine (Vyrkhan Court) and the Ossiarch Mortis units;
+Name clashes to settle before these are built: the Mortis Engine is now the Shyish Reliquary (no longer clashing with
+the Ossiarch Mortis units);
 Necropolis Stalkers (Ossiarch) and Necropolis Knights (Nehekhara); Immortis Guard (Ossiarch), Grave Guard (Vyrkhan
 Courts) and Tomb Guard (Nehekhara).
 
@@ -648,6 +649,120 @@ Transport: this model has a transport capacity of 10 OSSIARCH INFANTRY models.
 
 Keywords: VEHICLE, FLY, TRANSPORT, DEDICATED TRANSPORT, KAVALOS, KAVALOS ASSAULT CARRIER. Faction: LEGIONS OF THE DEAD, OSSIARCH.
 (As a Dedicated Transport it must start the battle with a unit embarked.)
+
+## Vyrkhan Court (generic) — draft datasheets
+
+The units every kingdom fields. Faction: LEGIONS OF THE DEAD, VYRKHAN (no kingdom keyword), so any Vyrkhan army can
+take them. Points are provisional. Planned limit for the Court: generic 8, Sylvania 9, Lahmia 5, Mourkain 4, Blood
+Dragons 3 (still to settle), Necrarchs and Strigoi detachments only. The four characters (Vampire Lord, Vampire,
+Necromancer, Wight King) are drafted in the Sylvania section and move here, with Skeleton Warriors added to their
+Leader and Support lists and a Skeletal Steed option for the Wight King to lead Black Knights.
+
+SKELETON units share **Deathless Ranks**: within your Dominion they slowly rebuild.
+
+### Skeleton Warriors — 90 pts (10 models), 180 pts (20 models)
+
+General-purpose ranged undead infantry, elite even at Battleline: undead Sangrathi thralls (the name is their M35
+military designation, not a literal description).
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 6" | 4 | 4+ | 1 | 7+ | 2 |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Grave rifle | 24" | 2 | 4+ | 4 | -1 | 1 | – |
+| Heavy grave rifle | 30" | 3 | 4+ | 6 | -1 | 2 | [HEAVY] |
+| Rusted blades | Melee | 2 | 4+ | 4 | 0 | 1 | – |
+| Champion's blade | Melee | 3 | 3+ | 5 | -2 | 1 | – |
+
+Wargear options:
+- Every model is equipped with a grave rifle and rusted blades.
+- For every 10 models in this unit, 1 Skeleton Warrior can replace its grave rifle with a heavy grave rifle.
+- The Skeleton Champion can replace its rusted blades with a champion's blade.
+
+- **Deathless Ranks:** At the end of your Command phase, if this unit is within your Dominion, it heals D3.
+- **Serried Volleys:** Each time this unit is selected to shoot, if it remained stationary this turn, until the end of
+  the phase, ranged weapons equipped by models in this unit have [SUSTAINED HITS 1].
+
+Unit composition: 1 Skeleton Champion and 9–19 Skeleton Warriors.
+Keywords: INFANTRY, BATTLELINE, SKELETON, SKELETON WARRIORS.
+
+Against 11e Necron Warriors (85 for 10: T4 4+ W1 OC2, heal D3 a turn), Skeleton Warriors trade some reach for more
+shots (A2 S4 AP-1), a heavy weapon per 10, and heal only inside your Dominion. Grave Guard are Sylvania's elite version
+(BS3+, coil rifles); the Thralls are its horde.
+
+### Black Knights — 95 pts (3 models), 190 pts (6 models)
+
+Skeleton lancers on barded skeletal steeds, the heavy cavalry of every Vyrkhan court.
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 12" | 5 | 3+ | 3 | 7+ | 2 |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Barrow lance | Melee | 3 | 3+ | 6 | -1 | 2 | [LANCE] |
+| Skeletal steed | Melee | 2 | 4+ | 4 | 0 | 1 | [EXTRA ATTACKS] |
+
+- **Deathless Ranks:** At the end of your Command phase, if this unit is within your Dominion, it heals 1.
+- **Deathly Charge:** Each time this unit ends a charge move, select one enemy unit it is engaged with and roll one D6
+  for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.
+
+Unit composition: 1 Hell Knight and 2–5 Black Knights, each equipped with a barrow lance and a skeletal steed.
+Keywords: MOUNTED, SKELETON, BLACK KNIGHTS.
+
+Against 11e Thunderwolf Cavalry (100 for 3: T6 3+ W4), Black Knights are a little cheaper and less tough, with the
+charge as their whole game: [LANCE] (+1 to wound on the charge) and Deathly Charge.
+
+### Corpse Cart — 70 pts
+
+A cart of corpses hauled by zombies and driven by a Corpsemaster, carrying either an Unholy Lodestone that knits the
+dead back together or a Balefire Brazier whose Shyish flame burns psykers and daemons.
+
+| M | T | Sv | W | Ld | OC |
+|---|---|---|---|---|---|
+| 5" | 8 | 5+ | 9 | 7+ | 2 |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Corpsemaster's goad | Melee | 3 | 4+ | 4 | 0 | 1 | – |
+| Hauling zombies | Melee | 6 | 5+ | 3 | 0 | 1 | [EXTRA ATTACKS] |
+
+Wargear options:
+- This model is equipped with a Corpsemaster's goad, hauling zombies, and one of the following: an Unholy Lodestone or
+  a Balefire Brazier.
+
+- **Core:** Deadly Demise 1.
+- **Unholy Lodestone:** If this model has an Unholy Lodestone, at the end of your Command phase, select up to two
+  friendly SKELETON or ZOMBIE units within 9" of this model. Each of those units heals D3.
+- **Balefire Brazier:** If this model has a Balefire Brazier, each time an enemy PSYKER or DAEMON unit within 9" of
+  this model is selected to shoot or fight, roll one D6: on a 4+, that unit suffers D3 mortal wounds.
+
+Unit composition: 1 Corpse Cart.
+Keywords: VEHICLE, ZOMBIE, CORPSE CART.
+
+### Shyish Reliquary — 140 pts
+
+A floating reliquary of bound spirits, ridden by a Corpsemaster. (The Vampire Counts' Mortis Engine, renamed so it does
+not clash with the Ossiarch Mortis Reapers and Mortis Vulture.)
+
+| M | T | Sv | W | Ld | OC | InSv |
+|---|---|---|---|---|---|---|
+| 8" | 9 | 4+ | 12 | 6+ | 3 | 5+ |
+
+| Weapon | Range | A | BS/WS | S | AP | D | Abilities |
+|---|---|---|---|---|---|---|---|
+| Spectral claws and blades | Melee | 9 | 4+ | 5 | -1 | 1 | – |
+
+- **Core:** Deadly Demise D3, Damaged 4.
+- **Wail of the Damned:** At the end of your Movement phase, roll one D6 for each enemy unit within 9" of this model:
+  on a 4+, that unit suffers D3 mortal wounds.
+- **The Reliquary:** Once per battle, at the start of your Command phase, choose one: each friendly VYRKHAN unit within
+  12" of this model heals D3; or each enemy unit within 12" of this model suffers D3 mortal wounds.
+
+Unit composition: 1 Shyish Reliquary.
+Keywords: VEHICLE, FLY, SHYISH RELIQUARY.
 
 ## Sylvania (Vyrkhan Court) — draft datasheets
 
