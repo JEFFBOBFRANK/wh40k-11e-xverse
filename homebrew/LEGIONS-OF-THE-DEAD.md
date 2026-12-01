@@ -671,9 +671,9 @@ Cart and the Mortis Engine.
 | Battleline | Necrotech Thralls | 65 (10), 130 (20) |
 | Infantry | Grave Guard | 130 (10) |
 | Infantry | Kosargi Nightguard | 100 (2), 200 (4) |
-| Beast | Dire Wolves | 50 (5), 100 (10) |
-| Beast | Fell Bats | 55 (3), 110 (6) |
-| Beast | Bat Swarms | 40 (3), 80 (6) |
+| Beasts | Dire Wolves | 50 (5), 100 (10) |
+| Beasts | Fell Bats | 55 (3), 110 (6) |
+| Swarm | Bat Swarms | 40 (3), 80 (6) |
 | Monster | Vargskyr | 110 |
 | Monster | Necrotech Warbeast | 230 |
 | Monster, Titanic | Charnel Colossus | 520 |
@@ -924,7 +924,7 @@ Engineered hunting packs, bred lean and fast in the Sylvanian vats.
   add 1 to the wound roll.
 
 Unit composition: 5–10 Dire Wolves, each equipped with rotting fangs.
-Keywords: BEAST, DIRE WOLVES.
+Keywords: BEASTS, DIRE WOLVES.
 
 ### Fell Bats — 55 pts (3 models), 110 pts (6 models)
 
@@ -943,7 +943,7 @@ Gene-forged bat-beasts that hunt in flocks and feed as they fight.
   resolved its attacks, this unit heals 1 (up to 3 each phase).
 
 Unit composition: 3–6 Fell Bats, each equipped with elongated fangs.
-Keywords: BEAST, FLY, FELL BATS.
+Keywords: BEASTS, FLY, FELL BATS.
 
 ### Bat Swarms — 40 pts (3 models), 80 pts (6 models)
 
@@ -958,11 +958,11 @@ Clouds of engineered bats that blind and smother the enemy.
 | Tiny fangs | Melee | 4 | 5+ | 2 | 0 | 1 | – |
 
 - **Core:** Stealth.
-- **Blinding Swarm:** Each time a model in an enemy unit engaged with this unit makes a melee attack, subtract 1 from
-  the hit roll.
+- **Blinding Swarm:** Each time a model in an enemy unit (excluding TITANIC units) engaged with this unit makes a melee
+  attack, subtract 1 from the hit roll.
 
 Unit composition: 3–6 Bat Swarms, each equipped with tiny fangs.
-Keywords: BEAST, FLY, SWARM, BAT SWARMS.
+Keywords: SWARM, FLY, BAT SWARMS. (A SWARM unit, like Ripper Swarms and Nurglings: not BEASTS.)
 
 ### Vargskyr — 110 pts
 
