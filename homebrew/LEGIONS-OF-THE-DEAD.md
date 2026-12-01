@@ -1039,9 +1039,8 @@ Shyish.
 | Colossal fists – strike | Melee | 6 | 3+ | 16 | -3 | D6+1 | – |
 | Colossal fists – sweep | Melee | 16 | 3+ | 8 | -1 | 2 | – |
 
-- **Core:** Deadly Demise D3, Damaged 10.
-- **Colossal Stride:** Each time this model makes a normal, advance or fall-back move, it can move over models
-  (excluding TITANIC models) as if they were not there, and over terrain features 4" or less in height.
+- **Core:** Deadly Demise D3, Damaged 10, Super-heavy Walker. (Super-heavy Walker, 24.35, is the 11e core ability for
+  moving through models and low terrain; it replaces the custom Colossal Stride.)
 - **Vat-grown Regeneration:** At the end of your Command phase, this model heals D3+1.
 - **Sloughing Biomass:** Once per turn, after this model loses one or more wounds, select one friendly NECROTECH THRALLS
   unit within 6" of it. That unit heals D3: the flesh it sheds gets up and walks.
