@@ -127,10 +127,14 @@ MONSTER/VEHICLE.)
 that phase has no effect on it. (A keyword rule, like FRAME: in New Recruit it is a rule named "Ossiarch", linked on
 every OSSIARCH unit.)
 
-### Ossiarch universal ability
+### Indomitable (datasheet ability)
 
-**Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit. Every OSSIARCH datasheet has it
-(built as one shared rule, linked on each Ossiarch unit).
+**Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit. Every OSSIARCH datasheet has it,
+and so do the disciplined, firmly bound Vyrkhan dead: Skeleton Warriors, Black Knights, Grave Guard, Kosargi Nightguard
+and the Wight King. The unstable (Necrotech Thralls), the bestial (beasts, swarms, monsters), the vampires and their
+necromancers do not; a Vampire Lord's Master of the Dead gives the unit it leads the same re-roll. Every Legions
+datasheet lists the army rules on a Faction line: Dominion of Death, The Edicts of Nagash, A State of Undeath.
+(Indomitable is built as one shared rule, linked on each unit that has it.)
 
 ## Nagash (Epic Hero) — 500 pts
 
@@ -187,6 +191,7 @@ Unit composition: 1 Mortek Liege.
 |---|---|---|---|---|---|---|
 | 6" | 7 | 2+ | 6 | 6+ | 2 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Lord of the Harvest (Death's Harvest anywhere in your Dominion, once per phase, while this model is leading a
   unit):** Until the end of the phase, models in that unit have Feel No Pain 5+.
@@ -214,6 +219,7 @@ Unit composition: 1 Ossiarch Herald.
 |---|---|---|---|---|---|---|
 | 6" | 5 | 4+ | 3 | 6+ | 1 | 5+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Territorial Subjugation:** This model's area of Dominion extends 8" from it.
 - **Proclamation of Subjugation:** While this model is leading a unit, add 1 to the OC characteristic of models in that
@@ -240,6 +246,7 @@ Unit composition: 1 Bone-tithe Collector.
 |---|---|---|---|---|---|---|
 | 6" | 5 | 4+ | 3 | 6+ | 1 | 5+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Collection of the Tithe (Death's Harvest within 6" of this model):** The unit this model is leading heals 1 for
   each model harvested.
@@ -261,6 +268,7 @@ Unit composition: 1 Mortisan Boneshaper.
 |---|---|---|---|---|---|---|
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Reconstitution (Death's Harvest within 6" of this model):** Select one friendly OSSIARCH INFANTRY unit within 6"
   of this model; that unit heals 1 for each model harvested.
@@ -281,6 +289,7 @@ Unit composition: 1 Mortisan Soulmason.
 |---|---|---|---|---|---|---|
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Soul Empowerment (Death's Harvest anywhere in your Dominion, once per phase, while this model is leading a
   unit):** Until the end of the phase, add 1 to the S characteristic of melee weapons equipped by models in that unit.
@@ -301,6 +310,7 @@ Unit composition: 1 Mortisan Soulreaper.
 |---|---|---|---|---|---|---|
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Soul Rend (Death's Harvest within 6" of this model):** Select one enemy unit within 12" of this model; that unit
   suffers 1 mortal wound for each model harvested. At most 6 mortal wounds can be inflicted by this ability each
@@ -322,6 +332,7 @@ Unit composition: 1 Mortisan Ossifector.
 |---|---|---|---|---|---|---|
 | 6" | 6 | 3+ | 4 | 6+ | 1 | 5+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Ossified Arsenal (Death's Harvest within 6" of this model, once per phase):** Until the end of the phase, improve
   the AP characteristic of weapons equipped by models in the unit this model is leading by 1.
@@ -342,6 +353,7 @@ Unit composition: 4 Mortek Wardens and 1 Mortek Hekatos.
 |---|---|---|---|---|---|---|
 | 6" | 6 | 2+ | 3 | 6+ | 2 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Unbreakable Formation:** While this unit is within range of an objective marker you control, add 1 to the OC
   characteristic of models in this unit.
 - **Indomitable** (Ossiarch universal ability).
@@ -383,6 +395,7 @@ Unit composition: 2 Mortek Sentinels and 1 Mortek Hekatos.
 |---|---|---|---|---|---|---|
 | 6" | 6 | 2+ | 3 | 6+ | 2 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Execution Protocols:** Each time a model in this unit makes a ranged attack, if this unit remained stationary this
   turn, improve the AP characteristic of that attack by 1.
 - **Indomitable** (Ossiarch universal ability).
@@ -414,6 +427,7 @@ Unit composition: 3 Immortis Guard.
 |---|---|---|---|---|---|---|
 | 6" | 8 | 2+ | 5 | 6+ | 2 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Soulbound Guardians (Aura):** While a friendly LEGIONS OF THE DEAD CHARACTER unit is within 3" of this unit, models
   in that CHARACTER unit have Feel No Pain 5+.
 - **Unyielding Constructs:** Each time an attack is allocated to a model in this unit, subtract 1 from the D
@@ -436,6 +450,7 @@ Unit composition: 1 Necropolis Hekatos and 3 Necropolis Stalkers.
 |---|---|---|---|---|---|---|
 | 8" | 6 | 2+ | 2 | 6+ | 2 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Quadrarch Aspects:** At the start of the Fight phase, select one aspect; this unit has it until the end of the phase.
   - *Domination:* Subtract 1 from the OC characteristic of models in enemy units engaged with this unit (to a minimum
@@ -464,6 +479,7 @@ Unit composition: 1 Mortis Hekatos and 4 Mortis Reapers.
 |---|---|---|---|---|---|---|
 | 8" | 5 | 3+ | 2 | 6+ | 1 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Reapers of the Dominion (Death's Harvest within 12" of this unit):** This unit gains 1 Reaping token for each
   model harvested. It can hold at most 3 Reaping tokens; any more are lost. At the start of your Shooting phase or of
@@ -489,6 +505,7 @@ Unit composition: 1 Kavalos Hekatos and 2–3 Kavalos Deathriders.
 |---|---|---|---|---|---|---|
 | 10" | 6 | 2+ | 3 | 6+ | 2 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Relentless Pursuit:** This unit is eligible to declare a charge in a turn in which it made an advance move.
 - **Crushing Charge:** Each time this unit ends a charge move, select one enemy unit engaged with it and roll one D6
@@ -521,6 +538,7 @@ they are two datasheets here because each has its own keywords and abilities.)
 |---|---|---|---|---|---|---|
 | 10" | 8 | 2+ | 6 | 6+ | 2 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability). Core: Feel No Pain 5+.
 - **Ebon-Wrought Armour:** Each time an attack is allocated to a model in this unit, subtract 1 from the D
   characteristic of that attack (to a minimum of 1).
@@ -541,6 +559,7 @@ Unit composition: 2 or 4 Morghast Harbingers.
 |---|---|---|---|---|---|---|
 | 10" | 8 | 2+ | 6 | 6+ | 2 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Harbingers of Death:** Each time this unit declares a charge, roll 3D6 for its charge roll and discard the lowest
   result.
@@ -559,6 +578,7 @@ Unit composition: 1 Gothizzar Harvester.
 |---|---|---|---|---|---|---|
 | 8" | 9 | 2+ | 12 | 6+ | 3 | 4+ |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Bone Harvest (Death's Harvest within 12" of this unit):** This unit gains 1 Bone token for each model harvested.
   It can hold at most 6 Bone tokens; any more are lost.
@@ -584,6 +604,7 @@ Unit composition: 1 Mortek Crawler.
 |---|---|---|---|---|---|---|
 | 10" | 11 | 2+ | 14 | 6+ | 4 | - |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Dominion of Conquest:** Each time an enemy MONSTER or VEHICLE model is destroyed by an attack made by this model,
   place a Dominion marker where that model was. Until the end of the battle, that marker is a source of an area of
@@ -609,6 +630,7 @@ Unit composition: 1 Mortis Vulture.
 
 Transport: this model has a transport capacity of 10 OSSIARCH INFANTRY models.
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Grav-chute Assault:** Each time a unit disembarks from this model in a phase in which this model made an ingress
   move, that unit makes an assault disembark move (core rules 18.06) instead of a rapid disembark.
@@ -638,6 +660,7 @@ Unit composition: 1 Kavalos Assault Carrier.
 
 Transport: this model has a transport capacity of 10 OSSIARCH INFANTRY models.
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Indomitable** (Ossiarch universal ability).
 - **Reinforced Ossifex Plating:** Each time an attack targets this unit, subtract 1 from the wound roll.
 - **Rapid Deployment:** Each time this model makes an advance move, units embarked within it can disembark in that
@@ -684,6 +707,8 @@ Wargear options:
 - For every 10 models in this unit, 1 Skeleton Warrior can replace its grave rifle with a heavy grave rifle.
 - The Skeleton Champion can replace its rusted blades with a champion's blade.
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
 - **Deathless Ranks:** At the end of your Command phase, if this unit is within your Dominion, it heals D3.
 - **Serried Volleys:** Each time this unit is selected to shoot, if it remained stationary this turn, until the end of
   the phase, ranged weapons equipped by models in this unit have [SUSTAINED HITS 1].
@@ -708,6 +733,8 @@ Skeleton lancers on barded skeletal steeds, the heavy cavalry of every Vyrkhan c
 | Barrow lance | Melee | 3 | 3+ | 6 | -1 | 2 | [LANCE] |
 | Skeletal steed | Melee | 2 | 4+ | 4 | 0 | 1 | [EXTRA ATTACKS] |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
 - **Deathless Ranks:** At the end of your Command phase, if this unit is within your Dominion, it heals 1.
 - **Deathly Charge:** Each time this unit ends a charge move, select one enemy unit it is engaged with and roll one D6
   for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.
@@ -736,6 +763,7 @@ Wargear options:
 - This model is equipped with a Corpsemaster's goad, hauling zombies, and one of the following: an Unholy Lodestone or
   a Balefire Brazier.
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deadly Demise 1.
 - **Unholy Lodestone:** If this model has an Unholy Lodestone, at the end of your Command phase, select up to two
   friendly SKELETON or ZOMBIE units within 9" of this model. Each of those units heals D3.
@@ -758,6 +786,7 @@ not clash with the Ossiarch Mortis Reapers and Mortis Vulture.)
 |---|---|---|---|---|---|---|---|
 | Spectral claws and blades | Melee | 9 | 4+ | 5 | -1 | 1 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deadly Demise D3, Damaged 4.
 - **Wail of the Damned:** At the end of your Movement phase, roll one D6 for each enemy unit within 9" of this model:
   on a 4+, that unit suffers D3 mortal wounds.
@@ -781,6 +810,7 @@ and file to the front and raising the fallen among them on the way.
 | Wraith's scythe | Melee | 4 | 3+ | 6 | -2 | 2 | – |
 | Nightmares' hooves | Melee | 6 | 4+ | 5 | -1 | 1 | [EXTRA ATTACKS] |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deadly Demise D3, Damaged 5.
 - **Transport:** This model has a transport capacity of 20 SKELETON or ZOMBIE INFANTRY models. It cannot transport
   CHARACTER models (so a unit with an attached Leader or Support cannot embark).
@@ -860,6 +890,7 @@ Wargear options:
 - This model is equipped with a Von Carstein blade and vampiric fangs.
 - This model can replace its Von Carstein blade with a deathly greatblade.
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Leader.
 - **Leader:** This model can lead Necrotech Thralls, Grave Guard and Kosargi Nightguard units.
 - **Psyker:** Level 1. This model knows the Lore of Vampires.
@@ -891,6 +922,7 @@ A lesser noble of the dynasty, set over the Thrall levies.
 |---|---|---|---|---|---|---|---|
 | Vampiric blade | Melee | 5 | 3+ | 5 | -2 | 2 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Leader.
 - **Leader:** This model can lead Necrotech Thralls and Grave Guard units.
 - **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 2
@@ -913,6 +945,7 @@ A Necrotech scientist: the Shyish psyker who keeps Sylvania's clone-dead standin
 |---|---|---|---|---|---|---|---|
 | Necrotech staff | Melee | 2 | 4+ | 4 | 0 | 1 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Support.
 - **Support:** This model can support Necrotech Thralls and Grave Guard units.
 - **Psyker:** Level 2. This model knows the Lore of Necromancy.
@@ -944,6 +977,8 @@ A champion of the old Sangrathi wars, rebuilt on Grave Guard stock to command th
 |---|---|---|---|---|---|---|---|
 | Baleful tomb blade | Melee | 5 | 2+ | 6 | -2 | 2 | [DEVASTATING WOUNDS] |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
 - **Core:** Leader.
 - **Leader:** This model can lead Grave Guard and Kosargi Nightguard units.
 - **Lord of the Grave Guard:** While this model is leading a unit, each time a model in that unit makes an attack,
@@ -968,6 +1003,7 @@ A Von Carstein lord riding a vat-grown flying horror.
 | Von Carstein blade | Melee | 7 | 2+ | 7 | -3 | 2 | [PRECISION] |
 | Abyssal claws and maw | Melee | 6 | 3+ | 8 | -2 | 3 | [EXTRA ATTACKS] |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deadly Demise D3, Damaged 5.
 - **Psyker:** Level 1. This model knows the Lore of Vampires.
 - **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
@@ -994,6 +1030,7 @@ A vampire whose body Necrotech surgeons rebuilt into a winged monster.
 | Grafted talons | Melee | 6 | 2+ | 8 | -2 | 3 | – |
 | Barbed tail | Melee | 3 | 3+ | 6 | -1 | 1 | [EXTRA ATTACKS] |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deadly Demise D3, Damaged 4.
 - **Psyker:** Level 1. This model knows the Lore of Vampires.
 - **The Hunger (Death's Harvest within 6" of this model):** This model heals 1 for each model harvested (at most 3
@@ -1020,6 +1057,7 @@ cruder, and built for melee.
 |---|---|---|---|---|---|---|---|
 | Improvised weapons | Melee | 2 | 5+ | 3 | 0 | 1 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Necrotech Virus:** At the end of your Command phase, this unit heals 1 for every 2 models in it (rounding up).
   (Healing revives destroyed models, up to the unit's starting strength: 20 cut to 9 comes back to 14, then 20.)
 - **Uncontrolled Proliferation:** Each time an attack made by a NECROTECH THRALL model in this unit destroys the last
@@ -1059,6 +1097,8 @@ Wargear options:
 - Up to 2 Grave Guard models can each replace their coil rifle with a plasma rifle, heavy coilgun or precision coilgun.
 - The Grave Guard Sentinel can replace its coil rifle with a plasma pistol, and its combat weapons with a power weapon.
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
 - **Grave Guard Discipline:** Each time this unit is selected to shoot, you can select one enemy unit visible to it as
   its priority target. Until the end of the phase, each time a model in this unit makes a ranged attack that targets
   that unit, you can re-roll a hit roll of 1.
@@ -1086,6 +1126,8 @@ Ogre-sized guards grown from a heavy Grave Guard strain: bodyguards to the Von C
 |---|---|---|---|---|---|---|---|
 | Kosargi bardiche | Melee | 4 | 3+ | 8 | -2 | 3 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
+- **Indomitable:** You can re-roll Unbinding Hazard rolls made for models in this unit.
 - **Heavy Strain:** At the end of your Command phase, this unit heals 1.
 - **Sworn Guardians:** While a CHARACTER model is leading this unit, models in this unit have Feel No Pain 5+.
 
@@ -1104,6 +1146,7 @@ Engineered hunting packs, bred lean and fast in the Sylvanian vats.
 |---|---|---|---|---|---|---|---|
 | Rotting fangs | Melee | 3 | 4+ | 4 | -1 | 1 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Scouts 6".
 - **Slavering Charge:** Each time a model in this unit makes a melee attack, if this unit made a charge move this turn,
   add 1 to the wound roll.
@@ -1123,6 +1166,7 @@ Gene-forged bat-beasts that hunt in flocks and feed as they fight.
 |---|---|---|---|---|---|---|---|
 | Elongated fangs | Melee | 3 | 4+ | 4 | -1 | 1 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deep Strike.
 - **Blood-gorged:** Each time a model in this unit makes an attack that destroys an enemy model, after this unit has
   resolved its attacks, this unit heals 1 (at most 3 wounds per phase).
@@ -1143,6 +1187,7 @@ hidden prey for Sylvania's guns.
 |---|---|---|---|---|---|---|---|
 | Tiny fangs | Melee | 4 | 5+ | 2 | 0 | 1 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Stealth.
 - **Carrion Familiars:** Your area of Dominion also extends 6" from this unit.
 - **Echolocation:** While an enemy unit is within 12" of this unit, it cannot be hidden, and ranged attacks made by
@@ -1172,6 +1217,7 @@ A failed Von Carstein experiment, kept on a leash for the hunt.
 | Rending claws | Melee | 6 | 3+ | 7 | -1 | 2 | – |
 | Gaping maw | Melee | 2 | 3+ | 8 | -2 | 3 | [EXTRA ATTACKS] |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deadly Demise D3.
 - **Bestial Hunger:** Each time this model makes a melee attack that targets a unit below its starting strength, you
   can re-roll the wound roll.
@@ -1200,6 +1246,7 @@ Wargear options:
 - This model is equipped with a grafted coil battery, flank coilguns, and crushing jaws and limbs.
 - This model can replace its grafted coil battery with a necroplasma lance.
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deadly Demise D3, Damaged 5.
 - **Biomechanical Plating:** Each time an attack targets this model, if the S characteristic of that attack is greater
   than this model's T characteristic, subtract 1 from the wound roll.
@@ -1224,6 +1271,7 @@ Shyish.
 | Colossal fists – strike | Melee | 6 | 3+ | 16 | -3 | D3+6 | – |
 | Colossal fists – sweep | Melee | 16 | 3+ | 8 | -1 | 2 | – |
 
+- **Faction:** Dominion of Death, The Edicts of Nagash, A State of Undeath.
 - **Core:** Deadly Demise D3, Damaged 10, Super-heavy Walker. (Super-heavy Walker, 24.35, is the 11e core ability for
   moving through models and low terrain; it replaces the custom Colossal Stride.)
 - **Vat-grown Regeneration:** At the end of your Command phase, this model heals D3+1.
