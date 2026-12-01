@@ -673,7 +673,7 @@ Cart and the Mortis Engine.
 | Infantry | Kosargi Nightguard | 100 (2), 200 (4) |
 | Beasts | Dire Wolves | 50 (5), 100 (10) |
 | Beasts | Fell Bats | 55 (3), 110 (6) |
-| Swarm | Bat Swarms | 40 (3), 80 (6) |
+| Swarm | Bat Swarms | 30 (3), 60 (6) |
 | Monster | Vargskyr | 110 |
 | Monster | Necrotech Warbeast | 230 |
 | Monster, Titanic | Charnel Colossus | 520 |
@@ -945,7 +945,7 @@ Gene-forged bat-beasts that hunt in flocks and feed as they fight.
 Unit composition: 3–6 Fell Bats, each equipped with elongated fangs.
 Keywords: BEASTS, FLY, FELL BATS.
 
-### Bat Swarms — 40 pts (3 models), 80 pts (6 models)
+### Bat Swarms — 30 pts (3 models), 60 pts (6 models)
 
 Clouds of engineered bats that blind and smother the enemy.
 
@@ -963,6 +963,10 @@ Clouds of engineered bats that blind and smother the enemy.
 
 Unit composition: 3–6 Bat Swarms, each equipped with tiny fangs.
 Keywords: SWARM, FLY, BAT SWARMS. (A SWARM unit, like Ripper Swarms and Nurglings: not BEASTS.)
+
+Points: 11e Ripper Swarms cost 30 for 1 swarm, 40 for 2 and 50 for 3, with more attacks ([SUSTAINED HITS 1]), Deep
+Strike and an aura that halves the OC of engaged enemies. Bat Swarms do almost no damage and have OC 0; they pay for
+12" flight, Stealth and Blinding Swarm, so 30 for 3 (was 40) and 60 for 6 (was 80).
 
 ### Vargskyr — 110 pts
 
