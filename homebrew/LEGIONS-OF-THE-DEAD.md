@@ -40,9 +40,10 @@ Proposed splits of units the old Vampire Counts shared with the others:
 - Nighthaunt take every spirit: Spirit Hosts, Cairn Wraiths, Banshees and the Black Coach (spectral beings are Shyish
   itself in this lore).
 - Vyrkhan Court, shared by all three kingdoms: Skeleton infantry (general-purpose ranged infantry, elite even as
-  Battleline; undead Sangrathi thralls, not literal skeletons), the Corpse Cart and the Mortis Engine. Sylvania only:
+  Battleline; undead Sangrathi thralls, not literal skeletons), Black Knights, the Corpse Cart and the Mortis Engine.
+  Sylvania only:
   zombies (Necrotech Thralls) and Grave Guard (a modified Necrotech Virus strain). Not yet placed: Blood Knights,
-  Black Knights, the Coven Throne, Vargheists, Fell Bats, Dire Wolves; vampire infantry comes later.
+  the Coven Throne, Vargheists, Fell Bats, Dire Wolves; vampire infantry comes later.
 - The Dreadfleet's Grand Admiral and captains are Vyrkhan vampires, but they belong to the Dreadfleet; elsewhere
   "vampire character" means the Vyrkhan Court.
 
@@ -720,7 +721,8 @@ beside ZOMBIE; the virus heals instead of the 6+ roll (on a 1-wound model, that 
 heavy coilgun A3 with [HEAVY] (it was barely better than the coil rifle); precision coilgun gets [HEAVY, PRECISION] and
 D3; plasma rifle [RAPID FIRE 1]; a plasma pistol profile; power weapon S5.
 
-Decided: Grave Guard are not BATTLELINE; only Necrotech Thrall models' attacks trigger Uncontrolled Proliferation (a
+Decided: Sylvania has no Epic Heroes; Black Knights belong to the whole Court (VYRKHAN, not SYLVANIA); Grave Guard are
+not BATTLELINE; only Necrotech Thrall models' attacks trigger Uncontrolled Proliferation (a
 Vampire leading the unit does not). Later: whether Nehekhara and the Vyrkhan Court both field skeleton infantry.
 
 ## Open points
