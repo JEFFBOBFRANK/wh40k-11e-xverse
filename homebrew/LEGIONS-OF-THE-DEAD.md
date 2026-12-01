@@ -137,13 +137,17 @@ every OSSIARCH unit.)
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Alakanash, Staff of Power | 24" | D6+3 | 2+ | 10 | -3 | 3 | [PSYCHIC] |
+| Alakanash, Staff of Power | 24" | 6 | 2+ | 10 | -3 | 3 | [PSYCHIC] |
 | Zefet-nebtar, Mortis Blade | Melee | 6 | 2+ | 12 | -3 | 3 | [PSYCHIC] |
 | Swarming Souls | Melee | 6 | 2+ | 6 | -2 | 1 | [EXTRA ATTACKS], [PSYCHIC] |
 
 Faction: Dominion of Death, The Edicts of Nagash, A State of Undeath. Psychic Level 8 (see open points).
 
 Nagash has no Damaged X ability (decided: kept off).
+
+Weapons in this file follow the house standard (homebrew/house_dice.py, the 11e codex style used for the Covenant,
+Skaven and Black-Flag): D6 damage becomes D3+X (lascannon D3+3) and random attacks become fixed. Applied to Nagash's
+Alakanash (A6, was D6+3) and the Sylvania drafts below.
 
 - **Undying (2):** Each time this unit suffers mortal wounds from failed Unbinding Hazard rolls, reduce the number
   of mortal wounds it suffers by 2 (to a minimum of 0). If two or more models in a unit have this ability, use the
@@ -1007,7 +1011,7 @@ neural grafts.
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
 | Grafted coil battery | 36" | 8 | 3+ | 7 | -1 | 2 | – |
-| Necroplasma lance | 48" | 2 | 3+ | 14 | -4 | D6+2 | [HEAVY] |
+| Necroplasma lance | 48" | 2 | 3+ | 14 | -4 | D3+4 | [HEAVY] |
 | Flank coilguns | 24" | 4 | 3+ | 5 | -1 | 1 | – |
 | Crushing jaws and limbs | Melee | 5 | 3+ | 9 | -2 | 3 | – |
 
@@ -1035,8 +1039,8 @@ Shyish.
 
 | Weapon | Range | A | BS/WS | S | AP | D | Abilities |
 |---|---|---|---|---|---|---|---|
-| Grave-bile deluge | 12" | 2D6 | N/A | 6 | -1 | 1 | [IGNORES COVER], [TORRENT] |
-| Colossal fists – strike | Melee | 6 | 3+ | 16 | -3 | D6+1 | – |
+| Grave-bile deluge | 12" | 7 | N/A | 6 | -1 | 1 | [IGNORES COVER], [TORRENT], [BLAST 2] |
+| Colossal fists – strike | Melee | 6 | 3+ | 16 | -3 | D3+6 | – |
 | Colossal fists – sweep | Melee | 16 | 3+ | 8 | -1 | 2 | – |
 
 - **Core:** Deadly Demise D3, Damaged 10, Super-heavy Walker. (Super-heavy Walker, 24.35, is the 11e core ability for
