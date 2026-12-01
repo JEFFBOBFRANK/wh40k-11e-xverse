@@ -41,11 +41,11 @@ Proposed splits of units the old Vampire Counts shared with the others:
   itself in this lore).
 - The Black Coach is not Nighthaunt: it belongs to the Vyrkhan Court as a generic unit (planned, not made; it would
   fill the Court's missing transport role).
-- Vyrkhan Court, shared by all three kingdoms: Skeleton infantry (general-purpose ranged infantry, elite even as
-  Battleline; undead Sangrathi thralls, not literal skeletons), Black Knights, the Corpse Cart and the Mortis Engine.
-  Sylvania only:
-  zombies (Necrotech Thralls) and Grave Guard (a modified Necrotech Virus strain). Not yet placed: Blood Knights,
-  the Coven Throne, Vargheists, Fell Bats, Dire Wolves; vampire infantry comes later.
+- Vyrkhan Court, shared by all three kingdoms: Skeleton Warriors (general-purpose ranged infantry, elite even as
+  Battleline; undead Sangrathi thralls, not literal skeletons), Black Knights, the Corpse Cart, the Shyish Reliquary
+  (the Mortis Engine, renamed) and the vampire and necromancer characters; see the generic and Sylvania sections.
+  Sylvania: zombies, beasts and monsters. Not yet placed: Blood Knights, the Coven Throne, Vargheists; vampire infantry
+  comes later.
 - The Dreadfleet's Grand Admiral and captains are Vyrkhan vampires, but they belong to the Dreadfleet; elsewhere
   "vampire character" means the Vyrkhan Court.
 
