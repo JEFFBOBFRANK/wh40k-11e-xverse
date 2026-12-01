@@ -720,8 +720,8 @@ beside ZOMBIE; the virus heals instead of the 6+ roll (on a 1-wound model, that 
 heavy coilgun A3 with [HEAVY] (it was barely better than the coil rifle); precision coilgun gets [HEAVY, PRECISION] and
 D3; plasma rifle [RAPID FIRE 1]; a plasma pistol profile; power weapon S5.
 
-Open: should Grave Guard be BATTLELINE after all? Should a Vampire leading Thralls trigger Proliferation with its own
-kills? Do Nehekhara and the Vyrkhan Court both field skeleton infantry?
+Decided: Grave Guard are not BATTLELINE; only Necrotech Thrall models' attacks trigger Uncontrolled Proliferation (a
+Vampire leading the unit does not). Later: whether Nehekhara and the Vyrkhan Court both field skeleton infantry.
 
 ## Open points
 
