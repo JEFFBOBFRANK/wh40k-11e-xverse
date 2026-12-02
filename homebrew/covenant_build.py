@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 100
+REVISION = 101
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -480,8 +480,6 @@ class Builder:
                     body += "\n\n" + m.group(2).strip()
                 support = any(a["name"] == "Core" and re.search(r"\bSupport\b", a["text"]) for a in ds["abilities"])
                 add_ability(node, self.system, "Support" if support else "Leader", body)
-        if ds["rules_notes"]:
-            add_ability(node, self.system, "Rules Notes", " ".join(ds["rules_notes"]))
         if ds["transport"]:
             kind = self.sys_types["Transport"]
             c = kind["characteristicTypes"][0]

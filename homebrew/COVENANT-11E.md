@@ -209,6 +209,9 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- **Rules Notes removed** (revision 101): the Mgalekgolo Goliath's "select one profile before selecting targets" note
+  is gone (the 11e core rule for weapons with several profiles already covers it), and the builder no longer adds a
+  Rules Notes entry to any datasheet.
 - **Wraith, Shared Targeting Data** (revision 100): under 11e indirect shooting (10.07) hit rolls cannot be re-rolled,
   so the old re-roll did nothing for the mortar. Now, against a target another friendly COVENANT unit can see, its
   indirect attacks fail only on an unmodified 1-3 even after a normal move (the core rule needs it to stay
