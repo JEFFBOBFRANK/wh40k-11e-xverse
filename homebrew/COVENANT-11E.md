@@ -209,6 +209,8 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- **Unggoy Auxiliary Proximity Detonation** (revision 102): D3+1 mortal wounds on a 3+ (was D3+3). The Suicide Grunts'
+  own Proximity Detonation stays at D3.
 - **Rules Notes removed** (revision 101): the Mgalekgolo Goliath's "select one profile before selecting targets" note
   is gone (the 11e core rule for weapons with several profiles already covers it), and the builder no longer adds a
   Rules Notes entry to any datasheet.
