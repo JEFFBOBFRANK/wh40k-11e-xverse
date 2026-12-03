@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 103,
+    "revision": 104,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -12191,7 +12191,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units:\n\n■ SANGHEILI ASSASSINS"
+                "$text": "This model can be attached to the following units:\n\n■ SANGHEILI ASSASSINS\n■ SANGHEILI SPECIAL OPERATIONS TEAM"
               }
             ]
           },
@@ -12601,6 +12601,15 @@
                 "conditions": [
                   {
                     "childId": "07ed-af7a-a067-c0c3",
+                    "field": "selections",
+                    "scope": "self",
+                    "type": "instanceOf",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "f961-d9be-78a1-db21",
                     "field": "selections",
                     "scope": "self",
                     "type": "instanceOf",
