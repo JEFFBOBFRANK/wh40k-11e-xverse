@@ -209,6 +209,10 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- **Decloak strike** (revision 107): a Stealth Projector's first shooting or fighting in the round gives [PRECISION]
+  only ([LETHAL HITS] removed). Special Operations detachment, **Strike from the Shadows**: each time a Spec Ops unit is
+  selected to shoot or fight while Cloaked, select [LETHAL HITS] or [SUSTAINED HITS 1] for its weapons until the end
+  of the phase.
 - **Special Operations Auxiliary** (revision 106): the codex's Special Operations Auxiliary list, one Sangheili
   Special Operations Warrior (20 pts; M7" T4 Sv4+ W2, SP 2, 2 Plasma Rifles, Remote Destructive Device for D3 mortal
   wounds; keywords Sangheili, Auxiliary, Special Operations). Sangheili Warrior Cadres can take 1 per 3 Warriors, in
