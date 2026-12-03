@@ -209,6 +209,17 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- **Stealth Projector is Active Camouflage** (revision 105). At the start of each battle round the bearer (Thel
+  'Vadam, Headtaker, Blademaster) or the bearer's unit (Rangers, Swordmasters, Special Operations Team, Marksmen) becomes
+  Cloaked: Stealth and Lone Operative (12"). The first time it shoots or fights in the round, its weapons have [LETHAL
+  HITS] and [PRECISION] for that phase, and then it stops being Cloaked until the next battle round. The Sangheili
+  Auxiliary's projector still gives its unit Stealth only. The Blademaster now carries a Stealth Projector.
+- **Special Operations Team** (revision 105): adds up to 5 more Special Operations Warriors (30 pts each, 3-8 models),
+  as the codex's Special Operations Auxiliary list did, instead of Sangheili Auxiliaries; no Auxiliary models.
+- **Special Operations detachment** (revision 105): Spec Ops units (SPECIAL OPERATIONS, RANGER, ASSASSIN, BLADEMASTER)
+  have Active Camouflage even without a projector, and become Cloaked at the start of each turn instead of each battle
+  round (Stealth and the "Every Blade a Shadowmaster" Doctrine are gone). Silent Blade 15 pts (was 20); Advanced Active
+  Camouflage 10 pts (was 15): when the unit stops being Cloaked, on a 4+ it stays Cloaked.
 - **Sangheili Blademaster** (revision 103) is a Leader for Sangheili Assassins, and (revision 104) for the Sangheili
   Special Operations Team. It keeps Lone Operative while it is
   not leading a unit (the 11e rule only protects a unit that is not attached).

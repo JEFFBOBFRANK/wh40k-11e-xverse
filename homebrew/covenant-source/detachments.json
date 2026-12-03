@@ -1302,16 +1302,15 @@
    {
     "name": "Shadow War",
     "text": [
-     "SPECIAL OPERATIONS, RANGER, ASSASSIN and BLADEMASTER units from your army are Spec Ops units.",
-     "**Spec Ops units:** Models in Spec Ops units from your army have the Stealth ability.",
-     "**Every Blade a Shadowmaster:** Once per battle round, at the start of any phase, each Spec Ops INFANTRY unit from your army can issue one Sangheili Special Operations Doctrine to itself, as though it contained a Shadowmaster."
+     "**Spec Ops units:** SPECIAL OPERATIONS, RANGER, ASSASSIN and BLADEMASTER units from your army are Spec Ops units. Spec Ops units from your army have Active Camouflage, as though one of their models carried a Stealth Projector.",
+     "**Masters of Camouflage:** Spec Ops units from your army become Cloaked at the start of each turn, instead of at the start of each battle round."
     ]
    }
   ],
   "enhancements": [
    {
     "name": "Silent Blade",
-    "points": 20,
+    "points": 15,
     "upgrade": false,
     "restriction": "SANGHEILI model only.",
     "text": [
@@ -1320,11 +1319,11 @@
    },
    {
     "name": "Advanced Active Camouflage",
-    "points": 15,
+    "points": 10,
     "upgrade": true,
     "restriction": "Upgrade - SPECIAL OPERATIONS, RANGER or ASSASSIN INFANTRY unit only.",
     "text": [
-     "Each time a ranged attack targets this unit, subtract 1 from the hit roll."
+     "When this unit stops being Cloaked, roll one D6: on a 4+, it stays Cloaked."
     ],
     "eligible": {
      "any": [

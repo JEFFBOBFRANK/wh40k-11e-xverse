@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 104,
+    "revision": 105,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -1469,7 +1469,7 @@
                     "name": "Shadow War",
                     "id": "7ce4-13a6-612c-400b",
                     "hidden": false,
-                    "description": "\n\nSPECIAL OPERATIONS, RANGER, ASSASSIN and BLADEMASTER units from your army are Spec Ops units.\n\n**Spec Ops units:**<br>Models in Spec Ops units from your army have the Stealth ability.\n\n**Every Blade a Shadowmaster:**<br>Once per battle round, at the start of any phase, each Spec Ops INFANTRY unit from your army can issue one Sangheili Special Operations Doctrine to itself, as though it contained a Shadowmaster."
+                    "description": "​<br><br>**Spec Ops units:**<br>SPECIAL OPERATIONS, RANGER, ASSASSIN and BLADEMASTER units from your army are Spec Ops units. Spec Ops units from your army have Active Camouflage, as though one of their models carried a Stealth Projector.\n\n**Masters of Camouflage:**<br>Spec Ops units from your army become Cloaked at the start of each turn, instead of at the start of each battle round."
                   }
                 ],
                 "categoryLinks": [
@@ -5797,7 +5797,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "The bearer has the Lone Operative ability."
+                    "$text": "Active Camouflage. At the start of each battle round, the bearer becomes Cloaked. While it is Cloaked, the bearer has the Stealth and Lone Operative abilities. The first time the bearer's unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by the bearer have [LETHAL HITS] and [PRECISION]; at the end of that phase, the bearer stops being Cloaked."
                   }
                 ]
               }
@@ -12431,6 +12431,49 @@
                 "includeChildSelections": false
               }
             ]
+          },
+          {
+            "name": "Stealth Projector",
+            "id": "188e-4613-15e1-be14",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "d355-4321-8a29-2d14",
+                "name": "Stealth Projector",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "9b8f-694b-e5e-b573",
+                    "$text": "Active Camouflage. At the start of each battle round, the bearer becomes Cloaked. While it is Cloaked, the bearer has the Stealth and Lone Operative abilities. The first time the bearer's unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by the bearer have [LETHAL HITS] and [PRECISION]; at the end of that phase, the bearer stops being Cloaked."
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "4af0-9941-2617-1d65",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "8837-f830-52c6-35e5",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
           }
         ],
         "categoryLinks": [
@@ -16226,7 +16269,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "The bearer has the Lone Operative ability."
+                    "$text": "Active Camouflage. At the start of each battle round, the bearer becomes Cloaked. While it is Cloaked, the bearer has the Stealth and Lone Operative abilities. The first time the bearer's unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by the bearer have [LETHAL HITS] and [PRECISION]; at the end of that phase, the bearer stops being Cloaked."
                   }
                 ]
               }
@@ -32677,7 +32720,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Models in the bearer's unit have the Lone Operative ability."
+                    "$text": "Active Camouflage. At the start of each battle round, the bearer's unit becomes Cloaked. While it is Cloaked, models in that unit have the Stealth and Lone Operative abilities. The first time that unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by its models have [LETHAL HITS] and [PRECISION]; at the end of that phase, the unit stops being Cloaked."
                   }
                 ]
               }
@@ -33382,7 +33425,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Models in the bearer's unit have the Lone Operative ability."
+                    "$text": "Active Camouflage. At the start of each battle round, the bearer's unit becomes Cloaked. While it is Cloaked, models in that unit have the Stealth and Lone Operative abilities. The first time that unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by its models have [LETHAL HITS] and [PRECISION]; at the end of that phase, the unit stops being Cloaked."
                   }
                 ]
               }
@@ -33993,7 +34036,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Models in the bearer's unit have the Lone Operative ability."
+                    "$text": "Active Camouflage. At the start of each battle round, the bearer's unit becomes Cloaked. While it is Cloaked, models in that unit have the Stealth and Lone Operative abilities. The first time that unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by its models have [LETHAL HITS] and [PRECISION]; at the end of that phase, the unit stops being Cloaked."
                   }
                 ]
               }
@@ -34023,7 +34066,7 @@
         ],
         "selectionEntryGroups": [
           {
-            "name": "3 Sangheili Special Operations Warriors",
+            "name": "3-8 Sangheili Special Operations Warriors",
             "id": "b81d-febf-da56-2e3a",
             "hidden": false,
             "defaultSelectionEntryId": "fe41-0b60-1c52-8583",
@@ -34322,7 +34365,7 @@
                   {
                     "id": "2bc3-5310-ad59-c760",
                     "type": "min",
-                    "value": 0,
+                    "value": 3,
                     "scope": "parent",
                     "field": "selections",
                     "shared": true,
@@ -34331,7 +34374,7 @@
                   {
                     "id": "83b8-9db6-5dc0-a737",
                     "type": "max",
-                    "value": 3,
+                    "value": 8,
                     "scope": "parent",
                     "field": "selections",
                     "shared": true,
@@ -34341,12 +34384,46 @@
                 "defaultAmount": 3,
                 "modifiers": [
                   {
+                    "field": "2bc3-5310-ad59-c760",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "a1a0-00ee-705e-d0ac",
+                        "field": "selections",
+                        "scope": "f961-d9be-78a1-db21",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  },
+                  {
                     "field": "83b8-9db6-5dc0-a737",
                     "type": "increment",
                     "value": -1,
                     "repeats": [
                       {
                         "childId": "a1a0-00ee-705e-d0ac",
+                        "field": "selections",
+                        "scope": "f961-d9be-78a1-db21",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  },
+                  {
+                    "field": "2bc3-5310-ad59-c760",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "1819-3caa-fba9-b35f",
                         "field": "selections",
                         "scope": "f961-d9be-78a1-db21",
                         "shared": true,
@@ -34375,12 +34452,46 @@
                     ]
                   },
                   {
+                    "field": "2bc3-5310-ad59-c760",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "47e7-bb52-efb6-19b1",
+                        "field": "selections",
+                        "scope": "f961-d9be-78a1-db21",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  },
+                  {
                     "field": "83b8-9db6-5dc0-a737",
                     "type": "increment",
                     "value": -1,
                     "repeats": [
                       {
                         "childId": "47e7-bb52-efb6-19b1",
+                        "field": "selections",
+                        "scope": "f961-d9be-78a1-db21",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "value": 1,
+                        "repeats": 1,
+                        "roundUp": false
+                      }
+                    ]
+                  },
+                  {
+                    "field": "2bc3-5310-ad59-c760",
+                    "type": "increment",
+                    "value": -1,
+                    "repeats": [
+                      {
+                        "childId": "d2e3-aaa2-462b-11af",
                         "field": "selections",
                         "scope": "f961-d9be-78a1-db21",
                         "shared": true,
@@ -35731,7 +35842,7 @@
               {
                 "id": "d6a8-7671-3442-1c71",
                 "type": "max",
-                "value": 3,
+                "value": 8,
                 "scope": "parent",
                 "field": "selections",
                 "shared": true,
@@ -35773,34 +35884,6 @@
               }
             ],
             "sortIndex": 0
-          },
-          {
-            "name": "Auxiliary",
-            "id": "2294-3db7-d38b-8a93",
-            "hidden": false,
-            "entryLinks": [
-              {
-                "name": "Sangheili Auxiliary",
-                "id": "045d-7af9-f875-fabd",
-                "targetId": "6d4d-96ff-f47a-1d86",
-                "type": "selectionEntry",
-                "hidden": false,
-                "import": true
-              }
-            ],
-            "constraints": [
-              {
-                "id": "8613-d018-6c34-f582",
-                "type": "max",
-                "value": 5,
-                "scope": "parent",
-                "field": "e9ed-377d-8449-4036",
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ],
-            "selectionEntries": [],
-            "sortIndex": 2
           },
           {
             "name": "Enhancements and Upgrades",
@@ -35904,6 +35987,152 @@
                 "value": 2,
                 "shared": true,
                 "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 30,
+            "conditions": [
+              {
+                "childId": "a754-2b23-bc39-d67b",
+                "field": "selections",
+                "scope": "f961-d9be-78a1-db21",
+                "type": "atLeast",
+                "value": 4,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 30,
+            "conditions": [
+              {
+                "childId": "a754-2b23-bc39-d67b",
+                "field": "selections",
+                "scope": "f961-d9be-78a1-db21",
+                "type": "atLeast",
+                "value": 5,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 30,
+            "conditions": [
+              {
+                "childId": "a754-2b23-bc39-d67b",
+                "field": "selections",
+                "scope": "f961-d9be-78a1-db21",
+                "type": "atLeast",
+                "value": 6,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 30,
+            "conditions": [
+              {
+                "childId": "a754-2b23-bc39-d67b",
+                "field": "selections",
+                "scope": "f961-d9be-78a1-db21",
+                "type": "atLeast",
+                "value": 7,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 30,
+            "conditions": [
+              {
+                "childId": "a754-2b23-bc39-d67b",
+                "field": "selections",
+                "scope": "f961-d9be-78a1-db21",
+                "type": "atLeast",
+                "value": 8,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Select 3, 4, 5, 6, 7 or 8 Sangheili Special Operations Warriors.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a754-2b23-bc39-d67b",
+                    "field": "selections",
+                    "scope": "f961-d9be-78a1-db21",
+                    "type": "notEqualTo",
+                    "value": 3,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "a754-2b23-bc39-d67b",
+                    "field": "selections",
+                    "scope": "f961-d9be-78a1-db21",
+                    "type": "notEqualTo",
+                    "value": 4,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "a754-2b23-bc39-d67b",
+                    "field": "selections",
+                    "scope": "f961-d9be-78a1-db21",
+                    "type": "notEqualTo",
+                    "value": 5,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "a754-2b23-bc39-d67b",
+                    "field": "selections",
+                    "scope": "f961-d9be-78a1-db21",
+                    "type": "notEqualTo",
+                    "value": 6,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "a754-2b23-bc39-d67b",
+                    "field": "selections",
+                    "scope": "f961-d9be-78a1-db21",
+                    "type": "notEqualTo",
+                    "value": 7,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "a754-2b23-bc39-d67b",
+                    "field": "selections",
+                    "scope": "f961-d9be-78a1-db21",
+                    "type": "notEqualTo",
+                    "value": 8,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -43465,7 +43694,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "Models in the bearer's unit have the Lone Operative ability."
+                    "$text": "Active Camouflage. At the start of each battle round, the bearer's unit becomes Cloaked. While it is Cloaked, models in that unit have the Stealth and Lone Operative abilities. The first time that unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by its models have [LETHAL HITS] and [PRECISION]; at the end of that phase, the unit stops being Cloaked."
                   }
                 ]
               }
@@ -88083,7 +88312,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 20
+            "value": 15
           },
           {
             "name": "Enhancements",
@@ -88126,7 +88355,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Enhancements",
@@ -88155,7 +88384,7 @@
             "name": "Advanced Active Camouflage",
             "id": "722d-e811-ccef-56a3",
             "hidden": false,
-            "description": "Upgrade - SPECIAL OPERATIONS, RANGER or ASSASSIN INFANTRY unit only.\n\nEach time a ranged attack targets this unit, subtract 1 from the hit roll."
+            "description": "Upgrade - SPECIAL OPERATIONS, RANGER or ASSASSIN INFANTRY unit only.\n\nWhen this unit stops being Cloaked, roll one D6: on a 4+, it stays Cloaked."
           }
         ],
         "modifiers": [
