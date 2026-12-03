@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 102,
+    "revision": 103,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -12182,6 +12182,20 @@
             ]
           },
           {
+            "id": "5802-0a1c-0a78-b8d8",
+            "name": "Leader",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This model can be attached to the following units:\n\n■ SANGHEILI ASSASSINS"
+              }
+            ]
+          },
+          {
             "id": "6864-13ce-0a15-fe2e",
             "name": "Printed Keywords and Notes",
             "hidden": true,
@@ -12555,11 +12569,48 @@
             "hidden": false
           },
           {
+            "id": "d6a7-07c5-f3f7-8d77",
+            "name": "Leader",
+            "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule",
+            "hidden": false
+          },
+          {
             "id": "4fb5-08da-82dc-33f0",
             "name": "Lone Operative",
             "targetId": "a8a0-8fe7-898-e0f3",
             "type": "rule",
             "hidden": false
+          }
+        ],
+        "associations": [
+          {
+            "name": "Leading",
+            "id": "7303-bef4-42d8-dd08",
+            "action": "group",
+            "childId": "unit",
+            "childName": "unit",
+            "includeChildSelections": true,
+            "label": "Leader",
+            "max": 1,
+            "min": 0,
+            "scope": "force",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "07ed-af7a-a067-c0c3",
+                    "field": "selections",
+                    "scope": "self",
+                    "type": "instanceOf",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
