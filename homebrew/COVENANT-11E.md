@@ -209,6 +209,11 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- **Special Operations Auxiliary** (revision 106): the codex's Special Operations Auxiliary list, one Sangheili
+  Special Operations Warrior (20 pts; M7" T4 Sv4+ W2, SP 2, 2 Plasma Rifles, Remote Destructive Device for D3 mortal
+  wounds; keywords Sangheili, Auxiliary, Special Operations). Sangheili Warrior Cadres can take 1 per 3 Warriors, in
+  place of 2 Unggoy or Yig-Yar Auxiliaries, like a Jiralhanae Auxiliary: the one Sangheili Auxiliary an ELITE unit can
+  take. Special Operations detachment: WARRIOR CADRE units are Spec Ops units too.
 - **Stealth Projector is Active Camouflage** (revision 105). At the start of each battle round the bearer (Thel
   'Vadam, Headtaker, Blademaster) or the bearer's unit (Rangers, Swordmasters, Special Operations Team, Marksmen) becomes
   Cloaked: Stealth and Lone Operative (12"). The first time it shoots or fights in the round, its weapons have [LETHAL

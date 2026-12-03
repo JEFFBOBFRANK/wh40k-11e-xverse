@@ -2563,7 +2563,7 @@
    "Add 1 Sangheili Ultra."
   ],
   "auxiliary": [
-   "For every 3 Sangheili Warriors, add either up to 2 models from the Unggoy and/or Yig-Yar Auxiliary lists; or 1 model from the Jiralhanae Auxiliary list."
+   "For every 3 Sangheili Warriors, add either up to 2 models from the Unggoy and/or Yig-Yar Auxiliary lists; or 1 model from the Jiralhanae or Special Operations Auxiliary list."
   ],
   "wargear_options": [
    "For every 3 Sangheili Warriors, 1 can replace its Plasma Pistol and Storm Rifle with 2 Plasma Rifles.",
@@ -7987,6 +7987,84 @@
    "Infantry",
    "Grenades",
    "Auxiliary"
+  ]
+ },
+ {
+  "name": "Special Operations Auxiliary",
+  "category": "AUXILIARY",
+  "subtitle": "Special Operations Auxiliary",
+  "points": 20,
+  "profile": {
+   "M": "7\"",
+   "T": "4",
+   "SV": "4+",
+   "W": "2",
+   "LD": "6+",
+   "OC": "1",
+   "SP": "2"
+  },
+  "page": 114,
+  "unit_composition": [
+   "1 Sangheili Special Operations Warrior"
+  ],
+  "equipped": [
+   "2 Plasma Rifles",
+   "Sangheili Close Combat Weapon",
+   "Sangheili Personal Shield"
+  ],
+  "sergeant": [],
+  "auxiliary": [],
+  "wargear_options": [],
+  "leader": [],
+  "transport": [],
+  "rules_notes": [],
+  "wargear": [
+   {
+    "name": "Sangheili Personal Shield",
+    "text": "The bearer has a starting SP value of 2."
+   }
+  ],
+  "ranged_weapons": [
+   {
+    "name": "Plasma Rifles",
+    "range": "15\"",
+    "A": "6",
+    "BS_WS": "3+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Assault",
+     "Close-Quarters",
+     "Plasma (AP1)"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Sangheili Close Combat Weapon",
+    "range": "Melee",
+    "A": "3",
+    "BS_WS": "3+",
+    "S": "4",
+    "AP": "-1",
+    "D": "1",
+    "keywords": []
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Remote Destructive Device",
+    "text": "Once per battle, when an enemy unit ends a normal, advance, fall-back or charge move within 6\" of this model's unit, roll one D6. On a 2+, that enemy unit suffers D3 mortal wounds."
+   }
+  ],
+  "specialist_abilities": [],
+  "keywords": [
+   "Sangheili",
+   "Infantry",
+   "Grenades",
+   "Auxiliary",
+   "Special Operations"
   ]
  },
  {

@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 105
+REVISION = 106
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -58,7 +58,9 @@ UNIT_KEYWORD = {"Sangheili": "Elite", "Unggoy": "Grunt", "Jiralhanae": "Brute", 
                 "T'vaoan": "Jackal", "Yanme'e": "Drone", "Huragok": "Engineer", "Mgalekgolo": "Hunter"}
 # Units that join a COVENANT CHARACTER before the battle (attached with a Supporting link in New Recruit)
 RETINUES = ["Sangheili Honor Guard", "Jiralhanae Entourage"]
-OWN_SPECIES_ALLOWED = {"Sangheili Special Operations Team"}  # the exception: up to 5 Sangheili Auxiliaries
+OWN_SPECIES_ALLOWED = set()  # units that may take Auxiliaries of their own species (none since revision 105)
+# Auxiliary lists that are not a species: SANGHEILI (ELITE) units can take the Special Operations Auxiliary.
+OWN_SPECIES_EXEMPT = {"Special Operations Auxiliary"}
 # Species keywords a unit gains from its Sergeant and Auxiliary models (core rules: a unit has the keywords of all its
 # models). The unit keywords (GRUNT, ELITE, BRUTE, JACKAL, DRONE, HUNTER, ENGINEER) are on datasheets only.
 SPECIES = {"Sangheili", "Special Operations", "Jiralhanae", "Yig-Yar", "T'vaoan", "Unggoy", "Huragok", "Yanme'e",
@@ -950,7 +952,8 @@ class Builder:
                     names.append(ds["name"])
         if unit and unit not in OWN_SPECIES_ALLOWED:
             own = {k for k in self.data[unit]["keywords"] if k in UNIT_KEYWORD.values()}  # e.g. {"Elite"}
-            names = [n for n in names if not any(UNIT_KEYWORD.get(k) in own for k in self.data[n]["keywords"])]
+            names = [n for n in names if n in OWN_SPECIES_EXEMPT
+                     or not any(UNIT_KEYWORD.get(k) in own for k in self.data[n]["keywords"])]
         return names
 
     def auxiliaries(self, node, spec, family):
