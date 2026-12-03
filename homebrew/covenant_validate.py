@@ -10,7 +10,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from covenant_units import MODELS, UNITS  # noqa: E402
-from covenant_build import (DOCTRINE_RULES, OWN_SPECIES_ALLOWED, OWN_SPECIES_EXEMPT, SERGEANT_DOCTRINES,  # noqa: E402
+from covenant_build import (DOCTRINE_RULES, OWN_SPECIES_ALLOWED, SPEC_OPS_LIST, SERGEANT_DOCTRINES, spec_ops,  # noqa: E402
                             UNIT_KEYWORD)
 
 problems = []
@@ -134,16 +134,17 @@ def main():
                   f"{uname}: Sergeant group not on top")
         for pool in spec["aux"]:
             members = list(pool["entries"]) + [d["name"] for d in data if d["category"] == "AUXILIARY"
-                                               and any(l in d["keywords"] for l in pool["lists"])
+                                               and any(l in d["keywords"] and (l == SPEC_OPS_LIST or not spec_ops(d))
+                                                       for l in pool["lists"])
                                                and d["name"] not in pool["entries"]]
             own = set() if uname in OWN_SPECIES_ALLOWED else {k for k in by_ds[uname]["keywords"]
                                                                if k in UNIT_KEYWORD.values()}
-            members = [m for m in members if m in OWN_SPECIES_EXEMPT
+            members = [m for m in members if spec_ops(by_ds[m])
                        or not any(UNIT_KEYWORD.get(k) in own for k in by_ds[m]["keywords"])]
             offered = {l["name"] for g in unit.get("selectionEntryGroups", []) if g["name"].startswith("Auxiliary")
                        for l in g.get("entryLinks", [])}
             for name in offered:
-                check(name in OWN_SPECIES_EXEMPT or not any(UNIT_KEYWORD.get(k) in own for k in by_ds[name]["keywords"]),
+                check(spec_ops(by_ds[name]) or not any(UNIT_KEYWORD.get(k) in own for k in by_ds[name]["keywords"]),
                       f"{uname}: offers {name}, an Auxiliary of its own species")
             for m in dict.fromkeys(members):
                 if any(n.get("type") == "selectionEntry" and n.get("name") == m and n.get("targetId") ==

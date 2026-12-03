@@ -166,8 +166,8 @@ UNITS = {
                  choice=C("Ranged weapon", ["Plasma Repeater", "Fuel Rod"], costs={"Plasma Repeater": 5, "Fuel Rod": 10}),
                  id_name="Sangheili Warrior with Repeater or Fuel Rod")])],
         sizes=[3, 6], prices=[50, 100], exact=False, sergeants=["Sangheili Ultra"],
-        aux=[Pool(lists=["Unggoy", "Yig-Yar", "Jiralhanae"], entries=["Special Operations Auxiliary"], per=3, slots=2,
-                  weights={"Jiralhanae": 2, "Special Operations": 2})]),
+        aux=[Pool(lists=["Unggoy", "Yig-Yar", "Jiralhanae", "Special Operations"], per=3, slots=2,
+                  weights={"Special Operations": 2, "Jiralhanae": 2})]),
     "Sangheili Rangers": U(
         [M("Sangheili Ranger", (2, 2), ["Covenant Carbine", "Plasma Pistol", SANG_CCW],
            gear=["Sangheili Personal Shield"])],
@@ -175,9 +175,10 @@ UNITS = {
     "Sangheili Swordmasters": U(
         [M("Sangheili Swordmaster", (2, 4), ["Energy Sword", "Plasma Pistol"],
            gear=["Sangheili Personal Shield"])],
-        sizes=[2, 4], prices=[55, 110], sergeants=["Sangheili Ultra"], unit_gear=["Stealth Projector"]),
+        sizes=[2, 4], prices=[55, 110], sergeants=["Sangheili Ultra"],
+        aux=[Pool(lists=["Special Operations"], per=2, slots=1)], unit_gear=["Stealth Projector"]),
     "Sangheili Special Operations Team": U(
-        [M("Sangheili Special Operations Warrior", (3, 8), ["2 Plasma Rifles", SANG_CCW],
+        [M("Sangheili Special Operations Warrior", (3, 3), ["2 Plasma Rifles", SANG_CCW],
            gear=["Sangheili Personal Shield"], variants=[
                V("Special Operations Warrior with Particle Beam Rifle", ["Particle Beam Rifle", SANG_CCW], count=1,
                  key="long"),
@@ -185,9 +186,8 @@ UNITS = {
                V("Special Operations Warrior with Energy Sword", ["Plasma Rifle", "Energy Sword"], count=1),
                V("Special Operations Warrior with Satchel Charge", ["Plasma Rifle", "Satchel Charge", SANG_CCW],
                  count=1)])],
-        # the codex's Special Operations Auxiliary list is extra Special Operations Warriors, 30 pts each
-        sizes=[3, 4, 5, 6, 7, 8], prices=[110, 140, 170, 200, 230, 260],
-        sergeants=["Sangheili Ultra", "Sangheili Shadowmaster"], unit_gear=["Stealth Projector"]),
+        sizes=[3], prices=[110], sergeants=["Sangheili Ultra", "Sangheili Shadowmaster"],
+        aux=[Pool(lists=["Special Operations"], fixed=5)], unit_gear=["Stealth Projector"]),
     "Sangheili Assassins": U(
         [M("Sangheili Assassin", (3, 6), ["Covenant Carbine", "Plasma Pistol", SANG_CCW],
            gear=["Sangheili Personal Shield"], variants=[
@@ -370,8 +370,11 @@ MODELS = {
         C("Wargear", ["Stealth Projector"], minimum=0, costs={"Stealth Projector": 5})],
         empties=[("2 Plasma Rifles", ["Sidearm"]), ("Energy Sword", ["Ranged weapon"]),
                  ("Twin-linked Energy Swords", ["Ranged weapon", "Sidearm"])]),
-    # The codex's Special Operations Auxiliary list: one Sangheili Special Operations Warrior, fixed loadout
-    "Special Operations Auxiliary": S(),
+    # The Special Operations Auxiliary list (SPECIAL OPERATIONS keyword), fixed loadouts as in the codex
+    "Sangheili Special Operations Warrior": S(),
+    "Sangheili Stealth Operative": S(),
+    "Jiralhanae Stalker": S(),
+    "Unggoy Infiltrator": S(),
     "Jiralhanae Auxiliary": S(weapons=[], choices=[
         C("Ranged weapon", ["Spiker", "Bolt Spiker", "Brute Shot", "Skewer"], costs={"Skewer": 10}),
         C("Sidearm", ["Mangler"]),

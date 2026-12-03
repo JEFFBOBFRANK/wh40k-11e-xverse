@@ -209,6 +209,21 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- **Special Operations Auxiliary list** (revision 108). The codex's covert auxiliaries, which revision 3 had folded into
+  species Specialist abilities, are one list again; every entry has the SPECIAL OPERATIONS keyword:
+
+  | Entry | Pts | Loadout | Ability |
+  |---|---|---|---|
+  | Sangheili Special Operations Warrior | 20 | 2 Plasma Rifles, Sangheili Close Combat Weapon | Remote Destructive Device (D3 mortal wounds) |
+  | Sangheili Stealth Operative | 25 | Plasma Rifle, Energy Sword | Stealth Projector (Active Camouflage, bearer) |
+  | Jiralhanae Stalker | 25 | Spiker, Mangler, Brute Heavy Melee Weapon; FNP 5+ | Stalking Predator (re-roll charge rolls) |
+  | Unggoy Infiltrator | 10 | Needler, Unggoy Close Combat Weapon | Forward Infiltration (its unit has Infiltrators) |
+
+  Taken by the Sangheili Special Operations Team (up to 5; it is 3 Warriors again, revision 105's extra Warriors are
+  these), Sangheili Swordmasters (1 per 2) and Sangheili Warrior Cadres (1 per 3 Warriors, in place of 2 Unggoy or
+  Yig-Yar Auxiliaries). The list is not a species: its Sangheili entries go in ELITE units, and its entries never show
+  in the species lists. Remote Destructive Device, Stalking Predator and Forward Infiltration are no longer Specialist
+  abilities of the Sangheili, Jiralhanae and Unggoy Auxiliaries.
 - **Decloak strike** (revision 107): a Stealth Projector's first shooting or fighting in the round gives [PRECISION]
   only ([LETHAL HITS] removed). Special Operations detachment, **Strike from the Shadows**: each time a Spec Ops unit is
   selected to shoot or fight while Cloaked, select [LETHAL HITS] or [SUSTAINED HITS 1] for its weapons until the end

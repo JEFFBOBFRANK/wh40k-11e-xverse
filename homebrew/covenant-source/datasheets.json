@@ -2832,7 +2832,7 @@
    "Add 1 Sangheili Ultra."
   ],
   "auxiliary": [
-   "This unit cannot include Auxiliary models."
+   "For every 2 Sangheili Swordmasters, add up to 1 model from the Special Operations Auxiliary list."
   ],
   "wargear_options": [
    "One model in this unit carries the unit's Stealth Projector."
@@ -2908,8 +2908,7 @@
   },
   "page": 65,
   "unit_composition": [
-   "3 Sangheili Special Operations Warriors",
-   "Add up to 5 additional Sangheili Special Operations Warriors - 30pts each."
+   "3 Sangheili Special Operations Warriors"
   ],
   "equipped": [
    "2 Plasma Rifles",
@@ -2921,7 +2920,7 @@
    "Add 1 Sangheili Ultra or 1 Sangheili Shadowmaster."
   ],
   "auxiliary": [
-   "This unit cannot include Auxiliary models."
+   "Add up to 5 models from the Special Operations Auxiliary list."
   ],
   "wargear_options": [
    "1 model can replace both Plasma Rifles with a Particle Beam Rifle or Stalker Rifle.",
@@ -7974,12 +7973,6 @@
     "points": 10,
     "text": "Once per battle round, after an enemy unit destroys one or more models in this model's unit with ranged attacks, that unit can make a surge move of up to D6+2\".",
     "source": "Sangheili Zealot"
-   },
-   {
-    "name": "Remote Destructive Device",
-    "points": 10,
-    "text": "Once per battle, when an enemy unit ends a normal, advance, fall-back or charge move within 6\" of this model's unit, roll one D6. On a 2+, that unit suffers D3 mortal wounds.",
-    "source": "Sangheili Special Operations Warrior"
    }
   ],
   "keywords": [
@@ -7990,7 +7983,331 @@
   ]
  },
  {
-  "name": "Special Operations Auxiliary",
+  "name": "Sangheili Special Operations Warrior",
+  "category": "AUXILIARY",
+  "subtitle": "Special Operations Auxiliary",
+  "points": 20,
+  "profile": {
+   "M": "7\"",
+   "T": "4",
+   "SV": "4+",
+   "W": "2",
+   "LD": "6+",
+   "OC": "1",
+   "SP": "2"
+  },
+  "page": 114,
+  "unit_composition": [
+   "1 Sangheili Special Operations Warrior"
+  ],
+  "equipped": [
+   "2 Plasma Rifles",
+   "Sangheili Close Combat Weapon",
+   "Sangheili Personal Shield"
+  ],
+  "sergeant": [],
+  "auxiliary": [],
+  "wargear_options": [],
+  "leader": [],
+  "transport": [],
+  "rules_notes": [],
+  "wargear": [
+   {
+    "name": "Sangheili Personal Shield",
+    "text": "The bearer has a starting SP value of 2."
+   }
+  ],
+  "ranged_weapons": [
+   {
+    "name": "Plasma Rifles",
+    "range": "15\"",
+    "A": "6",
+    "BS_WS": "3+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Assault",
+     "Close-Quarters",
+     "Plasma (AP1)"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Sangheili Close Combat Weapon",
+    "range": "Melee",
+    "A": "3",
+    "BS_WS": "3+",
+    "S": "4",
+    "AP": "-1",
+    "D": "1",
+    "keywords": []
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Remote Destructive Device",
+    "text": "Once per battle, when an enemy unit ends a normal, advance, fall-back or charge move within 6\" of this model's unit, roll one D6. On a 2+, that enemy unit suffers D3 mortal wounds."
+   }
+  ],
+  "specialist_abilities": [],
+  "keywords": [
+   "Sangheili",
+   "Infantry",
+   "Grenades",
+   "Auxiliary",
+   "Special Operations"
+  ]
+ },
+ {
+  "category": "AUXILIARY",
+  "subtitle": "Special Operations Auxiliary",
+  "sergeant": [],
+  "auxiliary": [],
+  "wargear_options": [],
+  "leader": [],
+  "transport": [],
+  "rules_notes": [],
+  "specialist_abilities": [],
+  "name": "Sangheili Stealth Operative",
+  "points": 25,
+  "page": 117,
+  "profile": {
+   "M": "7\"",
+   "T": "4",
+   "SV": "4+",
+   "W": "2",
+   "LD": "6+",
+   "OC": "1",
+   "SP": "2"
+  },
+  "unit_composition": [
+   "1 Sangheili Stealth Operative"
+  ],
+  "equipped": [
+   "Plasma Rifle",
+   "Energy Sword",
+   "Sangheili Personal Shield",
+   "Stealth Projector"
+  ],
+  "wargear": [
+   {
+    "name": "Sangheili Personal Shield",
+    "text": "The bearer has a starting SP value of 2."
+   },
+   {
+    "name": "Stealth Projector",
+    "text": "Active Camouflage. At the start of each battle round, the bearer becomes Cloaked. While it is Cloaked, the bearer has the Stealth and Lone Operative abilities. The first time the bearer's unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by the bearer have [PRECISION]; at the end of that phase, the bearer stops being Cloaked."
+   }
+  ],
+  "ranged_weapons": [
+   {
+    "name": "Plasma Rifle",
+    "range": "15\"",
+    "A": "3",
+    "BS_WS": "3+",
+    "S": "6",
+    "AP": "-2",
+    "D": "1",
+    "keywords": [
+     "Assault",
+     "Close-Quarters",
+     "Plasma (AP1)"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Energy Sword",
+    "range": "Melee",
+    "A": "2",
+    "BS_WS": "3+",
+    "S": "8",
+    "AP": "-3",
+    "D": "3",
+    "keywords": []
+   }
+  ],
+  "abilities": [],
+  "keywords": [
+   "Sangheili",
+   "Infantry",
+   "Grenades",
+   "Auxiliary",
+   "Special Operations",
+   "Stealth Operative"
+  ]
+ },
+ {
+  "category": "AUXILIARY",
+  "subtitle": "Special Operations Auxiliary",
+  "sergeant": [],
+  "auxiliary": [],
+  "wargear_options": [],
+  "leader": [],
+  "transport": [],
+  "rules_notes": [],
+  "specialist_abilities": [],
+  "name": "Jiralhanae Stalker",
+  "points": 25,
+  "page": 123,
+  "profile": {
+   "M": "6\"",
+   "T": "5",
+   "SV": "4+",
+   "W": "3",
+   "LD": "6+",
+   "OC": "2"
+  },
+  "unit_composition": [
+   "1 Jiralhanae Stalker"
+  ],
+  "equipped": [
+   "Spiker",
+   "Mangler",
+   "Brute Heavy Melee Weapon"
+  ],
+  "wargear": [],
+  "ranged_weapons": [
+   {
+    "name": "Spiker",
+    "range": "24\"",
+    "A": "2",
+    "BS_WS": "4+",
+    "S": "5",
+    "AP": "-1",
+    "D": "1",
+    "keywords": [
+     "Devastating Wounds"
+    ]
+   },
+   {
+    "name": "Mangler",
+    "range": "12\"",
+    "A": "1",
+    "BS_WS": "4+",
+    "S": "5",
+    "AP": "0",
+    "D": "1",
+    "keywords": [
+     "Devastating Wounds",
+     "Close-Quarters"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Brute Heavy Melee Weapon",
+    "range": "Melee",
+    "A": "3",
+    "BS_WS": "3+",
+    "S": "6",
+    "AP": "-2",
+    "D": "2",
+    "keywords": [
+     "Lethal Hits",
+     "Cleave 1"
+    ]
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Core",
+    "text": "Feel No Pain 5+"
+   },
+   {
+    "name": "Stalking Predator",
+    "text": "You can re-roll charge rolls made for this model's unit."
+   }
+  ],
+  "keywords": [
+   "Jiralhanae",
+   "Brute",
+   "Infantry",
+   "Grenades",
+   "Auxiliary",
+   "Special Operations",
+   "Stalker"
+  ]
+ },
+ {
+  "category": "AUXILIARY",
+  "subtitle": "Special Operations Auxiliary",
+  "sergeant": [],
+  "auxiliary": [],
+  "wargear_options": [],
+  "leader": [],
+  "transport": [],
+  "rules_notes": [],
+  "specialist_abilities": [],
+  "name": "Unggoy Infiltrator",
+  "points": 10,
+  "page": 133,
+  "profile": {
+   "M": "6\"",
+   "T": "3",
+   "SV": "5+",
+   "W": "1",
+   "LD": "7+",
+   "OC": "1"
+  },
+  "unit_composition": [
+   "1 Unggoy Infiltrator"
+  ],
+  "equipped": [
+   "Needler",
+   "Unggoy Close Combat Weapon"
+  ],
+  "wargear": [],
+  "ranged_weapons": [
+   {
+    "name": "Needler",
+    "range": "18\"",
+    "A": "5",
+    "BS_WS": "4+",
+    "S": "3",
+    "AP": "0",
+    "D": "1",
+    "keywords": [
+     "Anti-Infantry 2+",
+     "Assault",
+     "Ignores Cover",
+     "Supercombine"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Unggoy Close Combat Weapon",
+    "range": "Melee",
+    "A": "3",
+    "BS_WS": "5+",
+    "S": "3",
+    "AP": "0",
+    "D": "1",
+    "keywords": [
+     "Lethal Hits"
+    ]
+   }
+  ],
+  "abilities": [
+   {
+    "name": "Forward Infiltration",
+    "text": "This model's unit has Infiltrators."
+   }
+  ],
+  "keywords": [
+   "Unggoy",
+   "Infantry",
+   "Grenades",
+   "Auxiliary",
+   "Special Operations",
+   "Infiltrator"
+  ]
+ },
+ {
+  "name": "Sangheili Special Operations Warrior",
   "category": "AUXILIARY",
   "subtitle": "Special Operations Auxiliary",
   "points": 20,
@@ -8232,12 +8549,6 @@
     "with": [
      "Personal Shield Generator"
     ]
-   },
-   {
-    "name": "Stalking Predator",
-    "points": 10,
-    "text": "You can re-roll charge rolls made for this model's unit.",
-    "source": "Jiralhanae Stalker"
    }
   ],
   "keywords": [
@@ -8835,12 +9146,6 @@
     "points": 0,
     "text": "Once per Shooting phase for each model in this unit with this ability, re-roll one dice used to determine a weapon's number of attacks, one hit roll and one wound roll made by this unit.",
     "source": "Unggoy Ammo-Runner"
-   },
-   {
-    "name": "Forward Infiltration",
-    "points": 10,
-    "text": "This model's unit has Infiltrators.",
-    "source": "Unggoy Infiltrator"
    },
    {
     "name": "Proximity Detonation",

@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 107,
+    "revision": 108,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -25783,14 +25783,6 @@
                 "import": true
               },
               {
-                "name": "Special Operations Auxiliary",
-                "id": "4fcf-9d9f-01b1-1be1",
-                "targetId": "8842-433e-27ae-a4ea",
-                "type": "selectionEntry",
-                "hidden": false,
-                "import": true
-              },
-              {
                 "name": "Jiralhanae Auxiliary",
                 "id": "1953-32c6-8139-e3ff",
                 "targetId": "bf75-e534-b43e-597e",
@@ -26431,15 +26423,6 @@
                     "value": 1,
                     "shared": true,
                     "includeChildSelections": true
-                  },
-                  {
-                    "childId": "8842-433e-27ae-a4ea",
-                    "field": "selections",
-                    "scope": "3061-7f0c-158d-dac7",
-                    "type": "atLeast",
-                    "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
                   }
                 ]
               }
@@ -26464,27 +26447,6 @@
                   },
                   {
                     "childId": "bf75-e534-b43e-597e",
-                    "field": "selections",
-                    "scope": "3061-7f0c-158d-dac7",
-                    "type": "atLeast",
-                    "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "add",
-            "field": "category",
-            "value": "717c-8757-297a-2845",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "8842-433e-27ae-a4ea",
                     "field": "selections",
                     "scope": "3061-7f0c-158d-dac7",
                     "type": "atLeast",
@@ -32132,21 +32094,6 @@
             "hidden": false,
             "entryLinks": [
               {
-                "name": "Special Operations Auxiliary",
-                "id": "24a5-ce2d-2834-2000",
-                "targetId": "8842-433e-27ae-a4ea",
-                "type": "selectionEntry",
-                "hidden": false,
-                "import": true,
-                "modifiers": [
-                  {
-                    "field": "e9ed-377d-8449-4036",
-                    "type": "set",
-                    "value": 2
-                  }
-                ]
-              },
-              {
                 "name": "Unggoy Auxiliary",
                 "id": "f19e-16a8-2461-4df5",
                 "targetId": "c8ef-252b-3a09-842e",
@@ -32174,6 +32121,66 @@
                 "name": "Jiralhanae Auxiliary",
                 "id": "d074-60f0-3a4e-8a0f",
                 "targetId": "bf75-e534-b43e-597e",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true,
+                "modifiers": [
+                  {
+                    "field": "e9ed-377d-8449-4036",
+                    "type": "set",
+                    "value": 2
+                  }
+                ]
+              },
+              {
+                "name": "Sangheili Special Operations Warrior",
+                "id": "5f1e-61e6-e191-bf4a",
+                "targetId": "eb65-ea34-b8c9-ec81",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true,
+                "modifiers": [
+                  {
+                    "field": "e9ed-377d-8449-4036",
+                    "type": "set",
+                    "value": 2
+                  }
+                ]
+              },
+              {
+                "name": "Sangheili Stealth Operative",
+                "id": "2b93-f906-e102-4861",
+                "targetId": "0bfe-5a56-fe0c-0964",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true,
+                "modifiers": [
+                  {
+                    "field": "e9ed-377d-8449-4036",
+                    "type": "set",
+                    "value": 2
+                  }
+                ]
+              },
+              {
+                "name": "Jiralhanae Stalker",
+                "id": "57e0-904b-3d38-b4be",
+                "targetId": "df91-96dc-2e67-9592",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true,
+                "modifiers": [
+                  {
+                    "field": "e9ed-377d-8449-4036",
+                    "type": "set",
+                    "value": 2
+                  }
+                ]
+              },
+              {
+                "name": "Unggoy Infiltrator",
+                "id": "f77c-f1ac-3853-5abd",
+                "targetId": "6e4c-f094-8e1c-ebf5",
                 "type": "selectionEntry",
                 "hidden": false,
                 "import": true,
@@ -32551,27 +32558,6 @@
           {
             "type": "add",
             "field": "category",
-            "value": "717c-8757-297a-2845",
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "8842-433e-27ae-a4ea",
-                    "field": "selections",
-                    "scope": "34a6-ed21-1b15-55ed",
-                    "type": "atLeast",
-                    "value": 1,
-                    "shared": true,
-                    "includeChildSelections": true
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "add",
-            "field": "category",
             "value": "9d39-77db-45a5-1e16",
             "conditionGroups": [
               {
@@ -32579,6 +32565,15 @@
                 "conditions": [
                   {
                     "childId": "c8ef-252b-3a09-842e",
+                    "field": "selections",
+                    "scope": "34a6-ed21-1b15-55ed",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "6e4c-f094-8e1c-ebf5",
                     "field": "selections",
                     "scope": "34a6-ed21-1b15-55ed",
                     "type": "atLeast",
@@ -32651,6 +32646,63 @@
                 "conditions": [
                   {
                     "childId": "bf75-e534-b43e-597e",
+                    "field": "selections",
+                    "scope": "34a6-ed21-1b15-55ed",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "df91-96dc-2e67-9592",
+                    "field": "selections",
+                    "scope": "34a6-ed21-1b15-55ed",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "category",
+            "value": "717c-8757-297a-2845",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "eb65-ea34-b8c9-ec81",
+                    "field": "selections",
+                    "scope": "34a6-ed21-1b15-55ed",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "0bfe-5a56-fe0c-0964",
+                    "field": "selections",
+                    "scope": "34a6-ed21-1b15-55ed",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "df91-96dc-2e67-9592",
+                    "field": "selections",
+                    "scope": "34a6-ed21-1b15-55ed",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "6e4c-f094-8e1c-ebf5",
                     "field": "selections",
                     "scope": "34a6-ed21-1b15-55ed",
                     "type": "atLeast",
@@ -33887,6 +33939,77 @@
               }
             ],
             "sortIndex": 0
+          },
+          {
+            "name": "Auxiliary",
+            "id": "7e1d-8fec-3d4b-1a3a",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Sangheili Special Operations Warrior",
+                "id": "fbdb-015e-fbc8-0f1f",
+                "targetId": "eb65-ea34-b8c9-ec81",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              },
+              {
+                "name": "Sangheili Stealth Operative",
+                "id": "d43b-4212-91af-3837",
+                "targetId": "0bfe-5a56-fe0c-0964",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              },
+              {
+                "name": "Jiralhanae Stalker",
+                "id": "379a-d2c8-c420-ad44",
+                "targetId": "df91-96dc-2e67-9592",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              },
+              {
+                "name": "Unggoy Infiltrator",
+                "id": "1103-e966-f445-6231",
+                "targetId": "6e4c-f094-8e1c-ebf5",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "0e44-09b6-42ba-a167",
+                "type": "max",
+                "value": 0,
+                "scope": "parent",
+                "field": "e9ed-377d-8449-4036",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "selectionEntries": [],
+            "sortIndex": 2,
+            "modifiers": [
+              {
+                "field": "0e44-09b6-42ba-a167",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "4a4b-a9c2-db48-8fec",
+                    "field": "selections",
+                    "scope": "b6fe-bb17-d1d2-eec8",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "value": 2,
+                    "repeats": 1,
+                    "roundUp": false
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -33929,6 +34052,96 @@
                     "scope": "b6fe-bb17-d1d2-eec8",
                     "type": "notEqualTo",
                     "value": 4,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "category",
+            "value": "717c-8757-297a-2845",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "eb65-ea34-b8c9-ec81",
+                    "field": "selections",
+                    "scope": "b6fe-bb17-d1d2-eec8",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "0bfe-5a56-fe0c-0964",
+                    "field": "selections",
+                    "scope": "b6fe-bb17-d1d2-eec8",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "df91-96dc-2e67-9592",
+                    "field": "selections",
+                    "scope": "b6fe-bb17-d1d2-eec8",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  },
+                  {
+                    "childId": "6e4c-f094-8e1c-ebf5",
+                    "field": "selections",
+                    "scope": "b6fe-bb17-d1d2-eec8",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "category",
+            "value": "5bff-3bb9-98e7-6396",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "df91-96dc-2e67-9592",
+                    "field": "selections",
+                    "scope": "b6fe-bb17-d1d2-eec8",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "category",
+            "value": "9d39-77db-45a5-1e16",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "6e4c-f094-8e1c-ebf5",
+                    "field": "selections",
+                    "scope": "b6fe-bb17-d1d2-eec8",
+                    "type": "atLeast",
+                    "value": 1,
                     "shared": true,
                     "includeChildSelections": true
                   }
@@ -34140,7 +34353,7 @@
         ],
         "selectionEntryGroups": [
           {
-            "name": "3-8 Sangheili Special Operations Warriors",
+            "name": "3 Sangheili Special Operations Warriors",
             "id": "b81d-febf-da56-2e3a",
             "hidden": false,
             "defaultSelectionEntryId": "fe41-0b60-1c52-8583",
@@ -34439,7 +34652,7 @@
                   {
                     "id": "2bc3-5310-ad59-c760",
                     "type": "min",
-                    "value": 3,
+                    "value": 0,
                     "scope": "parent",
                     "field": "selections",
                     "shared": true,
@@ -34448,7 +34661,7 @@
                   {
                     "id": "83b8-9db6-5dc0-a737",
                     "type": "max",
-                    "value": 8,
+                    "value": 3,
                     "scope": "parent",
                     "field": "selections",
                     "shared": true,
@@ -34458,46 +34671,12 @@
                 "defaultAmount": 3,
                 "modifiers": [
                   {
-                    "field": "2bc3-5310-ad59-c760",
-                    "type": "increment",
-                    "value": -1,
-                    "repeats": [
-                      {
-                        "childId": "a1a0-00ee-705e-d0ac",
-                        "field": "selections",
-                        "scope": "f961-d9be-78a1-db21",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "value": 1,
-                        "repeats": 1,
-                        "roundUp": false
-                      }
-                    ]
-                  },
-                  {
                     "field": "83b8-9db6-5dc0-a737",
                     "type": "increment",
                     "value": -1,
                     "repeats": [
                       {
                         "childId": "a1a0-00ee-705e-d0ac",
-                        "field": "selections",
-                        "scope": "f961-d9be-78a1-db21",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "value": 1,
-                        "repeats": 1,
-                        "roundUp": false
-                      }
-                    ]
-                  },
-                  {
-                    "field": "2bc3-5310-ad59-c760",
-                    "type": "increment",
-                    "value": -1,
-                    "repeats": [
-                      {
-                        "childId": "1819-3caa-fba9-b35f",
                         "field": "selections",
                         "scope": "f961-d9be-78a1-db21",
                         "shared": true,
@@ -34526,46 +34705,12 @@
                     ]
                   },
                   {
-                    "field": "2bc3-5310-ad59-c760",
-                    "type": "increment",
-                    "value": -1,
-                    "repeats": [
-                      {
-                        "childId": "47e7-bb52-efb6-19b1",
-                        "field": "selections",
-                        "scope": "f961-d9be-78a1-db21",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "value": 1,
-                        "repeats": 1,
-                        "roundUp": false
-                      }
-                    ]
-                  },
-                  {
                     "field": "83b8-9db6-5dc0-a737",
                     "type": "increment",
                     "value": -1,
                     "repeats": [
                       {
                         "childId": "47e7-bb52-efb6-19b1",
-                        "field": "selections",
-                        "scope": "f961-d9be-78a1-db21",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "value": 1,
-                        "repeats": 1,
-                        "roundUp": false
-                      }
-                    ]
-                  },
-                  {
-                    "field": "2bc3-5310-ad59-c760",
-                    "type": "increment",
-                    "value": -1,
-                    "repeats": [
-                      {
-                        "childId": "d2e3-aaa2-462b-11af",
                         "field": "selections",
                         "scope": "f961-d9be-78a1-db21",
                         "shared": true,
@@ -35916,7 +36061,7 @@
               {
                 "id": "d6a8-7671-3442-1c71",
                 "type": "max",
-                "value": 8,
+                "value": 3,
                 "scope": "parent",
                 "field": "selections",
                 "shared": true,
@@ -35958,6 +36103,58 @@
               }
             ],
             "sortIndex": 0
+          },
+          {
+            "name": "Auxiliary",
+            "id": "2294-3db7-d38b-8a93",
+            "hidden": false,
+            "entryLinks": [
+              {
+                "name": "Sangheili Special Operations Warrior",
+                "id": "035a-13ca-7682-43cf",
+                "targetId": "eb65-ea34-b8c9-ec81",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              },
+              {
+                "name": "Sangheili Stealth Operative",
+                "id": "b535-c072-3e39-3f52",
+                "targetId": "0bfe-5a56-fe0c-0964",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              },
+              {
+                "name": "Jiralhanae Stalker",
+                "id": "9325-1270-f26f-20f6",
+                "targetId": "df91-96dc-2e67-9592",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              },
+              {
+                "name": "Unggoy Infiltrator",
+                "id": "f094-61d2-cfaa-0d45",
+                "targetId": "6e4c-f094-8e1c-ebf5",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true
+              }
+            ],
+            "constraints": [
+              {
+                "id": "8613-d018-6c34-f582",
+                "type": "max",
+                "value": 5,
+                "scope": "parent",
+                "field": "e9ed-377d-8449-4036",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ],
+            "selectionEntries": [],
+            "sortIndex": 2
           },
           {
             "name": "Enhancements and Upgrades",
@@ -36065,144 +36262,40 @@
             ]
           },
           {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 30,
-            "conditions": [
+            "type": "add",
+            "field": "category",
+            "value": "5bff-3bb9-98e7-6396",
+            "conditionGroups": [
               {
-                "childId": "a754-2b23-bc39-d67b",
-                "field": "selections",
-                "scope": "f961-d9be-78a1-db21",
-                "type": "atLeast",
-                "value": 4,
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 30,
-            "conditions": [
-              {
-                "childId": "a754-2b23-bc39-d67b",
-                "field": "selections",
-                "scope": "f961-d9be-78a1-db21",
-                "type": "atLeast",
-                "value": 5,
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 30,
-            "conditions": [
-              {
-                "childId": "a754-2b23-bc39-d67b",
-                "field": "selections",
-                "scope": "f961-d9be-78a1-db21",
-                "type": "atLeast",
-                "value": 6,
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 30,
-            "conditions": [
-              {
-                "childId": "a754-2b23-bc39-d67b",
-                "field": "selections",
-                "scope": "f961-d9be-78a1-db21",
-                "type": "atLeast",
-                "value": 7,
-                "shared": true,
-                "includeChildSelections": true
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 30,
-            "conditions": [
-              {
-                "childId": "a754-2b23-bc39-d67b",
-                "field": "selections",
-                "scope": "f961-d9be-78a1-db21",
-                "type": "atLeast",
-                "value": 8,
-                "shared": true,
-                "includeChildSelections": true
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "df91-96dc-2e67-9592",
+                    "field": "selections",
+                    "scope": "f961-d9be-78a1-db21",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
           {
             "type": "add",
-            "field": "error",
-            "value": "Select 3, 4, 5, 6, 7 or 8 Sangheili Special Operations Warriors.",
+            "field": "category",
+            "value": "9d39-77db-45a5-1e16",
             "conditionGroups": [
               {
-                "type": "and",
+                "type": "or",
                 "conditions": [
                   {
-                    "childId": "a754-2b23-bc39-d67b",
+                    "childId": "6e4c-f094-8e1c-ebf5",
                     "field": "selections",
                     "scope": "f961-d9be-78a1-db21",
-                    "type": "notEqualTo",
-                    "value": 3,
-                    "shared": true,
-                    "includeChildSelections": true
-                  },
-                  {
-                    "childId": "a754-2b23-bc39-d67b",
-                    "field": "selections",
-                    "scope": "f961-d9be-78a1-db21",
-                    "type": "notEqualTo",
-                    "value": 4,
-                    "shared": true,
-                    "includeChildSelections": true
-                  },
-                  {
-                    "childId": "a754-2b23-bc39-d67b",
-                    "field": "selections",
-                    "scope": "f961-d9be-78a1-db21",
-                    "type": "notEqualTo",
-                    "value": 5,
-                    "shared": true,
-                    "includeChildSelections": true
-                  },
-                  {
-                    "childId": "a754-2b23-bc39-d67b",
-                    "field": "selections",
-                    "scope": "f961-d9be-78a1-db21",
-                    "type": "notEqualTo",
-                    "value": 6,
-                    "shared": true,
-                    "includeChildSelections": true
-                  },
-                  {
-                    "childId": "a754-2b23-bc39-d67b",
-                    "field": "selections",
-                    "scope": "f961-d9be-78a1-db21",
-                    "type": "notEqualTo",
-                    "value": 7,
-                    "shared": true,
-                    "includeChildSelections": true
-                  },
-                  {
-                    "childId": "a754-2b23-bc39-d67b",
-                    "field": "selections",
-                    "scope": "f961-d9be-78a1-db21",
-                    "type": "notEqualTo",
-                    "value": 8,
+                    "type": "atLeast",
+                    "value": 1,
                     "shared": true,
                     "includeChildSelections": true
                   }
@@ -73957,47 +74050,6 @@
                 ]
               },
               {
-                "name": "Forward Infiltration",
-                "id": "501d-1b4b-97ab-a128",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "2c9b-dbe7-d2ab-a488",
-                    "name": "Forward Infiltration",
-                    "hidden": false,
-                    "typeId": "703f-1e32-e9bc-f54f",
-                    "typeName": "Auxiliary",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "This model's unit has Infiltrators."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "547e-da30-b9e5-aa1e",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ]
-              },
-              {
                 "name": "Proximity Detonation and Unstable Plasma Charges",
                 "id": "cd6d-f91d-46eb-2731",
                 "type": "upgrade",
@@ -77520,47 +77572,6 @@
                     "value": 10
                   }
                 ]
-              },
-              {
-                "name": "Remote Destructive Device",
-                "id": "2fea-b714-eedf-39a4",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "2974-3868-25a1-8bb8",
-                    "name": "Remote Destructive Device",
-                    "hidden": false,
-                    "typeId": "703f-1e32-e9bc-f54f",
-                    "typeName": "Auxiliary",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "Once per battle, when an enemy unit ends a normal, advance, fall-back or charge move within 6\" of this model's unit, roll one D6. On a 2+, that unit suffers D3 mortal wounds."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "36b0-a04a-4d47-9137",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ]
               }
             ],
             "constraints": [
@@ -77830,328 +77841,6 @@
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
             "value": 15
-          },
-          {
-            "name": "Auxiliary Slots",
-            "typeId": "e9ed-377d-8449-4036",
-            "value": 1
-          }
-        ]
-      },
-      {
-        "name": "Special Operations Auxiliary",
-        "id": "8842-433e-27ae-a4ea",
-        "type": "model",
-        "hidden": false,
-        "import": true,
-        "profiles": [
-          {
-            "id": "a398-b69c-e93a-cf59",
-            "name": "Special Operations Auxiliary",
-            "hidden": false,
-            "typeId": "c547-1836-d8a-ff4f",
-            "typeName": "Unit",
-            "characteristics": [
-              {
-                "name": "M",
-                "typeId": "e703-ecb6-5ce7-aec1",
-                "$text": "7\""
-              },
-              {
-                "name": "T",
-                "typeId": "d29d-cf75-fc2d-34a4",
-                "$text": "4"
-              },
-              {
-                "name": "Sv",
-                "typeId": "450-a17e-9d5e-29da",
-                "$text": "4+"
-              },
-              {
-                "name": "W",
-                "typeId": "750a-a2ec-90d3-21fe",
-                "$text": "2"
-              },
-              {
-                "name": "LD",
-                "typeId": "58d2-b879-49c7-43bc",
-                "$text": "6+"
-              },
-              {
-                "name": "OC",
-                "typeId": "bef7-942a-1a23-59f8",
-                "$text": "1"
-              },
-              {
-                "name": "InSv",
-                "typeId": "55a7-5b54-c60d-11dc",
-                "$text": "-"
-              }
-            ]
-          },
-          {
-            "id": "488e-f4de-836f-115d",
-            "name": "Remote Destructive Device",
-            "typeId": "703f-1e32-e9bc-f54f",
-            "typeName": "Auxiliary",
-            "hidden": false,
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "e2d4-dc8c-d7b0-19ec",
-                "$text": "Once per battle, when an enemy unit ends a normal, advance, fall-back or charge move within 6\" of this model's unit, roll one D6. On a 2+, that enemy unit suffers D3 mortal wounds."
-              }
-            ]
-          },
-          {
-            "id": "494e-9cc7-e925-d0fe",
-            "name": "Special Operations Auxiliary Keywords",
-            "hidden": false,
-            "typeId": "703f-1e32-e9bc-f54f",
-            "typeName": "Auxiliary",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "e2d4-dc8c-d7b0-19ec",
-                "$text": "Sangheili, Infantry, Grenades, Auxiliary, Special Operations. These keywords belong to this model only, not to its unit (Caste Hierarchy)."
-              }
-            ]
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Plasma Rifle",
-            "id": "453e-ab00-7012-2dc4",
-            "type": "upgrade",
-            "hidden": false,
-            "import": true,
-            "profiles": [
-              {
-                "id": "8252-696f-feda-f548",
-                "name": "Plasma Rifle",
-                "hidden": false,
-                "typeId": "f77d-b953-8fa4-b762",
-                "typeName": "Ranged Weapons",
-                "characteristics": [
-                  {
-                    "name": "Range",
-                    "typeId": "9896-9419-16a1-92fc",
-                    "$text": "15\""
-                  },
-                  {
-                    "name": "A",
-                    "typeId": "3bb-c35f-f54-fb08",
-                    "$text": "3"
-                  },
-                  {
-                    "name": "BS",
-                    "typeId": "94d-8a98-cf90-183e",
-                    "$text": "3+"
-                  },
-                  {
-                    "name": "S",
-                    "typeId": "2229-f494-25db-c5d3",
-                    "$text": "6"
-                  },
-                  {
-                    "name": "AP",
-                    "typeId": "9ead-8a10-520-de15",
-                    "$text": "-2"
-                  },
-                  {
-                    "name": "D",
-                    "typeId": "a354-c1c8-a745-f9e3",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "Keywords",
-                    "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Assault, Close-Quarters, Plasma (AP1)"
-                  }
-                ]
-              }
-            ],
-            "constraints": [
-              {
-                "id": "733b-40fe-6ae3-3642",
-                "type": "min",
-                "value": 2,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              },
-              {
-                "id": "e4a6-13cc-4316-0465",
-                "type": "max",
-                "value": 2,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              }
-            ],
-            "infoLinks": [
-              {
-                "id": "6cc7-6e47-1447-bb64",
-                "name": "Assault",
-                "targetId": "fc8a-8c24-bae9-cc1c",
-                "type": "rule",
-                "hidden": false
-              },
-              {
-                "id": "2db1-506f-d9b3-a34c",
-                "name": "Close-quarters",
-                "targetId": "5238-5ad4-52f7-6eb4",
-                "type": "rule",
-                "hidden": false
-              },
-              {
-                "id": "2a6c-ad90-7bdd-5c3b",
-                "name": "Plasma",
-                "targetId": "96fc-ca3e-b5fb-a002",
-                "type": "rule",
-                "hidden": false
-              }
-            ]
-          },
-          {
-            "name": "Sangheili Close Combat Weapon",
-            "id": "0ece-2f3c-ec5a-5a00",
-            "type": "upgrade",
-            "hidden": false,
-            "import": true,
-            "profiles": [
-              {
-                "id": "ff49-2af1-131b-8a08",
-                "name": "Sangheili Close Combat Weapon",
-                "hidden": false,
-                "typeId": "8a40-4aaa-c780-9046",
-                "typeName": "Melee Weapons",
-                "characteristics": [
-                  {
-                    "name": "Range",
-                    "typeId": "914c-b413-91e3-a132",
-                    "$text": "Melee"
-                  },
-                  {
-                    "name": "A",
-                    "typeId": "2337-daa1-6682-b110",
-                    "$text": "3"
-                  },
-                  {
-                    "name": "WS",
-                    "typeId": "95d1-95f-45b4-11d6",
-                    "$text": "3+"
-                  },
-                  {
-                    "name": "S",
-                    "typeId": "ab33-d393-96ce-ccba",
-                    "$text": "4"
-                  },
-                  {
-                    "name": "AP",
-                    "typeId": "41a0-1301-112a-e2f2",
-                    "$text": "-1"
-                  },
-                  {
-                    "name": "D",
-                    "typeId": "3254-9fe6-d824-513e",
-                    "$text": "1"
-                  },
-                  {
-                    "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e",
-                    "$text": "-"
-                  }
-                ]
-              }
-            ],
-            "constraints": [
-              {
-                "id": "5079-5ef3-832a-5243",
-                "type": "min",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              },
-              {
-                "id": "6982-1ec7-e008-addf",
-                "type": "max",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              }
-            ]
-          },
-          {
-            "name": "Sangheili Personal Shield",
-            "id": "abf5-3b51-3060-0682",
-            "type": "upgrade",
-            "hidden": false,
-            "import": true,
-            "profiles": [
-              {
-                "id": "23a5-9844-9d3f-087a",
-                "name": "Sangheili Personal Shield",
-                "hidden": false,
-                "typeId": "703f-1e32-e9bc-f54f",
-                "typeName": "Auxiliary",
-                "characteristics": [
-                  {
-                    "name": "Description",
-                    "typeId": "e2d4-dc8c-d7b0-19ec",
-                    "$text": "The bearer has a starting SP value of 2."
-                  }
-                ]
-              },
-              {
-                "id": "e6a8-3c10-0d44-a1e6",
-                "name": "Sangheili Personal Shield",
-                "hidden": false,
-                "typeId": "6f69-e28a-7643-db6f",
-                "typeName": "Shields",
-                "characteristics": [
-                  {
-                    "name": "SP",
-                    "typeId": "de31-d72e-cbc6-9c6e",
-                    "$text": "2"
-                  }
-                ]
-              }
-            ],
-            "constraints": [
-              {
-                "id": "556e-c513-ed1d-56e4",
-                "type": "min",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              },
-              {
-                "id": "0ab1-c647-6c0a-0052",
-                "type": "max",
-                "value": 1,
-                "scope": "parent",
-                "field": "selections",
-                "shared": true,
-                "includeChildSelections": false
-              }
-            ]
-          }
-        ],
-        "selectionEntryGroups": [],
-        "costs": [
-          {
-            "name": "pts",
-            "typeId": "51b2-306e-1021-d207",
-            "value": 20
           },
           {
             "name": "Auxiliary Slots",
@@ -79196,47 +78885,6 @@
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
                     "value": 15
-                  }
-                ]
-              },
-              {
-                "name": "Stalking Predator",
-                "id": "58d7-3cd8-85a3-a694",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "cce6-4de5-13dc-b9cd",
-                    "name": "Stalking Predator",
-                    "hidden": false,
-                    "typeId": "703f-1e32-e9bc-f54f",
-                    "typeName": "Auxiliary",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "You can re-roll charge rolls made for this model's unit."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "2771-7796-136d-7e93",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
                   }
                 ]
               }
@@ -84478,6 +84126,1359 @@
             "targetId": "a5f4-4af8-4735-7384",
             "type": "rule",
             "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Sangheili Special Operations Warrior",
+        "id": "eb65-ea34-b8c9-ec81",
+        "type": "model",
+        "hidden": false,
+        "import": true,
+        "profiles": [
+          {
+            "id": "677e-8b15-240e-1051",
+            "name": "Sangheili Special Operations Warrior",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "7\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "4"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "4+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "2"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "6+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "1"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ]
+          },
+          {
+            "id": "45ba-2797-4fb3-d4dc",
+            "name": "Remote Destructive Device",
+            "typeId": "703f-1e32-e9bc-f54f",
+            "typeName": "Auxiliary",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "e2d4-dc8c-d7b0-19ec",
+                "$text": "Once per battle, when an enemy unit ends a normal, advance, fall-back or charge move within 6\" of this model's unit, roll one D6. On a 2+, that enemy unit suffers D3 mortal wounds."
+              }
+            ]
+          },
+          {
+            "id": "31d5-b344-16a6-7612",
+            "name": "Sangheili Special Operations Warrior Keywords",
+            "hidden": false,
+            "typeId": "703f-1e32-e9bc-f54f",
+            "typeName": "Auxiliary",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "e2d4-dc8c-d7b0-19ec",
+                "$text": "Sangheili, Infantry, Grenades, Auxiliary, Special Operations. These keywords belong to this model only, not to its unit (Caste Hierarchy)."
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Plasma Rifle",
+            "id": "a442-fc6c-c662-e37f",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "5a93-200f-7200-81c9",
+                "name": "Plasma Rifle",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc",
+                    "$text": "15\""
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15",
+                    "$text": "-2"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c",
+                    "$text": "Assault, Close-Quarters, Plasma (AP1)"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "612b-673b-46bb-9698",
+                "type": "min",
+                "value": 2,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "f6db-f64f-993a-a3d3",
+                "type": "max",
+                "value": 2,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "8e3c-6dae-bffe-d39c",
+                "name": "Assault",
+                "targetId": "fc8a-8c24-bae9-cc1c",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "acc1-813c-9015-0e90",
+                "name": "Close-quarters",
+                "targetId": "5238-5ad4-52f7-6eb4",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "2526-496f-0fab-149e",
+                "name": "Plasma",
+                "targetId": "96fc-ca3e-b5fb-a002",
+                "type": "rule",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Sangheili Close Combat Weapon",
+            "id": "1b21-7013-73eb-9090",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "e3b6-70d4-93a1-d2eb",
+                "name": "Sangheili Close Combat Weapon",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132",
+                    "$text": "Melee"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2",
+                    "$text": "-1"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": "-"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "f03c-a34b-787f-bca9",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "3fd4-109f-982d-c395",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          },
+          {
+            "name": "Sangheili Personal Shield",
+            "id": "650e-6f9d-496b-4be1",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "0d32-bacb-020f-d3bc",
+                "name": "Sangheili Personal Shield",
+                "hidden": false,
+                "typeId": "703f-1e32-e9bc-f54f",
+                "typeName": "Auxiliary",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "e2d4-dc8c-d7b0-19ec",
+                    "$text": "The bearer has a starting SP value of 2."
+                  }
+                ]
+              },
+              {
+                "id": "9b1e-e9a2-0ffa-1159",
+                "name": "Sangheili Personal Shield",
+                "hidden": false,
+                "typeId": "6f69-e28a-7643-db6f",
+                "typeName": "Shields",
+                "characteristics": [
+                  {
+                    "name": "SP",
+                    "typeId": "de31-d72e-cbc6-9c6e",
+                    "$text": "2"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "534f-8392-ddbc-ac04",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "d8f1-1a74-1835-3e73",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 20
+          },
+          {
+            "name": "Auxiliary Slots",
+            "typeId": "e9ed-377d-8449-4036",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Sangheili Stealth Operative",
+        "id": "0bfe-5a56-fe0c-0964",
+        "type": "model",
+        "hidden": false,
+        "import": true,
+        "profiles": [
+          {
+            "id": "3d1a-8e5a-3959-da01",
+            "name": "Sangheili Stealth Operative",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "7\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "4"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "4+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "2"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "6+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "1"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ]
+          },
+          {
+            "id": "063f-5e33-c83c-c08b",
+            "name": "Sangheili Stealth Operative Keywords",
+            "hidden": false,
+            "typeId": "703f-1e32-e9bc-f54f",
+            "typeName": "Auxiliary",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "e2d4-dc8c-d7b0-19ec",
+                "$text": "Sangheili, Infantry, Grenades, Auxiliary, Special Operations, Stealth Operative. These keywords belong to this model only, not to its unit (Caste Hierarchy)."
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Plasma Rifle",
+            "id": "054e-fce1-345c-b213",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "371e-01f4-ffda-3620",
+                "name": "Plasma Rifle",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc",
+                    "$text": "15\""
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15",
+                    "$text": "-2"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c",
+                    "$text": "Assault, Close-Quarters, Plasma (AP1)"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "f114-7f97-c3d8-2f37",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "1ead-ccb9-f30f-5b82",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "16f9-32f3-bcc6-aa76",
+                "name": "Assault",
+                "targetId": "fc8a-8c24-bae9-cc1c",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "b421-a426-f799-a330",
+                "name": "Close-quarters",
+                "targetId": "5238-5ad4-52f7-6eb4",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "c04a-b383-bb09-da69",
+                "name": "Plasma",
+                "targetId": "96fc-ca3e-b5fb-a002",
+                "type": "rule",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Energy Sword",
+            "id": "0ed1-56dc-5c41-b17a",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "90ba-1e10-f0e9-bdbf",
+                "name": "Energy Sword",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132",
+                    "$text": "Melee"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2",
+                    "$text": "-3"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": "-"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "e8fa-4d62-eadb-118c",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "f24f-8318-dffc-ea83",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          },
+          {
+            "name": "Sangheili Personal Shield",
+            "id": "c9f3-1db3-7690-ac3f",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "c3a6-89d3-a503-de5d",
+                "name": "Sangheili Personal Shield",
+                "hidden": false,
+                "typeId": "703f-1e32-e9bc-f54f",
+                "typeName": "Auxiliary",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "e2d4-dc8c-d7b0-19ec",
+                    "$text": "The bearer has a starting SP value of 2."
+                  }
+                ]
+              },
+              {
+                "id": "9f77-5de4-5120-dada",
+                "name": "Sangheili Personal Shield",
+                "hidden": false,
+                "typeId": "6f69-e28a-7643-db6f",
+                "typeName": "Shields",
+                "characteristics": [
+                  {
+                    "name": "SP",
+                    "typeId": "de31-d72e-cbc6-9c6e",
+                    "$text": "2"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "fdca-f5d4-0c41-e03a",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "1f4a-d78a-7009-31f7",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          },
+          {
+            "name": "Stealth Projector",
+            "id": "d488-32f0-10e8-31bb",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "7f36-85b2-e37b-6755",
+                "name": "Stealth Projector",
+                "hidden": false,
+                "typeId": "703f-1e32-e9bc-f54f",
+                "typeName": "Auxiliary",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "e2d4-dc8c-d7b0-19ec",
+                    "$text": "Active Camouflage. At the start of each battle round, the bearer becomes Cloaked. While it is Cloaked, the bearer has the Stealth and Lone Operative abilities. The first time the bearer's unit is selected to shoot or fight in a battle round, until the end of that phase, weapons equipped by the bearer have [PRECISION]; at the end of that phase, the bearer stops being Cloaked."
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "fc86-73b9-05a2-5928",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "761f-6143-ca5b-59dd",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 25
+          },
+          {
+            "name": "Auxiliary Slots",
+            "typeId": "e9ed-377d-8449-4036",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Jiralhanae Stalker",
+        "id": "df91-96dc-2e67-9592",
+        "type": "model",
+        "hidden": false,
+        "import": true,
+        "profiles": [
+          {
+            "id": "802c-5264-88d3-3702",
+            "name": "Jiralhanae Stalker",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "6\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "5"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "4+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "3"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "6+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "2"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ]
+          },
+          {
+            "id": "0b9a-64bd-8403-2624",
+            "name": "Stalking Predator",
+            "typeId": "703f-1e32-e9bc-f54f",
+            "typeName": "Auxiliary",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "e2d4-dc8c-d7b0-19ec",
+                "$text": "You can re-roll charge rolls made for this model's unit."
+              }
+            ]
+          },
+          {
+            "id": "940f-5fb9-f871-8d7c",
+            "name": "Jiralhanae Stalker Keywords",
+            "hidden": false,
+            "typeId": "703f-1e32-e9bc-f54f",
+            "typeName": "Auxiliary",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "e2d4-dc8c-d7b0-19ec",
+                "$text": "Jiralhanae, Brute, Infantry, Grenades, Auxiliary, Special Operations, Stalker. These keywords belong to this model only, not to its unit (Caste Hierarchy)."
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spiker",
+            "id": "0758-aeb9-936b-530a",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "f589-79f7-65a4-89ed",
+                "name": "Spiker",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc",
+                    "$text": "24\""
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e",
+                    "$text": "4+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15",
+                    "$text": "-1"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c",
+                    "$text": "Devastating Wounds"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "1837-f516-cc4a-fc8f",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "0853-9988-86cb-4948",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "62de-bb40-eafc-cf36",
+                "name": "Devastating Wounds",
+                "targetId": "be1e-ac8e-1e2c-3528",
+                "type": "rule",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Mangler",
+            "id": "244e-e6df-e5f2-adc8",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "08d5-530b-1b8e-a4de",
+                "name": "Mangler",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc",
+                    "$text": "12\""
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e",
+                    "$text": "4+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15",
+                    "$text": "0"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c",
+                    "$text": "Devastating Wounds, Close-Quarters"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "30ad-38ad-a06d-6e38",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "382b-8797-158d-9a7d",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "3102-5e26-cee9-56b4",
+                "name": "Devastating Wounds",
+                "targetId": "be1e-ac8e-1e2c-3528",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "5c38-06bd-e4ff-7e65",
+                "name": "Close-quarters",
+                "targetId": "5238-5ad4-52f7-6eb4",
+                "type": "rule",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Brute Heavy Melee Weapon",
+            "id": "ef0a-8ab2-001a-852a",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "698c-848a-16b6-cf1d",
+                "name": "Brute Heavy Melee Weapon",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132",
+                    "$text": "Melee"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2",
+                    "$text": "-2"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": "Lethal Hits, Cleave 1"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "e41c-fcbe-92f7-4b6d",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "de41-25f1-086e-0488",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "5d54-06b7-1245-7608",
+                "name": "Lethal Hits",
+                "targetId": "d1d1-611e-5191-1095",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "c682-241b-785a-d4ac",
+                "name": "Cleave",
+                "targetId": "bf16-5d16-4725-f912",
+                "type": "rule",
+                "hidden": false
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 25
+          },
+          {
+            "name": "Auxiliary Slots",
+            "typeId": "e9ed-377d-8449-4036",
+            "value": 1
+          }
+        ],
+        "infoLinks": [
+          {
+            "id": "08d4-1206-0801-a311",
+            "name": "Feel No Pain 5+",
+            "targetId": "5e10-6d62-2624-80a8",
+            "type": "rule",
+            "hidden": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "Swords of Sanghelios: your army cannot include JIRALHANAE or SAN'SHYUUM models.",
+            "conditions": [
+              {
+                "childId": "77f3-4632-8ada-400c",
+                "field": "selections",
+                "scope": "roster",
+                "type": "atLeast",
+                "value": 1,
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Unggoy Infiltrator",
+        "id": "6e4c-f094-8e1c-ebf5",
+        "type": "model",
+        "hidden": false,
+        "import": true,
+        "profiles": [
+          {
+            "id": "d7ea-c9fa-0257-0bcf",
+            "name": "Unggoy Infiltrator",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "6\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "3"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "5+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "1"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "7+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "1"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "-"
+              }
+            ]
+          },
+          {
+            "id": "7c66-e564-c7ae-9e76",
+            "name": "Forward Infiltration",
+            "typeId": "703f-1e32-e9bc-f54f",
+            "typeName": "Auxiliary",
+            "hidden": false,
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "e2d4-dc8c-d7b0-19ec",
+                "$text": "This model's unit has Infiltrators."
+              }
+            ]
+          },
+          {
+            "id": "50fc-32ef-407e-4ed1",
+            "name": "Unggoy Infiltrator Keywords",
+            "hidden": false,
+            "typeId": "703f-1e32-e9bc-f54f",
+            "typeName": "Auxiliary",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "e2d4-dc8c-d7b0-19ec",
+                "$text": "Unggoy, Infantry, Grenades, Auxiliary, Special Operations, Infiltrator. These keywords belong to this model only, not to its unit (Caste Hierarchy)."
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Needler",
+            "id": "b905-76cd-1918-9a58",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "26bc-6b69-15cf-1046",
+                "name": "Needler",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc",
+                    "$text": "18\""
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e",
+                    "$text": "4+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15",
+                    "$text": "0"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c",
+                    "$text": "Anti-Infantry 2+, Assault, Ignores Cover, Supercombine"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "c6d2-54d0-7d36-0b22",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "8944-32f9-f87a-91b2",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "cb61-1cdd-d58d-e5f8",
+                "name": "Assault",
+                "targetId": "fc8a-8c24-bae9-cc1c",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "511f-3ff2-aab9-056a",
+                "name": "Anti",
+                "targetId": "4111-82e3-9444-e942",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "1f55-eec9-39ca-cbb0",
+                "name": "Ignores Cover",
+                "targetId": "4640-43e7-30b-215a",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "391f-4378-2779-7dc1",
+                "name": "Supercombine",
+                "targetId": "0b56-995d-14f8-c61c",
+                "type": "rule",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Unggoy Close Combat Weapon",
+            "id": "def1-edd9-b8c3-d996",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "a546-8393-1eed-d1ed",
+                "name": "Unggoy Close Combat Weapon",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "914c-b413-91e3-a132",
+                    "$text": "Melee"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "2337-daa1-6682-b110",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "95d1-95f-45b4-11d6",
+                    "$text": "5+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "ab33-d393-96ce-ccba",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "41a0-1301-112a-e2f2",
+                    "$text": "0"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "3254-9fe6-d824-513e",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": "Lethal Hits"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "36a1-c6c1-154b-91d4",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "bbfd-fbe3-4f28-296b",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "423a-be9a-ee16-6423",
+                "name": "Lethal Hits",
+                "targetId": "d1d1-611e-5191-1095",
+                "type": "rule",
+                "hidden": false
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 10
+          },
+          {
+            "name": "Auxiliary Slots",
+            "typeId": "e9ed-377d-8449-4036",
+            "value": 1
           }
         ]
       },

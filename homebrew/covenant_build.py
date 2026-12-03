@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from covenant_units import AUX_LISTS, BORROW, MODELS, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 107
+REVISION = 108
 NAME = "Xenos - Covenant (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -59,8 +59,13 @@ UNIT_KEYWORD = {"Sangheili": "Elite", "Unggoy": "Grunt", "Jiralhanae": "Brute", 
 # Units that join a COVENANT CHARACTER before the battle (attached with a Supporting link in New Recruit)
 RETINUES = ["Sangheili Honor Guard", "Jiralhanae Entourage"]
 OWN_SPECIES_ALLOWED = set()  # units that may take Auxiliaries of their own species (none since revision 105)
-# Auxiliary lists that are not a species: SANGHEILI (ELITE) units can take the Special Operations Auxiliary.
-OWN_SPECIES_EXEMPT = {"Special Operations Auxiliary"}
+# The Special Operations Auxiliary list is not a species: its entries (SPECIAL OPERATIONS keyword) appear only in
+# pools that name that list, never in the species lists, and SANGHEILI (ELITE) units can take them.
+SPEC_OPS_LIST = "Special Operations"
+
+
+def spec_ops(ds):
+    return SPEC_OPS_LIST in ds["keywords"]
 # Species keywords a unit gains from its Sergeant and Auxiliary models (core rules: a unit has the keywords of all its
 # models). The unit keywords (GRUNT, ELITE, BRUTE, JACKAL, DRONE, HUNTER, ENGINEER) are on datasheets only.
 SPECIES = {"Sangheili", "Special Operations", "Jiralhanae", "Yig-Yar", "T'vaoan", "Unggoy", "Huragok", "Yanme'e",
@@ -948,11 +953,12 @@ class Builder:
         names = list(pool["entries"])
         for lst in pool["lists"]:
             for ds in self.data.values():
-                if ds["category"] == "AUXILIARY" and lst in ds["keywords"] and ds["name"] not in names:
+                if (ds["category"] == "AUXILIARY" and lst in ds["keywords"] and ds["name"] not in names
+                        and (lst == SPEC_OPS_LIST or not spec_ops(ds))):
                     names.append(ds["name"])
         if unit and unit not in OWN_SPECIES_ALLOWED:
             own = {k for k in self.data[unit]["keywords"] if k in UNIT_KEYWORD.values()}  # e.g. {"Elite"}
-            names = [n for n in names if n in OWN_SPECIES_EXEMPT
+            names = [n for n in names if spec_ops(self.data[n])
                      or not any(UNIT_KEYWORD.get(k) in own for k in self.data[n]["keywords"])]
         return names
 
