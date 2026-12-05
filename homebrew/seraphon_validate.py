@@ -112,6 +112,11 @@ for breed, parent in SPAWNING_PARENT.items():
         check(slot["constraints"][0]["value"] == limit, f"{parent}: slot limit {slot['constraints'][0]['value']}")
         for name in (parent, breed):
             check(any(l["targetId"] == slot["id"] for l in shared[name]["categoryLinks"]), f"{name}: not in {parent} slot")
+    links = {l["name"]: l for l in shared[breed]["categoryLinks"]}
+    battleline = "Sacred" in data[breed]["keywords"] and "Battleline" in data[parent]["keywords"]
+    check(("Battleline" in links) == battleline, f"{breed}: Battleline should be {battleline}")
+    if battleline:
+        check(links["Battleline"]["primary"], f"{breed}: Battleline is not its primary category")
 
 # ---------------------------------------------------------------- detachments
 det_group = shared["Detachment"]["selectionEntryGroups"][0]["selectionEntries"]

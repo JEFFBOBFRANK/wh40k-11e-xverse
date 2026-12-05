@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 2, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 3, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -38,6 +38,8 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Datasheet slots** (revision 2): a Sacred or Blessed breed takes its original datasheet's slot, so the original and
   its breeds share one limit (Ancient Saurus and Temple Guard: 3 between them; Kroxigor, Sacred Kroxigor and Blessed
   Kroxigor: 3; Saurus Warriors, Albino Saurus and Blessed Saurus Warriors: 6, as Saurus Warriors are Battleline).
+- **Battleline breeds** (revision 3): Albino Saurus and Red Crested Skinks have BATTLELINE, as their originals (Saurus
+  Warriors, Skink Cohort) do; the document said Sacred units never have it. Blessed units still don't.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 2
+REVISION = 3
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -158,6 +158,12 @@ class Builder:
         self.enh_count = nid("cost:enhancement-or-upgrade")
         self.det_ids = {d["name"]: nid("detachment:" + d["name"]) for d in self.dets}
         self.log = []
+        # A Sacred breed of a Battleline datasheet is Battleline too (Albino Saurus, Red Crested Skinks)
+        for breed, parent in SPAWNING_PARENT.items():
+            kws = self.data[breed]["keywords"]
+            if "Sacred" in kws and "Battleline" in self.data[parent]["keywords"] and "Battleline" not in kws:
+                kws.insert(kws.index("Infantry") + 1, "Battleline")
+                self.data[breed]["role"] = "Battleline"
 
     # ------------------------------------------------------------ categories, rules, profiles
     def category(self, name, hidden=False):

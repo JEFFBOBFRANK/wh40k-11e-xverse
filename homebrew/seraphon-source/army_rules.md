@@ -105,7 +105,7 @@ In a battle round, a friendly SERAPHON PSYKER unit can use a number of psychic a
 ■ Kroxigor: SACRED KROXIGOR
 ■ Sotekai Witchbane: COATL-KIN
 
-**Blessed Spawnings:** god-marked units, available only with the Blessed Spawnings detachment (up to three Blessed units: Blessed Saurus Warriors, Blessed Skink Cohort and Blessed Kroxigor). A Blessed unit also takes its original datasheet's slot, shared with that datasheet and its Sacred breed. Sacred and Blessed units never have the Battleline keyword.
+**Blessed Spawnings:** god-marked units, available only with the Blessed Spawnings detachment (up to three Blessed units: Blessed Saurus Warriors, Blessed Skink Cohort and Blessed Kroxigor). A Blessed unit also takes its original datasheet's slot, shared with that datasheet and its Sacred breed. A Sacred breed of a Battleline datasheet is Battleline too (Albino Saurus, Red Crested Skinks); Blessed units never have the Battleline keyword.
 
 ## Species Abilities
 

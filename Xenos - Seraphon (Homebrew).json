@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 2,
+    "revision": 3,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -59090,7 +59090,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Spawning: Sacred Saurus Warriors. Unit composition: 1 Albino Alpha; 9 Albino Saurus. Every model has a Pale celestite club, powerful jaws and a jade shield. The Alpha has a Moonstone warblade instead of a Pale celestite club. Keywords: Infantry, Saurus, Sacred, Albino, Albino Saurus. Faction: Seraphon."
+                "$text": "Spawning: Sacred Saurus Warriors. Unit composition: 1 Albino Alpha; 9 Albino Saurus. Every model has a Pale celestite club, powerful jaws and a jade shield. The Alpha has a Moonstone warblade instead of a Pale celestite club. Keywords: Infantry, Battleline, Saurus, Sacred, Albino, Albino Saurus. Faction: Seraphon."
               }
             ]
           }
@@ -60180,6 +60180,43 @@
             "hidden": false,
             "entryLinks": [
               {
+                "name": "Spawned Veterans [Upgrade]",
+                "id": "399a-09dc-e8c4-ec81",
+                "targetId": "f332-5421-fde8-fc04",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "e207-e0f7-f76b-ccf8",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "b17f-287f-9703-4cbb",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
                 "name": "Sunclaw Shieldwall [Upgrade]",
                 "id": "481a-5d8b-e117-0592",
                 "targetId": "3562-c34c-47df-a3b8",
@@ -60252,6 +60289,43 @@
                   }
                 ],
                 "import": true
+              },
+              {
+                "name": "Ley-Warden Cohort [Upgrade]",
+                "id": "156f-a4d2-14ff-15af",
+                "targetId": "0af1-fb4d-5f97-0978",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "d523-7283-9631-4b76",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "c5e1-2c14-2554-324e",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
               }
             ],
             "constraints": [
@@ -60276,10 +60350,17 @@
         ],
         "categoryLinks": [
           {
+            "name": "Battleline",
+            "id": "4535-1693-6e50-3a1d",
+            "targetId": "e338-111e-d0c6-b687",
+            "primary": true,
+            "hidden": false
+          },
+          {
             "name": "Infantry",
             "id": "bd23-3380-f1b4-7b14",
             "targetId": "cf47-a0d7-7207-29dc",
-            "primary": true,
+            "primary": false,
             "hidden": false
           },
           {
@@ -64298,7 +64379,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Spawning: Sacred Skink Cohort. Unit composition: 1 Red Crested Alpha; 9–19 Red Crested Skinks. Every model has a Sotek war-maul. Keywords: Infantry, Skink, Sacred, Red Crested, Red Crested Skinks. Faction: Seraphon."
+                "$text": "Spawning: Sacred Skink Cohort. Unit composition: 1 Red Crested Alpha; 9–19 Red Crested Skinks. Every model has a Sotek war-maul. Keywords: Infantry, Battleline, Skink, Sacred, Red Crested, Red Crested Skinks. Faction: Seraphon."
               }
             ]
           }
@@ -64688,6 +64769,43 @@
             "hidden": false,
             "entryLinks": [
               {
+                "name": "Spawned Veterans [Upgrade]",
+                "id": "5680-54c4-6af6-afe5",
+                "targetId": "f332-5421-fde8-fc04",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "e207-e0f7-f76b-ccf8",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "c5bc-c22d-4af1-15ee",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
                 "name": "Pool-Blessed [Upgrade]",
                 "id": "40c6-1314-806a-4fef",
                 "targetId": "f115-56d8-186d-f63b",
@@ -64714,6 +64832,43 @@
                 "constraints": [
                   {
                     "id": "9a99-bfe2-e661-18b9",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ],
+                "import": true
+              },
+              {
+                "name": "Ley-Warden Cohort [Upgrade]",
+                "id": "e8b0-f09f-fc69-2fc6",
+                "targetId": "0af1-fb4d-5f97-0978",
+                "type": "selectionEntry",
+                "hidden": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "value": false,
+                    "type": "set",
+                    "conditions": [
+                      {
+                        "childId": "d523-7283-9631-4b76",
+                        "field": "selections",
+                        "scope": "force",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "0766-0837-b956-dd29",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -65005,10 +65160,17 @@
         ],
         "categoryLinks": [
           {
+            "name": "Battleline",
+            "id": "8112-9d4f-1c14-8128",
+            "targetId": "e338-111e-d0c6-b687",
+            "primary": true,
+            "hidden": false
+          },
+          {
             "name": "Infantry",
             "id": "1f2a-06bf-210f-f41e",
             "targetId": "cf47-a0d7-7207-29dc",
-            "primary": true,
+            "primary": false,
             "hidden": false
           },
           {
@@ -79190,7 +79352,7 @@
         "name": "Spawnings",
         "id": "e277-c65f-bc23-3360",
         "hidden": false,
-        "description": "​<br><br>**Common Spawnings and Ancients:**<br>the main codex datasheets.\n\n**Sacred Spawnings:**<br>When you muster your army, you can make units from your army Sacred if they're listed below. The total points of Sacred units can't be more than 25% of your army's points limit (250 points at Incursion, 500 at Strike Force, 750 at Onslaught; 50% with the Sacred Host detachment). A Sacred unit becomes one of its listed Sacred breeds and uses that breed's own datasheet instead of its original one. It still takes its original datasheet's slot: an original and its Sacred breed share one limit on how many your army can include (for example, at most 3 Ancient Saurus and Temple Guard units between them; at most 6 Saurus Warriors and Albino Saurus units, as Saurus Warriors are Battleline).\n\n■ Skink Cohort: RED CRESTED SKINKS\n■ Skink Chief: RED CRESTED SKINK CHIEF\n■ Skink Starstrikers: CHAMELEON SKINKS\n■ Skink Assassins: SUNSTALKER CHAMELEON SKINKS\n■ Saurus Warriors: ALBINO SAURUS\n■ Ancient Saurus: TEMPLE GUARD\n■ Saurus Oldblood: TEMPLE GUARD OLDBLOOD\n■ Saurus Scar-Veteran: ALBINO SCAR-VETERAN\n■ Kroxigor: SACRED KROXIGOR\n■ Sotekai Witchbane: COATL-KIN\n\n**Blessed Spawnings:**<br>god-marked units, available only with the Blessed Spawnings detachment (up to three Blessed units: Blessed Saurus Warriors, Blessed Skink Cohort and Blessed Kroxigor). A Blessed unit also takes its original datasheet's slot, shared with that datasheet and its Sacred breed. Sacred and Blessed units never have the Battleline keyword."
+        "description": "​<br><br>**Common Spawnings and Ancients:**<br>the main codex datasheets.\n\n**Sacred Spawnings:**<br>When you muster your army, you can make units from your army Sacred if they're listed below. The total points of Sacred units can't be more than 25% of your army's points limit (250 points at Incursion, 500 at Strike Force, 750 at Onslaught; 50% with the Sacred Host detachment). A Sacred unit becomes one of its listed Sacred breeds and uses that breed's own datasheet instead of its original one. It still takes its original datasheet's slot: an original and its Sacred breed share one limit on how many your army can include (for example, at most 3 Ancient Saurus and Temple Guard units between them; at most 6 Saurus Warriors and Albino Saurus units, as Saurus Warriors are Battleline).\n\n■ Skink Cohort: RED CRESTED SKINKS\n■ Skink Chief: RED CRESTED SKINK CHIEF\n■ Skink Starstrikers: CHAMELEON SKINKS\n■ Skink Assassins: SUNSTALKER CHAMELEON SKINKS\n■ Saurus Warriors: ALBINO SAURUS\n■ Ancient Saurus: TEMPLE GUARD\n■ Saurus Oldblood: TEMPLE GUARD OLDBLOOD\n■ Saurus Scar-Veteran: ALBINO SCAR-VETERAN\n■ Kroxigor: SACRED KROXIGOR\n■ Sotekai Witchbane: COATL-KIN\n\n**Blessed Spawnings:**<br>god-marked units, available only with the Blessed Spawnings detachment (up to three Blessed units: Blessed Saurus Warriors, Blessed Skink Cohort and Blessed Kroxigor). A Blessed unit also takes its original datasheet's slot, shared with that datasheet and its Sacred breed. A Sacred breed of a Battleline datasheet is Battleline too (Albino Saurus, Red Crested Skinks); Blessed units never have the Battleline keyword."
       },
       {
         "name": "Species Abilities",
