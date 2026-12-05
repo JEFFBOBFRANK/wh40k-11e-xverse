@@ -18,10 +18,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datasheet_format import add_ability, core_rules, detachment_point_counter, rule_link, weapon_rules  # noqa: E402
-from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, SPAWNING_PARENT, UNITS  # noqa: E402
+from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 3
+REVISION = 4
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -158,6 +158,7 @@ class Builder:
         self.enh_count = nid("cost:enhancement-or-upgrade")
         self.det_ids = {d["name"]: nid("detachment:" + d["name"]) for d in self.dets}
         self.log = []
+        self.slot_cats = {}  # datasheet -> its shared Sacred/Blessed slot category
         # A Sacred breed of a Battleline datasheet is Battleline too (Albino Saurus, Red Crested Skinks)
         for breed, parent in SPAWNING_PARENT.items():
             kws = self.data[breed]["keywords"]
@@ -648,11 +649,30 @@ class Builder:
                 constraint(nid("slot:" + parent), "max", limit, scope="roster", child=True, forces=True),
                 message=f"{shown} share one datasheet slot: at most {limit} between them.")]
             for name in names:
+                self.slot_cats[name] = cat_id
                 unit = by_name[name]
                 unit["categoryLinks"].append(dict(name=f"Datasheet slot: {parent}", id=nid(unit["id"] + ":slot"),
                                                   targetId=cat_id, primary=False, hidden=False))
                 own = next(c for c in unit["constraints"] if c["id"] == nid(unit["id"] + ":copies"))
                 own["value"] = limit  # a breed counts as its original, so it can fill the original's slots
+
+    def repeat_costs(self, units):
+        """Points steps: from the given copy on, a copy costs more (as the Covenant and Skaven catalogues). Copies are
+        counted in the army in the order they were added; a Sacred or Blessed breed counts its whole datasheet slot."""
+        for unit in units:
+            step = REPEAT_COST.get(unit["name"])
+            if not step:
+                continue
+            amount, copy = step
+            counted = self.slot_cats.get(unit["name"], unit["id"])
+            group = dict(field="selections", includeChildForces=True, includeChildSelections=True, repeats=1,
+                         scope="parent", type="atLeast", value=copy - 1, conditions=[
+                             dict(childId="any", field="selections", scope="self", type="before", value=1, shared=True,
+                                  includeChildSelections=True),
+                             dict(childId=counted, field="selections", scope="self", type="instanceOf", value=1,
+                                  shared=True, includeChildSelections=True)])
+            unit.setdefault("modifiers", []).append(dict(field=POINTS, type="increment", value=amount, conditionGroups=[
+                dict(type="and", localConditionGroups=[group])]))
 
     # ------------------------------------------------------------ detachments
     def eligible(self, enh, ds):
@@ -799,6 +819,7 @@ def build(source, system_path):
     units = [b.datasheet(n) for n in b.data]
     b.associations(units)
     b.spawnings(units)
+    b.repeat_costs(units)
     det_entry, enhancements, strat_links = b.detachments(units)
     apply_enhancement_stats(units, enhancements)
     for unit in units:  # an Attached Unit has at most one Enhancement or Upgrade

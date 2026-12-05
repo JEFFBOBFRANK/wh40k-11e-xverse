@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 3, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 4, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -40,6 +40,13 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   Kroxigor: 3; Saurus Warriors, Albino Saurus and Blessed Saurus Warriors: 6, as Saurus Warriors are Battleline).
 - **Battleline breeds** (revision 3): Albino Saurus and Red Crested Skinks have BATTLELINE, as their originals (Saurus
   Warriors, Skink Cohort) do; the document said Sacred units never have it. Blessed units still don't.
+- **Points steps** (revision 4), as the Covenant and Skaven catalogues: from a given copy of a datasheet on, that copy
+  costs more (`REPEAT_COST` in `seraphon_units.py`). About 10% of the smallest unit's price, rounded to 5: Characters
+  +5 (up to 60 pts), +10 (up to 150) or +20, from the 3rd copy; Battleline +5 / +10 / +15 from the 4th copy; other
+  units +5 to +30 from the 3rd copy; 300+ point units +25 / +30 / +50 from the 2nd copy; Epic Heroes none. A Sacred or
+  Blessed breed counts the units already in its datasheet slot (a Temple Guard after two Ancient Saurus is a 3rd copy).
+- **Ordered Cohort** (revision 4): Saurus Warriors and Blessed Saurus Warriors get +1 Attack on clubs and spears while
+  the unit has 5 or more models (was 10).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
