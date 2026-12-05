@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 1,
+    "revision": 2,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -863,6 +863,186 @@
         "name": "Blessed Kroxigor",
         "id": "7081-7db9-616f-52c0",
         "hidden": false
+      },
+      {
+        "name": "Datasheet slot: Skink Cohort",
+        "id": "b495-bf1e-dc08-1ae0",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "f004-aa3d-5c6c-dc31",
+            "type": "max",
+            "value": 6,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Skink Cohort, Red Crested Skinks and Blessed Skink Cohort share one datasheet slot: at most 6 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Skink Chief",
+        "id": "1a42-ba83-4aa2-9371",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "1953-4703-31e1-04f5",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Skink Chief and Red Crested Skink Chief share one datasheet slot: at most 3 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Skink Starstrikers",
+        "id": "558d-d1d1-fcae-3721",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "83f9-0d17-3332-1bc8",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Skink Starstrikers and Chameleon Skinks share one datasheet slot: at most 3 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Skink Assassins",
+        "id": "b469-960d-2176-7f24",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "17b1-13f0-c694-dad8",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Skink Assassins and Sunstalker Chameleon Skinks share one datasheet slot: at most 3 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Saurus Warriors",
+        "id": "bf03-06bc-a872-08b9",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "51c9-af88-39b0-a168",
+            "type": "max",
+            "value": 6,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Saurus Warriors, Albino Saurus and Blessed Saurus Warriors share one datasheet slot: at most 6 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Ancient Saurus",
+        "id": "12d3-9e16-0531-5993",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "f344-2ee8-f7cb-17da",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Ancient Saurus and Temple Guard share one datasheet slot: at most 3 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Saurus Oldblood",
+        "id": "a152-fd39-5ab6-5459",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "1258-62b2-213f-aff2",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Saurus Oldblood and Temple Guard Oldblood share one datasheet slot: at most 3 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Saurus Scar-Veteran",
+        "id": "ae1f-56d1-cd5f-eb7b",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "0ace-782c-caa7-e818",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Saurus Scar-Veteran and Albino Scar-Veteran share one datasheet slot: at most 3 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Kroxigor",
+        "id": "6ac3-86e5-fd31-c000",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "2af5-8a81-04f6-9793",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Kroxigor, Sacred Kroxigor and Blessed Kroxigor share one datasheet slot: at most 3 between them."
+          }
+        ]
+      },
+      {
+        "name": "Datasheet slot: Sotekai Witchbane",
+        "id": "71c6-29aa-802e-e92f",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "ce31-69ae-d66f-29a8",
+            "type": "max",
+            "value": 3,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "includeChildForces": true,
+            "message": "Sotekai Witchbane and Coatl-Kin share one datasheet slot: at most 3 between them."
+          }
+        ]
       },
       {
         "name": "CITY",
@@ -11891,6 +12071,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Saurus Oldblood",
+            "id": "07cf-9f4b-2678-3e35",
+            "targetId": "a152-fd39-5ab6-5459",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -14035,6 +14222,13 @@
             "name": "Faction: Seraphon",
             "id": "164d-6334-36f1-a17c",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Saurus Scar-Veteran",
+            "id": "b412-af6b-83d1-0bed",
+            "targetId": "ae1f-56d1-cd5f-eb7b",
             "primary": false,
             "hidden": false
           }
@@ -19766,6 +19960,13 @@
             "name": "Faction: Seraphon",
             "id": "17c1-9b94-8eff-057c",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Chief",
+            "id": "e4cd-d6aa-4ba8-91dc",
+            "targetId": "1a42-ba83-4aa2-9371",
             "primary": false,
             "hidden": false
           }
@@ -29651,6 +29852,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Saurus Warriors",
+            "id": "2fce-f196-df7f-afb9",
+            "targetId": "bf03-06bc-a872-08b9",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -31341,6 +31549,13 @@
             "name": "Faction: Seraphon",
             "id": "7de9-6d3e-4751-ad18",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Cohort",
+            "id": "fa8c-46c4-1d66-eb87",
+            "targetId": "b495-bf1e-dc08-1ae0",
             "primary": false,
             "hidden": false
           }
@@ -33809,6 +34024,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Kroxigor",
+            "id": "61fe-d480-e853-ffdb",
+            "targetId": "6ac3-86e5-fd31-c000",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -35483,6 +35705,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Ancient Saurus",
+            "id": "2b80-a909-3a39-7f2d",
+            "targetId": "12d3-9e16-0531-5993",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -35958,6 +36187,13 @@
             "name": "Faction: Seraphon",
             "id": "cc0f-8dd3-ba5c-c218",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Assassins",
+            "id": "0409-7f25-e9cc-7f67",
+            "targetId": "b469-960d-2176-7f24",
             "primary": false,
             "hidden": false
           }
@@ -37400,6 +37636,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Starstrikers",
+            "id": "4ed9-c1fb-c91f-5baa",
+            "targetId": "558d-d1d1-fcae-3721",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -37964,6 +38207,13 @@
             "name": "Faction: Seraphon",
             "id": "e300-1755-8a95-5c8c",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Sotekai Witchbane",
+            "id": "6ddf-7b33-55fb-6ce2",
+            "targetId": "71c6-29aa-802e-e92f",
             "primary": false,
             "hidden": false
           }
@@ -60066,13 +60316,20 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Saurus Warriors",
+            "id": "e7a9-f17f-0b93-e43b",
+            "targetId": "bf03-06bc-a872-08b9",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
           {
             "id": "722c-a168-5de3-97f6",
             "type": "max",
-            "value": 3,
+            "value": 6,
             "scope": "roster",
             "field": "selections",
             "shared": true,
@@ -61081,6 +61338,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Ancient Saurus",
+            "id": "960b-d65b-53fd-a936",
+            "targetId": "12d3-9e16-0531-5993",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -61754,6 +62018,13 @@
             "name": "Faction: Seraphon",
             "id": "8513-57ee-9541-da6b",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Saurus Oldblood",
+            "id": "18f3-02d7-aee5-5cf9",
+            "targetId": "a152-fd39-5ab6-5459",
             "primary": false,
             "hidden": false
           }
@@ -63850,6 +64121,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Saurus Scar-Veteran",
+            "id": "00f2-1ce3-b40e-daae",
+            "targetId": "ae1f-56d1-cd5f-eb7b",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -64767,13 +65045,20 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Cohort",
+            "id": "95bb-d093-2d49-e590",
+            "targetId": "b495-bf1e-dc08-1ae0",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
           {
             "id": "69ee-a200-c3e5-0894",
             "type": "max",
-            "value": 3,
+            "value": 6,
             "scope": "roster",
             "field": "selections",
             "shared": true,
@@ -65071,6 +65356,13 @@
             "name": "Faction: Seraphon",
             "id": "4e75-31ec-dfc5-e7dd",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Chief",
+            "id": "845f-df7a-4f6f-8228",
+            "targetId": "1a42-ba83-4aa2-9371",
             "primary": false,
             "hidden": false
           }
@@ -66905,6 +67197,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Starstrikers",
+            "id": "28f5-7249-f950-58e8",
+            "targetId": "558d-d1d1-fcae-3721",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -67678,6 +67977,13 @@
             "name": "Faction: Seraphon",
             "id": "b671-5ed8-224d-369b",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Assassins",
+            "id": "95b6-5bbe-4cb7-9232",
+            "targetId": "b469-960d-2176-7f24",
             "primary": false,
             "hidden": false
           }
@@ -68508,6 +68814,13 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Kroxigor",
+            "id": "d001-2b08-067c-d2b8",
+            "targetId": "6ac3-86e5-fd31-c000",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
@@ -69269,6 +69582,13 @@
             "name": "Faction: Seraphon",
             "id": "c1cf-abad-9762-0bc6",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Sotekai Witchbane",
+            "id": "42e9-0ca1-0633-5dac",
+            "targetId": "71c6-29aa-802e-e92f",
             "primary": false,
             "hidden": false
           }
@@ -72141,13 +72461,20 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Saurus Warriors",
+            "id": "2a18-8643-5d46-3241",
+            "targetId": "bf03-06bc-a872-08b9",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
           {
             "id": "a706-8b8a-51a2-2be3",
             "type": "max",
-            "value": 3,
+            "value": 6,
             "scope": "roster",
             "field": "selections",
             "shared": true,
@@ -73750,13 +74077,20 @@
             "targetId": "38f8-5524-d00c-e2c1",
             "primary": false,
             "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Skink Cohort",
+            "id": "7f81-06f3-2aa1-ceba",
+            "targetId": "b495-bf1e-dc08-1ae0",
+            "primary": false,
+            "hidden": false
           }
         ],
         "constraints": [
           {
             "id": "65d0-32bc-f2e6-f084",
             "type": "max",
-            "value": 3,
+            "value": 6,
             "scope": "roster",
             "field": "selections",
             "shared": true,
@@ -74547,6 +74881,13 @@
             "name": "Faction: Seraphon",
             "id": "c1b6-7da8-2660-c70e",
             "targetId": "38f8-5524-d00c-e2c1",
+            "primary": false,
+            "hidden": false
+          },
+          {
+            "name": "Datasheet slot: Kroxigor",
+            "id": "0fec-e28f-deba-a5cf",
+            "targetId": "6ac3-86e5-fd31-c000",
             "primary": false,
             "hidden": false
           }
@@ -78849,7 +79190,7 @@
         "name": "Spawnings",
         "id": "e277-c65f-bc23-3360",
         "hidden": false,
-        "description": "​<br><br>**Common Spawnings and Ancients:**<br>the main codex datasheets.\n\n**Sacred Spawnings:**<br>When you muster your army, you can make units from your army Sacred if they're listed below. The total points of Sacred units can't be more than 25% of your army's points limit (250 points at Incursion, 500 at Strike Force, 750 at Onslaught; 50% with the Sacred Host detachment). A Sacred unit becomes one of its listed Sacred breeds and uses that breed's own datasheet instead of its original one.\n\n■ Skink Cohort: RED CRESTED SKINKS\n■ Skink Chief: RED CRESTED SKINK CHIEF\n■ Skink Starstrikers: CHAMELEON SKINKS\n■ Skink Assassins: SUNSTALKER CHAMELEON SKINKS\n■ Saurus Warriors: ALBINO SAURUS\n■ Ancient Saurus: TEMPLE GUARD\n■ Saurus Oldblood: TEMPLE GUARD OLDBLOOD\n■ Saurus Scar-Veteran: ALBINO SCAR-VETERAN\n■ Kroxigor: SACRED KROXIGOR\n■ Sotekai Witchbane: COATL-KIN\n\n**Blessed Spawnings:**<br>god-marked units, available only with the Blessed Spawnings detachment (up to three Blessed units: Blessed Saurus Warriors, Blessed Skink Cohort and Blessed Kroxigor). Sacred and Blessed units never have the Battleline keyword."
+        "description": "​<br><br>**Common Spawnings and Ancients:**<br>the main codex datasheets.\n\n**Sacred Spawnings:**<br>When you muster your army, you can make units from your army Sacred if they're listed below. The total points of Sacred units can't be more than 25% of your army's points limit (250 points at Incursion, 500 at Strike Force, 750 at Onslaught; 50% with the Sacred Host detachment). A Sacred unit becomes one of its listed Sacred breeds and uses that breed's own datasheet instead of its original one. It still takes its original datasheet's slot: an original and its Sacred breed share one limit on how many your army can include (for example, at most 3 Ancient Saurus and Temple Guard units between them; at most 6 Saurus Warriors and Albino Saurus units, as Saurus Warriors are Battleline).\n\n■ Skink Cohort: RED CRESTED SKINKS\n■ Skink Chief: RED CRESTED SKINK CHIEF\n■ Skink Starstrikers: CHAMELEON SKINKS\n■ Skink Assassins: SUNSTALKER CHAMELEON SKINKS\n■ Saurus Warriors: ALBINO SAURUS\n■ Ancient Saurus: TEMPLE GUARD\n■ Saurus Oldblood: TEMPLE GUARD OLDBLOOD\n■ Saurus Scar-Veteran: ALBINO SCAR-VETERAN\n■ Kroxigor: SACRED KROXIGOR\n■ Sotekai Witchbane: COATL-KIN\n\n**Blessed Spawnings:**<br>god-marked units, available only with the Blessed Spawnings detachment (up to three Blessed units: Blessed Saurus Warriors, Blessed Skink Cohort and Blessed Kroxigor). A Blessed unit also takes its original datasheet's slot, shared with that datasheet and its Sacred breed. Sacred and Blessed units never have the Battleline keyword."
       },
       {
         "name": "Species Abilities",

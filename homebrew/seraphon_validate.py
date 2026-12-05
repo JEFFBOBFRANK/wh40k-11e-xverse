@@ -101,6 +101,18 @@ for name, ds in data.items():
     for r in ds["army_rules"]:
         check(r in links, f"{name}: army rule {r} not linked")
 
+# ---------------------------------------------------------------- shared datasheet slots
+from seraphon_units import SPAWNING_PARENT  # noqa: E402
+cats = {c["name"]: c for c in cat["categoryEntries"]}
+for breed, parent in SPAWNING_PARENT.items():
+    slot = cats.get(f"Datasheet slot: {parent}")
+    check(slot is not None, f"{parent}: no shared slot")
+    if slot:
+        limit = 6 if "Battleline" in data[parent]["keywords"] else 3
+        check(slot["constraints"][0]["value"] == limit, f"{parent}: slot limit {slot['constraints'][0]['value']}")
+        for name in (parent, breed):
+            check(any(l["targetId"] == slot["id"] for l in shared[name]["categoryLinks"]), f"{name}: not in {parent} slot")
+
 # ---------------------------------------------------------------- detachments
 det_group = shared["Detachment"]["selectionEntryGroups"][0]["selectionEntries"]
 check(len(det_group) == len(dets) == 23, f"{len(det_group)} detachments")

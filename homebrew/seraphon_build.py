@@ -18,10 +18,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datasheet_format import add_ability, core_rules, detachment_point_counter, rule_link, weapon_rules  # noqa: E402
-from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, UNITS  # noqa: E402
+from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 1
+REVISION = 2
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -628,6 +628,25 @@ class Builder:
         self.categories["blessed"]["constraints"] = [dict(
             constraint(nid("blessed:max"), "max", BLESSED_MAX, scope="roster", child=True, forces=True),
             message="Blessed Spawnings: up to three Blessed units.")]
+        # Sacred and Blessed breeds take their original datasheet's slot: one shared limit per original
+        by_name = {u["name"]: u for u in units}
+        families = {}
+        for breed, parent in SPAWNING_PARENT.items():
+            families.setdefault(parent, []).append(breed)
+        for parent, breeds in families.items():
+            limit = 6 if "Battleline" in self.data[parent]["keywords"] else 3
+            cat_id, _ = self.category(f"Datasheet slot: {parent}", hidden=True)
+            names = [parent] + breeds
+            shown = ", ".join(names[:-1]) + " and " + names[-1]
+            self.categories[f"datasheet slot: {parent}".casefold()]["constraints"] = [dict(
+                constraint(nid("slot:" + parent), "max", limit, scope="roster", child=True, forces=True),
+                message=f"{shown} share one datasheet slot: at most {limit} between them.")]
+            for name in names:
+                unit = by_name[name]
+                unit["categoryLinks"].append(dict(name=f"Datasheet slot: {parent}", id=nid(unit["id"] + ":slot"),
+                                                  targetId=cat_id, primary=False, hidden=False))
+                own = next(c for c in unit["constraints"] if c["id"] == nid(unit["id"] + ":copies"))
+                own["value"] = limit  # a breed counts as its original, so it can fill the original's slots
 
     # ------------------------------------------------------------ detachments
     def eligible(self, enh, ds):

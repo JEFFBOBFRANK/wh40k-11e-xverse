@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 1, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 2, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -35,6 +35,9 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   Saurus model's jade-shield save. Ley anchor and Ley-engine give the unit GEOMANTIC.
 - **Sacred Spawnings** are their own datasheets (SACRED keyword). Sacred units over 25% of the points limit
   (250 / 500 / 750) show an error on each Sacred unit; Sacred Host raises it to 50%.
+- **Datasheet slots** (revision 2): a Sacred or Blessed breed takes its original datasheet's slot, so the original and
+  its breeds share one limit (Ancient Saurus and Temple Guard: 3 between them; Kroxigor, Sacred Kroxigor and Blessed
+  Kroxigor: 3; Saurus Warriors, Albino Saurus and Blessed Saurus Warriors: 6, as Saurus Warriors are Battleline).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

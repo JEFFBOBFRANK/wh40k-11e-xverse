@@ -92,7 +92,7 @@ In a battle round, a friendly SERAPHON PSYKER unit can use a number of psychic a
 
 **Common Spawnings and Ancients:** the main codex datasheets.
 
-**Sacred Spawnings:** When you muster your army, you can make units from your army Sacred if they're listed below. The total points of Sacred units can't be more than 25% of your army's points limit (250 points at Incursion, 500 at Strike Force, 750 at Onslaught; 50% with the Sacred Host detachment). A Sacred unit becomes one of its listed Sacred breeds and uses that breed's own datasheet instead of its original one.
+**Sacred Spawnings:** When you muster your army, you can make units from your army Sacred if they're listed below. The total points of Sacred units can't be more than 25% of your army's points limit (250 points at Incursion, 500 at Strike Force, 750 at Onslaught; 50% with the Sacred Host detachment). A Sacred unit becomes one of its listed Sacred breeds and uses that breed's own datasheet instead of its original one. It still takes its original datasheet's slot: an original and its Sacred breed share one limit on how many your army can include (for example, at most 3 Ancient Saurus and Temple Guard units between them; at most 6 Saurus Warriors and Albino Saurus units, as Saurus Warriors are Battleline).
 
 ■ Skink Cohort: RED CRESTED SKINKS
 ■ Skink Chief: RED CRESTED SKINK CHIEF
@@ -105,7 +105,7 @@ In a battle round, a friendly SERAPHON PSYKER unit can use a number of psychic a
 ■ Kroxigor: SACRED KROXIGOR
 ■ Sotekai Witchbane: COATL-KIN
 
-**Blessed Spawnings:** god-marked units, available only with the Blessed Spawnings detachment (up to three Blessed units: Blessed Saurus Warriors, Blessed Skink Cohort and Blessed Kroxigor). Sacred and Blessed units never have the Battleline keyword.
+**Blessed Spawnings:** god-marked units, available only with the Blessed Spawnings detachment (up to three Blessed units: Blessed Saurus Warriors, Blessed Skink Cohort and Blessed Kroxigor). A Blessed unit also takes its original datasheet's slot, shared with that datasheet and its Sacred breed. Sacred and Blessed units never have the Battleline keyword.
 
 ## Species Abilities
 

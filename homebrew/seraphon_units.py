@@ -274,6 +274,24 @@ UNITS = {
         V("Blessed Kroxigor with Moon-hammer", ["Moon-hammer (two-handed)", "Crushing jaws"], per=3, count=1)])]),
 }
 
+# A Sacred or Blessed unit uses its own datasheet instead of its original one and takes the original's slot: the
+# original and its Sacred and Blessed breeds share one limit on how many the army includes (6 for Battleline, else 3).
+SPAWNING_PARENT = {
+    "Red Crested Skinks": "Skink Cohort",
+    "Red Crested Skink Chief": "Skink Chief",
+    "Chameleon Skinks": "Skink Starstrikers",
+    "Sunstalker Chameleon Skinks": "Skink Assassins",
+    "Albino Saurus": "Saurus Warriors",
+    "Temple Guard": "Ancient Saurus",
+    "Temple Guard Oldblood": "Saurus Oldblood",
+    "Albino Scar-Veteran": "Saurus Scar-Veteran",
+    "Sacred Kroxigor": "Kroxigor",
+    "Coatl-Kin": "Sotekai Witchbane",
+    "Blessed Saurus Warriors": "Saurus Warriors",
+    "Blessed Skink Cohort": "Skink Cohort",
+    "Blessed Kroxigor": "Kroxigor",
+}
+
 # Enhancements and Upgrades whose restriction is not a plain keyword list: {name: eligibility}
 # names: datasheet names; all: keywords every eligible unit has; any: one of these keywords; none: excluded keywords.
 ENH_ELIGIBLE = {
