@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 4
+REVISION = 5
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -29,6 +29,10 @@ DP = "82ae-1066-5107-6ae0"
 CONFIGURATION = "4ac9-fd30-1e3d-b249"
 REFERENCE = "eef1-be80-500a-edfc"
 BATTLE_SIZES = [("d62d-db22-4893-4bc0", 1000), ("baf8-997f-e323-a090", 2000), ("4204-82d0-908c-a62a", 3000)]
+# Battle Size > "Override points limit?" > "Points limit": its count is the army's points limit (500+, steps of 250)
+OVERRIDE_LIMIT = "c6ea-562c-984f-6c25"
+POINTS_LIMIT = "83ac-f5e5-d3da-5441"
+OVERRIDE_RANGE = range(500, 10001, 250)
 ARMY_RULES = ["The Great Plan", "Astromancy", "The Great Designs", "The Geomantic Web", "Reptilian Construct",
               "Celestial Sorcery", "Spawnings", "Species Abilities"]
 DATASHEET_RULES = {"Reptilian Construct", "Celestial Sorcery"}  # linked on the datasheets that print them
@@ -611,15 +615,24 @@ class Builder:
         host = self.det_ids[SACRED_HOST]
         blessed_det = self.det_ids[BLESSED_DET]
         groups = []
-        for size_id, limit in BATTLE_SIZES:
-            for with_host, share in ((False, 0.25), (True, 0.5)):
+
+        def over(limit, with_host):
+            share = 0.5 if with_host else 0.25
+            return [selected(host, scope="roster", kind="atLeast" if with_host else "lessThan", value=1),
+                    dict(childId=sacred_cat, field=POINTS, scope="roster", type="greaterThan", value=int(limit * share),
+                         shared=True, includeChildSelections=True, includeChildForces=True)]
+
+        for with_host in (False, True):
+            for size_id, limit in BATTLE_SIZES:  # the Battle Size's limit, unless it is overridden
                 groups.append(dict(type="and", conditions=[
                     selected(size_id, scope="roster"),
-                    selected(host, scope="roster", kind="atLeast" if with_host else "lessThan", value=1),
-                    dict(childId=sacred_cat, field=POINTS, scope="roster", type="greaterThan", value=int(limit * share),
-                         shared=True, includeChildSelections=True, includeChildForces=True)]))
+                    selected(OVERRIDE_LIMIT, scope="roster", kind="lessThan", value=1)] + over(limit, with_host)))
+            for limit in OVERRIDE_RANGE:  # an overridden points limit
+                groups.append(dict(type="and", conditions=[
+                    selected(POINTS_LIMIT, scope="roster", kind="equalTo", value=limit)] + over(limit, with_host)))
         message = ("Sacred units can be at most 25% of the army's points limit (250 / 500 / 750 points at Incursion / "
-                   "Strike Force / Onslaught), or 50% with the Sacred Host detachment.")
+                   "Strike Force / Onslaught, or a quarter of an overridden limit), or 50% with the Sacred Host "
+                   "detachment.")
         blessed_cat, _ = self.category("Blessed")
         for unit in units:
             kws = self.data[unit["name"]]["keywords"]

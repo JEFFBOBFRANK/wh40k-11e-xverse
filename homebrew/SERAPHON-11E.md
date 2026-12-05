@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 4, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 5, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -34,7 +34,8 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Star-buckler** sets the model's invulnerable save to 4+ when taken; a Sunstone great-axe removes the Ancient
   Saurus model's jade-shield save. Ley anchor and Ley-engine give the unit GEOMANTIC.
 - **Sacred Spawnings** are their own datasheets (SACRED keyword). Sacred units over 25% of the points limit
-  (250 / 500 / 750) show an error on each Sacred unit; Sacred Host raises it to 50%.
+  (250 / 500 / 750) show an error on each Sacred unit; Sacred Host raises it to 50%. Since revision 5 an overridden
+  points limit (Battle Size > Override points limit?) is used instead of the Battle Size's when it is set.
 - **Datasheet slots** (revision 2): a Sacred or Blessed breed takes its original datasheet's slot, so the original and
   its breeds share one limit (Ancient Saurus and Temple Guard: 3 between them; Kroxigor, Sacred Kroxigor and Blessed
   Kroxigor: 3; Saurus Warriors, Albino Saurus and Blessed Saurus Warriors: 6, as Saurus Warriors are Battleline).
@@ -43,7 +44,8 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Points steps** (revision 4), as the Covenant and Skaven catalogues: from a given copy of a datasheet on, that copy
   costs more (`REPEAT_COST` in `seraphon_units.py`). About 10% of the smallest unit's price, rounded to 5: Characters
   +5 (up to 60 pts), +10 (up to 150) or +20, from the 3rd copy; Battleline +5 / +10 / +15 from the 4th copy; other
-  units +5 to +30 from the 3rd copy; 300+ point units +25 / +30 / +50 from the 2nd copy; Epic Heroes none. A Sacred or
+  units +5 to +30 from the 3rd copy; TITANIC units, and other MONSTER and VEHICLE units of 200+ points, +25 / +30 /
+  +50 from the 2nd copy (revision 5: Brontadon, Ancient Stegadon and Tortugon Bastiladon moved there); Epic Heroes none. A Sacred or
   Blessed breed counts the units already in its datasheet slot (a Temple Guard after two Ancient Saurus is a 3rd copy).
 - **Ordered Cohort** (revision 4): Saurus Warriors and Blessed Saurus Warriors get +1 Attack on clubs and spears while
   the unit has 5 or more models (was 10).

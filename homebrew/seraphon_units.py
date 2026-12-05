@@ -327,8 +327,9 @@ ENH_STAT_EFFECTS = {
 
 # Points steps, as the Covenant and Skaven catalogues: from the given copy of a datasheet on, that copy costs more.
 # About 10% of the smallest unit's price, rounded to 5 (Characters: +5 up to 60 pts, +10 up to 150, +20 above);
-# Battleline from the 4th copy; 300+ pt units from the 2nd; Epic Heroes none. A Sacred or Blessed breed counts the
-# units already in its datasheet slot (its original and the original's other breeds) as earlier copies.
+# Battleline from the 4th copy. TITANIC units, and other MONSTER and VEHICLE units of 200+ pts, from the 2nd copy
+# (+25 up to 399 pts, +30 up to 499, +50 above). Epic Heroes none. A Sacred or Blessed breed counts the units
+# already in its datasheet slot (its original and the original's other breeds) as earlier copies.
 REPEAT_COST = {
     "Slann Mage-Priest": (20, 3),
     "Saurus Oldblood": (10, 3),
@@ -371,15 +372,15 @@ REPEAT_COST = {
     "Carnosaur": (20, 3),
     "Ancient Carnosaur": (25, 2),
     "Stegadon": (15, 3),
-    "Ancient Stegadon": (25, 3),
+    "Ancient Stegadon": (25, 2),
     "Engine of the Gods": (25, 2),
     "Bastiladon": (20, 3),
-    "Tortugon Bastiladon": (20, 3),
+    "Tortugon Bastiladon": (25, 2),
     "Troglodon": (15, 3),
     "Coatl": (15, 3),
     "Dread Saurian": (30, 2),
     "Ancient Dread Saurian": (50, 2),
-    "Brontadon": (30, 3),
+    "Brontadon": (25, 2),
     "Colossadon": (50, 2),
     "Celestial Temple-Ship": (50, 2),
     "Lunar Temple-Ship": (25, 2),
