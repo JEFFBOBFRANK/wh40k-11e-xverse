@@ -1,0 +1,1984 @@
+[
+ {
+  "name": "Coalesced Host",
+  "focus": null,
+  "dp": 3,
+  "disposition": [
+   "Take and Hold",
+   "Purge the Foe"
+  ],
+  "tag": null,
+  "rule_name": "Coalesced",
+  "rules": [
+   {
+    "name": "Scaly Skin",
+    "text": "Each time an attack targets a SERAPHON unit from your army, worsen the Armour Penetration characteristic of that attack by 1."
+   },
+   {
+    "name": "Primeval Ferocity",
+    "text": "While a PRIMEVAL unit from your army isn't Below Half-strength, add 1 to the Attacks characteristic of its melee weapons."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Coalescence",
+    "text": "SERAPHON INFANTRY units from your army have Feel No Pain 6+ against mortal wounds.",
+    "empowered": "Add 1 to the Objective Control characteristic of models in Attuned units."
+   },
+   {
+    "name": "Primeval Fury",
+    "text": "Add 2\" to the Move characteristic of PRIMEVAL units from your army.",
+    "empowered": "Each time a model in an Attuned PRIMEVAL unit makes a melee attack, add 1 to the Wound roll."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Incandescent Rectrices",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SERAPHON CHARACTER",
+    "text": "Once per battle, at the start of any phase, the bearer heals D3+1."
+   },
+   {
+    "name": "Coatl Familiar",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "SERAPHON CHARACTER",
+    "text": "You can re-roll psychic rolls and Readings of 1 made for the bearer."
+   },
+   {
+    "name": "Godbeast Pendant",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SERAPHON CHARACTER",
+    "text": "Once per battle, at the start of the Fight phase, the bearer's unit has the Fights First ability until the end of the phase."
+   },
+   {
+    "name": "Zoetic Dial",
+    "points": 25,
+    "upgrade": false,
+    "restriction": "SERAPHON CHARACTER",
+    "text": "Once per battle, after a friendly ASTROMANCER model rolls for a Reading, you can change the result to a 6."
+   },
+   {
+    "name": "Spawned Veterans",
+    "points": 10,
+    "upgrade": true,
+    "restriction": "any SERAPHON BATTLELINE unit",
+    "text": "Add 1 to the Objective Control characteristic of models in this unit."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Primal Charge",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Charge phase.",
+    "target": "One SERAPHON unit from your army.",
+    "effect": "You can re-roll your unit's charge roll, and until the end of the turn, its melee weapons have [LANCE]."
+   },
+   {
+    "name": "Cold-Blooded Resolve",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Any phase, when a SERAPHON unit from your army fails a battle-shock roll.",
+    "target": "That unit.",
+    "effect": "Your unit doesn't Rampage."
+   },
+   {
+    "name": "Primeval Roar",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Charge phase, after an enemy unit declares a charge.",
+    "target": "One PRIMEVAL unit from your army that is a target of that charge.",
+    "effect": "Subtract 2 from that charge roll."
+   },
+   {
+    "name": "Scales of Azyr",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One SERAPHON INFANTRY unit from your army.",
+    "effect": "Until the end of the phase, improve the Save characteristic of models in your unit by 1, to a maximum of 2+."
+   },
+   {
+    "name": "Web-Walk Ambush",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The end of your opponent's turn.",
+    "target": "One Attuned unit from your army that isn't within Engagement Range of any enemy units.",
+    "effect": "Your unit can use Web-Walk."
+   },
+   {
+    "name": "Wrath of the Seraphon",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase or the Fight phase.",
+    "target": "One SERAPHON unit from your army that hasn't been selected to shoot or fight this phase.",
+    "effect": "Until the end of the phase, improve the Armour Penetration characteristic of your unit's weapons by 1."
+   }
+  ]
+ },
+ {
+  "name": "Starborne Host",
+  "focus": null,
+  "dp": 3,
+  "disposition": [
+   "Disruption",
+   "Reconnaissance"
+  ],
+  "tag": null,
+  "rule_name": "Starborne",
+  "rules": [
+   {
+    "name": "Summoned from the Heavens",
+    "text": "SERAPHON INFANTRY and MOUNTED units from your army have the Deep Strike ability."
+   },
+   {
+    "name": "Starlight Healing",
+    "text": "At the start of your Command phase, roll one D6 for each SERAPHON INFANTRY unit from your army that has lost wounds. On a 5+, that unit heals 3, or on a 3+ if it's within 12\" of a friendly Temple-Ship."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Gates of Azyr",
+    "text": "Units from your army that arrive using Deep Strike this battle round can be set up more than 6\" away from all enemy units instead of more than 8\".",
+    "empowered": "Add 1 to charge rolls made for those units this turn."
+   },
+   {
+    "name": "Starfall Conjuration",
+    "text": "At the start of the battle round, return 1 destroyed model to each friendly SERAPHON INFANTRY unit within 12\" of a friendly Temple-Ship.",
+    "empowered": "Return up to D3 destroyed models instead."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Starbound Summoner",
+    "points": 25,
+    "upgrade": false,
+    "restriction": "ASTROMANCER CHARACTER",
+    "text": "Once per battle, in your Movement phase, you can pick one SAURUS WARRIORS or SKINK COHORT unit from your army that has been destroyed. Set it up again at half its starting strength, rounding up, wholly within 12\" of the bearer and more than 8\" away from all enemy units."
+   },
+   {
+    "name": "Light of Azyr",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "SERAPHON CHARACTER",
+    "text": "In a turn in which the bearer's unit was set up using Deep Strike, add 2 to charge rolls made for it."
+   },
+   {
+    "name": "Constellation Map",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SERAPHON CHARACTER",
+    "text": "Once per battle, one unit from your army can be set up using Deep Strike in the first battle round."
+   },
+   {
+    "name": "Heart of a Star",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SERAPHON CHARACTER",
+    "text": "The first time the bearer is destroyed, roll one D6. On a 3+, at the start of your next Movement phase, set it up again using Deep Strike with D3 wounds remaining."
+   },
+   {
+    "name": "Starlight Matrix",
+    "points": 30,
+    "upgrade": true,
+    "restriction": "CELESTIAL, LUNAR or STARBORNE TEMPLE-SHIP",
+    "text": "Add 6\" to the range of this model's healing and summoning abilities."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Descend from the Heavens",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Movement phase.",
+    "target": "One SERAPHON unit from your army that is arriving using Deep Strike this phase.",
+    "effect": "Your unit can be set up more than 6\" away from all enemy units instead of more than 8\"."
+   },
+   {
+    "name": "Starlight Reforging",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Command phase.",
+    "target": "One SERAPHON INFANTRY unit from your army within 12\" of a friendly Temple-Ship.",
+    "effect": "Return up to D3 destroyed models to your unit. Those models can't have more than 3 Wounds each."
+   },
+   {
+    "name": "Recall to the Stars",
+    "cp": 2,
+    "type": "Strategic Ploy",
+    "when": "The end of your opponent's turn.",
+    "target": "One SERAPHON INFANTRY or MOUNTED unit from your army that isn't within Engagement Range of any enemy units.",
+    "effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
+   },
+   {
+    "name": "Celestial Barrage",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase.",
+    "target": "One Temple-Ship from your army that hasn't shot this phase.",
+    "effect": "Until the end of the phase, each time your model makes an attack, add 1 to the Wound roll."
+   },
+   {
+    "name": "Shimmering Forms",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One unit from your army that was set up using Deep Strike this turn or in your previous turn.",
+    "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
+   },
+   {
+    "name": "Azyrite Beacon",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Movement phase.",
+    "target": "One SERAPHON CHARACTER model from your army.",
+    "effect": "Until the end of the phase, units from your army arriving using Deep Strike can be set up wholly within 6\" of your model, as long as they are more than 6\" away from all enemy units."
+   }
+  ]
+ },
+ {
+  "name": "Sunclaw Temple-Host",
+  "focus": "Saurus",
+  "dp": 2,
+  "disposition": [
+   "Take and Hold"
+  ],
+  "tag": null,
+  "rule_name": "Sunclaw",
+  "rules": [
+   {
+    "name": "Jaws of the Sun",
+    "text": "Melee weapons with [EXTRA ATTACKS] equipped by SAURUS models from your army have +1 Attack and improve their Armour Penetration by 1."
+   },
+   {
+    "name": "Hold the Line",
+    "text": "While a SAURUS INFANTRY unit from your army is within range of an objective marker you control, its Objective Control characteristic can't be reduced."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Sunclaw Rises",
+    "text": "SAURUS units from your army add 1 to the Strength of their melee weapons.",
+    "empowered": "Those weapons also have [LETHAL HITS]."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Blade of Realities",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SAURUS CHARACTER",
+    "text": "Add 1 to the Damage characteristic of the bearer's melee weapons."
+   },
+   {
+    "name": "Shield of the Mirror Pool",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "SAURUS CHARACTER",
+    "text": "The bearer has Feel No Pain 4+ against mortal wounds and Psychic attacks."
+   },
+   {
+    "name": "Ancient Discipline",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SAURUS CHARACTER",
+    "text": "The bearer's unit's Unyielding Cohort triggers on a 4+."
+   },
+   {
+    "name": "Sunclaw Shieldwall",
+    "points": 15,
+    "upgrade": true,
+    "restriction": "SAURUS WARRIORS or ALBINO SAURUS",
+    "text": "Each time a ranged attack targets this unit, worsen the Armour Penetration characteristic of that attack by 1."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Unbreakable Cohort",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase, when an enemy unit is selected to fight.",
+    "target": "One SAURUS unit from your army.",
+    "effect": "Until the end of the phase, your unit's Unyielding Cohort triggers on a 4+, or on a 3+ if it already triggers on a 4+."
+   },
+   {
+    "name": "Primal Charge",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Charge phase.",
+    "target": "One SAURUS unit from your army.",
+    "effect": "Add 1 to charge rolls made for your unit, and until the end of the turn, its melee weapons have [LANCE]."
+   },
+   {
+    "name": "Stand as Stone",
+    "cp": 2,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting or Fight phase, when an enemy unit is selected to attack.",
+    "target": "One SAURUS INFANTRY unit from your army within range of an objective marker.",
+    "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
+   },
+   {
+    "name": "Relentless Hunters",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Movement phase, when an enemy unit within Engagement Range of a SAURUS unit from your army Falls Back.",
+    "target": "That SAURUS unit.",
+    "effect": "After the enemy unit has moved, your unit can make a Normal move of up to 6\". It must end that move as close as possible to that enemy unit."
+   },
+   {
+    "name": "Sunbolt Volley",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase.",
+    "target": "One SAURUS unit from your army that hasn't shot this phase.",
+    "effect": "Until the end of the phase, add 1 to the Attacks characteristic of Sunbolt gauntlets equipped by models in your unit, and those weapons have [ASSAULT]."
+   },
+   {
+    "name": "Cold Fury",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One SAURUS unit from your army that hasn't fought this phase.",
+    "effect": "Until the end of the phase, melee weapons with [EXTRA ATTACKS] equipped by models in your unit have [LETHAL HITS]."
+   }
+  ]
+ },
+ {
+  "name": "Shadowstrike Temple-Host",
+  "focus": "Skinks",
+  "dp": 2,
+  "disposition": [
+   "Reconnaissance"
+  ],
+  "tag": null,
+  "rule_name": "Shadowstrike",
+  "rules": [
+   {
+    "name": "Poisoned Darts",
+    "text": "Ranged weapons equipped by SKINK INFANTRY models from your army have [LETHAL HITS]."
+   },
+   {
+    "name": "Swift as Shadow",
+    "text": "SKINK INFANTRY units from your army have Scouts 6\"."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Moonless Night",
+    "text": "SKINK units from your army have the Stealth ability.",
+    "empowered": "Attuned SKINK units can be Hidden even if they aren't inside a terrain area."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Glyph-Scribe",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SKINK PSYKER CHARACTER",
+    "text": "The bearer has the ASTROMANCER keyword."
+   },
+   {
+    "name": "Herald of the Old Ones",
+    "points": 25,
+    "upgrade": false,
+    "restriction": "SKINK CHARACTER",
+    "text": "Each time you use a Stratagem to target a SKINK unit within 6\" of the bearer, roll one D6. On a 5+, you gain 1CP."
+   },
+   {
+    "name": "Beast-Tamer's Goad",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "SKINK CHARACTER",
+    "text": "While a friendly PRIMEVAL unit is within 6\" of the bearer, Wounded Beasts doesn't apply to it, and you can re-roll battle-shock rolls for it."
+   },
+   {
+    "name": "Swarm Totem",
+    "points": 10,
+    "upgrade": true,
+    "restriction": "SKINK COHORT",
+    "text": "While this unit contains 10 or more models, add 1 to the Objective Control characteristic of models in it."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Strength in Numbers",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase.",
+    "target": "One SKINK INFANTRY unit from your army that contains 10 or more models.",
+    "effect": "Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Wound roll."
+   },
+   {
+    "name": "Pester the Foe",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting or Fight phase, when an enemy unit is selected to attack.",
+    "target": "One SKINK INFANTRY unit from your army within 9\" of that enemy unit.",
+    "effect": "Until the end of the phase, each time a model in that enemy unit makes an attack, subtract 1 from the Hit roll."
+   },
+   {
+    "name": "Guide the Kin",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Charge phase.",
+    "target": "One SKINK unit from your army.",
+    "effect": "Pick one friendly KROXIGOR or PRIMEVAL unit within 6\" of your unit. That unit can declare a charge this phase even if it Advanced, and you can re-roll its charge roll."
+   },
+   {
+    "name": "Shield the Masters",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase.",
+    "target": "One SKINK INFANTRY unit from your army within 3\" of a friendly SERAPHON CHARACTER.",
+    "effect": "Until the end of the phase, that CHARACTER can't be targeted by ranged attacks unless it's the closest eligible target."
+   },
+   {
+    "name": "Envenomed Volley",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase.",
+    "target": "One SKINK INFANTRY unit from your army that hasn't shot this phase.",
+    "effect": "Until the end of the phase, each time a model in your unit makes a ranged attack that targets an INFANTRY unit, improve the Armour Penetration characteristic of that attack by 1."
+   },
+   {
+    "name": "Swarm the Objective",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One SKINK unit from your army that contains 10 or more models and is within range of an objective marker.",
+    "effect": "That objective marker has Objective Secured for you."
+   }
+  ]
+ },
+ {
+  "name": "Warspawned Host",
+  "focus": "Kroxigor",
+  "dp": 2,
+  "disposition": [
+   "Purge the Foe"
+  ],
+  "tag": null,
+  "rule_name": "Warspawned",
+  "rules": [
+   {
+    "name": "Pool-Born Strength",
+    "text": "Melee weapons equipped by KROXIGOR models from your army have [SUSTAINED HITS 1]."
+   },
+   {
+    "name": "Lumbering Advance",
+    "text": "Add 1 to Advance and charge rolls made for KROXIGOR units from your army."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Great Flood",
+    "text": "Add 2\" to the Move characteristic of KROXIGOR units from your army.",
+    "empowered": "When an Attuned KROXIGOR unit ends a Charge move, each enemy unit within its Engagement Range must make a battle-shock roll."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Mantle of the Deep Pools",
+    "points": 25,
+    "upgrade": false,
+    "restriction": "KROXIGOR CHARACTER",
+    "text": "Add 2 to the bearer's Wounds characteristic. The bearer has a 4+ invulnerable save."
+   },
+   {
+    "name": "Jaws of the Abyss",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "KROXIGOR CHARACTER",
+    "text": "Add 2 to the Attacks characteristic of the bearer's crushing jaws, and their Damage characteristic is 3."
+   },
+   {
+    "name": "Overseer's Shock-Goad",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SKINK OVERSEER model",
+    "text": "Once per battle, at the start of the Fight phase, the bearer's unit has the Fights First ability until the end of the phase."
+   },
+   {
+    "name": "Battle-Scarred Hide",
+    "points": 20,
+    "upgrade": true,
+    "restriction": "KROXIGOR, SACRED KROXIGOR or ANCIENT KROXIGOR",
+    "text": "Each time a ranged attack targets this unit, if the Strength characteristic of that attack is lower than this unit's Toughness characteristic, subtract 1 from the Wound roll."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Pinned Beneath",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Charge phase, after a KROXIGOR unit from your army ends a Charge move.",
+    "target": "That unit.",
+    "effect": "Pick one enemy unit within Engagement Range of your unit. That enemy unit can't Fall Back in its next Movement phase."
+   },
+   {
+    "name": "Shrug Off Wounds",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your opponent's Shooting or Fight phase, when an enemy unit is selected to attack.",
+    "target": "One KROXIGOR unit from your army.",
+    "effect": "Until the end of the phase, models in your unit have Feel No Pain 5+."
+   },
+   {
+    "name": "Carry the Kin",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Movement phase.",
+    "target": "One KROXIGOR unit from your army within 3\" of a friendly SKINK INFANTRY unit.",
+    "effect": "After your unit has moved, that SKINK unit can make a Normal move. It must end that move within 3\" of your unit."
+   },
+   {
+    "name": "Rampaging Brutes",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One KROXIGOR unit from your army that is Rampaging. This Stratagem can target a Rampaging unit.",
+    "effect": "Until the end of the turn, your unit ignores the Rampage movement and charge restrictions."
+   },
+   {
+    "name": "Brutal Momentum",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One KROXIGOR unit from your army that made a Charge move this turn.",
+    "effect": "Until the end of the phase, add 1 to the Damage characteristic of your unit's melee weapons."
+   },
+   {
+    "name": "Death Throes",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The Fight phase, when a KROXIGOR model from your army that hasn't fought this phase is destroyed by a melee attack.",
+    "target": "That model's unit.",
+    "effect": "Do not remove that model from play. It can fight after the attacking unit has finished making its attacks, and is then removed from play."
+   }
+  ]
+ },
+ {
+  "name": "Eternal Starhost",
+  "focus": "Slann",
+  "dp": 2,
+  "disposition": [
+   "Priority Assets"
+  ],
+  "tag": null,
+  "rule_name": "Eternal Starhost",
+  "rules": [
+   {
+    "name": "Starmaster's Command",
+    "text": "In your Command phase, each SLANN model from your army can pick one friendly SERAPHON unit within 12\" of it. That unit is Attuned until the start of your next Command phase."
+   },
+   {
+    "name": "Eternal Guard",
+    "text": "While a SAURUS INFANTRY unit from your army is within 6\" of a friendly SLANN model, add 1 to the Objective Control characteristic of models in that unit."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Starmasters Awaken",
+    "text": "SLANN models from your army have a 3+ invulnerable save.",
+    "empowered": "Attuned units within 6\" of a friendly SLANN model have a 5+ invulnerable save."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Third Generation",
+    "points": 30,
+    "upgrade": false,
+    "restriction": "SLANN models, excluding EPIC HEROES",
+    "text": "The bearer knows one additional lore from its Lores list, gaining that lore's psychic ability but not its weapon."
+   },
+   {
+    "name": "Throne of the Lost Gods",
+    "points": 25,
+    "upgrade": false,
+    "restriction": "SLANN models, excluding EPIC HEROES",
+    "text": "Add 4 to the bearer's Wounds characteristic and 1 to its Toughness characteristic."
+   },
+   {
+    "name": "Plaque of Dominion",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SLANN models, excluding EPIC HEROES",
+    "text": "Once per battle, when your opponent uses a Stratagem to target an enemy unit within 18\" of the bearer, roll one D6. On a 3+, that Stratagem has no effect, but the CP spent on it are not refunded."
+   },
+   {
+    "name": "Ancient Phalanx",
+    "points": 20,
+    "upgrade": true,
+    "restriction": "TEMPLE GUARD",
+    "text": "While this unit is within 6\" of a friendly SLANN model, it has the Fights First ability."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Arcane Overload",
+    "cp": 1,
+    "type": "Epic Deed",
+    "when": "Your Shooting phase, after a SLANN model from your army has used a psychic ability.",
+    "target": "That SLANN model.",
+    "effect": "It can use that psychic ability one more time this phase, making a new psychic roll."
+   },
+   {
+    "name": "Celestial Deflection",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One SERAPHON unit from your army within 12\" of a friendly SLANN model.",
+    "effect": "Until the end of the phase, each time a ranged attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
+   },
+   {
+    "name": "Guardians of the Mage-Priest",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your opponent's Charge phase, after an enemy unit ends a Charge move within 6\" of a friendly SLANN model.",
+    "target": "One SAURUS INFANTRY unit from your army within 6\" of that SLANN model.",
+    "effect": "Your unit can make a Normal move of up to 6\". It must end that move within Engagement Range of that enemy unit."
+   },
+   {
+    "name": "Mind-Lock",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The start of your opponent's turn.",
+    "target": "One SLANN model from your army.",
+    "effect": "Pick one enemy CHARACTER model within 18\" of your model and visible to it. Until the end of the turn, that model's Aura abilities have no effect."
+   },
+   {
+    "name": "Celestial Rebuke",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's turn, when an enemy PSYKER unit uses a psychic ability.",
+    "target": "One SLANN model from your army within 18\" of that enemy unit.",
+    "effect": "Roll one D6. On a 3+, that ability has no effect."
+   },
+   {
+    "name": "Arcane Ward",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase.",
+    "target": "One SLANN model from your army.",
+    "effect": "Until the end of the phase, improve the invulnerable save of models in friendly SAURUS INFANTRY units within 6\" of your model by 1, to a maximum of 4+."
+   }
+  ]
+ },
+ {
+  "name": "Coil of Sotek",
+  "focus": "Sotekai",
+  "dp": 1,
+  "disposition": [
+   "Disruption"
+  ],
+  "tag": null,
+  "rule_name": "Whispers in the Coils",
+  "rules": [
+   {
+    "name": null,
+    "text": "Whispers of Sotek has a range of 12\" instead of 6\", and it lets you re-roll any Reading roll instead of only a roll of 1."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Serpent Constellation",
+    "text": "Subtract 1 from psychic rolls made for enemy PSYKER units.",
+    "empowered": "Attuned SOTEKAI units have Feel No Pain 5+."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Fang of Sotek",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "SOTEKAI CHARACTER",
+    "text": "Add 1 to the Damage characteristic of the bearer's PSYCHIC weapons, and they have [ANTI-PSYKER 2+]."
+   },
+   {
+    "name": "Shed Skin",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SOTEKAI CHARACTER",
+    "text": "The first time the bearer is destroyed, roll one D6. On a 2+, set it back up on the battlefield as close as possible to where it was destroyed, with D3 wounds remaining."
+   },
+   {
+    "name": "Venom Censers",
+    "points": 15,
+    "upgrade": true,
+    "restriction": "SOTEKAI COIL",
+    "text": "This unit's Sotek's Bite inflicts a mortal wound for each 4+ instead of each 5+."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Serpent's Strike",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One SOTEKAI unit from your army that has not fought this phase.",
+    "effect": "Until the end of the phase, your unit's melee weapons have [SUSTAINED HITS 1], and improve their Armour Penetration characteristic by 1."
+   },
+   {
+    "name": "Hypnotic Sway",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The Fight phase, when an enemy unit within Engagement Range of a SOTEKAI unit from your army is selected to fight.",
+    "target": "That SOTEKAI unit.",
+    "effect": "Until the end of the phase, each time a model in that enemy unit makes an attack, subtract 1 from the Hit roll."
+   },
+   {
+    "name": "Silencing Hiss",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's turn, when an enemy PSYKER unit uses a psychic ability.",
+    "target": "One SOTEKAI unit from your army within 18\" of that enemy unit.",
+    "effect": "Roll one D6. On a 4+, that ability has no effect."
+   }
+  ]
+ },
+ {
+  "name": "Shellwright Conclave",
+  "focus": "Tortugon",
+  "dp": 1,
+  "disposition": [
+   "Take and Hold"
+  ],
+  "tag": null,
+  "rule_name": "Tireless Crafters",
+  "rules": [
+   {
+    "name": null,
+    "text": "Each TORTUGON unit from your army can use Shellwrights on two different units each Shooting phase."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Forge-Star Burns",
+    "text": "Add 6\" to the range of ranged weapons equipped by SERAPHON MONSTER and VEHICLE models from your army.",
+    "empowered": "Those weapons also have [LETHAL HITS]."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Starforged Shells",
+    "points": 15,
+    "upgrade": true,
+    "restriction": "TORTUGON INFANTRY",
+    "text": "Models in this unit have a 4+ invulnerable save."
+   },
+   {
+    "name": "Overcharged Sunstone",
+    "points": 20,
+    "upgrade": true,
+    "restriction": "TORTUGON WARCREW",
+    "text": "Add 1 to the Damage characteristic of this unit's Solar lance-cannon and Sunburst mortar, and those weapons have [HAZARDOUS]."
+   },
+   {
+    "name": "Relic-Keepers",
+    "points": 15,
+    "upgrade": true,
+    "restriction": "BASTILADON or TORTUGON BASTILADON",
+    "text": "Add 6\" to the range of this model's ranged weapons and of its relic's Aura abilities."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Emergency Repairs",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Command phase.",
+    "target": "One TORTUGON unit from your army.",
+    "effect": "Pick one friendly SERAPHON MONSTER or VEHICLE unit within 6\" of your unit. That unit heals D3."
+   },
+   {
+    "name": "Calibrated Volley",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase.",
+    "target": "One TORTUGON unit from your army that has not shot this phase.",
+    "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a MONSTER or VEHICLE unit, you can re-roll the Wound roll."
+   },
+   {
+    "name": "Withdraw into Shell",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One TORTUGON INFANTRY unit from your army.",
+    "effect": "Until the end of the phase, improve the Save characteristic of models in your unit by 1. Your unit can't be selected to shoot in your next Shooting phase."
+   }
+  ]
+ },
+ {
+  "name": "Firelance Starhost",
+  "focus": "Mounted and Beast",
+  "dp": 1,
+  "disposition": [
+   "Disruption"
+  ],
+  "tag": null,
+  "rule_name": "Firelance",
+  "rules": [
+   {
+    "name": null,
+    "text": "Add 2\" to the Move characteristic of MOUNTED and BEAST units from your army. In a turn in which one of those units made a Charge move, add 1 to the Strength characteristic of its melee weapons."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Hunting Moon",
+    "text": "Each time a model in a MOUNTED or BEAST unit from your army makes an attack that targets a unit that is Below Half-strength, add 1 to the Hit roll.",
+    "empowered": "You can re-roll charge rolls made for those units."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Saddle of the Firelance",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "MOUNTED CHARACTER",
+    "text": "In a turn in which the bearer's unit made a Charge move, add 1 to the Attacks characteristic of [LANCE] weapons equipped by models in that unit."
+   },
+   {
+    "name": "Beastmaster's Brand",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "MOUNTED CHARACTER",
+    "text": "While a friendly BEAST unit is within 6\" of the bearer, it can't Rampage."
+   },
+   {
+    "name": "Veteran Handlers",
+    "points": 10,
+    "upgrade": true,
+    "restriction": "SALAMANDER HUNTING PACK or RAZORDON HUNTING PACK",
+    "text": "This unit's abilities that require it to contain one or more Skink Handler models apply even if it contains none."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Spur On",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Movement phase.",
+    "target": "One MOUNTED or BEAST unit from your army.",
+    "effect": "If your unit Advances this phase, do not make an Advance roll for it. Instead, add 6\" to its Move characteristic."
+   },
+   {
+    "name": "Trample Underfoot",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One MOUNTED unit from your army that made a Charge move this turn.",
+    "effect": "Until the end of the phase, your unit's melee weapons have [SUSTAINED HITS 1]."
+   },
+   {
+    "name": "Bestial Resilience",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting or Fight phase, when an enemy unit is selected to attack.",
+    "target": "One BEAST unit from your army.",
+    "effect": "Until the end of the phase, models in your unit have Feel No Pain 5+."
+   }
+  ]
+ },
+ {
+  "name": "Spawn-Kin Cohort",
+  "focus": "Skinks and Kroxigor",
+  "dp": 1,
+  "disposition": [
+   "Take and Hold"
+  ],
+  "tag": null,
+  "rule_name": "Riding the Brutes",
+  "rules": [
+   {
+    "name": null,
+    "text": "KROXIGOR, SACRED KROXIGOR and ANCIENT KROXIGOR units from your army have the TRANSPORT keyword and the following rules:"
+   },
+   {
+    "name": "Transport",
+    "text": "This unit has a transport capacity of 5 SKINK INFANTRY models for each KROXIGOR or SACRED KROXIGOR model in it, and 8 SKINK INFANTRY models for each ANCIENT KROXIGOR model in it."
+   },
+   {
+    "name": "Firing Deck",
+    "text": "This unit has Firing Deck X, where X is the number of SKINK models embarked within it."
+   },
+   {
+    "name": "Spawn-Kin",
+    "text": "While one or more SKINK models are embarked within this unit, its Spawn-Kin ability always applies. If this unit is destroyed, units embarked within it must make an emergency disembark."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Labouring Moon",
+    "text": "Add 2\" to the Move characteristic of KROXIGOR units from your army that have one or more SKINK models embarked within them.",
+    "empowered": "Each time an embarked SKINK model makes a ranged attack using Firing Deck, add 1 to the Hit roll."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Howdah-Harness",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "KROXIGOR CHARACTER",
+    "text": "Add 3 to the transport capacity of the bearer's unit, and one SKINK CHARACTER model can embark within it."
+   },
+   {
+    "name": "Rider's Perch",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "SKINK CHARACTER",
+    "text": "In your Movement phase, when a KROXIGOR unit the bearer's unit is embarked within ends an advance move, the bearer's unit can make a shock disembark move."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Leap Off",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Movement phase, when a KROXIGOR unit from your army with SKINK models embarked within it ends a normal move.",
+    "target": "That KROXIGOR unit.",
+    "effect": "Units embarked within it can make an assault disembark move."
+   },
+   {
+    "name": "Hurl the Kin",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Movement phase.",
+    "target": "One KROXIGOR unit from your army with SKINK models embarked within it.",
+    "effect": "Until the end of the phase, units that make a disembark move from your unit use a set-up distance of 9\" instead of 3\"."
+   },
+   {
+    "name": "Shield of Scales",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One KROXIGOR unit from your army with SKINK models embarked within it.",
+    "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
+   }
+  ]
+ },
+ {
+  "name": "Sacred Host",
+  "focus": "Sacred breeds",
+  "dp": 1,
+  "disposition": [
+   "Purge the Foe"
+  ],
+  "tag": null,
+  "rule_name": "Chosen of the Pools",
+  "rules": [
+   {
+    "name": null,
+    "text": "The total points of Sacred units in your army can be up to 50% of your army's points limit instead of 25%. Add 1 to the Objective Control characteristic of models in SACRED units from your army."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Sacred Spawning",
+    "text": "SACRED units from your army have Feel No Pain 6+.",
+    "empowered": "Each time a model in an Attuned SACRED unit makes a melee attack, add 1 to the Wound roll."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Blessing of the Pools",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SACRED CHARACTER",
+    "text": "Once per battle, at the start of any phase, models in the bearer's unit have Feel No Pain 4+ until the end of the phase."
+   },
+   {
+    "name": "Pool-Blessed",
+    "points": 15,
+    "upgrade": true,
+    "restriction": "any SACRED unit",
+    "text": "The first time this unit would be destroyed, roll one D6. On a 4+, it isn't destroyed; instead, return up to D3 destroyed models to it."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Spawned for War",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One SACRED unit from your army that hasn't fought this phase.",
+    "effect": "Until the end of the phase, add 1 to the Attacks characteristic of your unit's melee weapons."
+   },
+   {
+    "name": "Sacred Duty",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One SACRED unit from your army within range of an objective marker.",
+    "effect": "That objective marker has Objective Secured for you."
+   },
+   {
+    "name": "Wrath of the Chosen",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase or the Fight phase.",
+    "target": "One SACRED unit from your army that hasn't been selected to shoot or fight this phase.",
+    "effect": "Until the end of the phase, you can re-roll the Hit roll for your unit's attacks."
+   }
+  ]
+ },
+ {
+  "name": "Primeval Hunt",
+  "focus": "Carnosaurs, Troglodons, Dread Saurians",
+  "dp": 2,
+  "disposition": [
+   "Purge the Foe"
+  ],
+  "tag": null,
+  "rule_name": "The Hunt",
+  "rules": [
+   {
+    "name": "Scent of Blood",
+    "text": "Each time a model in a CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army makes a melee attack that targets a unit that is below its Starting Strength, add 1 to the Wound roll."
+   },
+   {
+    "name": "Run It Down",
+    "text": "CARNOSAUR, TROGLODON and DREAD SAURIAN units from your army can declare a charge in a turn in which they Advanced."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Blood Moon",
+    "text": "Each time a model in a PRIMEVAL unit from your army makes a melee attack that targets a unit that is Below Half-strength, add 1 to the Hit roll.",
+    "empowered": "Each time an Attuned CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army destroys an enemy unit, it heals D3."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Fang-Studded Bridle",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "CARNOSAUR CHARACTER",
+    "text": "Add 1 to the Attacks characteristic of the bearer's Carnosaur jaws, and they have [SUSTAINED HITS 1]."
+   },
+   {
+    "name": "Scent-Gland Totem",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "TROGLODON CHARACTER",
+    "text": "Add 6\" to the range of the bearer's Noxious spittle, and it has [IGNORES COVER]."
+   },
+   {
+    "name": "Alpha Predator",
+    "points": 20,
+    "upgrade": true,
+    "restriction": "CARNOSAUR or TROGLODON unit, excluding CHARACTERS",
+    "text": "Add 1 to the Damage characteristic of this model's jaws."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Rend and Tear",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army that hasn't fought this phase.",
+    "effect": "Until the end of the phase, improve the Armour Penetration characteristic of your unit's melee weapons by 1, and those weapons have [LETHAL HITS]."
+   },
+   {
+    "name": "Taste of Blood",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Any phase, after a CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army destroys an enemy unit.",
+    "target": "That unit.",
+    "effect": "Your unit heals D3."
+   },
+   {
+    "name": "Stalk the Prey",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The end of your opponent's turn.",
+    "target": "One CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army that isn't within Engagement Range of any enemy units.",
+    "effect": "Your unit can make a Normal move of up to 6\"."
+   },
+   {
+    "name": "Terrifying Roar",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The start of the Fight phase.",
+    "target": "One CARNOSAUR or TROGLODON unit from your army.",
+    "effect": "Each enemy unit within 6\" of your unit must make a battle-shock roll."
+   },
+   {
+    "name": "Savage Leap",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Charge phase.",
+    "target": "One CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army.",
+    "effect": "Add 2 to charge rolls made for your unit."
+   },
+   {
+    "name": "Gorge and Go",
+    "cp": 2,
+    "type": "Battle Tactic",
+    "when": "The Fight phase, after a CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army has fought and destroyed an enemy unit.",
+    "target": "That unit.",
+    "effect": "If one or more enemy units are within Engagement Range of your unit, it can fight again this phase."
+   }
+  ]
+ },
+ {
+  "name": "Living Fortresses",
+  "focus": "Stegadons, Bastiladons, Brontadons",
+  "dp": 2,
+  "disposition": [
+   "Take and Hold"
+  ],
+  "tag": null,
+  "rule_name": "The Herd",
+  "rules": [
+   {
+    "name": "Living Bastions",
+    "text": "Add 3 to the Objective Control characteristic of models in STEGADON, BASTILADON and BRONTADON units from your army. While a friendly SERAPHON INFANTRY unit is within 3\" of one or more of those units, it has the Benefit of Cover."
+   },
+   {
+    "name": "Herd Instinct",
+    "text": "While a STEGADON, BASTILADON or BRONTADON unit from your army is within 6\" of another friendly STEGADON, BASTILADON or BRONTADON unit, each time a model in it makes an attack, add 1 to the Hit roll."
+   }
+  ],
+  "designs": [
+   {
+    "name": "Shelter of the Herd",
+    "text": "While a SERAPHON INFANTRY unit from your army is within 6\" of a friendly STEGADON, BASTILADON or BRONTADON unit, add 1 to the Objective Control characteristic of models in it.",
+    "empowered": "Those models also have Feel No Pain 6+."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Sunstone Battle-Howdah",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "STEGADON CHARACTER",
+    "text": "Add 6\" to the range of the bearer's ranged weapons, and they have [IGNORES COVER]."
+   },
+   {
+    "name": "Herd-Leader's Bell",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "STEGADON CHARACTER",
+    "text": "While a friendly STEGADON, BASTILADON or BRONTADON unit is within 9\" of the bearer, it can't Rampage."
+   },
+   {
+    "name": "Spiked Armour Plates",
+    "points": 20,
+    "upgrade": true,
+    "restriction": "STEGADON, BASTILADON or BRONTADON unit",
+    "text": "Each time a melee attack targets this unit, subtract 1 from the Hit roll."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Thundering Stampede",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Charge phase.",
+    "target": "One STEGADON, BASTILADON or BRONTADON unit from your army.",
+    "effect": "Add 2 to charge rolls made for your unit, and it can move over enemy INFANTRY models while making a Charge move this phase."
+   },
+   {
+    "name": "Brace the Herd",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One STEGADON, BASTILADON or BRONTADON unit from your army.",
+    "effect": "Until the end of the phase, models in your unit have Feel No Pain 5+."
+   },
+   {
+    "name": "Hold the Ground",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One STEGADON, BASTILADON or BRONTADON unit from your army within range of an objective marker.",
+    "effect": "That objective marker has Objective Secured for you."
+   },
+   {
+    "name": "Relic Volley",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase.",
+    "target": "One STEGADON, BASTILADON or BRONTADON unit from your army that hasn't shot this phase.",
+    "effect": "Until the end of the phase, each time a model in your unit makes a ranged attack, add 1 to the Hit roll."
+   },
+   {
+    "name": "Shield the Herd",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One STEGADON, BASTILADON or BRONTADON unit from your army.",
+    "effect": "Until the end of the phase, each time an attack targets a friendly SERAPHON INFANTRY unit within 3\" of your unit, subtract 1 from the Wound roll."
+   },
+   {
+    "name": "Unshakeable",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Fight phase, when an enemy unit is selected to fight.",
+    "target": "One STEGADON, BASTILADON or BRONTADON unit from your army.",
+    "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
+   }
+  ]
+ },
+ {
+  "name": "Ancient Behemoths",
+  "focus": "ANCIENT and TITANIC monsters",
+  "dp": 2,
+  "disposition": [
+   "Priority Assets"
+  ],
+  "tag": null,
+  "rule_name": "Older than Empires",
+  "rules": [
+   {
+    "name": "Ancient Resilience",
+    "text": "ANCIENT MONSTER and TITANIC MONSTER models from your army have Feel No Pain 6+, or Feel No Pain 5+ against mortal wounds."
+   },
+   {
+    "name": "Walking Nodes",
+    "text": "ANCIENT MONSTER and TITANIC MONSTER models from your army have the GEOMANTIC keyword."
+   }
+  ],
+  "designs": [
+   {
+    "name": "Age of the Titans",
+    "text": "Add 2\" to the Move characteristic of ANCIENT MONSTER units from your army.",
+    "empowered": "Each time an Attuned TITANIC model from your army makes a melee attack, add 1 to the Wound roll."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Relic of the Old Ones",
+    "points": 25,
+    "upgrade": false,
+    "restriction": "ANCIENT CHARACTER",
+    "text": "Once per battle round, you can re-roll one Hit roll, Wound roll or Damage roll made for the bearer."
+   },
+   {
+    "name": "Sun-Crowned Howdah",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "Stegadon with Skink Chief model",
+    "text": "Add 4 to the bearer's Wounds characteristic."
+   },
+   {
+    "name": "Titan's Hide",
+    "points": 25,
+    "upgrade": true,
+    "restriction": "TITANIC MONSTER unit",
+    "text": "Improve this model's invulnerable save by 1, to a maximum of 4+. If it doesn't have an invulnerable save, it has a 5+ invulnerable save instead."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Unstoppable Titan",
+    "cp": 2,
+    "type": "Strategic Ploy",
+    "when": "Your Movement phase.",
+    "target": "One TITANIC model from your army.",
+    "effect": "Until the end of the phase, add 3\" to your model's Move characteristic, and it can move over enemy TITANIC models as if they weren't there."
+   },
+   {
+    "name": "Shrug Off the Ages",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One ANCIENT MONSTER model from your army.",
+    "effect": "Your model heals D3+1."
+   },
+   {
+    "name": "Crush Them All",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One TITANIC model from your army that hasn't fought this phase.",
+    "effect": "Until the end of the phase, add 1 to the Attacks characteristic of your model's melee weapons for each enemy unit within its Engagement Range, to a maximum of +3."
+   },
+   {
+    "name": "Earthshaker",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Charge phase, after an ANCIENT MONSTER or TITANIC model from your army ends a Charge move.",
+    "target": "That model.",
+    "effect": "Until the end of the turn, each time a model in an enemy unit within Engagement Range of your model makes an attack, subtract 1 from the Hit roll."
+   },
+   {
+    "name": "Ageless Fury",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One ANCIENT MONSTER model from your army that hasn't fought this phase.",
+    "effect": "Until the end of the phase, you can re-roll the Hit roll for your model's attacks."
+   },
+   {
+    "name": "Web-Anchor",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One ANCIENT MONSTER or TITANIC model from your army.",
+    "effect": "Until the start of your next Command phase, friendly SERAPHON units within 9\" of your model are Attuned."
+   }
+  ]
+ },
+ {
+  "name": "The Great Plan",
+  "focus": null,
+  "dp": 2,
+  "disposition": [
+   "Priority Assets"
+  ],
+  "tag": null,
+  "rule_name": "The Plan Unfolds",
+  "rules": [
+   {
+    "name": "The Plan Endures",
+    "text": "Each Design's base effect lasts until the end of the battle round after the one it was revealed in, so from battle round 2 onwards two base effects are active. Empowered effects still only apply in a Design's own battle round."
+   },
+   {
+    "name": "Foretold",
+    "text": "After you Lay the Path, the Design for battle round 2 becomes Foreseen to you."
+   },
+   {
+    "name": "Clear Sight",
+    "text": "Add 1 to Readings made by ASTROMANCER models from your army."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Grand Convergence",
+    "text": "Every Design revealed in an earlier battle round applies its base effect this battle round.",
+    "empowered": "Attuned units also use those Designs' Empowered effects."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Tablet of the Old Ones",
+    "points": 25,
+    "upgrade": false,
+    "restriction": "ASTROMANCER CHARACTER",
+    "text": "Once per battle, at the start of a battle round, before Designs are revealed, you can swap the Design for this battle round with any Unrevealed Design on the Path."
+   },
+   {
+    "name": "Celestial Compass",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "ASTROMANCER CHARACTER",
+    "text": "Each time the bearer succeeds at Divine, you look at two Unrevealed Designs instead of one."
+   },
+   {
+    "name": "Starmap Fragment",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "ASTROMANCER CHARACTER",
+    "text": "Seal the Heavens attempted by the bearer succeeds automatically."
+   },
+   {
+    "name": "Ley-Warden Cohort",
+    "points": 15,
+    "upgrade": true,
+    "restriction": "any SERAPHON BATTLELINE unit",
+    "text": "This unit has the GEOMANTIC keyword."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Divine Intervention",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One ASTROMANCER model from your army.",
+    "effect": "Your model can attempt one additional Reading this phase. It must be a Reading that no model has attempted this phase."
+   },
+   {
+    "name": "Echo of the Stars",
+    "cp": 2,
+    "type": "Epic Deed",
+    "when": "The start of a battle round.",
+    "target": "One Design revealed in an earlier battle round.",
+    "effect": "That Design applies again this battle round."
+   },
+   {
+    "name": "Hasten Destiny",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "The Design for the next battle round.",
+    "effect": "Reveal it. Its effect applies until the end of your turn, and applies again in its own battle round."
+   },
+   {
+    "name": "Discord Averted",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase, when you roll an unmodified 1 for a Reading.",
+    "target": "That Reading.",
+    "effect": "The Reading still fails, but Celestial Discord doesn't apply."
+   },
+   {
+    "name": "Empowering Surge",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Any phase.",
+    "target": "One SERAPHON unit from your army.",
+    "effect": "Until the end of the phase, your unit is Attuned."
+   },
+   {
+    "name": "Unbroken Threads",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Movement phase, when an enemy unit would Sever one of your Ley Lines.",
+    "target": "That Ley Line.",
+    "effect": "It isn't Severed until the start of your next turn."
+   }
+  ]
+ },
+ {
+  "name": "Blessed Spawnings",
+  "focus": null,
+  "dp": 1,
+  "disposition": [
+   "Purge the Foe"
+  ],
+  "tag": null,
+  "rule_name": "The Patron God",
+  "rules": [
+   {
+    "name": "Patron",
+    "text": "When you muster your army, pick Chotec, Itzl, Quetzl, Sotek or Tepok. That god's Design is your Patron Design: Chotec, The Great Sun; Itzl, The Primal Stampede; Quetzl, The Shield of Quetzl; Sotek, The Serpent's Coil; Tepok, Comet's Fall. The Patron Design can't be moved by Celestial Discord, and while it's revealed, every unit from your army uses its Empowered effect, whether or not it's Attuned."
+   },
+   {
+    "name": "Blessed Spawnings",
+    "text": "When you muster your army, you can make up to three SAURUS WARRIORS, SKINK COHORT and/or KROXIGOR units from your army Blessed. A Blessed unit uses its Blessed datasheet instead of its original one."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Patron Descends",
+    "text": "The Patron Design's base effect applies to your whole army this battle round.",
+    "empowered": "Attuned units also use its Empowered effect."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "High Priest",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "ASTROMANCER CHARACTER",
+    "text": "Once per battle, at the start of a battle round, if the Patron Design is Unrevealed on the Path, you can move it to this battle round."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Call upon the Patron",
+    "cp": 2,
+    "type": "Epic Deed",
+    "when": "Your Command phase.",
+    "target": "Your army.",
+    "effect": "Until the end of the battle round, the Patron Design's base effect applies to your army. You can only use this Stratagem once per battle."
+   },
+   {
+    "name": "Omen of the Gods",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase, when an ASTROMANCER model from your army attempts a Reading that affects the Patron Design.",
+    "target": "That Reading.",
+    "effect": "It succeeds automatically."
+   },
+   {
+    "name": "Divine Protection",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting or Fight phase, when an enemy unit is selected to attack.",
+    "target": "One BLESSED unit from your army.",
+    "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll."
+   }
+  ]
+ },
+ {
+  "name": "Itza",
+  "focus": "city",
+  "dp": 1,
+  "disposition": [
+   "Take and Hold"
+  ],
+  "tag": "CITY",
+  "rule_name": "Oldest of Cities",
+  "rules": [
+   {
+    "name": null,
+    "text": "SAURUS CHARACTER models from your army add 1 to the Attacks characteristic of their melee weapons. While a SAURUS CHARACTER is leading a unit, add 1 to the Objective Control characteristic of models in that unit."
+   },
+   {
+    "name": "Protector of Itza (GOR-ROK)",
+    "text": "While GOR-ROK is leading a unit, each time a ranged attack targets that unit, subtract 1 from the Wound roll."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The First City Stands",
+    "text": "SAURUS CHARACTER models from your army add 1 to the Strength characteristic of their melee weapons.",
+    "empowered": "Add 1 to the Damage characteristic of those weapons as well."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Sunstone Diadem",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SAURUS CHARACTER",
+    "text": "Add 1 to the bearer's Wounds characteristic. The bearer has a 4+ invulnerable save."
+   },
+   {
+    "name": "Itzan Warhorn",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "SAURUS CHARACTER",
+    "text": "Once per battle, the bearer's unit can declare a charge in a turn in which it Advanced."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Heroic Challenge",
+    "cp": 1,
+    "type": "Epic Deed",
+    "when": "The Fight phase.",
+    "target": "One SAURUS CHARACTER model from your army that has not fought this phase.",
+    "effect": "Until the end of the phase, each time that model makes an attack that targets a CHARACTER model, add 1 to the Wound roll, and that attack has [PRECISION]."
+   },
+   {
+    "name": "Last Stand of Itza",
+    "cp": 1,
+    "type": "Epic Deed",
+    "when": "The Fight phase, when a SAURUS CHARACTER model from your army that has not fought this phase is destroyed by a melee attack.",
+    "target": "That model.",
+    "effect": "Do not remove it from play. It can fight after the attacking unit has finished making its attacks, and is then removed from play."
+   },
+   {
+    "name": "Rally to the Oldblood",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One Rampaging unit from your army that is being led by a SAURUS CHARACTER. This Stratagem can target a Rampaging unit.",
+    "effect": "Your unit stops Rampaging."
+   }
+  ]
+ },
+ {
+  "name": "Last Defenders",
+  "focus": "city",
+  "dp": 1,
+  "disposition": [
+   "Purge the Foe"
+  ],
+  "tag": "CITY",
+  "rule_name": "Lords of the Beasts",
+  "rules": [
+   {
+    "name": null,
+    "text": "MONSTER CHARACTER models from your army ignore their Damaged abilities, and you can add 1 to charge rolls made for them."
+   },
+   {
+    "name": "The Last Hand of Itza (KROQ-GAR)",
+    "text": "KROQ-GAR's Cold-Blooded Commander has a range of 18\". Once per battle, his Hand of the Gods can be used to shoot twice in the same phase."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Ancient Hunt",
+    "text": "At the start of each battle round, each MONSTER CHARACTER model from your army heals 1 wound.",
+    "empowered": "Add 1 to the Attacks characteristic of their melee weapons."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Sunstone Howdah",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "MONSTER CHARACTER",
+    "text": "Improve the bearer's invulnerable save by 1, to a maximum of 4+."
+   },
+   {
+    "name": "Bloodline of Grymloq",
+    "points": 25,
+    "upgrade": false,
+    "restriction": "MONSTER CHARACTER",
+    "text": "Add 1 to the Attacks and Damage characteristics of the bearer's mount's jaws."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Monstrous Roar",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The Fight phase.",
+    "target": "One MONSTER CHARACTER model from your army.",
+    "effect": "Pick one enemy unit within Engagement Range of your model. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
+   },
+   {
+    "name": "Savage Mount",
+    "cp": 1,
+    "type": "Epic Deed",
+    "when": "The Fight phase.",
+    "target": "One MONSTER CHARACTER model from your army that made a Charge move this turn.",
+    "effect": "Until the end of the phase, each time your model makes a melee attack, add 1 to the Wound roll."
+   },
+   {
+    "name": "Unbowed",
+    "cp": 2,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One MONSTER CHARACTER model from your army.",
+    "effect": "Until the end of the phase, each time an attack is allocated to your model, subtract 1 from the Damage characteristic of that attack."
+   }
+  ]
+ },
+ {
+  "name": "Hexoatl",
+  "focus": "city",
+  "dp": 1,
+  "disposition": [
+   "Priority Assets"
+  ],
+  "tag": "CITY",
+  "rule_name": "City of the Starmasters",
+  "rules": [
+   {
+    "name": null,
+    "text": "Celestial Discord doesn't apply to Readings made by ASTROMANCER CHARACTER models from your army that are within 12\" of a friendly SLANN model."
+   },
+   {
+    "name": "Lord of Hexoatl (MAZDAMUNDI)",
+    "text": "MAZDAMUNDI can attempt three different Readings each Command phase instead of two. Once per battle, he can use Comet of Cassandora a second time in the same phase."
+   }
+  ],
+  "designs": [
+   {
+    "name": "Hexoatl's Zenith",
+    "text": "Add 1 to the Damage characteristic of PSYCHIC weapons equipped by SERAPHON models from your army.",
+    "empowered": "Those weapons also have [LETHAL HITS]."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Diadem of Foresight",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "ASTROMANCER CHARACTER",
+    "text": "Once per battle, you can re-roll one Reading made for the bearer."
+   },
+   {
+    "name": "Starmaster's Cloak",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "ASTROMANCER CHARACTER",
+    "text": "While the bearer is not attached to a unit, it has the Lone Operative ability."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Divination",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One ASTROMANCER model from your army.",
+    "effect": "Secretly look at one Unrevealed Design. It becomes Foreseen to you. This doesn't count as a Reading."
+   },
+   {
+    "name": "Hexoatl's Ward",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting phase, when an enemy unit is selected to shoot.",
+    "target": "One unit from your army that contains an ASTROMANCER CHARACTER model.",
+    "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save."
+   },
+   {
+    "name": "Reorder the Stars",
+    "cp": 2,
+    "type": "Epic Deed",
+    "when": "Your Command phase.",
+    "target": "One SLANN model from your army.",
+    "effect": "Swap two Unrevealed Designs on the Path. You can only use this Stratagem once per battle."
+   }
+  ]
+ },
+ {
+  "name": "Cult of Sotek",
+  "focus": "city",
+  "dp": 1,
+  "disposition": [
+   "Disruption"
+  ],
+  "tag": "CITY",
+  "rule_name": "Prophets of Sotek",
+  "rules": [
+   {
+    "name": null,
+    "text": "Melee weapons equipped by SKINK CHARACTER and SOTEKAI CHARACTER models from your army have [LETHAL HITS]. Add 1 to charge rolls made for units those models are leading."
+   },
+   {
+    "name": "Prophet's Offering (TEHENHAUIN)",
+    "text": "TEHENHAUIN can use Sacrifice to Sotek once per battle round instead of once per battle."
+   }
+  ],
+  "designs": [
+   {
+    "name": "Sotek's Hunger",
+    "text": "RED CRESTED units from your army add 1 to the Strength characteristic of their melee weapons.",
+    "empowered": "Add 1 to the Attacks characteristic of those weapons as well."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Serpent-Tooth Necklace",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "SKINK or SOTEKAI CHARACTER",
+    "text": "Add 1 to the Attacks characteristic of the bearer's melee weapons, and improve their Armour Penetration characteristic by 1."
+   },
+   {
+    "name": "Mark of Sotek",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SKINK or SOTEKAI CHARACTER",
+    "text": "Models in the bearer's unit have Feel No Pain 6+."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Fervent Zealots",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One RED CRESTED unit from your army that is being led by a CHARACTER.",
+    "effect": "Until the end of the phase, you can re-roll the Hit roll for your unit's attacks."
+   },
+   {
+    "name": "Serpent's Blessing",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your Command phase.",
+    "target": "One SKINK CHARACTER or SOTEKAI CHARACTER model from your army.",
+    "effect": "Your model heals D3."
+   },
+   {
+    "name": "Slithering Ambush",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The end of your opponent's turn.",
+    "target": "One unit from your army that is being led by a SKINK or SOTEKAI CHARACTER and isn't within Engagement Range of any enemy units.",
+    "effect": "Your unit can make a Normal move of up to 6\"."
+   }
+  ]
+ },
+ {
+  "name": "Tlaqua",
+  "focus": "city",
+  "dp": 1,
+  "disposition": [
+   "Disruption"
+  ],
+  "tag": "CITY",
+  "rule_name": "Riders of the Sky",
+  "rules": [
+   {
+    "name": null,
+    "text": "Add 2\" to the Move characteristic of MOUNTED SKINK CHARACTER models from your army and of units they are leading. Those units can declare a charge in a turn in which they Fell Back."
+   },
+   {
+    "name": "Master of Tlaqua (TIKTAQ'TO)",
+    "text": "TIKTAQ'TO's Master of the Skies has a range of 18\", and he can use Sphere of Tepok twice per battle."
+   }
+  ],
+  "designs": [
+   {
+    "name": "Clear Skies",
+    "text": "Add 2\" to the Move characteristic of FLY units from your army.",
+    "empowered": "Ranged weapons equipped by those models have [ASSAULT]."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Eye of the Storm",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "MOUNTED SKINK CHARACTER",
+    "text": "The bearer's unit has the Stealth ability."
+   },
+   {
+    "name": "Sky-Talon Harness",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "MOUNTED SKINK CHARACTER",
+    "text": "Add 1 to the Attacks and Damage characteristics of the bearer's mount's melee weapons."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Swoop and Soar",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The Fight phase, after a FLY unit from your army that is being led by a SKINK CHARACTER has fought.",
+    "target": "That unit, if it isn't within Engagement Range of any enemy units.",
+    "effect": "Your unit can make a Normal move of up to 6\"."
+   },
+   {
+    "name": "Aerial Spotters",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase.",
+    "target": "One MOUNTED SKINK CHARACTER model from your army.",
+    "effect": "Pick one enemy unit within 18\" of your model and visible to it. Until the end of the phase, each time a friendly SERAPHON model makes a ranged attack that targets that unit, add 1 to the Hit roll."
+   },
+   {
+    "name": "Scatter to the Winds",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Charge phase, after an enemy unit declares a charge.",
+    "target": "One FLY SKINK unit from your army that is a target of that charge.",
+    "effect": "Subtract 2 from that charge roll."
+   }
+  ]
+ },
+ {
+  "name": "Ghosts of Pahuax",
+  "focus": "city",
+  "dp": 1,
+  "disposition": [
+   "Reconnaissance"
+  ],
+  "tag": "CITY",
+  "rule_name": "Unseen Hunters",
+  "rules": [
+   {
+    "name": null,
+    "text": "Add 1 to the Strength characteristic of ranged weapons equipped by models in CHAMELEON units from your army and by SKINK CHARACTER models leading them. Enemy units must be within 12\", instead of 15\", to detect those units while they are Hidden."
+   },
+   {
+    "name": "The Unseen Hunter (OXYOTL)",
+    "text": "Once per battle round, when an enemy unit ends a move within 12\" of OXYOTL, he can shoot at that unit as if it were your Shooting phase."
+   }
+  ],
+  "designs": [
+   {
+    "name": "Shadowed Stars",
+    "text": "Enemy units must be within 12\", instead of 15\", to detect Hidden units from your army.",
+    "empowered": "Attuned units from your army can be Hidden even if they aren't inside a terrain area."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Ghost-Scale Cloak",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "SKINK CHARACTER",
+    "text": "The bearer has the Infiltrators and Stealth abilities."
+   },
+   {
+    "name": "Pahuax Veterans",
+    "points": 15,
+    "upgrade": true,
+    "restriction": "CHAMELEON SKINKS",
+    "text": "Ranged weapons equipped by models in this unit have [SUSTAINED HITS 1]."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Ghost Strike",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "Your Shooting phase.",
+    "target": "One Hidden CHAMELEON unit from your army.",
+    "effect": "Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Wound roll."
+   },
+   {
+    "name": "Melt Away",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The end of your opponent's Shooting phase.",
+    "target": "One CHAMELEON unit from your army.",
+    "effect": "Your unit can make a Normal move of up to 6\"."
+   },
+   {
+    "name": "Vanish into Pahuax",
+    "cp": 2,
+    "type": "Strategic Ploy",
+    "when": "The end of your opponent's turn.",
+    "target": "One CHAMELEON unit from your army that isn't within Engagement Range of any enemy units.",
+    "effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
+   }
+  ]
+ },
+ {
+  "name": "Defenders of the Great Plan",
+  "focus": "city",
+  "dp": 1,
+  "disposition": [
+   "Take and Hold"
+  ],
+  "tag": "CITY",
+  "rule_name": "Patient Guardians",
+  "rules": [
+   {
+    "name": null,
+    "text": "Add 2 to the Wounds characteristic of KROXIGOR CHARACTER models from your army. You can re-roll charge rolls made for units they are leading."
+   },
+   {
+    "name": "The Wanderer (NAKAI)",
+    "text": "NAKAI's Aura abilities have a range of 9\". Once per battle, NAKAI can use Web-Walk even if he isn't Attuned."
+   }
+  ],
+  "designs": [
+   {
+    "name": "The Wanderers Return",
+    "text": "KROXIGOR units from your army have Feel No Pain 6+.",
+    "empowered": "Add 1 to the Objective Control characteristic of models in those units."
+   }
+  ],
+  "enhancements": [
+   {
+    "name": "Ancestral Maul",
+    "points": 20,
+    "upgrade": false,
+    "restriction": "KROXIGOR CHARACTER",
+    "text": "Add 1 to the Damage characteristic of the bearer's melee weapons."
+   },
+   {
+    "name": "Plaque of the Great Plan",
+    "points": 15,
+    "upgrade": false,
+    "restriction": "KROXIGOR CHARACTER",
+    "text": "Once per battle, at the start of a battle round, you can look at the next Unrevealed Design on the Path. It becomes Foreseen to you."
+   }
+  ],
+  "stratagems": [
+   {
+    "name": "Unstoppable Guardian",
+    "cp": 1,
+    "type": "Battle Tactic",
+    "when": "The Fight phase.",
+    "target": "One unit from your army that is being led by a KROXIGOR CHARACTER.",
+    "effect": "Until the end of the phase, improve the Armour Penetration characteristic of your unit's melee weapons by 1."
+   },
+   {
+    "name": "Ancient Endurance",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "Your opponent's Shooting or Fight phase, when an enemy unit is selected to attack.",
+    "target": "One KROXIGOR CHARACTER model from your army.",
+    "effect": "Until the end of the phase, each time an attack is allocated to your model, subtract 1 from the Damage characteristic of that attack."
+   },
+   {
+    "name": "Wandering Wrath",
+    "cp": 1,
+    "type": "Strategic Ploy",
+    "when": "The end of your opponent's turn.",
+    "target": "One unit from your army that is being led by a KROXIGOR CHARACTER and isn't within Engagement Range of any enemy units.",
+    "effect": "Your unit can make a Normal move of up to 6\"."
+   }
+  ]
+ }
+]

@@ -1,6 +1,6 @@
 # Xverse — Warhammer 40,000 11e homebrew
 
-This fork includes Skaven, Black-Flag, Covenant and a playtest Agents of the Imperium v0.9.2 catalogue.
+This fork includes Skaven, Black-Flag, Covenant, Seraphon and a playtest Agents of the Imperium v0.9.2 catalogue.
 
 ## Install in New Recruit
 
@@ -44,6 +44,10 @@ The **Chaos - Skaven** catalogue is rebuilt from the Skaven 11th-edition homebre
 ## Covenant 11th edition
 
 The **Xenos - Covenant (Homebrew)** catalogue is built from Codex: Covenant v5.5.0 with the revised Caste Hierarchy and per-unit shield regeneration: 65 datasheets, Sergeant and Auxiliary models added inside units, 18 detachments, enhancements, upgrades and stratagems, laid out like the Emperor's Children catalogue. Unofficial fan content; Halo is the property of Microsoft and Halo Studios. See [Covenant notes](homebrew/COVENANT-11E.md).
+
+## Seraphon 11th edition
+
+The **Xenos - Seraphon (Homebrew)** catalogue is built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026): 75 datasheets, 23 detachments (including the seven CITY detachments) with their Designs, enhancements, upgrades and stratagems, and the Great Plan, Geomantic Web, Reptilian Construct and Celestial Sorcery army rules. Sacred units are limited to 25% of the points limit (50% with Sacred Host); Blessed units appear only with Blessed Spawnings. All points are the document's playtest estimates. See [Seraphon notes](homebrew/SERAPHON-11E.md).
 
 ## Faction icons
 

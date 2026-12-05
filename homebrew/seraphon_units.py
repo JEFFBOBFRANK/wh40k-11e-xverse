@@ -1,0 +1,308 @@
+"""Model and wargear layout for every Seraphon datasheet (Seraphon for 40K 11e homebrew, Dec 1 2026).
+
+The rules give wargear options as prose; this table turns them into New Recruit models and choices.
+Weapon, wargear and psychic ability names must match seraphon-source/datasheets.json. A weapon printed as two
+profiles ("Ancient maul – strike" and "– sweep") is named by its base name ("Ancient maul").
+
+S(fixed, choices)  a one-model datasheet: fixed weapons/wargear, plus choice groups. fixed=None takes every weapon
+                   on the datasheet.
+U(models, ...)     a unit of several models. Legal sizes and prices come from the datasheet's points; `by` names the
+                   model types that count for the size (default: every model). unit_options are optional items one
+                   model carries for the unit (stardrake icon); unit_choices are picks for the whole unit (Ward-device);
+                   unit_gear names wargear every model has, shown as unit abilities (Jade shields). ratio=(a, b, n)
+                   makes the unit have n model a for each model b (2 Skink Handlers for each Salamander).
+M(name, count, fixed, variants, choices, profile)
+                   a model type: count is (min, max). A (1, 1) model with choices is picked like a character (an Alpha).
+                   profile names the datasheet's statline to use (Salamander, Skink Handler).
+V(name, fixed, per, count, key)
+                   a model type with other weapons, beside the plain model: up to `count` for every `per` models in the
+                   unit; count alone is a flat limit; neither is any number. Types with the same key share a limit.
+C(label, options, minimum, maximum, costs)
+                   a choice group. Options are "A + B" strings; "Label = A + B" names a package by its label.
+exclude=[(option, [options])]: the first option cannot be taken with any of the others.
+inv={option: value}: taking the option sets the model's invulnerable save (a Sunstone great-axe replaces the jade
+                   shield); a Star-buckler's 4+ is read from its wargear text.
+keyword={option: KEYWORD}: taking the option gives the unit a keyword (Ley anchor: GEOMANTIC).
+"""
+
+
+def S(fixed=None, choices=(), exclude=(), inv=None, keyword=None, lores=False):
+    return dict(single=True, fixed=fixed, choices=list(choices), exclude=list(exclude), inv=dict(inv or {}),
+                keyword=dict(keyword or {}), lores=lores)
+
+
+def U(models, by=None, unit_options=(), unit_choices=(), unit_gear=(), ratio=None, exclude=(), inv=None,
+      keyword=None):
+    return dict(single=False, models=list(models), by=by, unit_options=list(unit_options),
+                unit_choices=list(unit_choices), unit_gear=list(unit_gear), ratio=ratio, exclude=list(exclude),
+                inv=dict(inv or {}), keyword=dict(keyword or {}))
+
+
+def M(name, count, fixed, variants=(), choices=(), profile=None, plural=None):
+    return dict(name=name, count=count, fixed=list(fixed), variants=list(variants), choices=list(choices),
+                profile=profile, plural=plural)
+
+
+def V(name, fixed, per=None, count=None, key=None):
+    return dict(name=name, fixed=list(fixed), per=per, count=count, key=key or name)
+
+
+def C(label, options, minimum=1, maximum=1, costs=None):
+    return dict(label=label, options=list(options), min=minimum, max=maximum, costs=dict(costs or {}))
+
+
+BUCKLER = "Star-buckler"
+OPT_BUCKLER = C("Wargear", [BUCKLER], 0, 1)
+JAWS = "Powerful jaws"
+
+
+def alpha(name, fixed, options=None, label="Alpha weapon"):
+    """The unit's Alpha: one model, its own weapon picks."""
+    return M(name, (1, 1), fixed, choices=[C(label, options)] if options else [])
+
+
+UNITS = {
+    # ------------------------------------------------------------------ Epic Heroes
+    "Lord Kroak": S(),
+    "Kroq-Gar on Grymloq": S(),
+    "Lord Mazdamundi": S(),
+    "Gor-Rok, the Great White Lizard": S(),
+    "Nakai the Wanderer": S(["Wanderer's maul", "Crushing jaws"]),
+    "Oxyotl": S(),
+    "Tehenhauin on Ancient Stegadon": S(),
+    "Tiktaq'to on Zwup": S(),
+
+    # ------------------------------------------------------------------ Characters
+    # Lores: Starbolt, or one lore (+10 pts) whose psychic weapon replaces the Starbolt (built from the Lores table)
+    "Slann Mage-Priest": S(["Azyrite force barrier"], lores=True),
+    "Saurus Oldblood": S(["Sunbolt gauntlet", JAWS], [
+        C("Melee weapon", ["Suntooth maul (two-handed)", "Sunstone war-axe and star-buckler = Sunstone war-axe + "
+                                                         "Star-buckler"])]),
+    "Oldblood on Carnosaur": S(["Sunbolt gauntlet", "Carnosaur jaws", "Clawed forelimbs"], [
+        C("Rider's weapon", ["Sunstone spear", "Suntooth maul"])]),
+    "Saurus Scar-Veteran": S([JAWS], [C("Melee weapon", ["Celestite warblade", "Moonstone glaive (two-handed)"]),
+                                      OPT_BUCKLER],
+                             exclude=[(BUCKLER, ["Moonstone glaive (two-handed)"])]),
+    "Saurus Scar-Veteran on Cold One": S(["Cold One jaws"], [
+        C("Melee weapon", ["Celestite war-spear", "Sunstone lance (two-handed)"]), OPT_BUCKLER],
+        exclude=[(BUCKLER, ["Sunstone lance (two-handed)"])]),
+    "Saurus Sunblood": S([JAWS], [C("Melee weapon", ["Sunstone war-mace", "Celestite warblade"]), OPT_BUCKLER]),
+    "Saurus Astrolith Bearer": S(),
+    "Kroxigor Poolwarden": S(["Crushing jaws"], [C("Melee weapon", ["Ancient maul", "Moon-hammer (two-handed)"]),
+                                                 OPT_BUCKLER],
+                             exclude=[(BUCKLER, ["Moon-hammer (two-handed)"])]),
+    "Skink Chief": S([], [C("Ranged weapon", ["Sunfire javelins", "Boltspitter", "Dartpipe", BUCKLER]),
+                          C("Melee weapon", ["Sunstone mace", "Moonstone club", "Celestite spear"])],
+                     exclude=[(BUCKLER, ["Celestite spear"])]),
+    "Skink Overseer": S([], [C("Ranged weapon", ["Boltspitter", BUCKLER]),
+                             C("Melee weapon", ["Sunstone goad", "Crackwhip", "Shock-prod"])],
+                        exclude=[(BUCKLER, ["Shock-prod"])]),
+    "Skink Chief on Terradon": S(["Terradon jaws"], [
+        C("Ranged weapon", ["Starstrike javelins", "Sunleech bolas", BUCKLER]),
+        C("Melee weapon", ["Skyblade", "Celestite lance"])], exclude=[(BUCKLER, ["Celestite lance"])]),
+    "Skink Chief on Ripperdactyl": S(["Ripperdactyl beak and claws"], [
+        C("Melee weapon", ["Moonstone war-spear", "Celestite warblade"]), C("Wargear", [BUCKLER, "Blot toad"], 0, 1)],
+        exclude=[(BUCKLER, ["Moonstone war-spear"])]),
+    "Stegadon with Skink Chief": S(["Crew javelins", "Massive horns", "Meteoric war-spear (Chief)"], [
+        C("Howdah weapon", ["Skystreak bow", "Sunfire throwers"]),
+        C("Chief's ranged weapon", ["Sunfire javelins (Chief)", "Dartpipe (Chief)"])]),
+    "Sotekai Venomseer": S(["Venom gaze", "Venomous fangs"], [
+        C("Melee weapon", ["Serpent-staff (two-handed)", "Fang-blade and star-buckler = Fang-blade + Star-buckler"])]),
+    "Skink Priest": S(["Star-flare"], [
+        C("Melee weapon", ["Starstone staff (two-handed)",
+                           "Celestite dagger and star-buckler = Celestite dagger + Star-buckler"]),
+        C("Lore", ["Heavens = Sky-Fire Hex", "Beasts = Primal Vigour"])]),
+    "Skink Starseer": S(),
+    "Skink Oracle on Troglodon": S(),
+    "Temple Guard Oldblood": S(),
+    "Albino Scar-Veteran": S([JAWS], [C("Melee weapon", ["Pale celestite warblade", "Moonstone glaive (two-handed)"]),
+                                      OPT_BUCKLER],
+                             exclude=[(BUCKLER, ["Moonstone glaive (two-handed)"])]),
+    "Red Crested Skink Chief": S(),
+
+    # ------------------------------------------------------------------ Battleline
+    "Saurus Warriors": U([
+        alpha("Saurus Alpha", [JAWS], ["Celestite club", "Celestite spear", "Celestite warblade (Alpha)",
+                                       "Sunstone maul (Alpha)"]),
+        M("Saurus Warrior", (9, 19), ["Celestite club", JAWS], variants=[
+            V("Saurus Warrior with Celestite spear", ["Celestite spear", JAWS]),
+            V("Saurus Warrior with Sunstone halberd", ["Sunstone halberd", JAWS], per=10, count=2, key="special"),
+            V("Saurus Warrior with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], per=10, count=2, key="special")])],
+        unit_options=["Stardrake icon", "War-drum"], unit_gear=["Jade shields"]),
+    "Skink Cohort": U([
+        M("Skink Alpha", (1, 1), [], choices=[
+            C("Alpha ranged weapon", ["Meteoric javelins", "Dartpipe", "Sunfire javelins (Alpha)"]),
+            C("Alpha melee weapon", ["Moonstone club", "Celestite dagger (Alpha)"])]),
+        M("Skink", (9, 19), ["Meteoric javelins", "Moonstone club"], variants=[
+            V("Skink with Dartpipe", ["Dartpipe", "Moonstone club"]),
+            V("Skink with Sunflare", ["Sunflare", "Moonstone club"], per=10, count=2)])],
+        unit_options=["Signal horn"], unit_gear=["Celestite shield"]),
+    "Sotekai Coil": U([
+        alpha("Sotekai Coilmaster", ["Venom-spit", "Lesser venom gaze (Coilmaster)", "Venomous fangs"],
+              ["Serpent-spear", "Coil-glaive (Coilmaster)"], label="Coilmaster melee weapon"),
+        M("Sotekai", (4, 9), ["Venom-spit", "Serpent-spear", "Venomous fangs"], plural="Sotekai", variants=[
+            V("Sotekai with Venom-caster", ["Venom-caster", "Serpent-spear", "Venomous fangs"], per=5, count=1)])],
+        unit_options=["Serpent idol"]),
+
+    # ------------------------------------------------------------------ Infantry
+    "Kroxigor": U([M("Kroxigor", (3, 6), ["Drakebite maul", "Crushing jaws"], plural="Kroxigor", variants=[
+        V("Kroxigor with Moon-hammer", ["Moon-hammer (two-handed)", "Crushing jaws"], per=3, count=1)])]),
+    "Ancient Kroxigor": U([M("Ancient Kroxigor", (1, 2), ["Ancient moon-hammer", "Crushing jaws"],
+                             plural="Ancient Kroxigor")]),
+    "Ancient Saurus": U([
+        alpha("Ancient Saurus Alpha", [JAWS], ["Ancient celestite blade", "Sunstone great-axe (two-handed)"]),
+        M("Ancient Saurus", (4, 9), ["Ancient celestite blade", JAWS], plural="Ancient Saurus", variants=[
+            V("Ancient Saurus with Sunstone great-axe", ["Sunstone great-axe (two-handed)", JAWS])])],
+        unit_options=["Ancient icon"], unit_gear=["Jade shields"],
+        inv={"Sunstone great-axe (two-handed)": "-"}),  # the great-axe replaces the blade and jade shield
+    "Skink Assassins": U([M("Skink Assassin", (5, 10), ["Venom dart", "Venom blades"])]),
+    "Skink Starstrikers": U([
+        alpha("Starstriker Alpha", ["Moonstone club"], ["Starstrike launcher", "Sunlance longpipe",
+                                                        "Star-sighted launcher (Alpha)"]),
+        M("Starstriker", (4, 9), ["Starstrike launcher", "Moonstone club"], variants=[
+            V("Starstriker with Sunlance longpipe", ["Sunlance longpipe", "Moonstone club"]),
+            V("Starstriker with Sunburst caster", ["Sunburst caster", "Moonstone club"], per=5, count=1)])]),
+    "Sotekai Witchbane": U([M("Witchbane", (5, 10), ["Silencing venom", "Witchbane glaive", "Venomous fangs"],
+                              plural="Witchbane")]),
+    "Tortugon Warcrew": U([
+        alpha("Tortugon Warcrew with heavy weapon", ["Crafter's maul"], ["Solar lance-cannon", "Sunburst mortar"],
+              label="Heavy weapon"),
+        M("Tortugon Warcrew", (2, 2), ["Sunstone repeater", "Crafter's maul"], plural="Tortugon Warcrew")]),
+    "Tortugon Wardcrew": U([M("Tortugon Wardcrew", (3, 3), ["Sunstone repeater", "Crafter's maul"],
+                              plural="Tortugon Wardcrew")],
+                           unit_choices=[C("Ward-device", ["Aegis pylon (Aura)", "Ley anchor", "Spawning font"])],
+                           keyword={"Ley anchor": "Geomantic"}),
+
+    # ------------------------------------------------------------------ Mounted
+    "Cold One Riders": U([
+        alpha("Cold One Alpha", ["Cold One jaws"], ["Celestite blade", "Celestite war-spear",
+                                                    "Celestite warblade (Alpha)"]),
+        M("Cold One Rider", (2, 5), ["Celestite blade", "Cold One jaws"], variants=[
+            V("Cold One Rider with Celestite war-spear", ["Celestite war-spear", "Cold One jaws"])])],
+        unit_options=["Stardrake icon"], unit_gear=["Jade shields"]),
+    "Aggradon Lancers": U([M("Aggradon Alpha", (1, 1), ["Sunstone lance (Alpha)", "Aggradon jaws"]),
+                           M("Aggradon Lancer", (2, 5), ["Sunstone lance", "Aggradon jaws"])]),
+    "Terradon Riders": U([
+        alpha("Terradon Alpha", ["Skyblade (Alpha)", "Terradon jaws"], ["Starstrike javelins", "Sunleech bolas"],
+              label="Alpha ranged weapon"),
+        M("Terradon Rider", (2, 5), ["Starstrike javelins", "Terradon jaws"], variants=[
+            V("Terradon Rider with Sunleech bolas", ["Sunleech bolas", "Terradon jaws"])])]),
+    "Ripperdactyl Riders": U([M("Ripperdactyl Alpha", (1, 1), ["Moonstone war-spear", "Ripperdactyl beak and claws"]),
+                              M("Ripperdactyl Rider", (2, 5), ["Moonstone war-spear", "Ripperdactyl beak and claws"])],
+                             unit_options=["Blot toad"], unit_gear=["Celestite shields"]),
+    "Raptadon Chargers": U([M("Raptadon Alpha", (1, 1), ["Moonstone war-spear", "Raptadon fangs"]),
+                            M("Raptadon Charger", (2, 5), ["Moonstone war-spear", "Raptadon fangs"])],
+                           unit_gear=["Celestite shields"]),
+    "Raptadon Hunters": U([M("Raptadon Alpha", (1, 1), ["Hunting javelins", "Raptadon fangs"]),
+                           M("Raptadon Hunter", (2, 5), ["Hunting javelins", "Raptadon fangs"])]),
+
+    # ------------------------------------------------------------------ Beasts
+    "Salamander Hunting Pack": U([
+        M("Salamander", (1, 3), ["Searing fire-bolt (Salamander)", "Salamander jaws (Salamander)"],
+          profile="Salamander"),
+        M("Skink Handler", (2, 6), ["Goad-spear (Handler)"], profile="Skink Handler")],
+        by=["Salamander"], ratio=("Skink Handler", "Salamander", 2)),
+    "Razordon Hunting Pack": U([
+        M("Razordon", (1, 3), ["Spike volley (Razordon)", "Razordon jaws (Razordon)"], profile="Razordon"),
+        M("Skink Handler", (2, 6), ["Goad-spear (Handler)"], profile="Skink Handler")],
+        by=["Razordon"], ratio=("Skink Handler", "Razordon", 2)),
+    "Feral Cold Ones": U([M("Feral Cold One", (3, 6), ["Cold One jaws"])]),
+    "Ancient Salamander": S(),
+
+    # ------------------------------------------------------------------ Monsters
+    "Carnosaur": S(),
+    "Ancient Carnosaur": S(),
+    "Stegadon": S(),
+    "Ancient Stegadon": S(["Crew javelins", "Massive horns", "Thrashing tail"], [
+        C("Howdah weapon", ["Skystreak bow", "Sunfire throwers"])]),
+    "Engine of the Gods": S(),
+    "Bastiladon": S(["Crew javelins", "Bludgeoning tail"], [C("Relic", [
+        "Solar Engine = Solar Engine + Solar engine beam", "Ark of Sotek = Ark of Sotek + Ark of Sotek: serpent tide",
+        "Revivification Crystal"])]),
+    "Tortugon Bastiladon": S(["Sunstone repeaters (crew)", "Bludgeoning tail"], [C("Relic", [
+        "Starforge cannon", "Sunstone bastion (Aura)", "Ley-engine"])], keyword={"Ley-engine": "Geomantic"}),
+    "Troglodon": S(),
+    "Coatl": S(),
+    "Dread Saurian": S(["Gargantuan jaws", "Thrashing tail"]),
+    "Ancient Dread Saurian": S(["Rampart sunfire batteries", "Skystreak ballistae", "Ancient jaws", "Thrashing tail"]),
+    "Brontadon": S(),
+    "Colossadon": S(),
+
+    # ------------------------------------------------------------------ Vehicles
+    "Celestial Temple-Ship": S(),
+    "Lunar Temple-Ship": S(),
+    "Starborne Temple-Ship": S(),
+
+    # ------------------------------------------------------------------ Sacred Spawnings (up to 25% of the army)
+    "Albino Saurus": U([
+        M("Albino Alpha", (1, 1), ["Moonstone warblade (Alpha)", JAWS]),
+        M("Albino Saurus", (9, 9), ["Pale celestite club", JAWS], plural="Albino Saurus", variants=[
+            V("Albino Saurus with Pale celestite spear", ["Pale celestite spear", JAWS]),
+            V("Albino Saurus with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], count=2)])],
+        unit_options=["Stardrake icon"], unit_gear=["Jade shields"]),
+    "Temple Guard": U([M("Temple Guard Alpha", (1, 1), ["Temple halberd (Alpha)", JAWS]),
+                       M("Temple Guard", (4, 4), ["Temple halberd", JAWS], plural="Temple Guard")],
+                      unit_options=["Stardrake icon"]),
+    "Red Crested Skinks": U([M("Red Crested Alpha", (1, 1), ["Sotek war-maul (Alpha)"]),
+                             M("Red Crested Skink", (9, 19), ["Sotek war-maul"])]),
+    "Chameleon Skinks": U([M("Chameleon Alpha", (1, 1), ["Chameleon dartpipe", "Celestite dagger"]),
+                           M("Chameleon Skink", (4, 9), ["Chameleon dartpipe", "Celestite dagger"])]),
+    "Sunstalker Chameleon Skinks": U([M("Sunstalker Chameleon Skink", (5, 10),
+                                        ["Sunstalker precursor", "Sunstalker blades"])]),
+    "Sacred Kroxigor": U([M("Sacred Kroxigor", (3, 6), ["Orb gauntlets", "Crushing jaws"], plural="Sacred Kroxigor")]),
+    "Coatl-Kin": U([M("Coatl-Kin", (5, 10), ["Starlight breath", "Feathered fangs"], plural="Coatl-Kin")]),
+
+    # ------------------------------------------------------------------ Blessed Spawnings (detachment only)
+    "Blessed Saurus Warriors": U([
+        alpha("Blessed Alpha", [JAWS], ["Blessed celestite club", "Blessed celestite spear",
+                                        "Celestite warblade (Alpha)", "Sunstone maul (Alpha)"]),
+        M("Blessed Saurus", (9, 19), ["Blessed celestite club", JAWS], plural="Blessed Saurus", variants=[
+            V("Blessed Saurus with Blessed celestite spear", ["Blessed celestite spear", JAWS]),
+            V("Blessed Saurus with Sunstone halberd", ["Sunstone halberd", JAWS], per=10, count=2, key="special"),
+            V("Blessed Saurus with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], per=10, count=2, key="special")])],
+        unit_options=["Stardrake icon", "War-drum"], unit_gear=["Jade shields"]),
+    "Blessed Skink Cohort": U([
+        M("Blessed Alpha", (1, 1), [], choices=[
+            C("Alpha ranged weapon", ["Meteoric javelins", "Dartpipe", "Sunfire javelins (Alpha)"]),
+            C("Alpha melee weapon", ["Moonstone club", "Celestite dagger (Alpha)"])]),
+        M("Blessed Skink", (9, 19), ["Meteoric javelins", "Moonstone club"], variants=[
+            V("Blessed Skink with Dartpipe", ["Dartpipe", "Moonstone club"]),
+            V("Blessed Skink with Sunflare", ["Sunflare", "Moonstone club"], per=10, count=2)])],
+        unit_options=["Signal horn"], unit_gear=["Celestite shield"]),
+    "Blessed Kroxigor": U([M("Blessed Kroxigor", (3, 6), ["Blessed drakebite maul", "Crushing jaws"],
+                             plural="Blessed Kroxigor", variants=[
+        V("Blessed Kroxigor with Moon-hammer", ["Moon-hammer (two-handed)", "Crushing jaws"], per=3, count=1)])]),
+}
+
+# Enhancements and Upgrades whose restriction is not a plain keyword list: {name: eligibility}
+# names: datasheet names; all: keywords every eligible unit has; any: one of these keywords; none: excluded keywords.
+ENH_ELIGIBLE = {
+    "Third Generation": dict(all=["Slann"]),
+    "Throne of the Lost Gods": dict(all=["Slann"]),
+    "Plaque of Dominion": dict(all=["Slann"]),
+    "Overseer's Shock-Goad": dict(names=["Skink Overseer"]),
+    "Sun-Crowned Howdah": dict(names=["Stegadon with Skink Chief"]),
+    "Starlight Matrix": dict(names=["Celestial Temple-Ship", "Lunar Temple-Ship", "Starborne Temple-Ship"]),
+    "Sunclaw Shieldwall": dict(names=["Saurus Warriors", "Albino Saurus"]),
+    "Swarm Totem": dict(names=["Skink Cohort"]),
+    "Battle-Scarred Hide": dict(names=["Kroxigor", "Sacred Kroxigor", "Ancient Kroxigor"]),
+    "Ancient Phalanx": dict(names=["Temple Guard"]),
+    "Venom Censers": dict(names=["Sotekai Coil"]),
+    "Overcharged Sunstone": dict(names=["Tortugon Warcrew"]),
+    "Relic-Keepers": dict(names=["Bastiladon", "Tortugon Bastiladon"]),
+    "Veteran Handlers": dict(names=["Salamander Hunting Pack", "Razordon Hunting Pack"]),
+    "Pahuax Veterans": dict(names=["Chameleon Skinks"]),
+    "Alpha Predator": dict(any=["Carnosaur", "Troglodon"]),
+    "Spiked Armour Plates": dict(any=["Stegadon", "Bastiladon", "Brontadon"]),
+    "Serpent-Tooth Necklace": dict(any=["Skink", "Sotekai"]),
+    "Mark of Sotek": dict(any=["Skink", "Sotekai"]),
+}
+
+# Stat changes shown on the datasheet while an Enhancement is taken: (profile type, characteristic, change)
+ENH_STAT_EFFECTS = {
+    "Throne of the Lost Gods": [("Unit", "W", 4), ("Unit", "T", 1)],
+    "Mantle of the Deep Pools": [("Unit", "W", 2), ("Unit", "InSv", "4+")],
+    "Sunstone Diadem": [("Unit", "W", 1), ("Unit", "InSv", "4+")],
+    "Sun-Crowned Howdah": [("Unit", "W", 4)],
+    "Jaws of the Abyss": [("Melee Weapons", "A", 2, "Crushing jaws"), ("Melee Weapons", "D", "3", "Crushing jaws")],
+}

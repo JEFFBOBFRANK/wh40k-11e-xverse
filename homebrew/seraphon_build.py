@@ -1,0 +1,842 @@
+"""Build the Seraphon 11th-edition homebrew catalogue for New Recruit.
+
+Sources: homebrew/seraphon-source (datasheets.json and detachments.json extracted from "Seraphon for 40K 11e —
+Homebrew Rules" by seraphon-tools/extract.py; army_rules.md written from the same document), the unit layouts in
+seraphon_units.py and the game system. The layout follows the Covenant and Skaven catalogues.
+
+Usage:
+  python3 homebrew/seraphon_build.py --source homebrew/seraphon-source --system 'Warhammer 40,000.json' \
+      --output 'Xenos - Seraphon (Homebrew).json'
+"""
+import argparse
+import hashlib
+import json
+import re
+import sys
+from collections import OrderedDict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from datasheet_format import add_ability, core_rules, detachment_point_counter, rule_link, weapon_rules  # noqa: E402
+from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, UNITS  # noqa: E402
+from skaven_build import format_subrules  # noqa: E402
+
+REVISION = 1
+NAME = "Xenos - Seraphon (Homebrew)"
+POINTS = "51b2-306e-1021-d207"
+ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
+DP = "82ae-1066-5107-6ae0"
+CONFIGURATION = "4ac9-fd30-1e3d-b249"
+REFERENCE = "eef1-be80-500a-edfc"
+BATTLE_SIZES = [("d62d-db22-4893-4bc0", 1000), ("baf8-997f-e323-a090", 2000), ("4204-82d0-908c-a62a", 3000)]
+ARMY_RULES = ["The Great Plan", "Astromancy", "The Great Designs", "The Geomantic Web", "Reptilian Construct",
+              "Celestial Sorcery", "Spawnings", "Species Abilities"]
+DATASHEET_RULES = {"Reptilian Construct", "Celestial Sorcery"}  # linked on the datasheets that print them
+SACRED_HOST = "Sacred Host"
+BLESSED_DET = "Blessed Spawnings"
+BLESSED_MAX = 3
+PATRONS = ["Chotec (The Great Sun)", "Itzl (The Primal Stampede)", "Quetzl (The Shield of Quetzl)",
+           "Sotek (The Serpent's Coil)", "Tepok (Comet's Fall)"]
+
+
+def nid(key):
+    digest = hashlib.sha256(f"seraphon-11e:{key}".encode()).hexdigest()[:16]
+    return "-".join(digest[i:i + 4] for i in range(0, 16, 4))
+
+
+def constraint(cid, kind, value, scope="parent", field="selections", child=False, forces=False):
+    c = dict(id=cid, type=kind, value=value, scope=scope, field=field, shared=True, includeChildSelections=child)
+    if forces:
+        c["includeChildForces"] = True
+    return c
+
+
+def selected(child, scope="force", kind="atLeast", value=1, field="selections"):
+    return dict(childId=child, field=field, scope=scope, type=kind, value=value, shared=True,
+                includeChildSelections=True)
+
+
+def entry(eid, name, kind="upgrade", **extra):
+    node = dict(name=name, id=eid, type=kind, hidden=False)
+    node["import"] = True
+    node.update(extra)
+    return node
+
+
+def walk(node):
+    if isinstance(node, dict):
+        yield node
+        for value in node.values():
+            yield from walk(value)
+    elif isinstance(node, list):
+        for value in node:
+            yield from walk(value)
+
+
+def split_option(option):
+    """'A + B' -> [A, B]; 'Label = A + B' names a package by its label."""
+    if " = " in option:
+        option = option.split(" = ", 1)[1]
+    return [p.strip() for p in option.split(" + ")]
+
+
+def option_name(option):
+    if " = " in option:
+        return option.split(" = ", 1)[0].strip()
+    parts = split_option(option)
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
+def sections(text, level="## "):
+    out, name, lines = [], None, []
+    for line in text.splitlines():
+        if line.startswith(level):
+            if name is not None or any(x.strip() for x in lines):
+                out.append((name, lines))
+            name, lines = line[len(level):].strip(), []
+        else:
+            lines.append(line)
+    out.append((name, lines))
+    return out
+
+
+def psychic_name(name, level):
+    return f"{name} (Psychic Level {level})"
+
+
+def changed_stat(char, text, change):
+    if isinstance(change, str):
+        if char == "InSv":
+            current = re.match(r"^(\d)\+$", text)
+            return change if not current or int(current.group(1)) > int(change[0]) else None
+        return change
+    if char in ("BS", "WS", "Sv", "LD"):
+        m = re.match(r"^(\d)\+$", text)
+        return f"{max(2, int(m.group(1)) + change)}+" if m else None
+    if char == "M":
+        m = re.match(r'^(\d+)"$', text)
+        return f'{int(m.group(1)) + change}"' if m else None
+    if text.isdigit():
+        return str(int(text) + change)
+    m = re.match(r"^(\d*D\d)(?:\+(\d+))?$", text)
+    return f"{m.group(1)}+{int(m.group(2) or 0) + change}" if m else None
+
+
+def apply_enhancement_stats(units, enhancements):
+    ids = {e["name"].replace(" [Upgrade]", ""): e["id"] for e in enhancements}
+    for name, effects in ENH_STAT_EFFECTS.items():
+        eid = ids[name]
+        for unit in units:
+            if not any(isinstance(n, dict) and n.get("targetId") == eid for n in walk(unit)):
+                continue
+            condition = [selected(eid, scope=unit["id"])]
+            for kind, char, change, *only in effects:
+                for sub in list(walk(unit)):
+                    for profile in sub.get("profiles", []) if isinstance(sub, dict) else []:
+                        if profile.get("typeName") != kind or (only and only[0] != profile["name"]):
+                            continue
+                        for c in profile["characteristics"]:
+                            if c["name"] != char:
+                                continue
+                            new = changed_stat(char, c.get("$text", "-"), change)
+                            if new and new != c.get("$text"):
+                                profile.setdefault("modifiers", []).append(dict(
+                                    field=c["typeId"], type="set", value=new, conditions=condition))
+
+
+class Builder:
+    def __init__(self, source, system):
+        self.source = Path(source)
+        self.system = system["gameSystem"]
+        self.data = OrderedDict((d["name"], d) for d in json.loads((self.source / "datasheets.json").read_text()))
+        self.dets = json.loads((self.source / "detachments.json").read_text())
+        self.sys_types = {t["name"]: t for t in self.system["profileTypes"]}
+        self.sys_categories = {c["name"].casefold(): c for c in self.system["categoryEntries"]}
+        self.sys_rules = {r["name"].casefold(): r for r in self.system["sharedRules"]}
+        self.categories = OrderedDict()
+        self.rules = OrderedDict()
+        self.enh_count = nid("cost:enhancement-or-upgrade")
+        self.det_ids = {d["name"]: nid("detachment:" + d["name"]) for d in self.dets}
+        self.log = []
+
+    # ------------------------------------------------------------ categories, rules, profiles
+    def category(self, name, hidden=False):
+        key = name.casefold()
+        if key in self.sys_categories and not hidden:
+            c = self.sys_categories[key]
+            return c["id"], c["name"]
+        if key not in self.categories:
+            self.categories[key] = dict(name=name, id=nid("category:" + name), hidden=hidden)
+        return self.categories[key]["id"], name
+
+    def cat_link(self, owner, name, primary=False, hidden=False):
+        cid, shown = self.category(name, hidden=hidden)
+        return dict(name=shown, id=nid(owner + ":cat:" + cid), targetId=cid, primary=primary, hidden=False)
+
+    def rule(self, name, description):
+        rid = nid("rule:" + name)
+        self.rules[name] = dict(name=name, id=rid, hidden=False, description="\n\n" + description.strip())
+        return self.rules[name]
+
+    def unit_profile(self, pid, name, stats, inv=None):
+        kind = self.sys_types["Unit"]
+        values = dict(M=stats["M"], T=stats["T"], Sv=stats["SV"], W=stats["W"], LD=stats["LD"], OC=stats["OC"],
+                      InSv=inv if inv is not None else stats.get("INV") or "-")
+        return dict(id=pid, name=name, hidden=False, typeId=kind["id"], typeName="Unit",
+                    characteristics=[dict(name=c["name"], typeId=c["id"], **{"$text": values[c["name"]]})
+                                     for c in kind["characteristicTypes"]])
+
+    def weapon_profile(self, pid, weapon, ranged):
+        kind = self.sys_types["Ranged Weapons" if ranged else "Melee Weapons"]
+        keywords = ", ".join(weapon["keywords"]) or "-"
+        values = [weapon["range"], weapon["A"], weapon["BS_WS"], weapon["S"], weapon["AP"], weapon["D"], keywords]
+        return dict(id=pid, name=weapon["name"], hidden=False, typeId=kind["id"], typeName=kind["name"],
+                    characteristics=[dict(name=c["name"], typeId=c["id"], **{"$text": v})
+                                     for c, v in zip(kind["characteristicTypes"], values)])
+
+    def text_profile(self, kind_name, pid, name, text, hidden=False):
+        kind = self.sys_types[kind_name]
+        c = kind["characteristicTypes"][0]
+        return dict(id=pid, name=name, hidden=hidden, typeId=kind["id"], typeName=kind_name,
+                    characteristics=[dict(name=c["name"], typeId=c["id"], **{"$text": text.strip()})])
+
+    # ------------------------------------------------------------ wargear
+    def weapons_of(self, ds):
+        found = OrderedDict()
+        for w in ds["ranged_weapons"]:
+            found.setdefault(w["name"], [(w, True)])
+        for w in ds["melee_weapons"]:
+            found.setdefault(w["name"], [(w, False)])
+        for lore in (ds.get("lores") or {}).get("lores", []):
+            found.setdefault(lore["weapon"]["name"], [(lore["weapon"], True)])
+        return found
+
+    def resolve(self, ds, item):
+        """An item -> ('weapon', [(weapon, ranged)]), ('gear', name, text) or ('psychic', name, text)."""
+        weapons = self.weapons_of(ds)
+        if item.startswith("psychic:"):  # a lore ability named like its weapon (Fireball)
+            item = item[len("psychic:"):]
+            weapons = {}
+        if item in weapons:
+            return ("weapon", weapons[item])
+        multi = [w for name, ws in weapons.items() for w in ws if re.match(re.escape(item) + r" [–-] ", name)]
+        if multi:
+            return ("weapon", multi)
+        for g in ds["wargear"] + ds["ward_devices"]:
+            if g["name"].casefold() == item.casefold():
+                return ("gear", g["name"], g["text"])
+        for p in ds["psychic"]:
+            if p["name"] == item:
+                return ("psychic", psychic_name(p["name"], p["level"]), p["text"])
+        for lore in (ds.get("lores") or {}).get("lores", []):
+            if lore.get("ability", {}).get("name") == item:
+                a = lore["ability"]
+                return ("psychic", psychic_name(a["name"], 1), f"{a['phase']} phase. {a['text']}")
+        raise ValueError(f"{ds['name']}: cannot resolve '{item}'")
+
+    def gear_entry(self, owner, option, ds, fixed=False, cost=0):
+        """An upgrade carrying one or more weapons, wargear items or psychic abilities ('A + B' takes both)."""
+        eid = nid(owner + ":gear:" + option)
+        node = entry(eid, option_name(option), profiles=[])
+        for part in split_option(option):
+            found = self.resolve(ds, part)
+            if found[0] == "weapon":
+                for weapon, ranged in found[1]:
+                    node["profiles"].append(self.weapon_profile(nid(eid + ":" + weapon["name"]), weapon, ranged))
+            elif found[0] == "gear":
+                node["profiles"].append(self.text_profile("Abilities", nid(eid + ":ability:" + found[1]), found[1],
+                                                          found[2]))
+                m = re.search(r"bearer has an? (\d\+) invulnerable save", found[2])
+                if m:
+                    node["_inv"] = m.group(1)
+            else:
+                node["profiles"].append(self.text_profile("Psychic Abilities", nid(eid + ":psychic:" + found[1]),
+                                                          found[1], found[2]))
+        node["constraints"] = [constraint(nid(eid + ":max"), "max", 1)]
+        if fixed:
+            node["constraints"].insert(0, constraint(nid(eid + ":min"), "min", 1))
+        if cost:
+            node["costs"] = [dict(name="pts", typeId=POINTS, value=cost)]
+        return node
+
+    def choice_group(self, owner, spec, ds):
+        gid = nid(owner + ":choice:" + spec["label"])
+        options = [self.gear_entry(gid, o, ds, cost=spec["costs"].get(o, 0)) for o in spec["options"]]
+        group = dict(name=spec["label"], id=gid, hidden=False, selectionEntries=options,
+                     constraints=[constraint(nid(gid + ":min"), "min", spec["min"]),
+                                  constraint(nid(gid + ":max"), "max", spec["max"])])
+        if spec["min"]:
+            group["defaultSelectionEntryId"] = options[0]["id"]
+        return group
+
+    def lore_choice(self, ds):
+        lores = ds["lores"]
+        options = ["Starbolt"]
+        costs = {}
+        for lore in lores["lores"]:
+            opt = f"{lore['lore']} = {lore['weapon']['name']} + psychic:{lore['ability']['name']}"
+            options.append(opt)
+            costs[opt] = 10
+        return dict(label="Lore", options=options, min=1, max=1, costs=costs)
+
+    def model_entry(self, mid, name, ds, prof, fixed, choices, spec, kind="model"):
+        """One model with fixed wargear and choice groups (a character, a monster, a unit's Alpha)."""
+        node = entry(mid, name, kind, profiles=[], selectionEntries=[], selectionEntryGroups=[])
+        node["selectionEntries"] = [self.gear_entry(mid, item, ds, fixed=True) for item in fixed]
+        node["selectionEntryGroups"] = [self.choice_group(mid, c, ds) for c in choices]
+        inv = next((spec["inv"][i] for i in fixed if i in spec["inv"]), None)
+        profile = self.unit_profile(nid(mid + ":profile"), name, prof, inv=inv)
+        node["profiles"].append(profile)
+        ids = {}
+        for c, g in zip(choices, node["selectionEntryGroups"]):
+            for option, e in zip(c["options"], g["selectionEntries"]):
+                ids[option] = e["id"]
+                new_inv = spec["inv"].get(option) or e.get("_inv")
+                if new_inv:  # a Star-buckler (4+), or a weapon that replaces the jade shield
+                    insv = next(ch for ch in profile["characteristics"] if ch["name"] == "InSv")
+                    profile.setdefault("modifiers", []).append(dict(field=insv["typeId"], type="set", value=new_inv,
+                                                                    conditions=[selected(e["id"], scope=mid)]))
+        mods = []
+        for option, others in spec["exclude"]:
+            if option not in ids:
+                continue
+            shown = [option_name(o) for o in others]
+            mods.append(dict(type="add", field="error",
+                             value=f"{option_name(option)} cannot be taken with a {' or '.join(shown)}.",
+                             conditionGroups=[dict(type="and", conditions=[selected(ids[option], scope=mid)],
+                                                   conditionGroups=[dict(type="or", conditions=[
+                                                       selected(ids[o], scope=mid) for o in others])])]))
+        if mods:
+            node["modifiers"] = mods
+        for key in ("selectionEntries", "selectionEntryGroups"):
+            if not node[key]:
+                del node[key]
+        return node
+
+    def keyword_options(self, node, spec):
+        """Options that give the unit a keyword (Ley anchor, Ley-engine: GEOMANTIC)."""
+        for sub in list(walk(node)):
+            if not isinstance(sub, dict) or sub.get("type") != "upgrade":
+                continue
+            for option, kw in spec["keyword"].items():
+                if sub.get("name") == option_name(option):
+                    cat_id, _ = self.category(kw)
+                    node.setdefault("modifiers", []).append(dict(type="add", field="category", value=cat_id,
+                                                                 conditions=[selected(sub["id"], scope=node["id"])]))
+
+    # ------------------------------------------------------------ keywords and abilities
+    def keywords(self, owner, ds, primary):
+        links = [self.cat_link(owner, primary, primary=True)]
+        extra = []
+        if ds["keyword_note"]:  # "Skink Handlers only: Infantry, Skink" - the unit has its models' keywords
+            extra = [k.strip() for k in ds["keyword_note"].split(":", 1)[1].split(",")]
+        for kw in ds["keywords"] + extra:
+            if kw.casefold() != primary.casefold():
+                links.append(self.cat_link(owner, kw))
+        links.append(self.cat_link(owner, "Faction: Seraphon"))
+        seen, out = set(), []
+        for link in links:
+            if link["targetId"] not in seen:
+                seen.add(link["targetId"])
+                out.append(link)
+        return out
+
+    def add_abilities(self, node, ds, spec):
+        for item in ds["core"]:
+            try:
+                core_rules(node, self.system, item)
+            except ValueError:
+                base = re.sub(r"\s+(\d*D\d+(\+\d+)?|\d+[+\"]?)$", "", item)
+                rule = self.sys_rules.get(base.casefold())
+                if rule:
+                    rule_link(node, rule, item)
+                else:
+                    add_ability(node, self.system, item, item)
+                    self.log.append(f"{ds['name']}: core rule '{item}' has no game system rule")
+        for name in ds["army_rules"]:
+            rule_link(node, self.rules[name])
+        for a in ds["abilities"]:
+            name = re.sub(r"\(psyker level (\d)\)", r"(Psyker Level \1)", a["name"])
+            add_ability(node, self.system, name, a["text"])
+        for gear in spec.get("unit_gear", []):
+            _, name, text = self.resolve(ds, gear)
+            add_ability(node, self.system, name, text)
+        for p in ds["psychic"]:
+            if p["lore"]:  # picked with the model's lore
+                continue
+            pname = psychic_name(p["name"], p["level"])
+            if ds["psychic_note"]:
+                pname += f" ({ds['psychic_note']})"
+            node.setdefault("profiles", []).append(self.text_profile(
+                "Psychic Abilities", nid(node["id"] + ":psychic:" + p["name"]), pname, p["text"]))
+        if ds.get("lores"):
+            add_ability(node, self.system, "Lores", ds["lores"]["intro"] + " " + " ".join(
+                f"■ {lo['lore']}: {lo['weapon']['name']}, {lo['ability']['name']}." for lo in ds["lores"]["lores"]))
+        if ds["leader"]:
+            kind = ds["leader"]["kind"]
+            body = "This model can be attached to the following units:\n\n" + "\n".join(
+                "■ " + t.upper() for t in ds["leader"]["units"])
+            rule_link(node, self.sys_rules[kind.casefold()])
+            add_ability(node, self.system, kind, body)
+        if ds["transport"]:
+            kind = self.sys_types["Transport"]
+            c = kind["characteristicTypes"][0]
+            node.setdefault("profiles", []).append(dict(
+                id=nid(node["id"] + ":transport"), name=ds["name"], hidden=False, typeId=kind["id"],
+                typeName="Transport", characteristics=[dict(name=c["name"], typeId=c["id"],
+                                                            **{"$text": ds["transport"]})]))
+        notes = [f"Keywords: {', '.join(ds['keywords'])}." + (f" {ds['keyword_note']}." if ds["keyword_note"] else ""),
+                 "Faction: Seraphon."]
+        if ds["composition"]:
+            notes.insert(0, "Unit composition: " + ds["composition"])
+        if ds["spawning"]:
+            notes.insert(0, f"Spawning: {ds['spawning']}.")
+        node.setdefault("profiles", []).append(self.text_profile("Abilities", nid(node["id"] + ":keywords"),
+                                                                 "Printed Keywords and Notes", " ".join(notes),
+                                                                 hidden=True))
+
+    def link_weapon_rules(self, node):
+        weapon_rules(node, self.system)
+        close_quarters = self.sys_rules.get("close-quarters")
+        for sub in list(walk(node)):
+            if not isinstance(sub, dict):
+                continue
+            weapons = [p for p in sub.get("profiles", []) if p.get("typeName", "").endswith("Weapons")]
+            text = ", ".join(p["characteristics"][-1]["$text"] for p in weapons)
+            if close_quarters and re.search(r"(^|, )Close-Quarters(,|$)", text):
+                rule_link(sub, close_quarters)
+
+    # ------------------------------------------------------------ datasheets
+    def datasheet(self, name):
+        ds, spec = self.data[name], UNITS[name]
+        unit_id = nid("unit:" + name)
+        primary = ds["role"]
+        if spec["single"]:
+            fixed = spec["fixed"]
+            if fixed is None:
+                fixed = list(self.weapons_of(ds))
+                fixed = list(dict.fromkeys(re.sub(r" [–-] .*$", "", f) for f in fixed))
+            choices = list(spec["choices"]) + ([self.lore_choice(ds)] if spec["lores"] else [])
+            node = self.model_entry(unit_id, name, ds, ds["profiles"][0], fixed, choices, spec)
+            node["costs"] = [dict(name="pts", typeId=POINTS, value=ds["points"][0]["points"])]
+        else:
+            node = entry(unit_id, name, "unit", profiles=[], selectionEntries=[], selectionEntryGroups=[],
+                         modifiers=[])
+            self.squad(node, ds, spec)
+        self.keyword_options(node, spec)
+        node["categoryLinks"] = self.keywords(unit_id, ds, primary)
+        copies = 1 if primary == "Epic Hero" else 6 if "Battleline" in ds["keywords"] else 3
+        node.setdefault("constraints", []).append(constraint(nid(unit_id + ":copies"), "max", copies, scope="roster",
+                                                             child=True, forces=True))
+        self.add_abilities(node, ds, spec)
+        self.link_weapon_rules(node)
+        for key in ("selectionEntries", "selectionEntryGroups", "modifiers", "infoLinks", "profiles"):
+            if key in node and not node[key]:
+                del node[key]
+        return node
+
+    def squad(self, node, ds, spec):
+        unit_id = node["id"]
+        unit_cat, _ = self.category(f"Count: {ds['name']} - models", hidden=True)
+        family_cats = {}
+        for m in spec["models"]:
+            family_cats[m["name"]] = self.family(node, ds, spec, m, unit_cat)
+        # sizes and prices from the datasheet's points
+        sizes = [p["models"] for p in ds["points"]]
+        prices = [p["points"] for p in ds["points"]]
+        if sizes == [None]:  # one fixed size
+            sizes = [sum(m["count"][1] for m in spec["models"] if not spec["by"] or m["name"] in spec["by"])]
+        size_cat = unit_cat
+        if spec["by"]:
+            size_cat = family_cats[spec["by"][0]]
+        node["costs"] = [dict(name="pts", typeId=POINTS, value=prices[0])]
+        for i in range(1, len(sizes)):
+            node["modifiers"].append(dict(field=POINTS, type="increment", value=prices[i] - prices[i - 1],
+                                          conditions=[selected(size_cat, scope=unit_id, value=sizes[i])]))
+        if len(sizes) > 1:
+            what = spec["by"][0] if spec["by"] else "models"
+            legal = ", ".join(str(s) for s in sizes[:-1]) + f" or {sizes[-1]}"
+            node["modifiers"].append(dict(type="add", field="error", value=f"This unit has {legal} {what}.",
+                                          conditionGroups=[dict(type="and", conditions=[
+                                              selected(size_cat, scope=unit_id, kind="notEqualTo", value=s)
+                                              for s in sizes])]))
+        if spec["ratio"]:
+            a, b, n = spec["ratio"]
+            groups = []
+            low, high = next(m["count"] for m in spec["models"] if m["name"] == b)
+            for k in range(low, high + 1):
+                groups.append(dict(type="and", conditions=[
+                    selected(family_cats[b], scope=unit_id, kind="equalTo", value=k),
+                    selected(family_cats[a], scope=unit_id, kind="notEqualTo", value=n * k)]))
+            node["modifiers"].append(dict(type="add", field="error", value=f"This unit has {n} {a}s for each {b}.",
+                                          conditionGroups=[dict(type="or", conditionGroups=groups)]))
+        for item in spec["unit_options"]:  # one model carries it for the unit (stardrake icon)
+            gear = self.gear_entry(unit_id + ":unit-option", item, ds)
+            gear["sortIndex"] = 50
+            node["selectionEntries"].append(gear)
+        for c in spec["unit_choices"]:  # picked for the whole unit (Ward-device)
+            group = self.choice_group(unit_id, c, ds)
+            group["sortIndex"] = 50
+            node["selectionEntryGroups"].append(group)
+
+    def family(self, node, ds, spec, m, unit_cat):
+        """A model type: a single Alpha with its own picks, or counted models plus model types with other weapons."""
+        unit_id = node["id"]
+        low, high = m["count"]
+        prof = next((p for p in ds["profiles"] if p["name"] == m["profile"]), ds["profiles"][0])
+        cat_id, _ = self.category(f"Count: {ds['name']} - {m['name']}", hidden=True)
+        links = [dict(name="count", id=nid(unit_id + m["name"] + ":unit-cat"), targetId=unit_cat, primary=False,
+                      hidden=False)]
+
+        def counted(e):
+            e.setdefault("categoryLinks", []).extend([
+                dict(name="count", id=nid(e["id"] + ":cat:" + cat_id), targetId=cat_id, primary=False, hidden=False),
+                dict(name="count", id=nid(e["id"] + ":cat:" + unit_cat), targetId=unit_cat, primary=False,
+                     hidden=False)])
+            return e
+
+        if (low, high) == (1, 1):
+            mid = nid(unit_id + ":model:" + m["name"])
+            model = counted(self.model_entry(mid, m["name"], ds, prof, m["fixed"], m["choices"], spec))
+            model["constraints"] = [constraint(nid(mid + ":min"), "min", 1), constraint(nid(mid + ":max"), "max", 1)]
+            model["sortIndex"] = 0
+            node["selectionEntries"].append(model)
+            return cat_id
+        assert not m["choices"], m["name"]
+
+        def model(mid, mname, items):
+            inv = next((spec["inv"][i] for i in items if i in spec["inv"]), None)
+            gear = [self.gear_entry(mid, item, ds, fixed=True) for item in items]
+            return counted(entry(mid, mname, "model", selectionEntries=gear,
+                                 profiles=[self.unit_profile(nid(mid + ":profile"), mname, prof, inv=inv)]))
+
+        bid = nid(unit_id + ":model:" + m["name"])
+        base = model(bid, m["name"], m["fixed"])
+        mins, maxs = constraint(nid(bid + ":min"), "min", low), constraint(nid(bid + ":max"), "max", high)
+        base["constraints"] = [mins, maxs]
+        base["defaultAmount"] = low
+        variants, errors, keys = [], [], OrderedDict()
+        for v in m["variants"]:
+            vid = nid(unit_id + ":variant:" + v["name"])
+            ve = model(vid, v["name"], v["fixed"])
+            limit = 0 if v["per"] else (v["count"] if v["count"] is not None else high)
+            ve["constraints"] = [constraint(nid(vid + ":max"), "max", limit)]
+            if v["per"]:  # only what the current unit size allows is offered
+                ve["modifiers"] = [dict(field=ve["constraints"][0]["id"], type="increment", value=v["count"],
+                                        repeats=[dict(childId=unit_cat, field="selections", scope=unit_id,
+                                                      shared=True, includeChildSelections=True, value=v["per"],
+                                                      repeats=1, roundUp=False)])]
+            variants.append(ve)
+            if v["count"] is not None:
+                keys.setdefault(v["key"], dict(per=v["per"], count=v["count"], ids=[], names=[]))
+                keys[v["key"]]["ids"].append(vid)
+                keys[v["key"]]["names"].append(v["name"].split(" with ")[-1])
+            for limit_id in ((mins["id"], maxs["id"]) if low != high else (maxs["id"],)):
+                base.setdefault("modifiers", []).append(dict(field=limit_id, type="increment", value=-1, repeats=[
+                    dict(childId=vid, field="selections", scope=unit_id, shared=True, includeChildSelections=True,
+                         value=1, repeats=1, roundUp=False)]))
+        for key, lim in keys.items():
+            if len(lim["ids"]) < 2:
+                continue  # a single model type's own limit already covers it
+            kcat, _ = self.category(f"Count: {ds['name']} - {key}", hidden=True)
+            for ve in variants:
+                if ve["id"] in lim["ids"]:
+                    ve["categoryLinks"].append(dict(name="count", id=nid(ve["id"] + ":cat:" + kcat), targetId=kcat,
+                                                    primary=False, hidden=False))
+            label = " or ".join(lim["names"])
+            if lim["per"]:
+                conds = []
+                for n in range(1, 41):
+                    cap = lim["count"] * (n // lim["per"])
+                    conds.append(dict(type="and", conditions=[
+                        selected(unit_cat, scope=unit_id, kind="equalTo", value=n),
+                        selected(kcat, scope=unit_id, value=cap + 1)]))
+                errors.append(dict(type="add", field="error",
+                                   value=f"At most {lim['count']} {label} for every {lim['per']} models.",
+                                   conditionGroups=[dict(type="or", conditionGroups=conds)]))
+            else:
+                errors.append(dict(type="add", field="error", value=f"At most {lim['count']} {label}.",
+                                   conditions=[selected(kcat, scope=unit_id, value=lim["count"] + 1)]))
+        if low == high:
+            mins["value"] = 0
+        span = f"{low}-{high}" if low != high else str(high)
+        plural = m["plural"] or (m["name"] if m["name"].endswith("s") else m["name"] + "s")
+        gid = nid(unit_id + ":family:" + m["name"])
+        node["selectionEntryGroups"].append(dict(
+            name=f"{span} {plural}", id=gid, hidden=False, defaultSelectionEntryId=base["id"],
+            selectionEntries=[base] + variants,
+            constraints=[constraint(nid(gid + ":min"), "min", low), constraint(nid(gid + ":max"), "max", high)]))
+        node["modifiers"].extend(errors)
+        return cat_id
+
+    # ------------------------------------------------------------ army rules
+    def army_rules(self):
+        text = (self.source / "army_rules.md").read_text()
+        for name, lines in sections(text):
+            if name is None:
+                continue
+            self.rule(name, "\n".join(lines).strip())
+
+    # ------------------------------------------------------------ attachments
+    def associations(self, units):
+        by_name = {u["name"]: u for u in units}
+        for unit in units:
+            ds = self.data[unit["name"]]
+            if not ds["leader"]:
+                continue
+            targets = ds["leader"]["units"]
+            missing = [t for t in targets if t not in by_name]
+            assert not missing, (unit["name"], missing)
+            support = ds["leader"]["kind"] == "Support"
+            name, label = ("Supporting", "Supported by") if support else ("Leading", "Leader")
+            unit["associations"] = [dict(
+                name=name, id=nid(unit["id"] + ":Leader"), action="group", childId="unit", childName="unit",
+                includeChildSelections=True, label=label, max=1, min=0, scope="force",
+                conditionGroups=[dict(type="or", conditions=[
+                    dict(childId=by_name[t]["id"], field="selections", scope="self", type="instanceOf", value=1,
+                         shared=True, includeChildSelections=True) for t in targets])])]
+
+    # ------------------------------------------------------------ spawnings
+    def spawnings(self, units):
+        """Sacred units: at most 25% of the points limit (50% with Sacred Host). Blessed units: only with the
+        Blessed Spawnings detachment, at most three."""
+        sacred_cat, _ = self.category("Sacred")
+        host = self.det_ids[SACRED_HOST]
+        blessed_det = self.det_ids[BLESSED_DET]
+        groups = []
+        for size_id, limit in BATTLE_SIZES:
+            for with_host, share in ((False, 0.25), (True, 0.5)):
+                groups.append(dict(type="and", conditions=[
+                    selected(size_id, scope="roster"),
+                    selected(host, scope="roster", kind="atLeast" if with_host else "lessThan", value=1),
+                    dict(childId=sacred_cat, field=POINTS, scope="roster", type="greaterThan", value=int(limit * share),
+                         shared=True, includeChildSelections=True, includeChildForces=True)]))
+        message = ("Sacred units can be at most 25% of the army's points limit (250 / 500 / 750 points at Incursion / "
+                   "Strike Force / Onslaught), or 50% with the Sacred Host detachment.")
+        blessed_cat, _ = self.category("Blessed")
+        for unit in units:
+            kws = self.data[unit["name"]]["keywords"]
+            if "Sacred" in kws:
+                unit.setdefault("modifiers", []).append(dict(type="add", field="error", value=message,
+                                                             conditionGroups=[dict(type="or", conditionGroups=groups)]))
+            if "Blessed" in kws:
+                when = [selected(blessed_det, scope="roster", kind="lessThan", value=1)]
+                unit.setdefault("modifiers", []).extend([
+                    dict(type="set", field="hidden", value=True, conditions=when),
+                    dict(type="add", field="error", value="Blessed units are only available with the Blessed "
+                                                          "Spawnings detachment.", conditions=when)])
+        self.categories["blessed"]["constraints"] = [dict(
+            constraint(nid("blessed:max"), "max", BLESSED_MAX, scope="roster", child=True, forces=True),
+            message="Blessed Spawnings: up to three Blessed units.")]
+
+    # ------------------------------------------------------------ detachments
+    def eligible(self, enh, ds):
+        kws = set(ds["keywords"])
+        character = "Character" in kws
+        if "Epic Hero" in kws:
+            return False
+        if enh["upgrade"] == character:  # Enhancements go on characters, Upgrades on other units
+            return False
+        spec = ENH_ELIGIBLE.get(enh["name"])
+        if spec is None:
+            words = re.sub(r"^any ", "", enh["restriction"])
+            words = re.sub(r"\b(unit|model|models|CHARACTER|CHARACTERS)\b", "", words)
+            words = re.sub(r",?\s*excluding\s*$", "", words).strip()
+            spec = dict(all=[w.capitalize() if w != "SERAPHON" else "Seraphon" for w in words.split()])
+        if spec.get("names"):
+            return ds["name"] in spec["names"]
+        have = kws | {"Seraphon"}
+        return (all(k in have for k in spec.get("all", []))
+                and (not spec.get("any") or bool(kws & set(spec["any"]))))
+
+    def detachments(self, units):
+        did = nid("detachment-entry")
+        gid = nid("detachment-group")
+        group = dict(name="Detachment", id=gid, hidden=False, selectionEntries=[],
+                     constraints=[constraint(nid(gid + ":min"), "min", 1, field=DP, child=True),
+                                  constraint(nid(gid + ":max"), "max", 2, field=DP, child=True)], modifiers=[])
+        group["import"] = True
+        det_entry = entry(did, "Detachment", categoryLinks=[dict(name="Configuration", id=nid(did + ":cat"),
+                                                                 primary=True, targetId=CONFIGURATION)],
+                          constraints=[dict(id=nid(did + ":min"), field="selections", includeChildForces=True,
+                                            includeChildSelections=True, scope="roster", shared=True, type="min",
+                                            value=1),
+                                       dict(id=nid(did + ":max"), field="selections", includeChildForces=True,
+                                            includeChildSelections=True, scope="roster", shared=True, type="max",
+                                            value=-1)],
+                          selectionEntryGroups=[group])
+        enhancements, strat_links = [], []
+        for det in self.dets:
+            det_id = self.det_ids[det["name"]]
+            node = entry(det_id, det["name"], constraints=[constraint(nid(det_id + ":max"), "max", 1)],
+                         costs=[dict(name="Detachment Points", typeId=DP, value=det["dp"])], rules=[],
+                         categoryLinks=[])
+            tags = (["3DP Detachment"] if det["dp"] == 3 else []) + det["disposition"]
+            node["categoryLinks"] = [self.cat_link(det_id, t) for t in tags]
+            if det["tag"]:
+                node["categoryLinks"].append(self.cat_link(det_id, det["tag"], hidden=True))
+            body = []
+            for r in det["rules"]:
+                body.append(f"**{r['name']}:** {r['text']}" if r["name"] else r["text"])
+            intro = f"_{det['focus']}_\n\n" if det["focus"] else ""
+            node["rules"].append(dict(name=det["rule_name"], id=nid(det_id + ":rule"), hidden=False,
+                                      description="\n\n" + intro + "\n\n".join(body)))
+            for d in det["designs"]:
+                text = d["text"] + (f"\n\n**Empowered:** {d['empowered']}" if d["empowered"] else "")
+                node["rules"].append(dict(name=f"Design: {d['name']}", id=nid(det_id + ":design:" + d["name"]),
+                                          hidden=False, description="\n\n_Added to the Plan pool._\n\n" + text))
+            if det["name"] == BLESSED_DET:  # the Patron, picked when you muster your army
+                pid = nid(det_id + ":patron")
+                node["selectionEntryGroups"] = [dict(
+                    name="Patron", id=pid, hidden=False, selectionEntries=[
+                        entry(nid(pid + ":" + p), p, constraints=[constraint(nid(pid + ":" + p + ":max"), "max", 1)])
+                        for p in PATRONS],
+                    constraints=[constraint(nid(pid + ":min"), "min", 1), constraint(nid(pid + ":max"), "max", 1)])]
+            group["selectionEntries"].append(node)
+            for e in det["enhancements"]:
+                enhancements.append(self.enhancement(det, det_id, e, units))
+            for s in det["stratagems"]:
+                name = f"{det['name']} — {s['name']} / {s['cp']} CP"
+                fields = [("When", s["when"]), ("Target", s["target"]), ("Effect", s["effect"])]
+                body = f"*{s['type']} Stratagem*\n\n" + "\n\n".join(f"### {k}\n\n{v}" for k, v in fields)
+                rule = self.rule(name, body)
+                strat_links.append(dict(name=name, id=nid("stratagem-references:" + rule["id"]), targetId=rule["id"],
+                                        type="rule", hidden=True, modifiers=[
+                                            dict(field="hidden", value=False, type="set",
+                                                 conditions=[selected(det_id)])]))
+        return det_entry, enhancements, strat_links
+
+    def enhancement(self, det, det_id, e, units):
+        eid = nid("enhancement:" + det["name"] + ":" + e["name"])
+        name = e["name"] + (" [Upgrade]" if e["upgrade"] else "")
+        description = f"{'Upgrade: ' if e['upgrade'] else ''}{e['restriction']}.\n\n{e['text']}"
+        shared = e["upgrade"]  # 11e: up to three of the same Upgrade, sharing one Enhancement selection
+        node = entry(eid, name, costs=[dict(name="pts", typeId=POINTS, value=e["points"]),
+                                       dict(name="Enhancements", typeId=ENHANCEMENT_SLOT, value=1),
+                                       dict(name="Enhancement or Upgrade", typeId=self.enh_count, value=1)],
+                     constraints=[constraint(nid(eid + ":max"), "max", 3 if shared else 1, scope="roster",
+                                             child=True)],
+                     rules=[dict(name=e["name"], id=nid(eid + ":rule"), hidden=False, description=description)])
+        if shared:
+            node["modifiers"] = [dict(field=ENHANCEMENT_SLOT, type="set", value=0, conditionGroups=[dict(
+                type="and", localConditionGroups=[dict(
+                    field="selections", includeChildSelections=True, repeats=1, scope="roster", type="atLeast",
+                    value=1, conditions=[
+                        dict(childId="any", field="selections", scope="self", type="before", value=1, shared=True,
+                             includeChildSelections=True),
+                        dict(childId=eid, field="selections", scope="self", type="instanceOf", value=1, shared=True,
+                             includeChildSelections=True)])])])]
+        hits = 0
+        for unit in units:
+            ds = self.data[unit["name"]]
+            if not self.eligible(e, ds):
+                continue
+            groups = unit.setdefault("selectionEntryGroups", [])
+            g = next((x for x in groups if x["name"] == "Enhancements and Upgrades"), None)
+            if not g:
+                gid = nid(unit["id"] + ":enhancements")
+                g = dict(name="Enhancements and Upgrades", id=gid, hidden=False, entryLinks=[],
+                         constraints=[constraint(nid(gid + ":max"), "max", 1)])
+                groups.append(g)
+            link = dict(name=name, id=nid(g["id"] + ":" + eid), targetId=eid, type="selectionEntry", hidden=True,
+                        modifiers=[dict(field="hidden", value=False, type="set", conditions=[selected(det_id)])],
+                        constraints=[constraint(nid(g["id"] + ":" + eid + ":once"), "max", 1)])
+            link["import"] = True
+            g["entryLinks"].append(link)
+            hits += 1
+        if not hits:
+            self.log.append(f"No eligible unit for {name}")
+        node["_eligible"] = hits
+        return node
+
+
+def reference_entry(eid, name, links):
+    node = entry(eid, name, categoryLinks=[dict(name="Reference", id=nid(eid + ":cat"), targetId=REFERENCE,
+                                                primary=True, hidden=False)],
+                 constraints=[constraint(nid(eid + ":min"), "min", 1), constraint(nid(eid + ":max"), "max", 1)])
+    node["infoLinks"] = links
+    return node
+
+
+def strip_private(node):
+    for sub in walk(node):
+        if isinstance(sub, dict):
+            for key in [k for k in sub if k.startswith("_")]:
+                del sub[key]
+
+
+def build(source, system_path):
+    system = json.loads(Path(system_path).read_text())
+    b = Builder(source, system)
+    b.army_rules()
+    missing = [n for n in b.data if n not in UNITS] + [n for n in UNITS if n not in b.data]
+    assert not missing, missing
+    units = [b.datasheet(n) for n in b.data]
+    b.associations(units)
+    b.spawnings(units)
+    det_entry, enhancements, strat_links = b.detachments(units)
+    apply_enhancement_stats(units, enhancements)
+    for unit in units:  # an Attached Unit has at most one Enhancement or Upgrade
+        unit.setdefault("constraints", []).append(dict(
+            id=nid(unit["id"] + ":attached-enhancement"), childId="any", field=b.enh_count, type="max", value=1,
+            scope="root-entry", shared=True, includeChildSelections=True, includeChildForces=False,
+            traverseAssociationGroup=True, message="An attached unit can only take 1 Enhancement or Upgrade."))
+    warlord_role = next(c for c in b.system["categoryEntries"] if c["name"] == "Warlord")
+    warlord_id = nid("warlord-selection")
+    warlord = entry(warlord_id, "Warlord", categoryLinks=[dict(name="Warlord", id=nid(warlord_id + ":cat"),
+                                                               targetId=warlord_role["id"], primary=False,
+                                                               hidden=False)],
+                    constraints=[constraint(nid(warlord_id + ":max"), "max", 1, scope="roster", child=True)])
+    for unit in units:
+        if "Character" in b.data[unit["name"]]["keywords"]:
+            unit.setdefault("entryLinks", []).append(dict(name="Warlord", id=nid(unit["id"] + ":warlord"),
+                                                          targetId=warlord_id, type="selectionEntry", hidden=False,
+                                                          **{"import": True}))
+    army_ref_id = nid("army-rules-and-references")
+    army_ref = reference_entry(army_ref_id, "Army Rules and References",
+                               [dict(id=nid(army_ref_id + ":" + n), name=n, targetId=b.rules[n]["id"], type="rule",
+                                     hidden=False) for n in ARMY_RULES])
+    strat_ref = reference_entry(nid("stratagem-references"), "Stratagem References", strat_links)
+
+    cat = OrderedDict()
+    cat["name"] = NAME
+    cat["id"] = nid("catalogue")
+    cat["battleScribeVersion"] = 2.03
+    cat["gameSystemId"] = "sys-352e-adc2-7639-d610"
+    cat["xmlns"] = "http://www.battlescribe.net/schema/catalogueSchema"
+    cat["library"] = False
+    cat["type"] = "catalogue"
+    cat["revision"] = REVISION
+    cat["gameSystemRevision"] = b.system["revision"]
+    cat["authorName"] = "Xverse homebrew"
+    cat["authorContact"] = ""
+    cat["readme"] = ("Seraphon 11th-edition homebrew (Seraphon for 40K 11e — Homebrew Rules, Dec 1 2026). Points are "
+                     "the document's playtest estimates.")
+    cat["costTypes"] = [dict(name="Enhancement or Upgrade", id=b.enh_count, defaultCostLimit=-1, hidden=True)]
+    cat["categoryEntries"] = list(b.categories.values())
+    shared = [det_entry, army_ref, strat_ref, warlord] + units + enhancements
+    cat["sharedSelectionEntries"] = shared
+    cat["entryLinks"] = [dict(name=e["name"], id=nid("root:" + e["id"]), hidden=False, targetId=e["id"],
+                              type="selectionEntry", **{"import": True}) for e in [det_entry, army_ref, strat_ref] + units]
+    cat["sharedRules"] = list(b.rules.values())
+    strip_private(cat)
+    detachment_point_counter(cat)
+    format_subrules(cat)
+    for msg in b.log:
+        print("NOTE:", msg)
+    return dict(catalogue=cat), b
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", required=True)
+    parser.add_argument("--system", required=True)
+    parser.add_argument("--output", required=True)
+    args = parser.parse_args()
+    data, _ = build(args.source, args.system)
+    Path(args.output).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    print("Wrote", args.output)
+
+
+if __name__ == "__main__":
+    main()

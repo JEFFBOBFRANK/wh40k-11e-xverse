@@ -1,0 +1,53 @@
+# Seraphon 11th-edition homebrew catalogue
+
+**Xenos - Seraphon (Homebrew)**, revision 1, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+The rules document itself is not kept in this repository.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `seraphon-tools/extract.py` | Turns the document's text (`pdftotext -layout`) into the source files below |
+| `seraphon-source/datasheets.json` | 75 datasheets: statlines, weapons, psychic abilities, abilities, wargear, Leader/Support, keywords, points |
+| `seraphon-source/detachments.json` | 23 detachments: DP, Force Dispositions, rules, Designs, enhancements/upgrades, stratagems |
+| `seraphon-source/army_rules.md` | The Great Plan, Astromancy, the Great Designs, the Geomantic Web, Reptilian Construct, Celestial Sorcery, Spawnings, species abilities |
+| `seraphon_units.py` | How each datasheet's wargear options become New Recruit models and choices |
+| `seraphon_build.py` | Builds `Xenos - Seraphon (Homebrew).json` |
+| `seraphon_validate.py` | Checks the catalogue against the source (weapons, statlines, abilities, points, keywords, enhancements, stratagems) |
+
+Rebuild and check:
+
+```
+python3 homebrew/seraphon_build.py --source homebrew/seraphon-source --system 'Warhammer 40,000.json' \
+    --output 'Xenos - Seraphon (Homebrew).json'
+python3 homebrew/seraphon_validate.py            # --verbose lists every enhancement's eligible units
+```
+
+## How the document's rules are shown in New Recruit
+
+- **Unit sizes** are the sizes the document prices (Saurus Warriors 10 or 20, Kroxigor 3 or 6); other sizes show an
+  error. Alphas are picked like characters; special weapons are model types with their "for every N models" limits.
+- **Hunting Packs** are 1 or 3 beasts, with an error unless there are 2 Skink Handlers for each.
+- **Psychic abilities** are in the Psychic Abilities box as "Name (Psychic Level N)"; psyker levels are abilities
+  ("Psyker Level N"). The Slann Mage-Priest's lore (+10 pts) replaces its Starbolt with the lore's weapon and adds the
+  lore's ability; the Skink Priest picks Heavens or Beasts.
+- **Star-buckler** sets the model's invulnerable save to 4+ when taken; a Sunstone great-axe removes the Ancient
+  Saurus model's jade-shield save. Ley anchor and Ley-engine give the unit GEOMANTIC.
+- **Sacred Spawnings** are their own datasheets (SACRED keyword). Sacred units over 25% of the points limit
+  (250 / 500 / 750) show an error on each Sacred unit; Sacred Host raises it to 50%.
+- **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
+  the Patron; more than three Blessed units is an error.
+- **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
+  References while the detachment is taken). CITY detachments carry a hidden CITY tag; the document sets no limit on
+  how many can be taken, so none is enforced.
+- **Enhancements** go on non-Epic-Hero characters with the printed keywords; **Upgrades** go on non-character units.
+  Stat-changing ones (Throne of the Lost Gods, Mantle of the Deep Pools, Sunstone Diadem, Sun-Crowned Howdah, Jaws of
+  the Abyss) show the changed value on the datasheet.
+
+## Notes on the document
+
+- Coalesced Host and Starborne Host have 5 Enhancements/Upgrades each; the design notes say 3–4 for 2 and 3 DP
+  detachments. Both are built as printed.
+- Comet of Casandora (Lord Kroak) and Comet of Cassandora (Lord Mazdamundi, Hexoatl) are spelled differently; both are
+  kept as printed.
+- All points are the document's playtest estimates ("Estimated N points").
