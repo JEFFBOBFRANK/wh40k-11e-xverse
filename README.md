@@ -14,6 +14,8 @@ Detachment profiles show their rules. Force Disposition is selected in Configura
 
 If this fork is already installed, update it to **Latest Commit (Head)** and update the list's data. Catalogue and system revisions have been increased for these fixes. Existing official Agents lists may need rebuilding because the native roster has changed.
 
+**Only the homebrew armies are offered.** The 34 official army catalogues are marked as libraries, so a new list offers only Emperor's Children, Skaven, Agents of the Imperium, Covenant and Seraphon. Their files are still in the repository and still load, so catalogues that import them keep working. Each catalogue changes only on its `library` and `revision` lines. To offer the official armies again, run `python3 homebrew/hide_official.py --undo` (run it without `--undo` to hide them again).
+
 ## Agents build status
 
 58 native datasheets; 23 household retainers; 17 detachments; 46 Enhancements/Upgrades. Parent datasheets are included for Requisitions.
