@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 6, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 7, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -49,6 +49,14 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   Blessed breed counts the units already in its datasheet slot (a Temple Guard after two Ancient Saurus is a 3rd copy).
 - **Ordered Cohort** (revision 4): Saurus Warriors and Blessed Saurus Warriors get +1 Attack on clubs and spears while
   the unit has 5 or more models (was 10).
+- **Design Pool** (revision 7): a reference entry with the Designs the army can draw: the ten Great Designs, plus each
+  taken detachment's Designs (a detachment's Designs show only while it is taken).
+- **Optional wargear** (revision 7): stardrake icons, war-drums, signal horns, serpent idols, ancient icons and blot toads
+  are ticked on the unit, then the model that carries them is picked, as the Skaven optional wargear. Where the rules
+  name the model type ("1 Saurus Warrior can be equipped with..."), only that type can carry it; "1 model" lets any
+  model carry it.
+- **Jaws** (revision 7): Powerful jaws on Saurus Warriors, Albino Saurus and Blessed Saurus Warriors, and Terradon jaws
+  on Terradon Riders, are S5 (were S4), as on every other jaws profile.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

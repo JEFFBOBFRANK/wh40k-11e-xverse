@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 6,
+    "revision": 7,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -3294,6 +3294,739 @@
             "targetId": "3c33-3d05-88e1-51ff",
             "type": "rule",
             "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Design Pool",
+        "id": "7bf4-dadc-f3b0-fd9f",
+        "type": "upgrade",
+        "hidden": false,
+        "import": true,
+        "categoryLinks": [
+          {
+            "name": "Reference",
+            "id": "a4b1-b866-2a19-f6a3",
+            "targetId": "eef1-be80-500a-edfc",
+            "primary": true,
+            "hidden": false
+          }
+        ],
+        "constraints": [
+          {
+            "id": "46d1-17cd-624c-a7dc",
+            "type": "min",
+            "value": 1,
+            "scope": "parent",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": false
+          },
+          {
+            "id": "1bd4-1f46-881b-4c50",
+            "type": "max",
+            "value": 1,
+            "scope": "parent",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": false
+          }
+        ],
+        "infoLinks": [
+          {
+            "id": "82b0-2b12-47ab-516e",
+            "name": "1. The Great Sun (Chotec)",
+            "targetId": "8ecb-a5e7-0535-10ce",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "6f55-14ca-d83c-e8fb",
+            "name": "2. The Primal Stampede (Itzl)",
+            "targetId": "5aad-1b6b-3ccb-7660",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "4aba-97a4-8184-033e",
+            "name": "3. The Shield of Quetzl",
+            "targetId": "0e2c-542d-3973-9d7e",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "4b1e-01a3-5750-a632",
+            "name": "4. Wrath of the Ancients",
+            "targetId": "e1a4-dcfb-3e3c-e207",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "7c01-a63c-41f1-e5da",
+            "name": "5. The Serpent's Coil (Sotek)",
+            "targetId": "6f94-8531-08f0-7f44",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "16ef-e471-b3d4-35a2",
+            "name": "6. The Great Spawning",
+            "targetId": "ba7a-fd2b-f69b-3f6e",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "0977-f915-dd11-8904",
+            "name": "7. Comet's Fall (Tepok)",
+            "targetId": "3ecf-5a84-16db-2049",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "3258-59b2-0e0c-75ea",
+            "name": "8. The Great Eclipse",
+            "targetId": "c8b7-8e3d-0610-ffb3",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "dd2e-f50f-a724-47f0",
+            "name": "9. The Old Ones Speak",
+            "targetId": "a918-e540-1907-e969",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "f430-cd76-9d52-f5b0",
+            "name": "10. Paths of the Old Ones",
+            "targetId": "4417-15f6-80ae-45b7",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "03fa-a62c-e0b7-b0c7",
+            "name": "The Coalescence (Coalesced Host)",
+            "targetId": "c0ab-80d8-7102-1562",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "e207-e0f7-f76b-ccf8",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "53a5-4615-e05e-d15a",
+            "name": "Primeval Fury (Coalesced Host)",
+            "targetId": "5f3c-7ed0-1f44-5110",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "e207-e0f7-f76b-ccf8",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "4df6-481d-a902-2ac0",
+            "name": "The Gates of Azyr (Starborne Host)",
+            "targetId": "7fc3-cf7f-9d30-51f7",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "e5d4-db01-4b4b-6755",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "e86f-903d-0c24-7cfc",
+            "name": "Starfall Conjuration (Starborne Host)",
+            "targetId": "9a01-0805-8cb9-18a7",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "e5d4-db01-4b4b-6755",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dc09-7163-f524-5f8a",
+            "name": "The Sunclaw Rises (Sunclaw Temple-Host)",
+            "targetId": "d776-bea5-8fd9-2fa2",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "2618-b9cd-3ea3-9589",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dd9d-9cd5-326d-575a",
+            "name": "The Moonless Night (Shadowstrike Temple-Host)",
+            "targetId": "5a00-0427-c63e-a16d",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "f9e4-c351-48e7-db01",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "81a5-33a9-36cd-8ab6",
+            "name": "The Great Flood (Warspawned Host)",
+            "targetId": "81e4-ce15-8bbf-486f",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "3dd3-e833-55ea-2e00",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "abcc-9302-7050-3071",
+            "name": "The Starmasters Awaken (Eternal Starhost)",
+            "targetId": "e779-be2a-1500-cbcb",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "14b3-4803-fa7c-bea9",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "4b15-43db-8982-278e",
+            "name": "The Serpent Constellation (Coil of Sotek)",
+            "targetId": "6666-7c81-81a9-aca1",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "8884-98b4-1638-42b3",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "b54f-6a69-236a-3582",
+            "name": "The Forge-Star Burns (Shellwright Conclave)",
+            "targetId": "3c49-5471-30bd-f59d",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "07a4-73b5-ef56-7a62",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "9316-ce66-0997-c3f7",
+            "name": "The Hunting Moon (Firelance Starhost)",
+            "targetId": "9091-892f-92b8-4f07",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "b126-77fb-7fb5-c721",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "02c9-a879-aaee-5cba",
+            "name": "The Labouring Moon (Spawn-Kin Cohort)",
+            "targetId": "99e6-4ae3-aaef-0988",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "7f1a-19c5-3617-af1d",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "4bf9-3c0e-8b07-d996",
+            "name": "The Sacred Spawning (Sacred Host)",
+            "targetId": "a82d-130c-5d10-1f35",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "38cc-cd94-a48b-8e77",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "9a1d-e8ea-eeec-b4e2",
+            "name": "The Blood Moon (Primeval Hunt)",
+            "targetId": "2bd5-5da3-98c5-0848",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "e405-5574-8287-6152",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "b75d-8552-ae0c-f1bd",
+            "name": "Shelter of the Herd (Living Fortresses)",
+            "targetId": "40d9-6c6b-bfcf-d9f4",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "4be6-f623-4b7d-fafb",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "0997-6eb3-34dd-bdbf",
+            "name": "Age of the Titans (Ancient Behemoths)",
+            "targetId": "b26f-f485-9412-fea3",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "669f-e4c2-eedd-15e0",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "4c18-6a67-258e-95a4",
+            "name": "The Grand Convergence (The Great Plan)",
+            "targetId": "cd81-d90a-6040-a191",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "d523-7283-9631-4b76",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "5ad2-9ee8-1509-4acf",
+            "name": "The Patron Descends (Blessed Spawnings)",
+            "targetId": "3e31-34ba-d350-0c7f",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "88ab-cf37-715c-d1d9",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "34bc-fd7d-b278-119e",
+            "name": "The First City Stands (Itza)",
+            "targetId": "d457-22c5-c124-324c",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "655d-db5f-f6e5-70cf",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "e1f0-a987-6388-eab9",
+            "name": "The Ancient Hunt (Last Defenders)",
+            "targetId": "63ce-1b3c-00f3-33ec",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "6841-ebd3-cb32-eedb",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "da27-c995-da23-97fc",
+            "name": "Hexoatl's Zenith (Hexoatl)",
+            "targetId": "5ee9-d487-2838-ced2",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "31ca-88d8-8139-460f",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "40fb-1cf5-7cd6-f5ff",
+            "name": "Sotek's Hunger (Cult of Sotek)",
+            "targetId": "b1cd-88d6-0c80-c69c",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "b715-e7b1-b627-53e4",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2b58-b6ab-7481-fe3b",
+            "name": "Clear Skies (Tlaqua)",
+            "targetId": "8c7a-9a10-e001-5259",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "2823-8534-1a23-6517",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "219e-6747-4ffb-3d86",
+            "name": "Shadowed Stars (Ghosts of Pahuax)",
+            "targetId": "8b21-46a5-11d1-2307",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "1264-84ab-b1e8-277c",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "e60a-8b84-a7dc-6720",
+            "name": "The Wanderers Return (Defenders of the Great Plan)",
+            "targetId": "7164-86d6-24cb-38e0",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "ee85-2ae7-e9dd-288c",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -28169,7 +28902,7 @@
                       {
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "AP",
@@ -28586,6 +29319,62 @@
                 "includeChildSelections": false
               }
             ],
+            "associations": [
+              {
+                "name": "Stardrake icon",
+                "id": "ac88-ffb0-8a3e-4d4e",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "3a5d-0ea7-1279-c3cb",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "8a2d-e015-0fd2-0750",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "4dfb-88dd-31ff-71e6",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "7727-0449-4fa9-aaab",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "9cd6-fc4b-e1d1-b9d4",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "sortIndex": 50
           },
           {
@@ -28619,6 +29408,62 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "associations": [
+              {
+                "name": "War-drum",
+                "id": "3498-c1dd-e0d8-1c0c",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "3a5d-0ea7-1279-c3cb",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "8a2d-e015-0fd2-0750",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "4dfb-88dd-31ff-71e6",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "7727-0449-4fa9-aaab",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "9cd6-fc4b-e1d1-b9d4",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "sortIndex": 50
@@ -28743,7 +29588,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -29103,7 +29948,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -29340,7 +30185,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -29603,7 +30448,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -31606,6 +32451,53 @@
                 "includeChildSelections": false
               }
             ],
+            "associations": [
+              {
+                "name": "Signal horn",
+                "id": "3783-51cc-4be8-febc",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "f389-c965-e4c3-4854",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "4829-4f9c-065d-2ce6",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "9031-d065-f4e2-4563",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "d02f-3817-7d17-db7d",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "sortIndex": 50
           }
         ],
@@ -33389,6 +34281,44 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "associations": [
+              {
+                "name": "Serpent idol",
+                "id": "a8b6-0ea2-545a-0b08",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "f180-4add-7990-5c5b",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "7f91-1d43-7896-821e",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "871d-0eff-dfc4-6735",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "sortIndex": 50
@@ -36341,6 +37271,53 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "associations": [
+              {
+                "name": "Ancient icon",
+                "id": "4a70-eff4-4487-b54b",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "2bb4-2e43-9897-dd08",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "d311-eda1-d017-3823",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "05f0-0436-ba8a-93f1",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "0160-06c3-3096-e187",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "sortIndex": 50
@@ -41697,6 +42674,53 @@
                 "includeChildSelections": false
               }
             ],
+            "associations": [
+              {
+                "name": "Stardrake icon",
+                "id": "2713-09c8-c21a-fe81",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "0f3b-0e85-275f-610f",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "b877-b464-9713-b3aa",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "e749-4c34-5cb3-a02c",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "7164-8fd5-c5ac-c6d1",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "sortIndex": 50
           }
         ],
@@ -43384,7 +44408,7 @@
                       {
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "AP",
@@ -43785,7 +44809,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -44084,7 +45108,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -44750,6 +45774,44 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "associations": [
+              {
+                "name": "Blot toad",
+                "id": "b22f-4514-408e-ec67",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "4a50-7f70-3491-a7d1",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "2a04-7f71-a4be-40f5",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "c643-4506-1c7b-8f7a",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "sortIndex": 50
@@ -62010,7 +63072,7 @@
                       {
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "AP",
@@ -62130,6 +63192,53 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "associations": [
+              {
+                "name": "Stardrake icon",
+                "id": "fc20-1a9d-4a8a-ce28",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "e4a6-47f6-df9e-7dfe",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "b3b5-707b-eb7b-e1d2",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "cf03-59f7-0168-7bb0",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "d017-3562-609e-9d74",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "sortIndex": 50
@@ -62254,7 +63363,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -62546,7 +63655,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -62783,7 +63892,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -66421,6 +67530,44 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "associations": [
+              {
+                "name": "Stardrake icon",
+                "id": "e446-227e-f593-49db",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "271e-9a69-93a4-484e",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "67bc-76a5-c283-8297",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "d4d3-90e7-0e75-8224",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "sortIndex": 50
@@ -99407,7 +100554,7 @@
                       {
                         "name": "S",
                         "typeId": "ab33-d393-96ce-ccba",
-                        "$text": "4"
+                        "$text": "5"
                       },
                       {
                         "name": "AP",
@@ -99824,6 +100971,62 @@
                 "includeChildSelections": false
               }
             ],
+            "associations": [
+              {
+                "name": "Stardrake icon",
+                "id": "7168-2833-e9ad-ba3f",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "a436-d7ba-477c-e51c",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "6f1c-a95c-4d7c-b150",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "5cbb-357e-aea6-a7f7",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "4142-2d43-435f-f25e",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "d1cd-e570-74e3-72c2",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "sortIndex": 50
           },
           {
@@ -99857,6 +101060,62 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "associations": [
+              {
+                "name": "War-drum",
+                "id": "d8f8-0367-3066-7e8d",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "a436-d7ba-477c-e51c",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "6f1c-a95c-4d7c-b150",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "5cbb-357e-aea6-a7f7",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "4142-2d43-435f-f25e",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "d1cd-e570-74e3-72c2",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "sortIndex": 50
@@ -99981,7 +101240,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -100341,7 +101600,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -100578,7 +101837,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -100841,7 +102100,7 @@
                           {
                             "name": "S",
                             "typeId": "ab33-d393-96ce-ccba",
-                            "$text": "4"
+                            "$text": "5"
                           },
                           {
                             "name": "AP",
@@ -102759,6 +104018,53 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "associations": [
+              {
+                "name": "Signal horn",
+                "id": "1d7f-4df2-c513-e430",
+                "childId": "model",
+                "includeChildSelections": true,
+                "min": 1,
+                "max": 1,
+                "scope": "a855-43f4-c29f-3b57",
+                "defaultSelectionEntryId": "none",
+                "label": "Carried by",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "720c-fe9a-1dc2-88a4",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "ecb4-04be-0d34-fd75",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "2fdd-9fc3-fc25-9dac",
+                        "field": "selections",
+                        "scope": "self",
+                        "type": "instanceOf",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "sortIndex": 50
@@ -108272,6 +109578,14 @@
         "import": true
       },
       {
+        "name": "Design Pool",
+        "id": "095b-89bd-b75c-96ab",
+        "hidden": false,
+        "targetId": "7bf4-dadc-f3b0-fd9f",
+        "type": "selectionEntry",
+        "import": true
+      },
+      {
         "name": "Stratagem References",
         "id": "5f3c-ed89-502c-2883",
         "hidden": false,
@@ -109522,6 +110836,216 @@
         "id": "9f39-9be5-d99b-0573",
         "hidden": false,
         "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>The end of your opponent's turn.\n\n**Target**<br>One unit from your army that is being led by a KROXIGOR CHARACTER and isn't within Engagement Range of any enemy units.\n\n**Effect**<br>Your unit can make a Normal move of up to 6\"."
+      },
+      {
+        "name": "1. The Great Sun (Chotec)",
+        "id": "8ecb-a5e7-0535-10ce",
+        "hidden": false,
+        "description": "\n\nRanged weapons equipped by friendly SERAPHON models have [IGNORES COVER].\n\n**Empowered:**<br>They also have [LETHAL HITS]."
+      },
+      {
+        "name": "2. The Primal Stampede (Itzl)",
+        "id": "5aad-1b6b-3ccb-7660",
+        "hidden": false,
+        "description": "\n\nFriendly SERAPHON units can charge in a turn they Advanced.\n\n**Empowered:**  \n+1 to charge rolls. When an Attuned PRIMEVAL unit ends a Charge move, roll 6 D6 against one enemy unit in Engagement Range, and each 4+ deals 1 mortal wound."
+      },
+      {
+        "name": "3. The Shield of Quetzl",
+        "id": "0e2c-542d-3973-9d7e",
+        "hidden": false,
+        "description": "\n\nFriendly SERAPHON units have Feel No Pain 6+.\n\n**Empowered:**<br>Feel No Pain 5+ and the Benefit of Cover."
+      },
+      {
+        "name": "4. Wrath of the Ancients",
+        "id": "e1a4-dcfb-3e3c-e207",
+        "hidden": false,
+        "description": "\n\nFriendly SERAPHON PRIMEVAL models ignore their Damaged abilities.\n\n**Empowered:**<br>They also get +2 Attacks and subtract 1 from the Damage of attacks against them."
+      },
+      {
+        "name": "5. The Serpent's Coil (Sotek)",
+        "id": "6f94-8531-08f0-7f44",
+        "hidden": false,
+        "description": "\n\nAdd 2\" to the Move of friendly SERAPHON units.\n\n**Empowered:**<br>When an Attuned unit ends a move on an objective you control, that objective becomes Objective Secured."
+      },
+      {
+        "name": "6. The Great Spawning",
+        "id": "ba7a-fd2b-f69b-3f6e",
+        "hidden": false,
+        "description": "\n\nIn your Command phase, each friendly SERAPHON unit heals D3.\n\n**Empowered:**<br>Each Attuned unit can choose not to heal, and instead return up to 3 destroyed non-CHARACTER models with no more than 3 Wounds each."
+      },
+      {
+        "name": "7. Comet's Fall (Tepok)",
+        "id": "3ecf-5a84-16db-2049",
+        "hidden": false,
+        "description": "\n\nAt the start of the round, mark a point. At the end of the round, roll a D6 for each enemy unit within 6\" of it. On a 2+, it suffers D3 mortal wounds, or D6 if it's a MONSTER or VEHICLE, to a maximum of 6 mortal wounds in total.\n\n**Empowered:**<br>Ranged weapons equipped by Attuned models have [INDIRECT FIRE]."
+      },
+      {
+        "name": "8. The Great Eclipse",
+        "id": "c8b7-8e3d-0610-ffb3",
+        "hidden": false,
+        "description": "\n\nRanged attacks can only target units within 12\". This applies to both armies.\n\n**Empowered:**<br>Attuned units can target units up to 18\" away."
+      },
+      {
+        "name": "9. The Old Ones Speak",
+        "id": "a918-e540-1907-e969",
+        "hidden": false,
+        "description": "\n\nBoth players look at every Unrevealed Design on the Path. They become Foreseen to both players. Then you can put them back on the Path in any order.\n\n**Empowered:**<br>Readings by Attuned Astromancers succeed automatically this round."
+      },
+      {
+        "name": "10. Paths of the Old Ones",
+        "id": "4417-15f6-80ae-45b7",
+        "hidden": false,
+        "description": "\n\nIn your Movement phase, Web-Walk can be used up to three times, on a different unit each time. Units don't need to be Attuned to use it.\n\n**Empowered:**<br>A unit that was Attuned when it Web-Walked can still make a charge this turn."
+      },
+      {
+        "name": "The Coalescence (Coalesced Host)",
+        "id": "c0ab-80d8-7102-1562",
+        "hidden": false,
+        "description": "\n\n_Added by Coalesced Host._\n\nSERAPHON INFANTRY units from your army have Feel No Pain 6+ against mortal wounds.\n\n**Empowered:**<br>Add 1 to the Objective Control characteristic of models in Attuned units."
+      },
+      {
+        "name": "Primeval Fury (Coalesced Host)",
+        "id": "5f3c-7ed0-1f44-5110",
+        "hidden": false,
+        "description": "\n\n_Added by Coalesced Host._\n\nAdd 2\" to the Move characteristic of PRIMEVAL units from your army.\n\n**Empowered:**<br>Each time a model in an Attuned PRIMEVAL unit makes a melee attack, add 1 to the Wound roll."
+      },
+      {
+        "name": "The Gates of Azyr (Starborne Host)",
+        "id": "7fc3-cf7f-9d30-51f7",
+        "hidden": false,
+        "description": "\n\n_Added by Starborne Host._\n\nUnits from your army that arrive using Deep Strike this battle round can be set up more than 6\" away from all enemy units instead of more than 8\".\n\n**Empowered:**<br>Add 1 to charge rolls made for those units this turn."
+      },
+      {
+        "name": "Starfall Conjuration (Starborne Host)",
+        "id": "9a01-0805-8cb9-18a7",
+        "hidden": false,
+        "description": "\n\n_Added by Starborne Host._\n\nAt the start of the battle round, return 1 destroyed model to each friendly SERAPHON INFANTRY unit within 12\" of a friendly Temple-Ship.\n\n**Empowered:**<br>Return up to D3 destroyed models instead."
+      },
+      {
+        "name": "The Sunclaw Rises (Sunclaw Temple-Host)",
+        "id": "d776-bea5-8fd9-2fa2",
+        "hidden": false,
+        "description": "\n\n_Added by Sunclaw Temple-Host._\n\nSAURUS units from your army add 1 to the Strength of their melee weapons.\n\n**Empowered:**<br>Those weapons also have [LETHAL HITS]."
+      },
+      {
+        "name": "The Moonless Night (Shadowstrike Temple-Host)",
+        "id": "5a00-0427-c63e-a16d",
+        "hidden": false,
+        "description": "\n\n_Added by Shadowstrike Temple-Host._\n\nSKINK units from your army have the Stealth ability.\n\n**Empowered:**<br>Attuned SKINK units can be Hidden even if they aren't inside a terrain area."
+      },
+      {
+        "name": "The Great Flood (Warspawned Host)",
+        "id": "81e4-ce15-8bbf-486f",
+        "hidden": false,
+        "description": "\n\n_Added by Warspawned Host._\n\nAdd 2\" to the Move characteristic of KROXIGOR units from your army.\n\n**Empowered:**<br>When an Attuned KROXIGOR unit ends a Charge move, each enemy unit within its Engagement Range must make a battle-shock roll."
+      },
+      {
+        "name": "The Starmasters Awaken (Eternal Starhost)",
+        "id": "e779-be2a-1500-cbcb",
+        "hidden": false,
+        "description": "\n\n_Added by Eternal Starhost._\n\nSLANN models from your army have a 3+ invulnerable save.\n\n**Empowered:**<br>Attuned units within 6\" of a friendly SLANN model have a 5+ invulnerable save."
+      },
+      {
+        "name": "The Serpent Constellation (Coil of Sotek)",
+        "id": "6666-7c81-81a9-aca1",
+        "hidden": false,
+        "description": "\n\n_Added by Coil of Sotek._\n\nSubtract 1 from psychic rolls made for enemy PSYKER units.\n\n**Empowered:**<br>Attuned SOTEKAI units have Feel No Pain 5+."
+      },
+      {
+        "name": "The Forge-Star Burns (Shellwright Conclave)",
+        "id": "3c49-5471-30bd-f59d",
+        "hidden": false,
+        "description": "\n\n_Added by Shellwright Conclave._\n\nAdd 6\" to the range of ranged weapons equipped by SERAPHON MONSTER and VEHICLE models from your army.\n\n**Empowered:**<br>Those weapons also have [LETHAL HITS]."
+      },
+      {
+        "name": "The Hunting Moon (Firelance Starhost)",
+        "id": "9091-892f-92b8-4f07",
+        "hidden": false,
+        "description": "\n\n_Added by Firelance Starhost._\n\nEach time a model in a MOUNTED or BEAST unit from your army makes an attack that targets a unit that is Below Half-strength, add 1 to the Hit roll.\n\n**Empowered:**<br>You can re-roll charge rolls made for those units."
+      },
+      {
+        "name": "The Labouring Moon (Spawn-Kin Cohort)",
+        "id": "99e6-4ae3-aaef-0988",
+        "hidden": false,
+        "description": "\n\n_Added by Spawn-Kin Cohort._\n\nAdd 2\" to the Move characteristic of KROXIGOR units from your army that have one or more SKINK models embarked within them.\n\n**Empowered:**<br>Each time an embarked SKINK model makes a ranged attack using Firing Deck, add 1 to the Hit roll."
+      },
+      {
+        "name": "The Sacred Spawning (Sacred Host)",
+        "id": "a82d-130c-5d10-1f35",
+        "hidden": false,
+        "description": "\n\n_Added by Sacred Host._\n\nSACRED units from your army have Feel No Pain 6+.\n\n**Empowered:**<br>Each time a model in an Attuned SACRED unit makes a melee attack, add 1 to the Wound roll."
+      },
+      {
+        "name": "The Blood Moon (Primeval Hunt)",
+        "id": "2bd5-5da3-98c5-0848",
+        "hidden": false,
+        "description": "\n\n_Added by Primeval Hunt._\n\nEach time a model in a PRIMEVAL unit from your army makes a melee attack that targets a unit that is Below Half-strength, add 1 to the Hit roll.\n\n**Empowered:**<br>Each time an Attuned CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army destroys an enemy unit, it heals D3."
+      },
+      {
+        "name": "Shelter of the Herd (Living Fortresses)",
+        "id": "40d9-6c6b-bfcf-d9f4",
+        "hidden": false,
+        "description": "\n\n_Added by Living Fortresses._\n\nWhile a SERAPHON INFANTRY unit from your army is within 6\" of a friendly STEGADON, BASTILADON or BRONTADON unit, add 1 to the Objective Control characteristic of models in it.\n\n**Empowered:**<br>Those models also have Feel No Pain 6+."
+      },
+      {
+        "name": "Age of the Titans (Ancient Behemoths)",
+        "id": "b26f-f485-9412-fea3",
+        "hidden": false,
+        "description": "\n\n_Added by Ancient Behemoths._\n\nAdd 2\" to the Move characteristic of ANCIENT MONSTER units from your army.\n\n**Empowered:**<br>Each time an Attuned TITANIC model from your army makes a melee attack, add 1 to the Wound roll."
+      },
+      {
+        "name": "The Grand Convergence (The Great Plan)",
+        "id": "cd81-d90a-6040-a191",
+        "hidden": false,
+        "description": "\n\n_Added by The Great Plan._\n\nEvery Design revealed in an earlier battle round applies its base effect this battle round.\n\n**Empowered:**<br>Attuned units also use those Designs' Empowered effects."
+      },
+      {
+        "name": "The Patron Descends (Blessed Spawnings)",
+        "id": "3e31-34ba-d350-0c7f",
+        "hidden": false,
+        "description": "\n\n_Added by Blessed Spawnings._\n\nThe Patron Design's base effect applies to your whole army this battle round.\n\n**Empowered:**<br>Attuned units also use its Empowered effect."
+      },
+      {
+        "name": "The First City Stands (Itza)",
+        "id": "d457-22c5-c124-324c",
+        "hidden": false,
+        "description": "\n\n_Added by Itza._\n\nSAURUS CHARACTER models from your army add 1 to the Strength characteristic of their melee weapons.\n\n**Empowered:**<br>Add 1 to the Damage characteristic of those weapons as well."
+      },
+      {
+        "name": "The Ancient Hunt (Last Defenders)",
+        "id": "63ce-1b3c-00f3-33ec",
+        "hidden": false,
+        "description": "\n\n_Added by Last Defenders._\n\nAt the start of each battle round, each MONSTER CHARACTER model from your army heals 1 wound.\n\n**Empowered:**<br>Add 1 to the Attacks characteristic of their melee weapons."
+      },
+      {
+        "name": "Hexoatl's Zenith (Hexoatl)",
+        "id": "5ee9-d487-2838-ced2",
+        "hidden": false,
+        "description": "\n\n_Added by Hexoatl._\n\nAdd 1 to the Damage characteristic of PSYCHIC weapons equipped by SERAPHON models from your army.\n\n**Empowered:**<br>Those weapons also have [LETHAL HITS]."
+      },
+      {
+        "name": "Sotek's Hunger (Cult of Sotek)",
+        "id": "b1cd-88d6-0c80-c69c",
+        "hidden": false,
+        "description": "\n\n_Added by Cult of Sotek._\n\nRED CRESTED units from your army add 1 to the Strength characteristic of their melee weapons.\n\n**Empowered:**<br>Add 1 to the Attacks characteristic of those weapons as well."
+      },
+      {
+        "name": "Clear Skies (Tlaqua)",
+        "id": "8c7a-9a10-e001-5259",
+        "hidden": false,
+        "description": "\n\n_Added by Tlaqua._\n\nAdd 2\" to the Move characteristic of FLY units from your army.\n\n**Empowered:**<br>Ranged weapons equipped by those models have [ASSAULT]."
+      },
+      {
+        "name": "Shadowed Stars (Ghosts of Pahuax)",
+        "id": "8b21-46a5-11d1-2307",
+        "hidden": false,
+        "description": "\n\n_Added by Ghosts of Pahuax._\n\nEnemy units must be within 12\", instead of 15\", to detect Hidden units from your army.\n\n**Empowered:**<br>Attuned units from your army can be Hidden even if they aren't inside a terrain area."
+      },
+      {
+        "name": "The Wanderers Return (Defenders of the Great Plan)",
+        "id": "7164-86d6-24cb-38e0",
+        "hidden": false,
+        "description": "\n\n_Added by Defenders of the Great Plan._\n\nKROXIGOR units from your army have Feel No Pain 6+.\n\n**Empowered:**<br>Add 1 to the Objective Control characteristic of models in those units."
       }
     ]
   }

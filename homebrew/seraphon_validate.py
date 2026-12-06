@@ -147,6 +147,26 @@ for d in dets:
     strats = [r for r in cat["sharedRules"] if r["name"].startswith(d["name"] + " — ")]
     check(len(strats) == len(d["stratagems"]), f"{d['name']}: {len(strats)} stratagems")
 
+# ---------------------------------------------------------------- design pool
+pool = shared.get("Design Pool")
+check(pool is not None, "no Design Pool reference")
+if pool:
+    links = pool["infoLinks"]
+    always = [link for link in links if not link["hidden"]]
+    check(len(always) == 10, f"{len(always)} Great Designs always shown")
+    extra = sum(len(d["designs"]) for d in dets)
+    check(len(links) == 10 + extra, f"{len(links)} Designs in the pool, expected {10 + extra}")
+    det_ids = {d["id"] for d in det_group}
+    for link in links:
+        if link["hidden"]:
+            cond = link["modifiers"][0]["conditions"][0]["childId"]
+            check(cond in det_ids, f"{link['name']}: not tied to a detachment")
+# optional wargear is carried by a model
+for name, unit in shared.items():
+    for e in unit.get("selectionEntries", []) if name in data else []:
+        if e.get("sortIndex") == 50 and e.get("type") == "upgrade":
+            check(bool(e.get("associations")), f"{name}: {e['name']} has no bearer")
+
 print(f"{checks} checks, {len(problems)} problems")
 for p in problems:
     print(" -", p)

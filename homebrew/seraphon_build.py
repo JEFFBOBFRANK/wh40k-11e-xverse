@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 6
+REVISION = 7
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -163,6 +163,7 @@ class Builder:
         self.det_ids = {d["name"]: nid("detachment:" + d["name"]) for d in self.dets}
         self.log = []
         self.slot_cats = {}  # datasheet -> its shared Sacred/Blessed slot category
+        self.model_ids = {}  # (unit id, model type) -> entry ids of that type and its weapon variants
         # A Sacred breed of a Battleline datasheet is Battleline too (Albino Saurus, Red Crested Skinks)
         for breed, parent in SPAWNING_PARENT.items():
             kws = self.data[breed]["keywords"]
@@ -481,8 +482,18 @@ class Builder:
                     selected(family_cats[a], scope=unit_id, kind="notEqualTo", value=n * k)]))
             node["modifiers"].append(dict(type="add", field="error", value=f"This unit has {n} {a}s for each {b}.",
                                           conditionGroups=[dict(type="or", conditionGroups=groups)]))
-        for item in spec["unit_options"]:  # one model carries it for the unit (stardrake icon)
+        for item, bearer in spec["unit_options"]:
+            # one model carries it for the unit: tick it, then pick the model (as the Skaven optional wargear)
             gear = self.gear_entry(unit_id + ":unit-option", item, ds)
+            bearers = [i for (uid, name), ids in self.model_ids.items() if uid == unit_id and bearer in (None, name)
+                       for i in ids]
+            assert bearers, (ds["name"], item, bearer)
+            gear["associations"] = [dict(
+                name=gear["name"], id=nid(gear["id"] + ":bearer"), childId="model", includeChildSelections=True,
+                min=1, max=1, scope=unit_id, defaultSelectionEntryId="none", label="Carried by",
+                conditionGroups=[dict(type="or", conditions=[
+                    dict(childId=b_, field="selections", scope="self", type="instanceOf", value=1, shared=True,
+                         includeChildSelections=True) for b_ in bearers])])]
             gear["sortIndex"] = 50
             node["selectionEntries"].append(gear)
         for c in spec["unit_choices"]:  # picked for the whole unit (Ward-device)
@@ -512,6 +523,7 @@ class Builder:
             model["constraints"] = [constraint(nid(mid + ":min"), "min", 1), constraint(nid(mid + ":max"), "max", 1)]
             model["sortIndex"] = 0
             node["selectionEntries"].append(model)
+            self.model_ids[(unit_id, m["name"])] = [mid]
             return cat_id
         assert not m["choices"], m["name"]
 
@@ -578,6 +590,7 @@ class Builder:
             selectionEntries=[base] + variants,
             constraints=[constraint(nid(gid + ":min"), "min", low), constraint(nid(gid + ":max"), "max", high)]))
         node["modifiers"].extend(errors)
+        self.model_ids[(unit_id, m["name"])] = [base["id"]] + [v["id"] for v in variants]
         return cat_id
 
     # ------------------------------------------------------------ army rules
@@ -686,6 +699,30 @@ class Builder:
                                   shared=True, includeChildSelections=True)])
             unit.setdefault("modifiers", []).append(dict(field=POINTS, type="increment", value=amount, conditionGroups=[
                 dict(type="and", localConditionGroups=[group])]))
+
+    # ------------------------------------------------------------ design pool
+    def design_pool(self):
+        """The Designs the army can draw: the ten Great Designs, plus those its detachments add (each shown only
+        while its detachment is taken)."""
+        text = (self.source / "army_rules.md").read_text()
+        body = dict((n, "\n".join(lines)) for n, lines in sections(text) if n)["The Great Designs"]
+        links = []
+        for m in re.finditer(r"^■ \*\*(\d+)\. (.+?):\*\* (.+?) \*\*Empowered:\*\* (.+)$", body, flags=re.M):
+            name = f"{m.group(1)}. {m.group(2)}"
+            rule = self.rule(name, f"{m.group(3)}\n\n**Empowered:** {m.group(4)}")
+            links.append(dict(id=nid("design-pool:" + name), name=name, targetId=rule["id"], type="rule",
+                              hidden=False))
+        assert len(links) == 10, len(links)
+        for det in self.dets:
+            for d in det["designs"]:
+                name = f"{d['name']} ({det['name']})"
+                text = f"_Added by {det['name']}._\n\n{d['text']}" + (
+                    f"\n\n**Empowered:** {d['empowered']}" if d["empowered"] else "")
+                rule = self.rule(name, text)
+                links.append(dict(id=nid("design-pool:" + name), name=name, targetId=rule["id"], type="rule",
+                                  hidden=True, modifiers=[dict(field="hidden", value=False, type="set", conditions=[
+                                      selected(self.det_ids[det["name"]])])]))
+        return reference_entry(nid("design-pool"), "Design Pool", links)
 
     # ------------------------------------------------------------ detachments
     def eligible(self, enh, ds):
@@ -867,6 +904,7 @@ def build(source, system_path):
                                [dict(id=nid(army_ref_id + ":" + n), name=n, targetId=b.rules[n]["id"], type="rule",
                                      hidden=False) for n in ARMY_RULES])
     strat_ref = reference_entry(nid("stratagem-references"), "Stratagem References", strat_links)
+    design_ref = b.design_pool()
 
     cat = OrderedDict()
     cat["name"] = NAME
@@ -884,10 +922,10 @@ def build(source, system_path):
                      "the document's playtest estimates.")
     cat["costTypes"] = [dict(name="Enhancement or Upgrade", id=b.enh_count, defaultCostLimit=-1, hidden=True)]
     cat["categoryEntries"] = list(b.categories.values())
-    shared = [det_entry, army_ref, strat_ref, warlord] + units + enhancements
+    shared = [det_entry, army_ref, design_ref, strat_ref, warlord] + units + enhancements
     cat["sharedSelectionEntries"] = shared
     cat["entryLinks"] = [dict(name=e["name"], id=nid("root:" + e["id"]), hidden=False, targetId=e["id"],
-                              type="selectionEntry", **{"import": True}) for e in [det_entry, army_ref, strat_ref] + units]
+                              type="selectionEntry", **{"import": True}) for e in [det_entry, army_ref, design_ref, strat_ref] + units]
     cat["sharedRules"] = list(b.rules.values())
     strip_private(cat)
     detachment_point_counter(cat)

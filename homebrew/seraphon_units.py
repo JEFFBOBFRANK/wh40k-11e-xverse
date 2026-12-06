@@ -8,7 +8,8 @@ S(fixed, choices)  a one-model datasheet: fixed weapons/wargear, plus choice gro
                    on the datasheet.
 U(models, ...)     a unit of several models. Legal sizes and prices come from the datasheet's points; `by` names the
                    model types that count for the size (default: every model). unit_options are optional items one
-                   model carries for the unit (stardrake icon); unit_choices are picks for the whole unit (Ward-device);
+                   model carries for the unit, as (item, model type that can carry it or None for any model): the
+                   item is ticked on the unit and its bearer picked, as the Skaven optional wargear; unit_choices are picks for the whole unit (Ward-device);
                    unit_gear names wargear every model has, shown as unit abilities (Jade shields). ratio=(a, b, n)
                    makes the unit have n model a for each model b (2 Skink Handlers for each Salamander).
 M(name, count, fixed, variants, choices, profile)
@@ -128,7 +129,7 @@ UNITS = {
             V("Saurus Warrior with Celestite spear", ["Celestite spear", JAWS]),
             V("Saurus Warrior with Sunstone halberd", ["Sunstone halberd", JAWS], per=10, count=2, key="special"),
             V("Saurus Warrior with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], per=10, count=2, key="special")])],
-        unit_options=["Stardrake icon", "War-drum"], unit_gear=["Jade shields"]),
+        unit_options=[("Stardrake icon", "Saurus Warrior"), ("War-drum", "Saurus Warrior")], unit_gear=["Jade shields"]),
     "Skink Cohort": U([
         M("Skink Alpha", (1, 1), [], choices=[
             C("Alpha ranged weapon", ["Meteoric javelins", "Dartpipe", "Sunfire javelins (Alpha)"]),
@@ -136,13 +137,13 @@ UNITS = {
         M("Skink", (9, 19), ["Meteoric javelins", "Moonstone club"], variants=[
             V("Skink with Dartpipe", ["Dartpipe", "Moonstone club"]),
             V("Skink with Sunflare", ["Sunflare", "Moonstone club"], per=10, count=2)])],
-        unit_options=["Signal horn"], unit_gear=["Celestite shield"]),
+        unit_options=[("Signal horn", "Skink")], unit_gear=["Celestite shield"]),
     "Sotekai Coil": U([
         alpha("Sotekai Coilmaster", ["Venom-spit", "Lesser venom gaze (Coilmaster)", "Venomous fangs"],
               ["Serpent-spear", "Coil-glaive (Coilmaster)"], label="Coilmaster melee weapon"),
         M("Sotekai", (4, 9), ["Venom-spit", "Serpent-spear", "Venomous fangs"], plural="Sotekai", variants=[
             V("Sotekai with Venom-caster", ["Venom-caster", "Serpent-spear", "Venomous fangs"], per=5, count=1)])],
-        unit_options=["Serpent idol"]),
+        unit_options=[("Serpent idol", "Sotekai")]),
 
     # ------------------------------------------------------------------ Infantry
     "Kroxigor": U([M("Kroxigor", (3, 6), ["Drakebite maul", "Crushing jaws"], plural="Kroxigor", variants=[
@@ -153,7 +154,7 @@ UNITS = {
         alpha("Ancient Saurus Alpha", [JAWS], ["Ancient celestite blade", "Sunstone great-axe (two-handed)"]),
         M("Ancient Saurus", (4, 9), ["Ancient celestite blade", JAWS], plural="Ancient Saurus", variants=[
             V("Ancient Saurus with Sunstone great-axe", ["Sunstone great-axe (two-handed)", JAWS])])],
-        unit_options=["Ancient icon"], unit_gear=["Jade shields"],
+        unit_options=[("Ancient icon", None)], unit_gear=["Jade shields"],
         inv={"Sunstone great-axe (two-handed)": "-"}),  # the great-axe replaces the blade and jade shield
     "Skink Assassins": U([M("Skink Assassin", (5, 10), ["Venom dart", "Venom blades"])]),
     "Skink Starstrikers": U([
@@ -179,7 +180,7 @@ UNITS = {
                                                     "Celestite warblade (Alpha)"]),
         M("Cold One Rider", (2, 5), ["Celestite blade", "Cold One jaws"], variants=[
             V("Cold One Rider with Celestite war-spear", ["Celestite war-spear", "Cold One jaws"])])],
-        unit_options=["Stardrake icon"], unit_gear=["Jade shields"]),
+        unit_options=[("Stardrake icon", None)], unit_gear=["Jade shields"]),
     "Aggradon Lancers": U([M("Aggradon Alpha", (1, 1), ["Sunstone lance (Alpha)", "Aggradon jaws"]),
                            M("Aggradon Lancer", (2, 5), ["Sunstone lance", "Aggradon jaws"])]),
     "Terradon Riders": U([
@@ -189,7 +190,7 @@ UNITS = {
             V("Terradon Rider with Sunleech bolas", ["Sunleech bolas", "Terradon jaws"])])]),
     "Ripperdactyl Riders": U([M("Ripperdactyl Alpha", (1, 1), ["Moonstone war-spear", "Ripperdactyl beak and claws"]),
                               M("Ripperdactyl Rider", (2, 5), ["Moonstone war-spear", "Ripperdactyl beak and claws"])],
-                             unit_options=["Blot toad"], unit_gear=["Celestite shields"]),
+                             unit_options=[("Blot toad", None)], unit_gear=["Celestite shields"]),
     "Raptadon Chargers": U([M("Raptadon Alpha", (1, 1), ["Moonstone war-spear", "Raptadon fangs"]),
                             M("Raptadon Charger", (2, 5), ["Moonstone war-spear", "Raptadon fangs"])],
                            unit_gear=["Celestite shields"]),
@@ -239,10 +240,10 @@ UNITS = {
         M("Albino Saurus", (9, 9), ["Pale celestite club", JAWS], plural="Albino Saurus", variants=[
             V("Albino Saurus with Pale celestite spear", ["Pale celestite spear", JAWS]),
             V("Albino Saurus with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], count=2)])],
-        unit_options=["Stardrake icon"], unit_gear=["Jade shields"]),
+        unit_options=[("Stardrake icon", "Albino Saurus")], unit_gear=["Jade shields"]),
     "Temple Guard": U([M("Temple Guard Alpha", (1, 1), ["Temple halberd (Alpha)", JAWS]),
                        M("Temple Guard", (4, 4), ["Temple halberd", JAWS], plural="Temple Guard")],
-                      unit_options=["Stardrake icon"]),
+                      unit_options=[("Stardrake icon", None)]),
     "Red Crested Skinks": U([M("Red Crested Alpha", (1, 1), ["Sotek war-maul (Alpha)"]),
                              M("Red Crested Skink", (9, 19), ["Sotek war-maul"])]),
     "Chameleon Skinks": U([M("Chameleon Alpha", (1, 1), ["Chameleon dartpipe", "Celestite dagger"]),
@@ -260,7 +261,8 @@ UNITS = {
             V("Blessed Saurus with Blessed celestite spear", ["Blessed celestite spear", JAWS]),
             V("Blessed Saurus with Sunstone halberd", ["Sunstone halberd", JAWS], per=10, count=2, key="special"),
             V("Blessed Saurus with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], per=10, count=2, key="special")])],
-        unit_options=["Stardrake icon", "War-drum"], unit_gear=["Jade shields"]),
+        unit_options=[("Stardrake icon", "Blessed Saurus"), ("War-drum", "Blessed Saurus")],
+        unit_gear=["Jade shields"]),
     "Blessed Skink Cohort": U([
         M("Blessed Alpha", (1, 1), [], choices=[
             C("Alpha ranged weapon", ["Meteoric javelins", "Dartpipe", "Sunfire javelins (Alpha)"]),
@@ -268,7 +270,7 @@ UNITS = {
         M("Blessed Skink", (9, 19), ["Meteoric javelins", "Moonstone club"], variants=[
             V("Blessed Skink with Dartpipe", ["Dartpipe", "Moonstone club"]),
             V("Blessed Skink with Sunflare", ["Sunflare", "Moonstone club"], per=10, count=2)])],
-        unit_options=["Signal horn"], unit_gear=["Celestite shield"]),
+        unit_options=[("Signal horn", "Blessed Skink")], unit_gear=["Celestite shield"]),
     "Blessed Kroxigor": U([M("Blessed Kroxigor", (3, 6), ["Blessed drakebite maul", "Crushing jaws"],
                              plural="Blessed Kroxigor", variants=[
         V("Blessed Kroxigor with Moon-hammer", ["Moon-hammer (two-handed)", "Crushing jaws"], per=3, count=1)])]),
