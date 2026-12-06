@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 9, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 10, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -60,6 +60,8 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Epic Hero weapons** (revision 9): Gor-Rok's Mace of Ulumak and Oxyotl's Golden Blowpipe of P'Toohee are Damage 3
   (were D3); Gor-Rok's Powerful jaws are A2 (were A1), twice a Saurus's, as Nakai's Crushing jaws are twice a
   Kroxigor's.
+- **Ripperdactyl beak and claws** (revision 10): Damage 3 (was D3) on the Skink Chief on Ripperdactyl and the
+  Ripperdactyl Riders. No weapon has a plain D3 Damage any more.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
