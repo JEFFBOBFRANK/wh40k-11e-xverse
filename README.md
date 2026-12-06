@@ -47,7 +47,7 @@ The **Xenos - Covenant (Homebrew)** catalogue is built from Codex: Covenant v5.5
 
 ## Seraphon 11th edition
 
-The **Xenos - Seraphon (Homebrew)** catalogue is built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026): 75 datasheets, 23 detachments (including the seven CITY detachments) with their Designs, enhancements, upgrades and stratagems, and the Great Plan, Geomantic Web, Reptilian Construct and Celestial Sorcery army rules. Sacred units are limited to 25% of the points limit (50% with Sacred Host); Blessed units appear only with Blessed Spawnings. All points are the document's playtest estimates. See [Seraphon notes](homebrew/SERAPHON-11E.md).
+The **Xenos - Seraphon (Homebrew)** catalogue is built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026): 75 datasheets, 23 detachments (including the seven Unique: CITY detachments, one per army) with their Designs, enhancements, upgrades and stratagems, and the Great Plan, Geomantic Web, Reptilian Construct and Celestial Sorcery army rules. Sacred units are limited to 25% of the points limit (50% with Sacred Host); Blessed units appear only with Blessed Spawnings. All points are the document's playtest estimates. See [Seraphon notes](homebrew/SERAPHON-11E.md).
 
 ## Faction icons
 

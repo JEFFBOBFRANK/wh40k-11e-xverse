@@ -140,6 +140,10 @@ for d in dets:
         check(bool(holders), f"{e['name']}: no eligible unit")
         if "--verbose" in sys.argv:
             print(f"{d['name']} / {e['name']} ({e['restriction']}): {', '.join(holders)}")
+    if d["tag"]:
+        check(any(link["name"] == "Unique: " + d["tag"] for link in node["categoryLinks"]),
+              f"{d['name']}: no Unique: {d['tag']} tag")
+        check(bool(node.get("modifiers")), f"{d['name']}: not locked by the other {d['tag']} detachments")
     strats = [r for r in cat["sharedRules"] if r["name"].startswith(d["name"] + " — ")]
     check(len(strats) == len(d["stratagems"]), f"{d['name']}: {len(strats)} stratagems")
 

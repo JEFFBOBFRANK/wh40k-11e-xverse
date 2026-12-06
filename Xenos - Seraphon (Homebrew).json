@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 5,
+    "revision": 6,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -1045,9 +1045,21 @@
         ]
       },
       {
-        "name": "CITY",
-        "id": "b452-80d6-b6d1-9c71",
-        "hidden": true
+        "name": "Unique: CITY",
+        "id": "e324-2580-f40b-9cd5",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "aff8-8d4f-adb8-a4d8",
+            "type": "max",
+            "value": 1,
+            "scope": "roster",
+            "field": "selections",
+            "shared": true,
+            "includeChildSelections": true,
+            "message": "Only one Unique: CITY detachment can be taken."
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -2067,11 +2079,79 @@
                     "hidden": false
                   },
                   {
-                    "name": "CITY",
-                    "id": "b610-bd0c-1a40-2a6a",
-                    "targetId": "b452-80d6-b6d1-9c71",
+                    "name": "Unique: CITY",
+                    "id": "edf6-2dfb-29ad-015c",
+                    "targetId": "e324-2580-f40b-9cd5",
                     "primary": false,
                     "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "e465-0093-3990-56b4",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6841-ebd3-cb32-eedb",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "31ca-88d8-8139-460f",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "b715-e7b1-b627-53e4",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "2823-8534-1a23-6517",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "1264-84ab-b1e8-277c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "ee85-2ae7-e9dd-288c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -2122,11 +2202,79 @@
                     "hidden": false
                   },
                   {
-                    "name": "CITY",
-                    "id": "c338-418f-24fc-4e3d",
-                    "targetId": "b452-80d6-b6d1-9c71",
+                    "name": "Unique: CITY",
+                    "id": "ea19-1631-3dd3-acf1",
+                    "targetId": "e324-2580-f40b-9cd5",
                     "primary": false,
                     "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "c311-a0fa-2162-44ce",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "655d-db5f-f6e5-70cf",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "31ca-88d8-8139-460f",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "b715-e7b1-b627-53e4",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "2823-8534-1a23-6517",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "1264-84ab-b1e8-277c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "ee85-2ae7-e9dd-288c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -2177,11 +2325,79 @@
                     "hidden": false
                   },
                   {
-                    "name": "CITY",
-                    "id": "3bbe-0f27-5550-b7f2",
-                    "targetId": "b452-80d6-b6d1-9c71",
+                    "name": "Unique: CITY",
+                    "id": "7715-344a-eadb-90f7",
+                    "targetId": "e324-2580-f40b-9cd5",
                     "primary": false,
                     "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "5156-2494-2bf2-08b3",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "655d-db5f-f6e5-70cf",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "6841-ebd3-cb32-eedb",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "b715-e7b1-b627-53e4",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "2823-8534-1a23-6517",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "1264-84ab-b1e8-277c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "ee85-2ae7-e9dd-288c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -2232,11 +2448,79 @@
                     "hidden": false
                   },
                   {
-                    "name": "CITY",
-                    "id": "e112-d882-dbc4-586a",
-                    "targetId": "b452-80d6-b6d1-9c71",
+                    "name": "Unique: CITY",
+                    "id": "00a9-8c6e-cd48-9004",
+                    "targetId": "e324-2580-f40b-9cd5",
                     "primary": false,
                     "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "b35d-3647-ad9b-6b02",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "655d-db5f-f6e5-70cf",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "6841-ebd3-cb32-eedb",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "31ca-88d8-8139-460f",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "2823-8534-1a23-6517",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "1264-84ab-b1e8-277c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "ee85-2ae7-e9dd-288c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -2287,11 +2571,79 @@
                     "hidden": false
                   },
                   {
-                    "name": "CITY",
-                    "id": "3150-5189-1898-e9d2",
-                    "targetId": "b452-80d6-b6d1-9c71",
+                    "name": "Unique: CITY",
+                    "id": "cf5c-203a-745b-1312",
+                    "targetId": "e324-2580-f40b-9cd5",
                     "primary": false,
                     "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "8061-94ea-0315-c136",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "655d-db5f-f6e5-70cf",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "6841-ebd3-cb32-eedb",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "31ca-88d8-8139-460f",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "b715-e7b1-b627-53e4",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "1264-84ab-b1e8-277c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "ee85-2ae7-e9dd-288c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -2342,11 +2694,79 @@
                     "hidden": false
                   },
                   {
-                    "name": "CITY",
-                    "id": "b415-e304-f5e1-b0fd",
-                    "targetId": "b452-80d6-b6d1-9c71",
+                    "name": "Unique: CITY",
+                    "id": "0df2-63d3-dd76-3d94",
+                    "targetId": "e324-2580-f40b-9cd5",
                     "primary": false,
                     "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "c0b1-97c3-d8b0-3398",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "655d-db5f-f6e5-70cf",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "6841-ebd3-cb32-eedb",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "31ca-88d8-8139-460f",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "b715-e7b1-b627-53e4",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "2823-8534-1a23-6517",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "ee85-2ae7-e9dd-288c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -2397,11 +2817,79 @@
                     "hidden": false
                   },
                   {
-                    "name": "CITY",
-                    "id": "ed52-2dc3-a35c-751c",
-                    "targetId": "b452-80d6-b6d1-9c71",
+                    "name": "Unique: CITY",
+                    "id": "1224-0661-bc12-563e",
+                    "targetId": "e324-2580-f40b-9cd5",
                     "primary": false,
                     "hidden": false
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "a674-6e46-bc03-48d9",
+                    "value": 0,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "655d-db5f-f6e5-70cf",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "6841-ebd3-cb32-eedb",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "31ca-88d8-8139-460f",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "b715-e7b1-b627-53e4",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "2823-8534-1a23-6517",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          },
+                          {
+                            "childId": "1264-84ab-b1e8-277c",
+                            "field": "selections",
+                            "scope": "roster",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               }

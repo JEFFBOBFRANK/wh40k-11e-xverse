@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 5, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 6, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -52,8 +52,8 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
-  References while the detachment is taken). CITY detachments carry a hidden CITY tag; the document sets no limit on
-  how many can be taken, so none is enforced.
+  References while the detachment is taken). CITY detachments are **Unique: CITY** (revision 6): only one can be
+  taken, as Skaven's Unique: CLAN; picking another city detachment replaces the first.
 - **Enhancements** go on non-Epic-Hero characters with the printed keywords; **Upgrades** go on non-character units.
   Stat-changing ones (Throne of the Lost Gods, Mantle of the Deep Pools, Sunstone Diadem, Sun-Crowned Howdah, Jaws of
   the Abyss) show the changed value on the datasheet.

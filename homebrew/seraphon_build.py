@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 5
+REVISION = 6
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -731,8 +731,8 @@ class Builder:
                          categoryLinks=[])
             tags = (["3DP Detachment"] if det["dp"] == 3 else []) + det["disposition"]
             node["categoryLinks"] = [self.cat_link(det_id, t) for t in tags]
-            if det["tag"]:
-                node["categoryLinks"].append(self.cat_link(det_id, det["tag"], hidden=True))
+            if det["tag"]:  # Unique: CITY - one city detachment per army (as Skaven's Unique: CLAN)
+                node["categoryLinks"].append(self.cat_link(det_id, "Unique: " + det["tag"]))
             body = []
             for r in det["rules"]:
                 body.append(f"**{r['name']}:** {r['text']}" if r["name"] else r["text"])
@@ -762,6 +762,17 @@ class Builder:
                                         type="rule", hidden=True, modifiers=[
                                             dict(field="hidden", value=False, type="set",
                                                  conditions=[selected(det_id)])]))
+        # Only one detachment with the same Unique tag: the others can't be picked once one is taken
+        for tag in sorted({d["tag"] for d in self.dets if d["tag"]}):
+            ucat = self.categories[("unique: " + tag).casefold()]
+            ucat["constraints"] = [dict(constraint(nid(ucat["id"] + ":max"), "max", 1, scope="roster", child=True),
+                                        message=f"Only one Unique: {tag} detachment can be taken.")]
+            tagged = [n for n in group["selectionEntries"] if any(d["name"] == n["name"] and d["tag"] == tag
+                                                                   for d in self.dets)]
+            for node in tagged:
+                others = [selected(o["id"], scope="roster") for o in tagged if o is not node]
+                node["modifiers"] = [dict(type="set", field=node["constraints"][0]["id"], value=0,
+                                          conditionGroups=[dict(type="or", conditions=others)])]
         return det_entry, enhancements, strat_links
 
     def enhancement(self, det, det_id, e, units):
