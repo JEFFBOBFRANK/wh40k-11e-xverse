@@ -318,13 +318,73 @@ ENH_ELIGIBLE = {
     "Mark of Sotek": dict(any=["Skink", "Sotekai"]),
 }
 
-# Stat changes shown on the datasheet while an Enhancement is taken: (profile type, characteristic, change)
-ENH_STAT_EFFECTS = {
-    "Throne of the Lost Gods": [("Unit", "W", 4), ("Unit", "T", 1)],
+# Changes shown on the datasheet while an Enhancement or Upgrade is taken (EFFECTS_ENH) or while a detachment is in the
+# army (EFFECTS_DET), as the Skaven catalogue's stat effects. Only unconditional effects; "while...", "in a turn in
+# which..." and once-per-battle effects stay in the rules text. An effect is one of:
+#   (profile type, characteristic, change[, which])  a number adds to it (AP: improves it); a string sets it, or is
+#        appended to Keywords; InSv "improve" improves it by 1 to at most 4+ (5+ if none), "improve-only" the same but
+#        never adds one. which: a profile name, "A|B" names, "has:jaws" (name contains), "kw:Psychic" (weapon keyword).
+#   ("keyword", KEYWORD)       the unit gains the keyword
+#   ("ability", "Rule N")      the unit gains a core ability (game system rule, with its printed value)
+#   ("text", name, text)       the unit gains an ability with that text
+#   ("hide", "Damaged")        the unit's abilities starting with that name are hidden (ignored)
+PSYCHIC = "kw:Psychic"
+EFFECTS_ENH = {
+    "Spawned Veterans": [("Unit", "OC", 1)],
+    "Blade of Realities": [("Melee Weapons", "D", 1)],
+    "Glyph-Scribe": [("keyword", "Astromancer")],
     "Mantle of the Deep Pools": [("Unit", "W", 2), ("Unit", "InSv", "4+")],
-    "Sunstone Diadem": [("Unit", "W", 1), ("Unit", "InSv", "4+")],
-    "Sun-Crowned Howdah": [("Unit", "W", 4)],
     "Jaws of the Abyss": [("Melee Weapons", "A", 2, "Crushing jaws"), ("Melee Weapons", "D", "3", "Crushing jaws")],
+    "Throne of the Lost Gods": [("Unit", "W", 4), ("Unit", "T", 1)],
+    "Fang of Sotek": [("Ranged Weapons", "D", 1, PSYCHIC), ("Melee Weapons", "D", 1, PSYCHIC),
+                      ("Ranged Weapons", "Keywords", "Anti-Psyker 2+", PSYCHIC),
+                      ("Melee Weapons", "Keywords", "Anti-Psyker 2+", PSYCHIC)],
+    "Starforged Shells": [("Unit", "InSv", "4+")],
+    "Overcharged Sunstone": [("Ranged Weapons", "D", 1, "Solar lance-cannon|Sunburst mortar"),
+                             ("Ranged Weapons", "Keywords", "Hazardous", "Solar lance-cannon|Sunburst mortar")],
+    "Relic-Keepers": [("Ranged Weapons", "Range", 6)],
+    "Fang-Studded Bridle": [("Melee Weapons", "A", 1, "Carnosaur jaws"),
+                            ("Melee Weapons", "Keywords", "Sustained Hits 1", "Carnosaur jaws")],
+    "Scent-Gland Totem": [("Ranged Weapons", "Range", 6, "Noxious spittle"),
+                          ("Ranged Weapons", "Keywords", "Ignores Cover", "Noxious spittle")],
+    "Alpha Predator": [("Melee Weapons", "D", 1, "has:jaws")],
+    "Sunstone Battle-Howdah": [("Ranged Weapons", "Range", 6), ("Ranged Weapons", "Keywords", "Ignores Cover")],
+    "Sun-Crowned Howdah": [("Unit", "W", 4)],
+    "Titan's Hide": [("Unit", "InSv", "improve")],
+    "Ley-Warden Cohort": [("keyword", "Geomantic")],
+    "Sunstone Diadem": [("Unit", "W", 1), ("Unit", "InSv", "4+")],
+    "Sunstone Howdah": [("Unit", "InSv", "improve-only")],
+    "Bloodline of Grymloq": [("Melee Weapons", "A", 1, "has:jaws"), ("Melee Weapons", "D", 1, "has:jaws")],
+    "Serpent-Tooth Necklace": [("Melee Weapons", "A", 1), ("Melee Weapons", "AP", 1)],
+    "Mark of Sotek": [("ability", "Feel No Pain 6+")],
+    "Eye of the Storm": [("ability", "Stealth")],
+    "Sky-Talon Harness": [("Melee Weapons", "A", 1, "Terradon jaws|Ripperdactyl beak and claws"),
+                          ("Melee Weapons", "D", 1, "Terradon jaws|Ripperdactyl beak and claws")],
+    "Ghost-Scale Cloak": [("ability", "Infiltrators"), ("ability", "Stealth")],
+    "Pahuax Veterans": [("Ranged Weapons", "Keywords", "Sustained Hits 1")],
+    "Ancestral Maul": [("Melee Weapons", "D", 1)],
+}
+# {detachment: [(which units, effects)]}; which units: all / any keywords, or names
+EFFECTS_DET = {
+    "Sunclaw Temple-Host": [(dict(all=["Saurus"]), [("Melee Weapons", "A", 1, "kw:Extra Attacks"),
+                                                    ("Melee Weapons", "AP", 1, "kw:Extra Attacks")])],
+    "Shadowstrike Temple-Host": [(dict(all=["Skink", "Infantry"]), [("Ranged Weapons", "Keywords", "Lethal Hits"),
+                                                                    ("ability", 'Scouts 6"')])],
+    "Warspawned Host": [(dict(all=["Kroxigor"]), [("Melee Weapons", "Keywords", "Sustained Hits 1")])],
+    "Starborne Host": [(dict(any=["Infantry", "Mounted"]), [("ability", "Deep Strike")])],
+    "Firelance Starhost": [(dict(any=["Mounted", "Beast"]), [("Unit", "M", 2)])],
+    "Spawn-Kin Cohort": [(dict(names=["Kroxigor", "Sacred Kroxigor", "Ancient Kroxigor"]), [("keyword", "Transport")])],
+    "Sacred Host": [(dict(all=["Sacred"]), [("Unit", "OC", 1)])],
+    "Living Fortresses": [(dict(any=["Stegadon", "Bastiladon", "Brontadon"]), [("Unit", "OC", 3)])],
+    "Ancient Behemoths": [(dict(all=["Monster"], any=["Ancient", "Titanic"]), [
+        ("keyword", "Geomantic"),
+        ("text", "Ancient Resilience", "This model has Feel No Pain 6+, or Feel No Pain 5+ against mortal wounds.")])],
+    "Itza": [(dict(all=["Saurus", "Character"]), [("Melee Weapons", "A", 1)])],
+    "Last Defenders": [(dict(all=["Monster", "Character"]), [("hide", "Damaged")])],
+    "Cult of Sotek": [(dict(all=["Character"], any=["Skink", "Sotekai"]), [("Melee Weapons", "Keywords", "Lethal Hits")])],
+    "Tlaqua": [(dict(all=["Mounted", "Skink", "Character"]), [("Unit", "M", 2)])],
+    "Ghosts of Pahuax": [(dict(all=["Chameleon"]), [("Ranged Weapons", "S", 1)])],
+    "Defenders of the Great Plan": [(dict(all=["Kroxigor", "Character"]), [("Unit", "W", 2)])],
 }
 
 # Points steps, as the Covenant and Skaven catalogues: from the given copy of a datasheet on, that copy costs more.

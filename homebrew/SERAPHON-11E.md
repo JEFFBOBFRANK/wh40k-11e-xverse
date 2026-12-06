@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 7, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 8, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -63,8 +63,13 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   References while the detachment is taken). CITY detachments are **Unique: CITY** (revision 6): only one can be
   taken, as Skaven's Unique: CLAN; picking another city detachment replaces the first.
 - **Enhancements** go on non-Epic-Hero characters with the printed keywords; **Upgrades** go on non-character units.
-  Stat-changing ones (Throne of the Lost Gods, Mantle of the Deep Pools, Sunstone Diadem, Sun-Crowned Howdah, Jaws of
-  the Abyss) show the changed value on the datasheet.
+- **Effects on the datasheet** (revision 8, `EFFECTS_ENH` and `EFFECTS_DET` in `seraphon_units.py`, as the Skaven
+  catalogue's stat effects): while an Enhancement or Upgrade is taken, or a detachment is in the army, the datasheets
+  show its unconditional changes: characteristics (W, T, OC, M, invulnerable saves), weapon profiles (A, S, AP, D,
+  Range, keywords), keywords (GEOMANTIC, ASTROMANCER, TRANSPORT) and abilities (Stealth, Infiltrators, Scouts 6",
+  Deep Strike, Feel No Pain), and Last Defenders hides MONSTER CHARACTERS' Damaged abilities. Effects from several
+  sources stack (Sunclaw and Itza on a Saurus Oldblood's jaws: A3 AP-1). Effects with a condition ("while...", "in a
+  turn in which...", "once per battle") stay in the rules text.
 
 ## Notes on the document
 

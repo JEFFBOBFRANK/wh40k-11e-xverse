@@ -18,10 +18,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from datasheet_format import add_ability, core_rules, detachment_point_counter, rule_link, weapon_rules  # noqa: E402
-from seraphon_units import ENH_ELIGIBLE, ENH_STAT_EFFECTS, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
+from seraphon_units import EFFECTS_DET, EFFECTS_ENH, ENH_ELIGIBLE, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 7
+REVISION = 8
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -108,44 +108,125 @@ def psychic_name(name, level):
     return f"{name} (Psychic Level {level})"
 
 
-def changed_stat(char, text, change):
+def change_value(char, text, change):
+    """A characteristic after one change, or None if the change does nothing to it."""
+    if char == "Keywords":
+        if text in ("-", ""):
+            return change
+        return None if change.casefold() in text.casefold() else text + ", " + change
+    if char == "InSv":
+        cur = re.match(r"^(\d)\+$", text)
+        if change == "improve":
+            return "5+" if not cur else f"{max(4, int(cur.group(1)) - 1)}+"
+        if change == "improve-only":
+            return f"{max(4, int(cur.group(1)) - 1)}+" if cur else None
+        return change if not cur or int(cur.group(1)) > int(change[0]) else None
     if isinstance(change, str):
-        if char == "InSv":
-            current = re.match(r"^(\d)\+$", text)
-            return change if not current or int(current.group(1)) > int(change[0]) else None
         return change
-    if char in ("BS", "WS", "Sv", "LD"):
-        m = re.match(r"^(\d)\+$", text)
-        return f"{max(2, int(m.group(1)) + change)}+" if m else None
-    if char == "M":
+    if char == "AP":  # improve by `change`
+        return str(int(text) - change) if re.fullmatch(r"-?\d+", text) else None
+    if char in ("M", "Range"):
         m = re.match(r'^(\d+)"$', text)
         return f'{int(m.group(1)) + change}"' if m else None
     if text.isdigit():
         return str(int(text) + change)
-    m = re.match(r"^(\d*D\d)(?:\+(\d+))?$", text)
-    return f"{m.group(1)}+{int(m.group(2) or 0) + change}" if m else None
+    m = re.match(r"^(\d*)D(\d)(?:\+(\d+))?$", text)
+    return f"{m.group(1)}D{m.group(2)}+{int(m.group(3) or 0) + change}" if m else None
 
 
-def apply_enhancement_stats(units, enhancements):
-    ids = {e["name"].replace(" [Upgrade]", ""): e["id"] for e in enhancements}
-    for name, effects in ENH_STAT_EFFECTS.items():
-        eid = ids[name]
-        for unit in units:
-            if not any(isinstance(n, dict) and n.get("targetId") == eid for n in walk(unit)):
+def profile_matches(profile, which):
+    if not which:
+        return True
+    if which.startswith("kw:"):
+        return which[3:].casefold() in profile["characteristics"][-1].get("$text", "").casefold()
+    if which.startswith("has:"):
+        return which[4:].casefold() in profile["name"].casefold()
+    return profile["name"] in which.split("|")
+
+
+def unit_matches(ds, spec):
+    kws = set(ds["keywords"])
+    if spec.get("names"):
+        return ds["name"] in spec["names"]
+    return all(k in kws for k in spec.get("all", [])) and (not spec.get("any") or bool(kws & set(spec["any"])))
+
+
+def apply_effects(b, units, enhancements):
+    """Show Enhancement, Upgrade and detachment effects on the datasheets (EFFECTS_ENH, EFFECTS_DET). Changes to one
+    characteristic from several sources stack: one modifier per combination, the fullest combination applied last."""
+    from itertools import combinations
+    enh_ids = {e["name"].replace(" [Upgrade]", ""): e["id"] for e in enhancements}
+    sources, simple = OrderedDict(), []
+
+    def add(unit, effects, cond):
+        for eff in effects:
+            if eff[0] in ("keyword", "ability", "text", "hide"):
+                simple.append((unit, eff, cond))
                 continue
-            condition = [selected(eid, scope=unit["id"])]
-            for kind, char, change, *only in effects:
-                for sub in list(walk(unit)):
-                    for profile in sub.get("profiles", []) if isinstance(sub, dict) else []:
-                        if profile.get("typeName") != kind or (only and only[0] != profile["name"]):
-                            continue
-                        for c in profile["characteristics"]:
-                            if c["name"] != char:
-                                continue
-                            new = changed_stat(char, c.get("$text", "-"), change)
-                            if new and new != c.get("$text"):
-                                profile.setdefault("modifiers", []).append(dict(
-                                    field=c["typeId"], type="set", value=new, conditions=condition))
+            kind, char, change, *which = eff
+            hits = 0
+            for sub in list(walk(unit)):
+                for prof in sub.get("profiles", []) if isinstance(sub, dict) else []:
+                    if prof.get("typeName") != kind or not profile_matches(prof, which[0] if which else None):
+                        continue
+                    ch = next(c for c in prof["characteristics"] if c["name"] == char)
+                    sources.setdefault((prof["id"], char), dict(prof=prof, ch=ch, items=[]))["items"].append(
+                        (cond, change))
+                    hits += 1
+            if not hits:
+                b.log.append(f"{unit['name']}: no {kind} {which[0] if which else ''} for {eff}")
+
+    for name, effects in EFFECTS_ENH.items():
+        eid = enh_ids[name]
+        for unit in units:
+            if any(isinstance(n, dict) and n.get("targetId") == eid for n in walk(unit)):
+                add(unit, effects, selected(eid, scope=unit["id"]))
+    for det, rules in EFFECTS_DET.items():
+        cond = selected(b.det_ids[det], scope="roster")
+        for spec, effects in rules:
+            for unit in units:
+                if unit_matches(b.data[unit["name"]], spec):
+                    add(unit, effects, cond)
+    for src in sources.values():
+        base, items, mods = src["ch"].get("$text", "-"), src["items"], []
+        for size in range(1, len(items) + 1):
+            for combo in combinations(items, size):
+                value = base
+                for _, change in combo:
+                    new = change_value(src["ch"]["name"], value, change)
+                    if new is not None:
+                        value = new
+                if value != base:
+                    mods.append(dict(field=src["ch"]["typeId"], type="set", value=value,
+                                     conditions=[c for c, _ in combo]))
+        src["prof"].setdefault("modifiers", []).extend(mods)
+    for unit, eff, cond in simple:
+        unhide = [dict(field="hidden", type="set", value=False, conditions=[cond])]
+        if eff[0] == "keyword":
+            cat_id, _ = b.category(eff[1])
+            if eff[1] not in b.data[unit["name"]]["keywords"]:
+                unit.setdefault("modifiers", []).append(dict(type="add", field="category", value=cat_id,
+                                                             conditions=[cond]))
+        elif eff[0] == "ability":
+            printed = eff[1]
+            rule = b.sys_rules.get(printed.casefold()) or b.sys_rules[re.sub(r"\s+\S+$", "", printed).casefold()]
+            if any(link.get("targetId") == rule["id"] for link in unit.get("infoLinks", [])):
+                continue
+            link = dict(id=nid(unit["id"] + ":granted:" + printed + cond["childId"]), name=rule["name"],
+                        targetId=rule["id"], type="rule", hidden=True, modifiers=list(unhide))
+            if printed != rule["name"]:
+                link["modifiers"].append(dict(field="name", type="set", value=printed))
+            unit.setdefault("infoLinks", []).append(link)
+        elif eff[0] == "text":
+            prof = b.text_profile("Abilities", nid(unit["id"] + ":granted:" + eff[1]), eff[1], eff[2], hidden=True)
+            prof["modifiers"] = unhide
+            unit.setdefault("profiles", []).append(prof)
+        elif eff[0] == "hide":
+            for sub in list(walk(unit)):
+                for prof in sub.get("profiles", []) if isinstance(sub, dict) else []:
+                    if prof.get("typeName") == "Abilities" and prof["name"].startswith(eff[1]):
+                        prof.setdefault("modifiers", []).append(dict(field="hidden", type="set", value=True,
+                                                                     conditions=[cond]))
 
 
 class Builder:
@@ -882,7 +963,7 @@ def build(source, system_path):
     b.spawnings(units)
     b.repeat_costs(units)
     det_entry, enhancements, strat_links = b.detachments(units)
-    apply_enhancement_stats(units, enhancements)
+    apply_effects(b, units, enhancements)
     for unit in units:  # an Attached Unit has at most one Enhancement or Upgrade
         unit.setdefault("constraints", []).append(dict(
             id=nid(unit["id"] + ":attached-enhancement"), childId="any", field=b.enh_count, type="max", value=1,
