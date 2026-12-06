@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 10,
+    "revision": 11,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -18,6 +18,18 @@
         "id": "8d74-99e6-6fbb-dac8",
         "defaultCostLimit": -1,
         "hidden": true
+      }
+    ],
+    "profileTypes": [
+      {
+        "id": "9b4e-7c21-5a3f-d806",
+        "name": "Spells",
+        "characteristicTypes": [
+          {
+            "id": "9b4e-7c21-5a3f-d807",
+            "name": "Description"
+          }
+        ]
       }
     ],
     "categoryEntries": [
@@ -3278,6 +3290,20 @@
             "id": "dcb8-bf79-25b3-295f",
             "name": "Celestial Sorcery",
             "targetId": "2a67-2df5-d66f-6178",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "24e7-4b01-8203-a8b6",
+            "name": "Lore of the Heavens",
+            "targetId": "689f-d35e-993f-baba",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "f293-2117-9f03-02ba",
+            "name": "Lore of Beasts",
+            "targetId": "5369-413a-eb58-c21a",
             "type": "rule",
             "hidden": false
           },
@@ -6741,12 +6767,12 @@
             "id": "56ab-da89-6ed0-a070",
             "name": "Celestial Deliverance (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "At the start of your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick up to 3 visible enemy units within 18\" of this model. Each one suffers D3 mortal wounds. This model can use this ability up to three times per phase."
               }
             ]
@@ -6755,12 +6781,12 @@
             "id": "8776-8fc7-9ffe-1623",
             "name": "Comet of Casandora (Psychic Level 3)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "At the start of your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit. On a 1, this unit becomes battle-shocked. Otherwise, pick a point on the battlefield within 36\" of this model. At the start of your next Command phase, each enemy unit within 6\" of that point suffers 2D6 mortal wounds, or 3D6 if it's a MONSTER or VEHICLE. Enemy units within 3\" of that point must then make a battle-shock roll."
               }
             ]
@@ -7754,7 +7780,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model has the psychic abilities listed in the Psychic Abilities section."
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section. It also knows the Lore of the Heavens."
               }
             ]
           },
@@ -7804,12 +7830,12 @@
             "id": "8de4-783f-fc39-4356",
             "name": "Comet of Cassandora (Psychic Level 3)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "At the start of your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick a point on the battlefield within 30\" of this model. At the start of your next Command phase, each enemy unit within 6\" of that point suffers D3 mortal wounds, or D6 if it's a MONSTER or VEHICLE, to a maximum of 6 mortal wounds in total."
               }
             ]
@@ -7818,12 +7844,12 @@
             "id": "c6bb-73ea-fa62-8945",
             "name": "Ruination of Cities (Psychic Level 2)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "In your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit. On a 1, this unit becomes battle-shocked. Otherwise, pick one terrain area within 24\" of this model. Until the start of your next turn, enemy units in that terrain area can't be Hidden and don't have the Benefit of Cover."
               }
             ]
@@ -7832,13 +7858,55 @@
             "id": "25b4-1528-e8b7-71a2",
             "name": "Apotheosis (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "In your Command phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit. On a 1, this unit becomes battle-shocked. Otherwise, pick one friendly SERAPHON unit within 12\" of this model. That unit heals D3, or you return 1 destroyed model to it."
+              }
+            ]
+          },
+          {
+            "id": "5ca4-ed78-f62e-bbc1",
+            "name": "Portent of Far (Psychic Level 1)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Command phase.<br>**TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER.<br>**EFFECT:** Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1 and a Wound roll of 1.<br>**EMPOWERED:** Look at the Designs on the Path for the next battle round. They become Foreseen to you."
+              }
+            ]
+          },
+          {
+            "id": "5f69-d416-103a-e4b3",
+            "name": "Urannon's Thunderbolt (Psychic Level 1)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.<br>**EMPOWERED:** Then one other enemy unit within 6\" of that unit takes 3 spell hits with the same profile."
+              }
+            ]
+          },
+          {
+            "id": "7039-e289-26db-547f",
+            "name": "Curse of the Midnight Wind (Psychic Level 2)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 18\" of and visible to this PSYKER.<br>**EFFECT:** Until the start of your next turn, subtract 1 from Hit rolls made for models in that unit, and that unit can't have the Benefit of Cover.<br>**EMPOWERED:** That unit must also make a battle-shock roll, subtracting 1 from the result."
               }
             ]
           },
@@ -9913,12 +9981,12 @@
             "id": "824f-b08e-113f-0ea6",
             "name": "Plaque of Sotek (Psychic Level 2)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "In your Command phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick one friendly SKINK unit within 12\" of this model. Until the start of your next Command phase, add 1 to the Strength of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS]."
               }
             ]
@@ -11128,7 +11196,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model has the psychic abilities listed in the Psychic Abilities section."
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section. It also knows the spells of its chosen lore."
               }
             ]
           },
@@ -11164,12 +11232,12 @@
             "id": "5a87-b39c-bf62-b7fa",
             "name": "Comet's Call (Psychic Level 2)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "At the start of your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick up to 2 visible enemy units within 24\" of this model. Each one suffers D3 mortal wounds."
               }
             ]
@@ -11178,27 +11246,13 @@
             "id": "a61d-679b-a144-d1fc",
             "name": "Celestial Shield (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
-            "characteristics": [
-              {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
-                "$text": "In your Command phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit. On a 1, this unit becomes battle-shocked. Otherwise, pick one friendly SERAPHON unit within 18\" of this model. Until the start of your next Command phase, models in that unit have a 4+ invulnerable save."
-              }
-            ]
-          },
-          {
-            "id": "9638-404a-1d20-4fa7",
-            "name": "Lores",
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
                 "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "Each lore ability is psychic level 1. When you use it, if this unit isn't battle-shocked, make a psychic roll by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, apply the effect. ■ Heavens: Thunderbolt, Chain of Stars. ■ Light: Burning Gaze, Banishment. ■ Life: Thornburst, Regrowth. ■ Beasts: Amber Spear, Wildform. ■ Fire: Fireball, Fireball. ■ Metal: Golden Hounds, Searing Doom. ■ Shadows: Shadow Daggers, Mystifying Miasma. ■ Death: Soul Bolt, Spirit Leech."
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "In your Command phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit. On a 1, this unit becomes battle-shocked. Otherwise, pick one friendly SERAPHON unit within 18\" of this model. Until the start of your next Command phase, models in that unit have a 4+ invulnerable save."
               }
             ]
           },
@@ -11215,9 +11269,409 @@
                 "$text": "Keywords: Beast, Character, Fly, Psyker, Slann, Astromancer, Slann Mage-Priest. Faction: Seraphon."
               }
             ]
+          },
+          {
+            "id": "3d8c-8470-d321-4583",
+            "name": "Portent of Far (Psychic Level 1)",
+            "hidden": true,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Command phase.<br>**TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER.<br>**EFFECT:** Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1 and a Wound roll of 1.<br>**EMPOWERED:** Look at the Designs on the Path for the next battle round. They become Foreseen to you."
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "1c88-72a3-46ac-01a4",
+                        "field": "selections",
+                        "scope": "38cc-a6ca-5a41-db39",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6be7-e102-36d8-1101",
+                            "field": "selections",
+                            "scope": "38cc-a6ca-5a41-db39",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "852e-d43e-1a56-fcc7",
+            "name": "Urannon's Thunderbolt (Psychic Level 1)",
+            "hidden": true,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.<br>**EMPOWERED:** Then one other enemy unit within 6\" of that unit takes 3 spell hits with the same profile."
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "1c88-72a3-46ac-01a4",
+                        "field": "selections",
+                        "scope": "38cc-a6ca-5a41-db39",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6be7-e102-36d8-1101",
+                            "field": "selections",
+                            "scope": "38cc-a6ca-5a41-db39",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "3568-c75c-d5b0-3896",
+            "name": "Curse of the Midnight Wind (Psychic Level 2)",
+            "hidden": true,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 18\" of and visible to this PSYKER.<br>**EFFECT:** Until the start of your next turn, subtract 1 from Hit rolls made for models in that unit, and that unit can't have the Benefit of Cover.<br>**EMPOWERED:** That unit must also make a battle-shock roll, subtracting 1 from the result."
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "1c88-72a3-46ac-01a4",
+                        "field": "selections",
+                        "scope": "38cc-a6ca-5a41-db39",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6be7-e102-36d8-1101",
+                            "field": "selections",
+                            "scope": "38cc-a6ca-5a41-db39",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "8c2a-98ac-55dd-ae01",
+            "name": "Wyssan's Wildform (Psychic Level 1)",
+            "hidden": true,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of Beasts*<br>**WHEN:** Your Movement phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the turn, add 2\" to the Move characteristic of models in that unit, and add 1 to charge rolls made for it.<br>**EMPOWERED:** Until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit."
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "1c88-72a3-46ac-01a4",
+                        "field": "selections",
+                        "scope": "38cc-a6ca-5a41-db39",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "b947-9a36-42ff-0ac9",
+                            "field": "selections",
+                            "scope": "38cc-a6ca-5a41-db39",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ce89-c318-a17d-f0fd",
+            "name": "The Amber Spear (Psychic Level 1)",
+            "hidden": true,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of Beasts*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.<br>**EMPOWERED:** That unit takes 3 spell hits instead."
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "1c88-72a3-46ac-01a4",
+                        "field": "selections",
+                        "scope": "38cc-a6ca-5a41-db39",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "b947-9a36-42ff-0ac9",
+                            "field": "selections",
+                            "scope": "38cc-a6ca-5a41-db39",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "c3d2-4e09-8838-53bd",
+            "name": "Savage Beast of Horros (Psychic Level 2)",
+            "hidden": true,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of Beasts*<br>**WHEN:** Start of the Fight phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].<br>**EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1."
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "1c88-72a3-46ac-01a4",
+                        "field": "selections",
+                        "scope": "38cc-a6ca-5a41-db39",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "b947-9a36-42ff-0ac9",
+                            "field": "selections",
+                            "scope": "38cc-a6ca-5a41-db39",
+                            "type": "atLeast",
+                            "value": 1,
+                            "shared": true,
+                            "includeChildSelections": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "selectionEntries": [
+          {
+            "name": "Starbolt",
+            "id": "816d-edbf-b6b6-e77b",
+            "type": "upgrade",
+            "hidden": false,
+            "import": true,
+            "profiles": [
+              {
+                "id": "3a16-fd95-a939-1aca",
+                "name": "Starbolt",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "typeId": "9896-9419-16a1-92fc",
+                    "$text": "18\""
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "3bb-c35f-f54-fb08",
+                    "$text": "D6"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "94d-8a98-cf90-183e",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "2229-f494-25db-c5d3",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "9ead-8a10-520-de15",
+                    "$text": "-2"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "a354-c1c8-a745-f9e3",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "7f1b-8591-2fcf-d01c",
+                    "$text": "Psychic"
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "c754-e936-d0fc-643c",
+                "type": "min",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              },
+              {
+                "id": "3576-6b6f-e286-1184",
+                "type": "max",
+                "value": 1,
+                "scope": "parent",
+                "field": "selections",
+                "shared": true,
+                "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "a5dd-1c4a-40fa-fdf8",
+                "name": "Psychic",
+                "targetId": "e9c4-2bb8-12ee-cd1b",
+                "type": "rule",
+                "hidden": false
+              }
+            ]
+          },
           {
             "name": "Azyrite force barrier",
             "id": "d38f-295d-8816-a3a8",
@@ -11308,887 +11762,131 @@
             "hidden": false,
             "selectionEntries": [
               {
-                "name": "Starbolt",
-                "id": "bd0b-189f-19ef-d873",
+                "name": "Lore of the Heavens",
+                "id": "b947-9a36-42ff-0ac9",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "977d-eeb5-89da-9d22",
-                    "name": "Starbolt",
+                    "id": "7302-973e-2bc5-0605",
+                    "name": "Portent of Far (Psychic Level 1)",
                     "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
                     "characteristics": [
                       {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "18\""
-                      },
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of the Heavens*<br>**WHEN:** Your Command phase.<br>**TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER.<br>**EFFECT:** Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1 and a Wound roll of 1.<br>**EMPOWERED:** Look at the Designs on the Path for the next battle round. They become Foreseen to you."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "4171-6eee-2a5c-fe40",
+                    "name": "Urannon's Thunderbolt (Psychic Level 1)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
                       {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "D6"
-                      },
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.<br>**EMPOWERED:** Then one other enemy unit within 6\" of that unit takes 3 spell hits with the same profile."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "a3bc-ba26-2ea8-198d",
+                    "name": "Curse of the Midnight Wind (Psychic Level 2)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
                       {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic"
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 18\" of and visible to this PSYKER.<br>**EFFECT:** Until the start of your next turn, subtract 1 from Hit rolls made for models in that unit, and that unit can't have the Benefit of Cover.<br>**EMPOWERED:** That unit must also make a battle-shock roll, subtracting 1 from the result."
                       }
                     ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "b0e2-a390-f3b4-2eb2",
+                    "id": "2951-4577-c27a-9835",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
                     "field": "selections",
                     "shared": true,
                     "includeChildSelections": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "943a-028d-cf2a-d47e",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
                   }
                 ]
               },
               {
-                "name": "Heavens",
-                "id": "d0d1-eb21-8161-0468",
+                "name": "Lore of Beasts",
+                "id": "6be7-e102-36d8-1101",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "b40b-a816-da1e-a626",
-                    "name": "Thunderbolt",
+                    "id": "27e6-c729-720f-26e4",
+                    "name": "Wyssan's Wildform (Psychic Level 1)",
                     "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
                     "characteristics": [
                       {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "24\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "D6"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "7"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic, Blast"
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Beasts*<br>**WHEN:** Your Movement phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the turn, add 2\" to the Move characteristic of models in that unit, and add 1 to charge rolls made for it.<br>**EMPOWERED:** Until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit."
                       }
                     ]
                   },
                   {
-                    "id": "6542-912d-2b88-9938",
-                    "name": "Chain of Stars (Psychic Level 1)",
+                    "id": "34c8-2b1b-4d44-fec8",
+                    "name": "The Amber Spear (Psychic Level 1)",
                     "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
                     "characteristics": [
                       {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "Shooting phase. Pick one enemy unit within 24\" of this model and visible to it. It suffers D3 mortal wounds, and another enemy unit within 6\" of it suffers 1 mortal wound."
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Beasts*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.<br>**EMPOWERED:** That unit takes 3 spell hits instead."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "82cd-c41d-aa6e-e8ee",
+                    "name": "Savage Beast of Horros (Psychic Level 2)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Beasts*<br>**WHEN:** Start of the Fight phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].<br>**EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1."
                       }
                     ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "346d-c5de-e47a-cdf7",
+                    "id": "e403-3741-9993-ee90",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
                     "field": "selections",
                     "shared": true,
                     "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "ba71-5fbc-fe05-3d55",
-                    "name": "Blast",
-                    "targetId": "6c1f-1cf7-ff25-c99e",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "ab79-7cd9-beb5-741c",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Light",
-                "id": "221f-b56c-f6f3-b592",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "12c0-bb93-2432-6080",
-                    "name": "Burning Gaze",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "18\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "8"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-3"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic, Anti-Daemon 2+"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "c3b0-ebdd-230b-ac2f",
-                    "name": "Banishment (Psychic Level 1)",
-                    "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "Shooting phase. Pick one enemy unit within 18\" of this model and visible to it. It suffers D3 mortal wounds, or D6 if it's a DAEMON or PSYKER."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "544c-b066-bb2d-c432",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "86b0-3806-2e5b-4478",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "dc62-6e39-b237-b303",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Life",
-                "id": "06f7-f462-46e3-7505",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "b2ea-bee2-bf63-128c",
-                    "name": "Thornburst",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "18\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "D6+1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic, Ignores Cover"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "d6de-ae00-6713-557f",
-                    "name": "Regrowth (Psychic Level 1)",
-                    "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "Command phase. Pick one friendly SERAPHON unit within 12\" of this model. That unit heals D3."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "6930-9161-c6c1-59c0",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "43f9-4c3b-cfad-af6c",
-                    "name": "Ignores Cover",
-                    "targetId": "4640-43e7-30b-215a",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "3539-850f-a619-b8e9",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Beasts",
-                "id": "1c37-55ec-584b-04b1",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "4269-e453-d59a-32de",
-                    "name": "Amber Spear",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "24\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "10"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-3"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "D3+3"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic, Anti-Monster 4+"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "97e3-e39d-631a-0e88",
-                    "name": "Wildform (Psychic Level 1)",
-                    "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "Movement phase. Pick one friendly PRIMEVAL unit within 12\" of this model. Until the end of the turn, add 2\" to its Move and 1 to its charge rolls."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "55c4-c626-0a6b-98f8",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "a7aa-55d6-cd70-dc8c",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "ce45-41f7-ae6a-34c7",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Fire",
-                "id": "5534-c65c-6f28-a6fb",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "88ba-3f19-cfa2-14f0",
-                    "name": "Fireball",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "18\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "D6+1"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic, Blast"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "6e67-1987-acdf-dbbd",
-                    "name": "Fireball (Psychic Level 1)",
-                    "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "Shooting phase. Pick one enemy unit within 24\" of this model and visible to it. Roll six D6; for each 4+, it suffers 1 mortal wound."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "a4c1-2fb7-00a9-350d",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "e3ba-1012-66ef-c203",
-                    "name": "Blast",
-                    "targetId": "6c1f-1cf7-ff25-c99e",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "38d6-7831-9691-01cb",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Metal",
-                "id": "6866-1cb0-892a-1ea0",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "1b8a-4fdf-b21b-a98e",
-                    "name": "Golden Hounds",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "18\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "3"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-3"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic, Anti-Vehicle 4+"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "381c-d91f-2774-6572",
-                    "name": "Searing Doom (Psychic Level 1)",
-                    "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "Shooting phase. Pick one enemy unit within 18\" of this model and visible to it. It suffers D3 mortal wounds, or D3+2 if its Save is 3+ or better."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "b3ed-f285-30a1-d5af",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "c07c-5af4-818e-3206",
-                    "name": "Anti",
-                    "targetId": "4111-82e3-9444-e942",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "1e44-85ab-50d8-7308",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Shadows",
-                "id": "f2b1-63ca-a309-efbc",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "d65a-6afc-65df-82c7",
-                    "name": "Shadow Daggers",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "18\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "5"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-1"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic, Precision"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "ec50-6a7f-2230-71f3",
-                    "name": "Mystifying Miasma (Psychic Level 1)",
-                    "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "Shooting phase. Pick one enemy unit within 18\" of this model and visible to it. Until the start of your next turn, subtract 1 from its Hit rolls and 2\" from its Move."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "c15b-a750-7269-2b40",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "5ddc-00ab-c45b-342e",
-                    "name": "Precision",
-                    "targetId": "9143-31ae-e0a6-6007",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "d9da-c8a2-4055-71a1",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Death",
-                "id": "125a-2a85-cd22-0bb5",
-                "type": "upgrade",
-                "hidden": false,
-                "import": true,
-                "profiles": [
-                  {
-                    "id": "fbdc-73c7-9521-39b5",
-                    "name": "Soul Bolt",
-                    "hidden": false,
-                    "typeId": "f77d-b953-8fa4-b762",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {
-                        "name": "Range",
-                        "typeId": "9896-9419-16a1-92fc",
-                        "$text": "18\""
-                      },
-                      {
-                        "name": "A",
-                        "typeId": "3bb-c35f-f54-fb08",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "BS",
-                        "typeId": "94d-8a98-cf90-183e",
-                        "$text": "2+"
-                      },
-                      {
-                        "name": "S",
-                        "typeId": "2229-f494-25db-c5d3",
-                        "$text": "6"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "9ead-8a10-520-de15",
-                        "$text": "-2"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "a354-c1c8-a745-f9e3",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Psychic, Devastating Wounds"
-                      }
-                    ]
-                  },
-                  {
-                    "id": "df88-9489-5547-23ee",
-                    "name": "Spirit Leech (Psychic Level 1)",
-                    "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "Shooting phase. Pick one enemy CHARACTER model within 18\" of this model and visible to it, even if it's part of an Attached unit. That model suffers D3+1 mortal wounds. These mortal wounds can't be allocated to any other model."
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "a765-5aeb-cdfd-6737",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "pts",
-                    "typeId": "51b2-306e-1021-d207",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "id": "b966-ccf1-c69e-1aa0",
-                    "name": "Devastating Wounds",
-                    "targetId": "be1e-ac8e-1e2c-3528",
-                    "type": "rule",
-                    "hidden": false
-                  },
-                  {
-                    "id": "b94e-37a6-e3e3-8cfd",
-                    "name": "Psychic",
-                    "targetId": "e9c4-2bb8-12ee-cd1b",
-                    "type": "rule",
-                    "hidden": false
                   }
                 ]
               }
             ],
+            "defaultSelectionEntryId": "b947-9a36-42ff-0ac9",
             "constraints": [
               {
                 "id": "ae15-d4bb-a633-b6b7",
@@ -12208,8 +11906,7 @@
                 "shared": true,
                 "includeChildSelections": false
               }
-            ],
-            "defaultSelectionEntryId": "bd0b-189f-19ef-d873"
+            ]
           },
           {
             "name": "Enhancements and Upgrades",
@@ -31049,12 +30746,12 @@
             "id": "236c-67bc-cab3-c422",
             "name": "Venom of Sotek (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "In the Fight phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick one friendly SERAPHON unit within 12\" of this model. Until the end of the phase, melee weapons equipped by models in that unit have [LETHAL HITS]."
               }
             ]
@@ -31063,12 +30760,12 @@
             "id": "e2de-599b-cb8e-9f34",
             "name": "Coils of Sotek (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "At the start of your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit. On a 1, this unit becomes battle-shocked. Otherwise, pick one enemy unit within 18\" of this model and visible to it. Until the start of your next turn, that unit can't Fall Back, and subtract 2\" from its Move."
               }
             ]
@@ -38098,12 +37795,12 @@
             "id": "eccf-601b-ca3d-2410",
             "name": "Sotek's Bite (Psychic Level 1) (Coilmaster)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "At the start of your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick one enemy unit within 18\" of the Coilmaster and visible to it. Roll one D6 for each model in this unit, to a maximum of 6. For each 5+, that enemy unit suffers 1 mortal wound."
               }
             ]
@@ -56150,7 +55847,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model has the psychic ability of its chosen lore."
+                "$text": "This model knows the spells of its chosen lore."
               }
             ]
           },
@@ -56571,30 +56268,58 @@
             "hidden": false,
             "selectionEntries": [
               {
-                "name": "Heavens",
-                "id": "bc2b-e876-cdae-a849",
+                "name": "Lore of the Heavens",
+                "id": "e02f-4194-9d80-c6af",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "e33a-ebf1-9137-9726",
-                    "name": "Sky-Fire Hex (Psychic Level 1)",
+                    "id": "2496-a931-3cb0-ef80",
+                    "name": "Portent of Far (Psychic Level 1)",
                     "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
                     "characteristics": [
                       {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "At the start of your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick one enemy unit within 18\" of this model and visible to it. That unit suffers D3 mortal wounds."
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of the Heavens*<br>**WHEN:** Your Command phase.<br>**TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER.<br>**EFFECT:** Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1 and a Wound roll of 1.<br>**EMPOWERED:** Look at the Designs on the Path for the next battle round. They become Foreseen to you."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "77c0-b8e3-1079-3ea6",
+                    "name": "Urannon's Thunderbolt (Psychic Level 1)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.<br>**EMPOWERED:** Then one other enemy unit within 6\" of that unit takes 3 spell hits with the same profile."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "4bba-e94a-fd36-8415",
+                    "name": "Curse of the Midnight Wind (Psychic Level 2)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 18\" of and visible to this PSYKER.<br>**EFFECT:** Until the start of your next turn, subtract 1 from Hit rolls made for models in that unit, and that unit can't have the Benefit of Cover.<br>**EMPOWERED:** That unit must also make a battle-shock roll, subtracting 1 from the result."
                       }
                     ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "0d14-c6b9-63b2-fe67",
+                    "id": "ed11-a01e-9f93-35a2",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -56605,30 +56330,58 @@
                 ]
               },
               {
-                "name": "Beasts",
-                "id": "9851-e8ef-1c43-5d6a",
+                "name": "Lore of Beasts",
+                "id": "84f6-78ae-be2d-40a3",
                 "type": "upgrade",
                 "hidden": false,
                 "import": true,
                 "profiles": [
                   {
-                    "id": "e7b5-f405-1165-b183",
-                    "name": "Primal Vigour (Psychic Level 1)",
+                    "id": "c66b-a766-9ec4-6842",
+                    "name": "Wyssan's Wildform (Psychic Level 1)",
                     "hidden": false,
-                    "typeId": "7e03-38c2-7fea-e955",
-                    "typeName": "Psychic Abilities",
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
                     "characteristics": [
                       {
-                        "name": "Descriptions",
-                        "typeId": "1917-301f-5d49-2f76",
-                        "$text": "At the start of the Fight phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit. On a 1, this unit becomes battle-shocked. Otherwise, pick one friendly PRIMEVAL or KROXIGOR unit within 12\" of this model. Until the end of the phase, add 1 to the Strength of that unit's melee weapons."
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Beasts*<br>**WHEN:** Your Movement phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the turn, add 2\" to the Move characteristic of models in that unit, and add 1 to charge rolls made for it.<br>**EMPOWERED:** Until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "7fd6-cd78-617f-e129",
+                    "name": "The Amber Spear (Psychic Level 1)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Beasts*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.<br>**EMPOWERED:** That unit takes 3 spell hits instead."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "dcb4-7e9d-e9bd-c9b3",
+                    "name": "Savage Beast of Horros (Psychic Level 2)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Beasts*<br>**WHEN:** Start of the Fight phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].<br>**EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1."
                       }
                     ]
                   }
                 ],
                 "constraints": [
                   {
-                    "id": "5275-b870-1c70-2645",
+                    "id": "a299-df67-2e49-2f82",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -56639,6 +56392,7 @@
                 ]
               }
             ],
+            "defaultSelectionEntryId": "e02f-4194-9d80-c6af",
             "constraints": [
               {
                 "id": "5577-6fb8-c2b2-c8bf",
@@ -56658,8 +56412,7 @@
                 "shared": true,
                 "includeChildSelections": false
               }
-            ],
-            "defaultSelectionEntryId": "bc2b-e876-cdae-a849"
+            ]
           },
           {
             "name": "Enhancements and Upgrades",
@@ -57624,7 +57377,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model has the psychic abilities listed in the Psychic Abilities section."
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section. It also knows the Lore of the Heavens."
               }
             ]
           },
@@ -57646,13 +57399,55 @@
             "id": "2693-fe8b-be7a-db21",
             "name": "Astral Herald (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "In your Command phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick one friendly SERAPHON unit within 12\" of this model. Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1."
+              }
+            ]
+          },
+          {
+            "id": "4291-c7f1-4c57-76fd",
+            "name": "Portent of Far (Psychic Level 1)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Command phase.<br>**TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER.<br>**EFFECT:** Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1 and a Wound roll of 1.<br>**EMPOWERED:** Look at the Designs on the Path for the next battle round. They become Foreseen to you."
+              }
+            ]
+          },
+          {
+            "id": "588d-71ee-6d49-5e0f",
+            "name": "Urannon's Thunderbolt (Psychic Level 1)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.<br>**EMPOWERED:** Then one other enemy unit within 6\" of that unit takes 3 spell hits with the same profile."
+              }
+            ]
+          },
+          {
+            "id": "00d2-a18f-b9a7-9b3c",
+            "name": "Curse of the Midnight Wind (Psychic Level 2)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 18\" of and visible to this PSYKER.<br>**EFFECT:** Until the start of your next turn, subtract 1 from Hit rolls made for models in that unit, and that unit can't have the Benefit of Cover.<br>**EMPOWERED:** That unit must also make a battle-shock roll, subtracting 1 from the result."
               }
             ]
           },
@@ -59126,7 +58921,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model has the psychic abilities listed in the Psychic Abilities section."
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section. It also knows the Lore of Beasts."
               }
             ]
           },
@@ -59180,12 +58975,12 @@
             "id": "feb2-0d36-b14b-afcc",
             "name": "Prophetic Strike (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "At the start of the Fight phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick one enemy unit within Engagement Range of a friendly SERAPHON unit within 12\" of this model. Until the end of the phase, each time a friendly SERAPHON model makes a melee attack that targets that unit, you can re-roll the Wound roll."
               }
             ]
@@ -59194,13 +58989,55 @@
             "id": "d8d5-6e6e-4c96-cf62",
             "name": "Venom Hex (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "At the start of your Shooting phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit. On a 1, this unit becomes battle-shocked. Otherwise, pick one enemy unit hit by this model's Noxious spittle this turn. Until the start of your next turn, subtract 1 from that unit's Toughness."
+              }
+            ]
+          },
+          {
+            "id": "00da-02ef-bae8-4f70",
+            "name": "Wyssan's Wildform (Psychic Level 1)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of Beasts*<br>**WHEN:** Your Movement phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the turn, add 2\" to the Move characteristic of models in that unit, and add 1 to charge rolls made for it.<br>**EMPOWERED:** Until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit."
+              }
+            ]
+          },
+          {
+            "id": "f355-c2e2-dc9b-f152",
+            "name": "The Amber Spear (Psychic Level 1)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of Beasts*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.<br>**EMPOWERED:** That unit takes 3 spell hits instead."
+              }
+            ]
+          },
+          {
+            "id": "9ccf-9e37-1f02-e799",
+            "name": "Savage Beast of Horros (Psychic Level 2)",
+            "hidden": false,
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
+                "$text": "*Lore of Beasts*<br>**WHEN:** Start of the Fight phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].<br>**EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1."
               }
             ]
           },
@@ -65630,12 +65467,12 @@
             "id": "815d-d4c1-b2b0-9321",
             "name": "Celestial Wind (Psychic Level 1)",
             "hidden": false,
-            "typeId": "7e03-38c2-7fea-e955",
-            "typeName": "Psychic Abilities",
+            "typeId": "9b4e-7c21-5a3f-d806",
+            "typeName": "Spells",
             "characteristics": [
               {
-                "name": "Descriptions",
-                "typeId": "1917-301f-5d49-2f76",
+                "name": "Description",
+                "typeId": "9b4e-7c21-5a3f-d807",
                 "$text": "In your Movement phase, if this unit isn't battle-shocked, you can make a psychic roll for this unit by rolling one D6. On a 1, this unit becomes battle-shocked. Otherwise, pick one friendly SERAPHON unit within 12\" of this model. Until the end of the turn, add 3\" to that unit's Move, and it can declare a charge in a turn in which it Advanced."
               }
             ]
@@ -116528,7 +116365,7 @@
             "name": "Third Generation",
             "id": "93fa-5f04-7b4e-4cd4",
             "hidden": false,
-            "description": "SLANN models, excluding EPIC HEROES.\n\nThe bearer knows one additional lore from its Lores list, gaining that lore's psychic ability but not its weapon."
+            "description": "SLANN models, excluding EPIC HEROES.\n\nThe bearer also knows the other lore: the Lore of the Heavens or the Lore of Beasts, whichever it didn't pick."
           }
         ]
       },
@@ -119598,7 +119435,19 @@
         "name": "Celestial Sorcery",
         "id": "2a67-2df5-d66f-6178",
         "hidden": false,
-        "description": "\n\nSERAPHON PSYKER units with this ability have a psyker level of 1 or higher, specified in that unit's abilities. Each psychic ability has a psychic level of 1 or higher, specified in that ability's name.\n\nIn a battle round, a friendly SERAPHON PSYKER unit can use a number of psychic abilities whose total psychic level does not exceed that unit's psyker level. For example, a psyker level 3 unit could use three psychic level 1 abilities, one psychic level 1 and one psychic level 2 ability, or one psychic level 3 ability."
+        "description": "​<br><br>**Psyker Level:**<br>Each SERAPHON PSYKER has a Psyker Level on its datasheet (its \"(Psyker Level N)\" ability). Each spell has a Psychic Level. In a battle round, a PSYKER can use spells whose combined Psychic Level does not exceed its Psyker Level; spend a spell's Psychic Level when you use it, and reset what each PSYKER has spent at the start of each battle round. For example, a Psyker Level 3 PSYKER could use three Psychic Level 1 spells, one Psychic Level 1 and one Psychic Level 2 spell, or one Psychic Level 3 spell.\n\n**Spells:**<br>A PSYKER's spells are the psychic abilities on its datasheet (\"Name (Psychic Level N)\") and the spells of the lores it knows: the Lore of the Heavens and the Lore of Beasts.\n\n**Using Spells:**<br>A PSYKER can use a spell when that spell's WHEN condition is met, if it is on the battlefield and its unit isn't battle-shocked. Each PSYKER can use each spell once per phase, unless a rule says otherwise. Select the spell's targets, then make a psychic roll by rolling one D6. The spell resolves whatever the result. If the unmodified result is 1, after the spell resolves, that PSYKER's unit becomes battle-shocked (a unit with Reptilian Construct Rampages instead).\n\n**Empowered Spells:**<br>If a PSYKER is Attuned when it uses a spell that has an EMPOWERED effect, resolve that effect as well as the spell's EFFECT. Empowering a spell doesn't increase its Psychic Level.\n\n**Spell Hits:**<br>When a spell says a unit takes a number of spell hits with a profile (Strength, AP, Damage and any abilities), no Hit roll is made: each one is a hit. Make a Wound roll for each, then allocate them and make saving throws (including invulnerable saves) and Feel No Pain rolls as for ranged attacks. They are Psychic attacks made by the model using the spell, but they aren't made with a weapon, and modifiers to Hit rolls (including the Benefit of Cover) don't affect them.\n\n**Psychic Weapons:**<br>Weapons with [PSYCHIC] (for example Starbolt, Venom gaze and Lesser starbolt) aren't spells. They use the normal attack rules, cost no Psychic Level and make no psychic roll."
+      },
+      {
+        "name": "Lore of the Heavens",
+        "id": "689f-d35e-993f-baba",
+        "hidden": false,
+        "description": "\n\n_Known by: Lord Mazdamundi, Skink Starseer, and a Slann Mage-Priest or Skink Priest that picks it._\n\n**Portent of Far (Psychic Level 1)**<br>- **WHEN:** Your Command phase.\n\n- **TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER.\n\n- **EFFECT:** Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1 and a Wound roll of 1.\n\n- **EMPOWERED:** Look at the Designs on the Path for the next battle round. They become Foreseen to you.\n\n**Urannon's Thunderbolt (Psychic Level 1)**<br>- **WHEN:** Your Shooting phase.\n\n- **TARGET:** One enemy unit within 24\" of and visible to this PSYKER.\n\n- **EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.\n\n- **EMPOWERED:** Then one other enemy unit within 6\" of that unit takes 3 spell hits with the same profile.\n\n**Curse of the Midnight Wind (Psychic Level 2)**<br>- **WHEN:** Your Shooting phase.\n\n- **TARGET:** One enemy unit within 18\" of and visible to this PSYKER.\n\n- **EFFECT:** Until the start of your next turn, subtract 1 from Hit rolls made for models in that unit, and that unit can't have the Benefit of Cover.\n\n- **EMPOWERED:** That unit must also make a battle-shock roll, subtracting 1 from the result."
+      },
+      {
+        "name": "Lore of Beasts",
+        "id": "5369-413a-eb58-c21a",
+        "hidden": false,
+        "description": "\n\n_Known by: Skink Oracle on Troglodon, and a Slann Mage-Priest or Skink Priest that picks it._\n\n**Wyssan's Wildform (Psychic Level 1)**<br>- **WHEN:** Your Movement phase.\n\n- **TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.\n\n- **EFFECT:** Until the end of the turn, add 2\" to the Move characteristic of models in that unit, and add 1 to charge rolls made for it.\n\n- **EMPOWERED:** Until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit.\n\n**The Amber Spear (Psychic Level 1)**<br>- **WHEN:** Your Shooting phase.\n\n- **TARGET:** One enemy unit within 24\" of and visible to this PSYKER.\n\n- **EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.\n\n- **EMPOWERED:** That unit takes 3 spell hits instead.\n\n**Savage Beast of Horros (Psychic Level 2)**<br>- **WHEN:** Start of the Fight phase.\n\n- **TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.\n\n- **EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].\n\n- **EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1."
       },
       {
         "name": "Spawnings",

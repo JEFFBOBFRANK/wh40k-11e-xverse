@@ -147,6 +147,29 @@ for d in dets:
     strats = [r for r in cat["sharedRules"] if r["name"].startswith(d["name"] + " — ")]
     check(len(strats) == len(d["stratagems"]), f"{d['name']}: {len(strats)} stratagems")
 
+# ---------------------------------------------------------------- lores and the Spells box
+for name, ds in data.items():
+    unit = shared.get(name)
+    lores = ds.get("lores") or {}
+    spells = [p for p in walk(unit) if isinstance(p, dict) and p.get("typeName") == "Spells"]
+    if lores.get("known"):
+        shown = [p for p in unit.get("profiles", []) if p.get("typeName") == "Spells" and not p.get("hidden")
+                 and any(f"*{lore}*" in p["characteristics"][0]["$text"] for lore in lores["known"])]
+        check(len(shown) == 3 * len(lores["known"]), f"{name}: {len(shown)} lore spells shown")
+    if lores.get("choice"):
+        group = next((g for g in unit.get("selectionEntryGroups", []) if g["name"] == "Lore"), None)
+        check(group is not None, f"{name}: no Lore pick")
+        if group:
+            check([o["name"] for o in group["selectionEntries"]] == lores["choice"], f"{name}: lore options")
+            for o in group["selectionEntries"]:
+                check(len([p for p in o.get("profiles", []) if p["typeName"] == "Spells"]) == 3,
+                      f"{name}: {o['name']} doesn't carry 3 spells")
+    for p in ds["psychic"]:
+        check(any(sp["name"].startswith(psychic_name(p["name"], p["level"])) for sp in spells),
+              f"{name}: {p['name']} not in the Spells box")
+check(not any(isinstance(p, dict) and p.get("typeName") == "Psychic Abilities" for p in walk(cat)),
+      "Psychic Abilities profiles left outside the Spells box")
+
 # ---------------------------------------------------------------- design pool
 pool = shared.get("Design Pool")
 check(pool is not None, "no Design Pool reference")

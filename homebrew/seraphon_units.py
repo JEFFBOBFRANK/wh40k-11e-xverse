@@ -74,8 +74,8 @@ UNITS = {
     "Tiktaq'to on Zwup": S(),
 
     # ------------------------------------------------------------------ Characters
-    # Lores: Starbolt, or one lore (+10 pts) whose psychic weapon replaces the Starbolt (built from the Lores table)
-    "Slann Mage-Priest": S(["Azyrite force barrier"], lores=True),
+    # lores=True: the model picks the Lore of the Heavens or the Lore of Beasts (spells in army_rules.md)
+    "Slann Mage-Priest": S(["Starbolt", "Azyrite force barrier"], lores=True),
     "Saurus Oldblood": S(["Sunbolt gauntlet", JAWS], [
         C("Melee weapon", ["Suntooth maul (two-handed)", "Sunstone war-axe and star-buckler = Sunstone war-axe + "
                                                          "Star-buckler"])]),
@@ -112,7 +112,7 @@ UNITS = {
     "Skink Priest": S(["Star-flare"], [
         C("Melee weapon", ["Starstone staff (two-handed)",
                            "Celestite dagger and star-buckler = Celestite dagger + Star-buckler"]),
-        C("Lore", ["Heavens = Sky-Fire Hex", "Beasts = Primal Vigour"])]),
+        ], lores=True),
     "Skink Starseer": S(),
     "Skink Oracle on Troglodon": S(),
     "Temple Guard Oldblood": S(),

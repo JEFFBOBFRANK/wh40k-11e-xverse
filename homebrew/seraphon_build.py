@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import EFFECTS_DET, EFFECTS_ENH, ENH_ELIGIBLE, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 10
+REVISION = 11
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -34,7 +34,11 @@ OVERRIDE_LIMIT = "c6ea-562c-984f-6c25"
 POINTS_LIMIT = "83ac-f5e5-d3da-5441"
 OVERRIDE_RANGE = range(500, 10001, 250)
 ARMY_RULES = ["The Great Plan", "Astromancy", "The Great Designs", "The Geomantic Web", "Reptilian Construct",
-              "Celestial Sorcery", "Spawnings", "Species Abilities"]
+              "Celestial Sorcery", "Lore of the Heavens", "Lore of Beasts", "Spawnings", "Species Abilities"]
+# The Spells box on each PSYKER (as the Skaven catalogue's): its datasheet spells and the spells of its lores
+SPELLS_TYPE = dict(id="9b4e-7c21-5a3f-d806", name="Spells",
+                   characteristicTypes=[dict(id="9b4e-7c21-5a3f-d807", name="Description")])
+THIRD_GENERATION = "Third Generation"  # Eternal Starhost: a Slann knows the other lore too
 DATASHEET_RULES = {"Reptilian Construct", "Celestial Sorcery"}  # linked on the datasheets that print them
 SACRED_HOST = "Sacred Host"
 BLESSED_DET = "Blessed Spawnings"
@@ -300,16 +304,11 @@ class Builder:
             found.setdefault(w["name"], [(w, True)])
         for w in ds["melee_weapons"]:
             found.setdefault(w["name"], [(w, False)])
-        for lore in (ds.get("lores") or {}).get("lores", []):
-            found.setdefault(lore["weapon"]["name"], [(lore["weapon"], True)])
         return found
 
     def resolve(self, ds, item):
         """An item -> ('weapon', [(weapon, ranged)]), ('gear', name, text) or ('psychic', name, text)."""
         weapons = self.weapons_of(ds)
-        if item.startswith("psychic:"):  # a lore ability named like its weapon (Fireball)
-            item = item[len("psychic:"):]
-            weapons = {}
         if item in weapons:
             return ("weapon", weapons[item])
         multi = [w for name, ws in weapons.items() for w in ws if re.match(re.escape(item) + r" [–-] ", name)]
@@ -321,10 +320,6 @@ class Builder:
         for p in ds["psychic"]:
             if p["name"] == item:
                 return ("psychic", psychic_name(p["name"], p["level"]), p["text"])
-        for lore in (ds.get("lores") or {}).get("lores", []):
-            if lore.get("ability", {}).get("name") == item:
-                a = lore["ability"]
-                return ("psychic", psychic_name(a["name"], 1), f"{a['phase']} phase. {a['text']}")
         raise ValueError(f"{ds['name']}: cannot resolve '{item}'")
 
     def gear_entry(self, owner, option, ds, fixed=False, cost=0):
@@ -343,8 +338,7 @@ class Builder:
                 if m:
                     node["_inv"] = m.group(1)
             else:
-                node["profiles"].append(self.text_profile("Psychic Abilities", nid(eid + ":psychic:" + found[1]),
-                                                          found[1], found[2]))
+                node["profiles"].append(self.spell_profile(nid(eid + ":psychic:" + found[1]), found[1], found[2]))
         node["constraints"] = [constraint(nid(eid + ":max"), "max", 1)]
         if fixed:
             node["constraints"].insert(0, constraint(nid(eid + ":min"), "min", 1))
@@ -362,15 +356,42 @@ class Builder:
             group["defaultSelectionEntryId"] = options[0]["id"]
         return group
 
-    def lore_choice(self, ds):
-        lores = ds["lores"]
-        options = ["Starbolt"]
-        costs = {}
-        for lore in lores["lores"]:
-            opt = f"{lore['lore']} = {lore['weapon']['name']} + psychic:{lore['ability']['name']}"
-            options.append(opt)
-            costs[opt] = 10
-        return dict(label="Lore", options=options, min=1, max=1, costs=costs)
+    def spell_profile(self, pid, name, text, hidden=False):
+        c = SPELLS_TYPE["characteristicTypes"][0]
+        return dict(id=pid, name=name, hidden=hidden, typeId=SPELLS_TYPE["id"], typeName="Spells",
+                    characteristics=[dict(name=c["name"], typeId=c["id"], **{"$text": text.strip()})])
+
+    def lore_profiles(self, owner, lore, hidden=False):
+        return [self.spell_profile(nid(owner + ":lore:" + lore + ":" + name), name, f"*{lore}*<br>" + "<br>".join(parts),
+                                   hidden=hidden) for name, parts in self.lores[lore]]
+
+    def lore_group(self, owner, ds):
+        """The model's lore, picked when you muster the army: each option carries its three spells."""
+        gid = nid(owner + ":choice:Lore")
+        options = []
+        for lore in ds["lores"]["choice"]:
+            oid = nid(gid + ":" + lore)
+            options.append(entry(oid, lore, profiles=self.lore_profiles(oid, lore),
+                                 constraints=[constraint(nid(oid + ":max"), "max", 1)]))
+        return dict(name="Lore", id=gid, hidden=False, selectionEntries=options, defaultSelectionEntryId=options[0]["id"],
+                    constraints=[constraint(nid(gid + ":min"), "min", 1), constraint(nid(gid + ":max"), "max", 1)])
+
+    def read_lores(self):
+        """army_rules.md -> {lore: [(spell name, [WHEN/TARGET/EFFECT/EMPOWERED lines])]}"""
+        self.lores = OrderedDict()
+        text = (self.source / "army_rules.md").read_text()
+        for heading, lines in sections(text):
+            if not heading or not heading.startswith("Lore of "):
+                continue
+            for spell, spell_lines in sections("\n".join(lines), level="#### "):
+                if spell is None:
+                    continue
+                parts = [f"**{m.group(1)}:** {m.group(2).strip()}" for m in
+                         (re.match(r"^-\s*\*\*(WHEN|TARGET|EFFECT|EMPOWERED):\*\*\s*(.+)$", line.strip())
+                          for line in spell_lines) if m]
+                assert len(parts) == 4, spell
+                self.lores.setdefault(heading, []).append((spell, parts))
+        assert sorted(self.lores) == ["Lore of Beasts", "Lore of the Heavens"], list(self.lores)
 
     def model_entry(self, mid, name, ds, prof, fixed, choices, spec, kind="model"):
         """One model with fixed wargear and choice groups (a character, a monster, a unit's Alpha)."""
@@ -460,11 +481,10 @@ class Builder:
             pname = psychic_name(p["name"], p["level"])
             if ds["psychic_note"]:
                 pname += f" ({ds['psychic_note']})"
-            node.setdefault("profiles", []).append(self.text_profile(
-                "Psychic Abilities", nid(node["id"] + ":psychic:" + p["name"]), pname, p["text"]))
-        if ds.get("lores"):
-            add_ability(node, self.system, "Lores", ds["lores"]["intro"] + " " + " ".join(
-                f"■ {lo['lore']}: {lo['weapon']['name']}, {lo['ability']['name']}." for lo in ds["lores"]["lores"]))
+            node.setdefault("profiles", []).append(self.spell_profile(nid(node["id"] + ":psychic:" + p["name"]), pname,
+                                                                      p["text"]))
+        for lore in (ds.get("lores") or {}).get("known", []):
+            node.setdefault("profiles", []).extend(self.lore_profiles(node["id"], lore))
         if ds["leader"]:
             kind = ds["leader"]["kind"]
             body = "This model can be attached to the following units:\n\n" + "\n".join(
@@ -509,8 +529,9 @@ class Builder:
             if fixed is None:
                 fixed = list(self.weapons_of(ds))
                 fixed = list(dict.fromkeys(re.sub(r" [–-] .*$", "", f) for f in fixed))
-            choices = list(spec["choices"]) + ([self.lore_choice(ds)] if spec["lores"] else [])
-            node = self.model_entry(unit_id, name, ds, ds["profiles"][0], fixed, choices, spec)
+            node = self.model_entry(unit_id, name, ds, ds["profiles"][0], fixed, list(spec["choices"]), spec)
+            if spec["lores"]:
+                node.setdefault("selectionEntryGroups", []).append(self.lore_group(unit_id, ds))
             node["costs"] = [dict(name="pts", typeId=POINTS, value=ds["points"][0]["points"])]
         else:
             node = entry(unit_id, name, "unit", profiles=[], selectionEntries=[], selectionEntryGroups=[],
@@ -956,6 +977,7 @@ def build(source, system_path):
     system = json.loads(Path(system_path).read_text())
     b = Builder(source, system)
     b.army_rules()
+    b.read_lores()
     missing = [n for n in b.data if n not in UNITS] + [n for n in UNITS if n not in b.data]
     assert not missing, missing
     units = [b.datasheet(n) for n in b.data]
@@ -964,6 +986,21 @@ def build(source, system_path):
     b.repeat_costs(units)
     det_entry, enhancements, strat_links = b.detachments(units)
     apply_effects(b, units, enhancements)
+    third = next(e["id"] for e in enhancements if e["name"] == THIRD_GENERATION)
+    for unit in units:
+        ds = b.data[unit["name"]]
+        if not (ds.get("lores") or {}).get("choice") or not any(
+                isinstance(n, dict) and n.get("targetId") == third for n in walk(unit)):
+            continue
+        group = next(g for g in unit["selectionEntryGroups"] if g["name"] == "Lore")
+        picked = {o["name"]: o["id"] for o in group["selectionEntries"]}
+        for lore in ds["lores"]["choice"]:
+            other = [i for name, i in picked.items() if name != lore]
+            for prof in b.lore_profiles(unit["id"] + ":third-generation", lore, hidden=True):
+                prof["modifiers"] = [dict(field="hidden", type="set", value=False, conditionGroups=[dict(
+                    type="and", conditions=[selected(third, scope=unit["id"])],
+                    conditionGroups=[dict(type="or", conditions=[selected(i, scope=unit["id"]) for i in other])])])]
+                unit["profiles"].append(prof)
     for unit in units:  # an Attached Unit has at most one Enhancement or Upgrade
         unit.setdefault("constraints", []).append(dict(
             id=nid(unit["id"] + ":attached-enhancement"), childId="any", field=b.enh_count, type="max", value=1,
@@ -1002,6 +1039,7 @@ def build(source, system_path):
     cat["readme"] = ("Seraphon 11th-edition homebrew (Seraphon for 40K 11e — Homebrew Rules, Dec 1 2026). Points are "
                      "the document's playtest estimates.")
     cat["costTypes"] = [dict(name="Enhancement or Upgrade", id=b.enh_count, defaultCostLimit=-1, hidden=True)]
+    cat["profileTypes"] = [SPELLS_TYPE]
     cat["categoryEntries"] = list(b.categories.values())
     shared = [det_entry, army_ref, design_ref, strat_ref, warlord] + units + enhancements
     cat["sharedSelectionEntries"] = shared

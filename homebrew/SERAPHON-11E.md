@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 10, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 11, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -28,9 +28,15 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Unit sizes** are the sizes the document prices (Saurus Warriors 10 or 20, Kroxigor 3 or 6); other sizes show an
   error. Alphas are picked like characters; special weapons are model types with their "for every N models" limits.
 - **Hunting Packs** are 1 or 3 beasts, with an error unless there are 2 Skink Handlers for each.
-- **Psychic abilities** are in the Psychic Abilities box as "Name (Psychic Level N)"; psyker levels are abilities
-  ("Psyker Level N"). The Slann Mage-Priest's lore (+10 pts) replaces its Starbolt with the lore's weapon and adds the
-  lore's ability; the Skink Priest picks Heavens or Beasts.
+- **Spells** (revision 11) are in a Spells box on each PSYKER, as in the Skaven catalogue: its datasheet spells
+  ("Name (Psychic Level N)") and the three spells of each lore it knows. Psyker levels are abilities ("Psyker Level N").
+- **Lores** (revision 11): the Lore of the Heavens and the Lore of Beasts, three spells each, in the Skaven format
+  (WHEN / TARGET / EFFECT, damage as spell hits), with an EMPOWERED effect while the PSYKER is Attuned in place of the
+  Skaven Overcast. Lord Mazdamundi and the Skink Starseer know the Lore of the Heavens, the Skink Oracle on Troglodon
+  the Lore of Beasts; the Slann Mage-Priest and Skink Priest pick one (free), and a Slann with Third Generation knows
+  the other too. The Slann's six other lores and the lore weapons are gone (the Slann keeps its Starbolt), and the
+  Skink Priest's Sky-Fire Hex and Primal Vigour are replaced by the full lores. Celestial Sorcery now covers using
+  spells, Empowered spells, spell hits and psychic weapons.
 - **Star-buckler** sets the model's invulnerable save to 4+ when taken; a Sunstone great-axe removes the Ancient
   Saurus model's jade-shield save. Ley anchor and Ley-engine give the unit GEOMANTIC.
 - **Sacred Spawnings** are their own datasheets (SACRED keyword). Sacred units over 25% of the points limit

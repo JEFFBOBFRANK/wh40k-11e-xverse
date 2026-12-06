@@ -84,9 +84,85 @@ If your Army Faction is SERAPHON:
 
 ## Celestial Sorcery
 
-SERAPHON PSYKER units with this ability have a psyker level of 1 or higher, specified in that unit's abilities. Each psychic ability has a psychic level of 1 or higher, specified in that ability's name.
+**Psyker Level:** Each SERAPHON PSYKER has a Psyker Level on its datasheet (its "(Psyker Level N)" ability). Each spell has a Psychic Level. In a battle round, a PSYKER can use spells whose combined Psychic Level does not exceed its Psyker Level; spend a spell's Psychic Level when you use it, and reset what each PSYKER has spent at the start of each battle round. For example, a Psyker Level 3 PSYKER could use three Psychic Level 1 spells, one Psychic Level 1 and one Psychic Level 2 spell, or one Psychic Level 3 spell.
 
-In a battle round, a friendly SERAPHON PSYKER unit can use a number of psychic abilities whose total psychic level does not exceed that unit's psyker level. For example, a psyker level 3 unit could use three psychic level 1 abilities, one psychic level 1 and one psychic level 2 ability, or one psychic level 3 ability.
+**Spells:** A PSYKER's spells are the psychic abilities on its datasheet ("Name (Psychic Level N)") and the spells of the lores it knows: the Lore of the Heavens and the Lore of Beasts.
+
+**Using Spells:** A PSYKER can use a spell when that spell's WHEN condition is met, if it is on the battlefield and its unit isn't battle-shocked. Each PSYKER can use each spell once per phase, unless a rule says otherwise. Select the spell's targets, then make a psychic roll by rolling one D6. The spell resolves whatever the result. If the unmodified result is 1, after the spell resolves, that PSYKER's unit becomes battle-shocked (a unit with Reptilian Construct Rampages instead).
+
+**Empowered Spells:** If a PSYKER is Attuned when it uses a spell that has an EMPOWERED effect, resolve that effect as well as the spell's EFFECT. Empowering a spell doesn't increase its Psychic Level.
+
+**Spell Hits:** When a spell says a unit takes a number of spell hits with a profile (Strength, AP, Damage and any abilities), no Hit roll is made: each one is a hit. Make a Wound roll for each, then allocate them and make saving throws (including invulnerable saves) and Feel No Pain rolls as for ranged attacks. They are Psychic attacks made by the model using the spell, but they aren't made with a weapon, and modifiers to Hit rolls (including the Benefit of Cover) don't affect them.
+
+**Psychic Weapons:** Weapons with [PSYCHIC] (for example Starbolt, Venom gaze and Lesser starbolt) aren't spells. They use the normal attack rules, cost no Psychic Level and make no psychic roll.
+
+## Lore of the Heavens
+
+_Known by: Lord Mazdamundi, Skink Starseer, and a Slann Mage-Priest or Skink Priest that picks it._
+
+#### Portent of Far (Psychic Level 1)
+
+- **WHEN:** Your Command phase.
+
+- **TARGET:** One friendly SERAPHON unit within 18" of this PSYKER.
+
+- **EFFECT:** Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1 and a Wound roll of 1.
+
+- **EMPOWERED:** Look at the Designs on the Path for the next battle round. They become Foreseen to you.
+
+#### Urannon's Thunderbolt (Psychic Level 1)
+
+- **WHEN:** Your Shooting phase.
+
+- **TARGET:** One enemy unit within 24" of and visible to this PSYKER.
+
+- **EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.
+
+- **EMPOWERED:** Then one other enemy unit within 6" of that unit takes 3 spell hits with the same profile.
+
+#### Curse of the Midnight Wind (Psychic Level 2)
+
+- **WHEN:** Your Shooting phase.
+
+- **TARGET:** One enemy unit within 18" of and visible to this PSYKER.
+
+- **EFFECT:** Until the start of your next turn, subtract 1 from Hit rolls made for models in that unit, and that unit can't have the Benefit of Cover.
+
+- **EMPOWERED:** That unit must also make a battle-shock roll, subtracting 1 from the result.
+
+## Lore of Beasts
+
+_Known by: Skink Oracle on Troglodon, and a Slann Mage-Priest or Skink Priest that picks it._
+
+#### Wyssan's Wildform (Psychic Level 1)
+
+- **WHEN:** Your Movement phase.
+
+- **TARGET:** One friendly SERAPHON unit within 12" of this PSYKER.
+
+- **EFFECT:** Until the end of the turn, add 2" to the Move characteristic of models in that unit, and add 1 to charge rolls made for it.
+
+- **EMPOWERED:** Until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit.
+
+#### The Amber Spear (Psychic Level 1)
+
+- **WHEN:** Your Shooting phase.
+
+- **TARGET:** One enemy unit within 24" of and visible to this PSYKER.
+
+- **EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.
+
+- **EMPOWERED:** That unit takes 3 spell hits instead.
+
+#### Savage Beast of Horros (Psychic Level 2)
+
+- **WHEN:** Start of the Fight phase.
+
+- **TARGET:** One friendly SERAPHON unit within 12" of this PSYKER.
+
+- **EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].
+
+- **EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1.
 
 ## Spawnings
 
