@@ -169,6 +169,19 @@ for name, ds in data.items():
               f"{name}: {p['name']} not in the Spells box")
 check(not any(isinstance(p, dict) and p.get("typeName") == "Psychic Abilities" for p in walk(cat)),
       "Psychic Abilities profiles left outside the Spells box")
+check(data["Slann Mage-Priest"]["lores"]["choice"][-1] == "Lore of Life", "Slann can't pick the Lore of Life")
+check("Lore of Life" not in data["Skink Priest"]["lores"]["choice"], "Skink Priest can pick the Lore of Life")
+check(any(r["name"] == "Lore of Life" for r in cat["sharedRules"]), "Lore of Life not in the army rules")
+third = next(e["id"] for e in cat["sharedSelectionEntries"] if e["name"] == "Third Generation")
+for name, ds in data.items():  # Third Generation: a second lore in the Lore pick
+    unit = shared.get(name)
+    if not (ds.get("lores") or {}).get("choice") or not any(
+            isinstance(n, dict) and n.get("targetId") == third for n in walk(unit)):
+        continue
+    group = next(g for g in unit["selectionEntryGroups"] if g["name"] == "Lore")
+    raised = {m["field"] for m in group.get("modifiers", []) if m["value"] == 2
+              and m["conditions"][0]["childId"] == third}
+    check(raised == {c["id"] for c in group["constraints"]}, f"{name}: Third Generation doesn't allow a second lore")
 
 # ---------------------------------------------------------------- design pool
 pool = shared.get("Design Pool")

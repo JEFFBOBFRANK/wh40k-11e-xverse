@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 11,
+    "revision": 12,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -3304,6 +3304,13 @@
             "id": "f293-2117-9f03-02ba",
             "name": "Lore of Beasts",
             "targetId": "5369-413a-eb58-c21a",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "id": "f22a-b08f-da42-2bd8",
+            "name": "Lore of Life",
+            "targetId": "7a70-24d2-9251-6d3a",
             "type": "rule",
             "hidden": false
           },
@@ -11269,324 +11276,6 @@
                 "$text": "Keywords: Beast, Character, Fly, Psyker, Slann, Astromancer, Slann Mage-Priest. Faction: Seraphon."
               }
             ]
-          },
-          {
-            "id": "3d8c-8470-d321-4583",
-            "name": "Portent of Far (Psychic Level 1)",
-            "hidden": true,
-            "typeId": "9b4e-7c21-5a3f-d806",
-            "typeName": "Spells",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b4e-7c21-5a3f-d807",
-                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Command phase.<br>**TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER.<br>**EFFECT:** Until the start of your next Command phase, each time a model in that unit makes an attack, you can re-roll a Hit roll of 1 and a Wound roll of 1.<br>**EMPOWERED:** Look at the Designs on the Path for the next battle round. They become Foreseen to you."
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "1c88-72a3-46ac-01a4",
-                        "field": "selections",
-                        "scope": "38cc-a6ca-5a41-db39",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "6be7-e102-36d8-1101",
-                            "field": "selections",
-                            "scope": "38cc-a6ca-5a41-db39",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "852e-d43e-1a56-fcc7",
-            "name": "Urannon's Thunderbolt (Psychic Level 1)",
-            "hidden": true,
-            "typeId": "9b4e-7c21-5a3f-d806",
-            "typeName": "Spells",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b4e-7c21-5a3f-d807",
-                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.<br>**EMPOWERED:** Then one other enemy unit within 6\" of that unit takes 3 spell hits with the same profile."
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "1c88-72a3-46ac-01a4",
-                        "field": "selections",
-                        "scope": "38cc-a6ca-5a41-db39",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "6be7-e102-36d8-1101",
-                            "field": "selections",
-                            "scope": "38cc-a6ca-5a41-db39",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "3568-c75c-d5b0-3896",
-            "name": "Curse of the Midnight Wind (Psychic Level 2)",
-            "hidden": true,
-            "typeId": "9b4e-7c21-5a3f-d806",
-            "typeName": "Spells",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b4e-7c21-5a3f-d807",
-                "$text": "*Lore of the Heavens*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 18\" of and visible to this PSYKER.<br>**EFFECT:** Until the start of your next turn, subtract 1 from Hit rolls made for models in that unit, and that unit can't have the Benefit of Cover.<br>**EMPOWERED:** That unit must also make a battle-shock roll, subtracting 1 from the result."
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "1c88-72a3-46ac-01a4",
-                        "field": "selections",
-                        "scope": "38cc-a6ca-5a41-db39",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "6be7-e102-36d8-1101",
-                            "field": "selections",
-                            "scope": "38cc-a6ca-5a41-db39",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "8c2a-98ac-55dd-ae01",
-            "name": "Wyssan's Wildform (Psychic Level 1)",
-            "hidden": true,
-            "typeId": "9b4e-7c21-5a3f-d806",
-            "typeName": "Spells",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b4e-7c21-5a3f-d807",
-                "$text": "*Lore of Beasts*<br>**WHEN:** Your Movement phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the turn, add 2\" to the Move characteristic of models in that unit, and add 1 to charge rolls made for it.<br>**EMPOWERED:** Until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit."
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "1c88-72a3-46ac-01a4",
-                        "field": "selections",
-                        "scope": "38cc-a6ca-5a41-db39",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "b947-9a36-42ff-0ac9",
-                            "field": "selections",
-                            "scope": "38cc-a6ca-5a41-db39",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "ce89-c318-a17d-f0fd",
-            "name": "The Amber Spear (Psychic Level 1)",
-            "hidden": true,
-            "typeId": "9b4e-7c21-5a3f-d806",
-            "typeName": "Spells",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b4e-7c21-5a3f-d807",
-                "$text": "*Lore of Beasts*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 24\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.<br>**EMPOWERED:** That unit takes 3 spell hits instead."
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "1c88-72a3-46ac-01a4",
-                        "field": "selections",
-                        "scope": "38cc-a6ca-5a41-db39",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "b947-9a36-42ff-0ac9",
-                            "field": "selections",
-                            "scope": "38cc-a6ca-5a41-db39",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "c3d2-4e09-8838-53bd",
-            "name": "Savage Beast of Horros (Psychic Level 2)",
-            "hidden": true,
-            "typeId": "9b4e-7c21-5a3f-d806",
-            "typeName": "Spells",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b4e-7c21-5a3f-d807",
-                "$text": "*Lore of Beasts*<br>**WHEN:** Start of the Fight phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].<br>**EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1."
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "1c88-72a3-46ac-01a4",
-                        "field": "selections",
-                        "scope": "38cc-a6ca-5a41-db39",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ],
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "b947-9a36-42ff-0ac9",
-                            "field": "selections",
-                            "scope": "38cc-a6ca-5a41-db39",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
           }
         ],
         "selectionEntries": [
@@ -11884,6 +11573,68 @@
                     "includeChildSelections": false
                   }
                 ]
+              },
+              {
+                "name": "Lore of Life",
+                "id": "f175-0997-6e0a-89de",
+                "type": "upgrade",
+                "hidden": false,
+                "import": true,
+                "profiles": [
+                  {
+                    "id": "f11a-aef9-9e23-8860",
+                    "name": "Regrowth (Psychic Level 1)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Life*<br>**WHEN:** Your Command phase.<br>**TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.<br>**EFFECT:** One model in that unit heals up to 3 lost wounds, or 1 destroyed model returns to that unit with its full wounds.<br>**EMPOWERED:** Instead, up to 2 destroyed models with a Wounds characteristic of 3 or less return to that unit with their full wounds."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "f358-1c3f-e7ef-470a",
+                    "name": "Flesh to Stone (Psychic Level 1)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Life*<br>**WHEN:** Your opponent's Shooting phase or the Fight phase, just after an enemy unit selects its targets.<br>**TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER that was selected as the target of one or more of that enemy unit's attacks.<br>**EFFECT:** Until the end of the phase, add 1 to the Toughness characteristic of models in that unit.<br>**EMPOWERED:** Until the end of the phase, each time an attack targets that unit, worsen the Armour Penetration characteristic of that attack by 1."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "021e-b730-a3b4-b0dc",
+                    "name": "The Dwellers Below (Psychic Level 2)",
+                    "hidden": false,
+                    "typeId": "9b4e-7c21-5a3f-d806",
+                    "typeName": "Spells",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b4e-7c21-5a3f-d807",
+                        "$text": "*Lore of Life*<br>**WHEN:** Your Shooting phase.<br>**TARGET:** One enemy unit within 18\" of and visible to this PSYKER.<br>**EFFECT:** That unit takes 8 spell hits: S5, AP-1, D1, [IGNORES COVER].<br>**EMPOWERED:** Until the start of your next turn, subtract 2\" from the Move characteristic of models in that unit, and that unit can't Advance."
+                      }
+                    ]
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "8226-ee67-2fe9-ef20",
+                    "type": "max",
+                    "value": 1,
+                    "scope": "parent",
+                    "field": "selections",
+                    "shared": true,
+                    "includeChildSelections": false
+                  }
+                ]
               }
             ],
             "defaultSelectionEntryId": "b947-9a36-42ff-0ac9",
@@ -11895,7 +11646,8 @@
                 "scope": "parent",
                 "field": "selections",
                 "shared": true,
-                "includeChildSelections": false
+                "includeChildSelections": false,
+                "message": "Pick 1 lore (2 with Third Generation)."
               },
               {
                 "id": "499b-87be-5e40-709a",
@@ -11905,6 +11657,40 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "ae15-d4bb-a633-b6b7",
+                "type": "set",
+                "value": 2,
+                "conditions": [
+                  {
+                    "childId": "1c88-72a3-46ac-01a4",
+                    "field": "selections",
+                    "scope": "38cc-a6ca-5a41-db39",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              },
+              {
+                "field": "499b-87be-5e40-709a",
+                "type": "set",
+                "value": 2,
+                "conditions": [
+                  {
+                    "childId": "1c88-72a3-46ac-01a4",
+                    "field": "selections",
+                    "scope": "38cc-a6ca-5a41-db39",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
               }
             ]
           },
@@ -56401,7 +56187,8 @@
                 "scope": "parent",
                 "field": "selections",
                 "shared": true,
-                "includeChildSelections": false
+                "includeChildSelections": false,
+                "message": "Pick 1 lore (2 with Third Generation)."
               },
               {
                 "id": "42e2-f470-e86c-e491",
@@ -116365,7 +116152,7 @@
             "name": "Third Generation",
             "id": "93fa-5f04-7b4e-4cd4",
             "hidden": false,
-            "description": "SLANN models, excluding EPIC HEROES.\n\nThe bearer also knows the other lore: the Lore of the Heavens or the Lore of Beasts, whichever it didn't pick."
+            "description": "SLANN models, excluding EPIC HEROES.\n\nThe bearer knows a second lore: pick one more of the Lore of the Heavens, the Lore of Beasts and the Lore of Life."
           }
         ]
       },
@@ -119435,7 +119222,7 @@
         "name": "Celestial Sorcery",
         "id": "2a67-2df5-d66f-6178",
         "hidden": false,
-        "description": "​<br><br>**Psyker Level:**<br>Each SERAPHON PSYKER has a Psyker Level on its datasheet (its \"(Psyker Level N)\" ability). Each spell has a Psychic Level. In a battle round, a PSYKER can use spells whose combined Psychic Level does not exceed its Psyker Level; spend a spell's Psychic Level when you use it, and reset what each PSYKER has spent at the start of each battle round. For example, a Psyker Level 3 PSYKER could use three Psychic Level 1 spells, one Psychic Level 1 and one Psychic Level 2 spell, or one Psychic Level 3 spell.\n\n**Spells:**<br>A PSYKER's spells are the psychic abilities on its datasheet (\"Name (Psychic Level N)\") and the spells of the lores it knows: the Lore of the Heavens and the Lore of Beasts.\n\n**Using Spells:**<br>A PSYKER can use a spell when that spell's WHEN condition is met, if it is on the battlefield and its unit isn't battle-shocked. Each PSYKER can use each spell once per phase, unless a rule says otherwise. Select the spell's targets, then make a psychic roll by rolling one D6. The spell resolves whatever the result. If the unmodified result is 1, after the spell resolves, that PSYKER's unit becomes battle-shocked (a unit with Reptilian Construct Rampages instead).\n\n**Empowered Spells:**<br>If a PSYKER is Attuned when it uses a spell that has an EMPOWERED effect, resolve that effect as well as the spell's EFFECT. Empowering a spell doesn't increase its Psychic Level.\n\n**Spell Hits:**<br>When a spell says a unit takes a number of spell hits with a profile (Strength, AP, Damage and any abilities), no Hit roll is made: each one is a hit. Make a Wound roll for each, then allocate them and make saving throws (including invulnerable saves) and Feel No Pain rolls as for ranged attacks. They are Psychic attacks made by the model using the spell, but they aren't made with a weapon, and modifiers to Hit rolls (including the Benefit of Cover) don't affect them.\n\n**Psychic Weapons:**<br>Weapons with [PSYCHIC] (for example Starbolt, Venom gaze and Lesser starbolt) aren't spells. They use the normal attack rules, cost no Psychic Level and make no psychic roll."
+        "description": "​<br><br>**Psyker Level:**<br>Each SERAPHON PSYKER has a Psyker Level on its datasheet (its \"(Psyker Level N)\" ability). Each spell has a Psychic Level. In a battle round, a PSYKER can use spells whose combined Psychic Level does not exceed its Psyker Level; spend a spell's Psychic Level when you use it, and reset what each PSYKER has spent at the start of each battle round. For example, a Psyker Level 3 PSYKER could use three Psychic Level 1 spells, one Psychic Level 1 and one Psychic Level 2 spell, or one Psychic Level 3 spell.\n\n**Spells:**<br>A PSYKER's spells are the psychic abilities on its datasheet (\"Name (Psychic Level N)\") and the spells of the lores it knows: the Lore of the Heavens, the Lore of Beasts and (Slann Mage-Priests only) the Lore of Life.\n\n**Using Spells:**<br>A PSYKER can use a spell when that spell's WHEN condition is met, if it is on the battlefield and its unit isn't battle-shocked. Each PSYKER can use each spell once per phase, unless a rule says otherwise. Select the spell's targets, then make a psychic roll by rolling one D6. The spell resolves whatever the result. If the unmodified result is 1, after the spell resolves, that PSYKER's unit becomes battle-shocked (a unit with Reptilian Construct Rampages instead).\n\n**Empowered Spells:**<br>If a PSYKER is Attuned when it uses a spell that has an EMPOWERED effect, resolve that effect as well as the spell's EFFECT. Empowering a spell doesn't increase its Psychic Level.\n\n**Spell Hits:**<br>When a spell says a unit takes a number of spell hits with a profile (Strength, AP, Damage and any abilities), no Hit roll is made: each one is a hit. Make a Wound roll for each, then allocate them and make saving throws (including invulnerable saves) and Feel No Pain rolls as for ranged attacks. They are Psychic attacks made by the model using the spell, but they aren't made with a weapon, and modifiers to Hit rolls (including the Benefit of Cover) don't affect them.\n\n**Psychic Weapons:**<br>Weapons with [PSYCHIC] (for example Starbolt, Venom gaze and Lesser starbolt) aren't spells. They use the normal attack rules, cost no Psychic Level and make no psychic roll."
       },
       {
         "name": "Lore of the Heavens",
@@ -119448,6 +119235,12 @@
         "id": "5369-413a-eb58-c21a",
         "hidden": false,
         "description": "\n\n_Known by: Skink Oracle on Troglodon, and a Slann Mage-Priest or Skink Priest that picks it._\n\n**Wyssan's Wildform (Psychic Level 1)**<br>- **WHEN:** Your Movement phase.\n\n- **TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.\n\n- **EFFECT:** Until the end of the turn, add 2\" to the Move characteristic of models in that unit, and add 1 to charge rolls made for it.\n\n- **EMPOWERED:** Until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by models in that unit.\n\n**The Amber Spear (Psychic Level 1)**<br>- **WHEN:** Your Shooting phase.\n\n- **TARGET:** One enemy unit within 24\" of and visible to this PSYKER.\n\n- **EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.\n\n- **EMPOWERED:** That unit takes 3 spell hits instead.\n\n**Savage Beast of Horros (Psychic Level 2)**<br>- **WHEN:** Start of the Fight phase.\n\n- **TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.\n\n- **EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].\n\n- **EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1."
+      },
+      {
+        "name": "Lore of Life",
+        "id": "7a70-24d2-9251-6d3a",
+        "hidden": false,
+        "description": "\n\n_Known by: a Slann Mage-Priest that picks it. Skink Priests can't pick it._\n\n**Regrowth (Psychic Level 1)**<br>- **WHEN:** Your Command phase.\n\n- **TARGET:** One friendly SERAPHON unit within 12\" of this PSYKER.\n\n- **EFFECT:** One model in that unit heals up to 3 lost wounds, or 1 destroyed model returns to that unit with its full wounds.\n\n- **EMPOWERED:** Instead, up to 2 destroyed models with a Wounds characteristic of 3 or less return to that unit with their full wounds.\n\n**Flesh to Stone (Psychic Level 1)**<br>- **WHEN:** Your opponent's Shooting phase or the Fight phase, just after an enemy unit selects its targets.\n\n- **TARGET:** One friendly SERAPHON unit within 18\" of this PSYKER that was selected as the target of one or more of that enemy unit's attacks.\n\n- **EFFECT:** Until the end of the phase, add 1 to the Toughness characteristic of models in that unit.\n\n- **EMPOWERED:** Until the end of the phase, each time an attack targets that unit, worsen the Armour Penetration characteristic of that attack by 1.\n\n**The Dwellers Below (Psychic Level 2)**<br>- **WHEN:** Your Shooting phase.\n\n- **TARGET:** One enemy unit within 18\" of and visible to this PSYKER.\n\n- **EFFECT:** That unit takes 8 spell hits: S5, AP-1, D1, [IGNORES COVER].\n\n- **EMPOWERED:** Until the start of your next turn, subtract 2\" from the Move characteristic of models in that unit, and that unit can't Advance."
       },
       {
         "name": "Spawnings",

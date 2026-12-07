@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 11, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 12, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -10,7 +10,7 @@ The rules document itself is not kept in this repository.
 | `seraphon-tools/extract.py` | Turns the document's text (`pdftotext -layout`) into the source files below |
 | `seraphon-source/datasheets.json` | 75 datasheets: statlines, weapons, psychic abilities, abilities, wargear, Leader/Support, keywords, points |
 | `seraphon-source/detachments.json` | 23 detachments: DP, Force Dispositions, rules, Designs, enhancements/upgrades, stratagems |
-| `seraphon-source/army_rules.md` | The Great Plan, Astromancy, the Great Designs, the Geomantic Web, Reptilian Construct, Celestial Sorcery, Spawnings, species abilities |
+| `seraphon-source/army_rules.md` | The Great Plan, Astromancy, the Great Designs, the Geomantic Web, Reptilian Construct, Celestial Sorcery, the three lores, Spawnings, species abilities |
 | `seraphon_units.py` | How each datasheet's wargear options become New Recruit models and choices |
 | `seraphon_build.py` | Builds `Xenos - Seraphon (Homebrew).json` |
 | `seraphon_validate.py` | Checks the catalogue against the source (weapons, statlines, abilities, points, keywords, enhancements, stratagems) |
@@ -33,10 +33,17 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Lores** (revision 11): the Lore of the Heavens and the Lore of Beasts, three spells each, in the Skaven format
   (WHEN / TARGET / EFFECT, damage as spell hits), with an EMPOWERED effect while the PSYKER is Attuned in place of the
   Skaven Overcast. Lord Mazdamundi and the Skink Starseer know the Lore of the Heavens, the Skink Oracle on Troglodon
-  the Lore of Beasts; the Slann Mage-Priest and Skink Priest pick one (free), and a Slann with Third Generation knows
-  the other too. The Slann's six other lores and the lore weapons are gone (the Slann keeps its Starbolt), and the
+  the Lore of Beasts; the Slann Mage-Priest and Skink Priest pick one (free). The Slann's six other lores and the lore
+  weapons are gone (the Slann keeps its Starbolt), and the
   Skink Priest's Sky-Fire Hex and Primal Vigour are replaced by the full lores. Celestial Sorcery now covers using
   spells, Empowered spells, spell hits and psychic weapons.
+- **Lore of Life** (revision 12), as in Total War: Warhammer III, where Slann can take Life but Skink Priests can't:
+  Regrowth (Psychic Level 1: heal up to 3 wounds on one model or return 1 destroyed model; Empowered: return up to 2
+  models of 3 Wounds or less), Flesh to Stone (Psychic Level 1: +1 Toughness against an attacking enemy unit;
+  Empowered: also worsen the attacks' AP by 1) and The Dwellers Below (Psychic Level 2: 8 spell hits S5 AP-1 D1
+  [IGNORES COVER]; Empowered: -2" Move and no Advancing until your next turn). Only the Slann Mage-Priest can pick it;
+  the Skink Priest still picks Heavens or Beasts. **Third Generation** now lets the Slann pick a second lore in the same
+  Lore box (it shows an error until the second is picked), so it can know any two of the three.
 - **Star-buckler** sets the model's invulnerable save to 4+ when taken; a Sunstone great-axe removes the Ancient
   Saurus model's jade-shield save. Ley anchor and Ley-engine give the unit GEOMANTIC.
 - **Sacred Spawnings** are their own datasheets (SACRED keyword). Sacred units over 25% of the points limit

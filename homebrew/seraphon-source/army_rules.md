@@ -86,7 +86,7 @@ If your Army Faction is SERAPHON:
 
 **Psyker Level:** Each SERAPHON PSYKER has a Psyker Level on its datasheet (its "(Psyker Level N)" ability). Each spell has a Psychic Level. In a battle round, a PSYKER can use spells whose combined Psychic Level does not exceed its Psyker Level; spend a spell's Psychic Level when you use it, and reset what each PSYKER has spent at the start of each battle round. For example, a Psyker Level 3 PSYKER could use three Psychic Level 1 spells, one Psychic Level 1 and one Psychic Level 2 spell, or one Psychic Level 3 spell.
 
-**Spells:** A PSYKER's spells are the psychic abilities on its datasheet ("Name (Psychic Level N)") and the spells of the lores it knows: the Lore of the Heavens and the Lore of Beasts.
+**Spells:** A PSYKER's spells are the psychic abilities on its datasheet ("Name (Psychic Level N)") and the spells of the lores it knows: the Lore of the Heavens, the Lore of Beasts and (Slann Mage-Priests only) the Lore of Life.
 
 **Using Spells:** A PSYKER can use a spell when that spell's WHEN condition is met, if it is on the battlefield and its unit isn't battle-shocked. Each PSYKER can use each spell once per phase, unless a rule says otherwise. Select the spell's targets, then make a psychic roll by rolling one D6. The spell resolves whatever the result. If the unmodified result is 1, after the spell resolves, that PSYKER's unit becomes battle-shocked (a unit with Reptilian Construct Rampages instead).
 
@@ -163,6 +163,40 @@ _Known by: Skink Oracle on Troglodon, and a Slann Mage-Priest or Skink Priest th
 - **EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit, and those weapons have [LETHAL HITS].
 
 - **EMPOWERED:** Until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1.
+
+## Lore of Life
+
+_Known by: a Slann Mage-Priest that picks it. Skink Priests can't pick it._
+
+#### Regrowth (Psychic Level 1)
+
+- **WHEN:** Your Command phase.
+
+- **TARGET:** One friendly SERAPHON unit within 12" of this PSYKER.
+
+- **EFFECT:** One model in that unit heals up to 3 lost wounds, or 1 destroyed model returns to that unit with its full wounds.
+
+- **EMPOWERED:** Instead, up to 2 destroyed models with a Wounds characteristic of 3 or less return to that unit with their full wounds.
+
+#### Flesh to Stone (Psychic Level 1)
+
+- **WHEN:** Your opponent's Shooting phase or the Fight phase, just after an enemy unit selects its targets.
+
+- **TARGET:** One friendly SERAPHON unit within 18" of this PSYKER that was selected as the target of one or more of that enemy unit's attacks.
+
+- **EFFECT:** Until the end of the phase, add 1 to the Toughness characteristic of models in that unit.
+
+- **EMPOWERED:** Until the end of the phase, each time an attack targets that unit, worsen the Armour Penetration characteristic of that attack by 1.
+
+#### The Dwellers Below (Psychic Level 2)
+
+- **WHEN:** Your Shooting phase.
+
+- **TARGET:** One enemy unit within 18" of and visible to this PSYKER.
+
+- **EFFECT:** That unit takes 8 spell hits: S5, AP-1, D1, [IGNORES COVER].
+
+- **EMPOWERED:** Until the start of your next turn, subtract 2" from the Move characteristic of models in that unit, and that unit can't Advance.
 
 ## Spawnings
 

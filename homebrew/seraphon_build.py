@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import EFFECTS_DET, EFFECTS_ENH, ENH_ELIGIBLE, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 11
+REVISION = 12
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -34,11 +34,12 @@ OVERRIDE_LIMIT = "c6ea-562c-984f-6c25"
 POINTS_LIMIT = "83ac-f5e5-d3da-5441"
 OVERRIDE_RANGE = range(500, 10001, 250)
 ARMY_RULES = ["The Great Plan", "Astromancy", "The Great Designs", "The Geomantic Web", "Reptilian Construct",
-              "Celestial Sorcery", "Lore of the Heavens", "Lore of Beasts", "Spawnings", "Species Abilities"]
+              "Celestial Sorcery", "Lore of the Heavens", "Lore of Beasts", "Lore of Life", "Spawnings",
+              "Species Abilities"]
 # The Spells box on each PSYKER (as the Skaven catalogue's): its datasheet spells and the spells of its lores
 SPELLS_TYPE = dict(id="9b4e-7c21-5a3f-d806", name="Spells",
                    characteristicTypes=[dict(id="9b4e-7c21-5a3f-d807", name="Description")])
-THIRD_GENERATION = "Third Generation"  # Eternal Starhost: a Slann knows the other lore too
+THIRD_GENERATION = "Third Generation"  # Eternal Starhost: a Slann picks a second lore
 DATASHEET_RULES = {"Reptilian Construct", "Celestial Sorcery"}  # linked on the datasheets that print them
 SACRED_HOST = "Sacred Host"
 BLESSED_DET = "Blessed Spawnings"
@@ -373,8 +374,10 @@ class Builder:
             oid = nid(gid + ":" + lore)
             options.append(entry(oid, lore, profiles=self.lore_profiles(oid, lore),
                                  constraints=[constraint(nid(oid + ":max"), "max", 1)]))
+        low, high = constraint(nid(gid + ":min"), "min", 1), constraint(nid(gid + ":max"), "max", 1)
+        low["message"] = "Pick 1 lore (2 with Third Generation)."
         return dict(name="Lore", id=gid, hidden=False, selectionEntries=options, defaultSelectionEntryId=options[0]["id"],
-                    constraints=[constraint(nid(gid + ":min"), "min", 1), constraint(nid(gid + ":max"), "max", 1)])
+                    constraints=[low, high])
 
     def read_lores(self):
         """army_rules.md -> {lore: [(spell name, [WHEN/TARGET/EFFECT/EMPOWERED lines])]}"""
@@ -391,7 +394,7 @@ class Builder:
                           for line in spell_lines) if m]
                 assert len(parts) == 4, spell
                 self.lores.setdefault(heading, []).append((spell, parts))
-        assert sorted(self.lores) == ["Lore of Beasts", "Lore of the Heavens"], list(self.lores)
+        assert sorted(self.lores) == ["Lore of Beasts", "Lore of Life", "Lore of the Heavens"], list(self.lores)
 
     def model_entry(self, mid, name, ds, prof, fixed, choices, spec, kind="model"):
         """One model with fixed wargear and choice groups (a character, a monster, a unit's Alpha)."""
@@ -993,14 +996,8 @@ def build(source, system_path):
                 isinstance(n, dict) and n.get("targetId") == third for n in walk(unit)):
             continue
         group = next(g for g in unit["selectionEntryGroups"] if g["name"] == "Lore")
-        picked = {o["name"]: o["id"] for o in group["selectionEntries"]}
-        for lore in ds["lores"]["choice"]:
-            other = [i for name, i in picked.items() if name != lore]
-            for prof in b.lore_profiles(unit["id"] + ":third-generation", lore, hidden=True):
-                prof["modifiers"] = [dict(field="hidden", type="set", value=False, conditionGroups=[dict(
-                    type="and", conditions=[selected(third, scope=unit["id"])],
-                    conditionGroups=[dict(type="or", conditions=[selected(i, scope=unit["id"]) for i in other])])])]
-                unit["profiles"].append(prof)
+        group["modifiers"] = [dict(field=c["id"], type="set", value=2, conditions=[selected(third, scope=unit["id"])])
+                              for c in group["constraints"]]  # Third Generation: a second lore, picked in the same box
     for unit in units:  # an Attached Unit has at most one Enhancement or Upgrade
         unit.setdefault("constraints", []).append(dict(
             id=nid(unit["id"] + ":attached-enhancement"), childId="any", field=b.enh_count, type="max", value=1,
