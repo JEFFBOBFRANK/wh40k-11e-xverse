@@ -170,6 +170,8 @@ for name, ds in data.items():
 check(not any(isinstance(p, dict) and p.get("typeName") == "Psychic Abilities" for p in walk(cat)),
       "Psychic Abilities profiles left outside the Spells box")
 check(data["Slann Mage-Priest"]["lores"]["choice"][-1] == "Lore of Life", "Slann can't pick the Lore of Life")
+check(not any(isinstance(p, dict) and p.get("typeName") == "Spells" and "EMPOWERED" in p["characteristics"][0]["$text"]
+              for p in walk(cat)), "a spell still has an EMPOWERED effect")
 check("Lore of Life" not in data["Skink Priest"]["lores"]["choice"], "Skink Priest can pick the Lore of Life")
 check(any(r["name"] == "Lore of Life" for r in cat["sharedRules"]), "Lore of Life not in the army rules")
 third = next(e["id"] for e in cat["sharedSelectionEntries"] if e["name"] == "Third Generation")

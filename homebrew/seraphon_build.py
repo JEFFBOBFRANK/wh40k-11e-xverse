@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import EFFECTS_DET, EFFECTS_ENH, ENH_ELIGIBLE, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 12
+REVISION = 13
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -380,7 +380,7 @@ class Builder:
                     constraints=[low, high])
 
     def read_lores(self):
-        """army_rules.md -> {lore: [(spell name, [WHEN/TARGET/EFFECT/EMPOWERED lines])]}"""
+        """army_rules.md -> {lore: [(spell name, [WHEN/TARGET/EFFECT lines])]}"""
         self.lores = OrderedDict()
         text = (self.source / "army_rules.md").read_text()
         for heading, lines in sections(text):
@@ -390,9 +390,9 @@ class Builder:
                 if spell is None:
                     continue
                 parts = [f"**{m.group(1)}:** {m.group(2).strip()}" for m in
-                         (re.match(r"^-\s*\*\*(WHEN|TARGET|EFFECT|EMPOWERED):\*\*\s*(.+)$", line.strip())
+                         (re.match(r"^-\s*\*\*(WHEN|TARGET|EFFECT):\*\*\s*(.+)$", line.strip())
                           for line in spell_lines) if m]
-                assert len(parts) == 4, spell
+                assert len(parts) == 3 and "EMPOWERED" not in "\n".join(spell_lines), spell
                 self.lores.setdefault(heading, []).append((spell, parts))
         assert sorted(self.lores) == ["Lore of Beasts", "Lore of Life", "Lore of the Heavens"], list(self.lores)
 
