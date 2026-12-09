@@ -1,6 +1,6 @@
 # Emperor’s Children 4.0 playtest
 
-Catalogue revision 85 includes 58 datasheets and 14 detachments.
+Catalogue revision 86 includes 58 datasheets and 14 detachments.
 The Pursuit of Perfection, Manifestation
 and Summoning Rituals are in Army Rules and References. Stratagem References
 shows the stratagems for the selected detachments.
@@ -128,6 +128,14 @@ Mandate subtracts 1 from Wound rolls for attacks against the unit.
 
 Revision 85 stops the Obsessionist carrying the Icon of Excess: the Infractors'
 and Tormentors' icon picker offers only their other models.
+
+Revision 86 gives Level 0 declines in The Seductions of Slaanesh a cost: until
+the end of the turn the unit has the Level I Price of the last Seduction it
+declined, and if it ends a phase that battle round within Engagement Range of
+an Emperor's Children unit, it gains that Seduction at Level I. A Gift Refused
+(1 CP) replaces A Taste of Ruin: after a Level 0 decline, a friendly unit within
+12" gets that Seduction's Level I Boon, without its Price, until the end of the
+battle round. Both changes are in `ec-4.0-rules.json`.
 
 Rapture Talons cost 105 points for five or 200 for ten, with a 10-point
 surcharge on the third and subsequent squads. Regular Talons carry

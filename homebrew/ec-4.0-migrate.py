@@ -1580,7 +1580,7 @@ def migrate(catalogue, system):
     apply_revision_83(catalogue)
     apply_revision_84(catalogue)
     apply_revision_85(catalogue)
-    catalogue["revision"] = 85
+    catalogue["revision"] = 86  # Level 0 declines; A Gift Refused (from ec-4.0-rules.json)
     system["revision"] += 3
     catalogue["gameSystemRevision"] = system["revision"]
     catalogue["readme"] = "Emperor's Children 4.0 playtest."
