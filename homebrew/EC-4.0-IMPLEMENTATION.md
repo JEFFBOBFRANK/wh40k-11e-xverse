@@ -1,6 +1,6 @@
 # Emperor’s Children 4.0 playtest
 
-Catalogue revision 86 includes 58 datasheets and 14 detachments.
+Catalogue revision 87 includes 58 datasheets and 14 detachments.
 The Pursuit of Perfection, Manifestation
 and Summoning Rituals are in Army Rules and References. Stratagem References
 shows the stratagems for the selected detachments.
@@ -136,6 +136,17 @@ an Emperor's Children unit, it gains that Seduction at Level I. A Gift Refused
 (1 CP) replaces A Taste of Ruin: after a Level 0 decline, a friendly unit within
 12" gets that Seduction's Level I Boon, without its Price, until the end of the
 battle round. Both changes are in `ec-4.0-rules.json`.
+
+Revision 87:
+- Enraptured units no longer have Feel No Pain 6+ (The Pursuit of Perfection, in `ec-4.0-rules.json`).
+- Fulgrim's Daemonic blades strike has Sustained Hits 2; the sweep keeps Sustained Hits 1, and his datasheet notes
+  now say so. He stays 485 points.
+- The sonic combi-weapon profile is renamed Combi-weapon - Ululatus, beside Purgatus and Damnatus (Excruciator
+  Terminators, Howling Cavaliers, Chaos Rhino).
+- Excruciator Terminators are laid out as the Chaos Terminators are: an Excruciator Champion (combi-weapon and accursed
+  blade, combi-weapon and power fist, or paired blades) and a "4 Excruciators" box with one row per loadout. Up to two
+  power fists and one pair of paired blades in the unit, the champion's included; the heavy weapon is for an
+  Excruciator, not the champion. Lists saved with the old single model list keep it until the unit is added again.
 
 Rapture Talons cost 105 points for five or 200 for ten, with a 10-point
 surcharge on the third and subsequent squads. Regular Talons carry

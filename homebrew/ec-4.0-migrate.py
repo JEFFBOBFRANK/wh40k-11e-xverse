@@ -1580,7 +1580,9 @@ def migrate(catalogue, system):
     apply_revision_83(catalogue)
     apply_revision_84(catalogue)
     apply_revision_85(catalogue)
-    catalogue["revision"] = 86  # Level 0 declines; A Gift Refused (from ec-4.0-rules.json)
+    apply_revision_87(catalogue)
+    # 86: Level 0 declines and A Gift Refused; 87: no Feel No Pain while Enraptured (both from ec-4.0-rules.json)
+    catalogue["revision"] = 87
     system["revision"] += 3
     catalogue["gameSystemRevision"] = system["revision"]
     catalogue["readme"] = "Emperor's Children 4.0 playtest."
@@ -1679,6 +1681,159 @@ def apply_revision_85(catalogue):
                 changed += 1
     assert changed, "no bearer pickers found"
 
+
+
+COMBI_SONIC, COMBI_GOTHIC = "Combi-weapon - sonic", "Combi-weapon - Ululatus"
+
+
+def apply_revision_87(catalogue):
+    """Fulgrim's strike has Sustained Hits 2, the sonic combi profile is Ululatus, Excruciators have a champion."""
+    entries = catalogue["sharedSelectionEntries"]
+    fulgrim = named(entries, "Fulgrim")
+    change_profiles(fulgrim, {"Melee Weapons"}, "Daemonic blades - strike", Keywords="Sustained Hits 2")
+    old_note, new_note = ("Blades - sweep: [Cleave 2], [Sustained Hits 2]",
+                          "Blades - sweep: [Cleave 2], [Sustained Hits 1]")
+    notes = 0
+    for node in walk(fulgrim):
+        for key in ("$text", "description", "readme"):
+            if isinstance(node.get(key), str) and old_note in node[key]:
+                node[key] = node[key].replace(old_note, new_note)
+                notes += 1
+    assert notes, "Fulgrim's blade notes not found"
+
+    renamed = 0
+    for node in walk(catalogue):
+        for key, value in list(node.items()):
+            if isinstance(value, str) and COMBI_SONIC in value:
+                node[key] = value.replace(COMBI_SONIC, COMBI_GOTHIC)
+                renamed += 1
+    assert renamed, "no sonic combi-weapon profiles found"
+
+    excruciator_champion(named(entries, "Excruciator Terminators"))
+
+
+def excruciator_champion(unit):
+    """Lay the unit out as the Chaos Terminators are: a champion, then 4 Excruciators by loadout.
+
+    The old single model list stays, hidden, for rosters that already use it.
+    """
+    legacy = named(unit["selectionEntryGroups"], "Models")
+    old = {model["name"]: model for model in legacy["selectionEntries"]}
+    base, fist, heavy, paired = (old[name] for name in (
+        "Excruciator", "Excruciator with power fist", "Excruciator with heavy weapon",
+        "Excruciator with paired blades"))
+    def old_roster():
+        return dict(type="or", conditions=[selection_count(unit, model["id"], "atLeast", 1)
+                                           for model in legacy["selectionEntries"]])
+
+    legacy["hidden"] = True
+    legacy.setdefault("modifiers", []).append(dict(field="hidden", type="set", value=False,
+                                                   conditionGroups=[old_roster()]))
+    for node in (legacy, *legacy["selectionEntries"]):
+        for constraint in node["constraints"]:
+            if constraint["type"] == "min":
+                constraint["value"] = 0
+    for model in legacy["selectionEntries"]:
+        model["defaultAmount"] = 0
+
+    def clone(node, key):
+        copied = copy.deepcopy(node)
+        ids = {obj["id"]: identifier(f"excruciators:{key}:{obj['id']}") for obj in walk(copied) if "id" in obj}
+        for obj in walk(copied):
+            for field, value in list(obj.items()):
+                if isinstance(value, str) and value in ids:
+                    obj[field] = ids[value]
+        return copied
+
+    def limit(owner, kind, value):
+        return dict(id=identifier(owner["id"] + ":" + kind), type=kind, value=value, scope="parent",
+                    field="selections", shared=True, includeChildSelections=False)
+
+    def model(name, key, weapons=(), groups=(), maximum=None, default=0, profile_name="Excruciator"):
+        entry = dict(name=name, id=identifier("excruciators:" + key), type="model", hidden=False,
+                     defaultAmount=default, constraints=[])
+        entry["import"] = True
+        stats = copy.deepcopy(base["profiles"][0])
+        stats.update(id=identifier(entry["id"] + ":profile"), name=profile_name)
+        entry["profiles"] = [stats]
+        if weapons:
+            entry["selectionEntries"] = [clone(weapon, key + ":" + weapon["name"]) for weapon in weapons]
+        if groups:
+            entry["selectionEntryGroups"] = [clone(group, key + ":" + group["name"]) for group in groups]
+        if maximum is not None:
+            entry["constraints"].append(limit(entry, "max", maximum))
+        return entry
+
+    def option(name, key, weapons):
+        entry = dict(name=name, id=identifier("excruciators:champion:" + key), type="upgrade", hidden=False,
+                     selectionEntries=[clone(weapon, "champion:" + key + ":" + weapon["name"])
+                                       for weapon in weapons])
+        entry["import"] = True
+        entry["constraints"] = [limit(entry, "max", 1)]
+        return entry
+
+    combi = named(base["selectionEntries"], "Combi-weapon")
+    blade = named(base["selectionEntries"], "Accursed blade")
+    fist_weapon = named(fist["selectionEntries"], "Power fist")
+    paired_weapon = named(paired["selectionEntries"], "Paired blades")
+
+    champion = model("Excruciator Champion", "champion", default=1, profile_name="Excruciator Champion")
+    champion["constraints"] = [limit(champion, "min", 1), limit(champion, "max", 1)]
+    champion["sortIndex"] = 0
+    champ_blade = option("Combi-weapon and accursed blade", "blade", [combi, blade])
+    champ_fist = option("Combi-weapon and power fist", "fist", [combi, fist_weapon])
+    champ_paired = option("Paired blades", "paired", [paired_weapon])
+    wargear = dict(name="Wargear", id=identifier("excruciators:champion:wargear"), hidden=False,
+                   selectionEntries=[champ_blade, champ_fist, champ_paired],
+                   defaultSelectionEntryId=champ_blade["id"])
+    wargear["constraints"] = [limit(wargear, "min", 1), limit(wargear, "max", 1)]
+    champion["selectionEntryGroups"] = [wargear]
+
+    trooper = model("Excruciator", "trooper", [combi, blade], maximum=4, default=4)
+    fist_model = model("Excruciator with power fist", "fist", [combi, fist_weapon], maximum=2)
+    heavy_model = model("Excruciator with heavy weapon", "heavy",
+                        groups=[named(heavy["selectionEntryGroups"], "Heavy weapon"),
+                                named(heavy["selectionEntryGroups"], "Melee weapon")], maximum=1)
+    paired_model = model("Excruciator with paired blades", "paired", [paired_weapon], maximum=1)
+    heavy_fist = named(named(heavy_model["selectionEntryGroups"], "Melee weapon")["selectionEntries"], "Power fist")
+
+    # Up to two power fists and one pair of paired blades in the unit, the champion's included.
+    def count(child, amount=1):
+        return selection_count(unit, child, "atLeast", amount)
+
+    def lower(entry, *conditions):
+        entry.setdefault("modifiers", []).extend(
+            dict(field=entry["constraints"][-1]["id"], type="decrement", value=1, conditions=[condition])
+            for condition in conditions)
+
+    def close(entry, first, second):
+        maximum = next(c for c in entry["constraints"] if c["type"] == "max")
+        entry.setdefault("modifiers", []).append(dict(
+            field=maximum["id"], type="set", value=0,
+            conditionGroups=[dict(type="or", conditions=[count(fist_model["id"], 2)],
+                                  conditionGroups=[dict(type="and", conditions=[count(first), count(second)])])]))
+
+    lower(fist_model, count(champ_fist["id"]), count(heavy_fist["id"]))
+    close(heavy_fist, fist_model["id"], champ_fist["id"])
+    close(champ_fist, fist_model["id"], heavy_fist["id"])
+    lower(paired_model, count(champ_paired["id"]))
+    champ_paired.setdefault("modifiers", []).append(dict(
+        field=champ_paired["constraints"][0]["id"], type="set", value=0, conditions=[count(paired_model["id"])]))
+
+    squad = dict(name="4 Excruciators", id=identifier("excruciators:squad"), hidden=False, sortIndex=1,
+                 selectionEntries=[trooper, fist_model, heavy_model, paired_model],
+                 defaultSelectionEntryId=trooper["id"])
+    squad["constraints"] = [limit(squad, "min", 4), limit(squad, "max", 4)]
+
+    for entry in (champion, squad):
+        entry.setdefault("modifiers", []).append(dict(field="hidden", type="set", value=True,
+                                                      conditionGroups=[old_roster()]))
+        for constraint in entry["constraints"]:
+            if constraint["type"] == "min":
+                entry["modifiers"].append(dict(field=constraint["id"], type="set", value=0,
+                                               conditionGroups=[old_roster()]))
+    unit.setdefault("selectionEntries", []).append(champion)
+    unit["selectionEntryGroups"].append(squad)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
