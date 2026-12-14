@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import EFFECTS_DET, EFFECTS_ENH, ENH_ELIGIBLE, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 13
+REVISION = 14
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -89,10 +89,20 @@ def split_option(option):
     return [p.strip() for p in option.split(" + ")]
 
 
+# The document tags some weapons with their carrier or grip, e.g. "Celestite warblade (Alpha)" or "Moon-hammer
+# (two-handed)". New Recruit shows the plain weapon name, as the other armies do; the model already says who carries it.
+# The tags stay in the source names, which keep the entry ids (and saved lists) unchanged.
+CARRIER_TAG = re.compile(r" \((?:Alpha|two-handed|Chief|Coilmaster|Salamander|Handler|Razordon|crew)\)")
+
+
+def display_name(name):
+    return CARRIER_TAG.sub("", name)
+
+
 def option_name(option):
     if " = " in option:
-        return option.split(" = ", 1)[0].strip()
-    parts = split_option(option)
+        return display_name(option.split(" = ", 1)[0].strip())
+    parts = [display_name(part) for part in split_option(option)]
     return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
 
 
@@ -288,7 +298,7 @@ class Builder:
         kind = self.sys_types["Ranged Weapons" if ranged else "Melee Weapons"]
         keywords = ", ".join(weapon["keywords"]) or "-"
         values = [weapon["range"], weapon["A"], weapon["BS_WS"], weapon["S"], weapon["AP"], weapon["D"], keywords]
-        return dict(id=pid, name=weapon["name"], hidden=False, typeId=kind["id"], typeName=kind["name"],
+        return dict(id=pid, name=display_name(weapon["name"]), hidden=False, typeId=kind["id"], typeName=kind["name"],
                     characteristics=[dict(name=c["name"], typeId=c["id"], **{"$text": v})
                                      for c, v in zip(kind["characteristicTypes"], values)])
 
@@ -347,10 +357,23 @@ class Builder:
             node["costs"] = [dict(name="pts", typeId=POINTS, value=cost)]
         return node
 
+    def group_label(self, spec, ds):
+        """Alpha picks read as the other armies' do: "Melee weapon" or "Ranged weapon" (the id keeps the old label)."""
+        label = spec["label"]
+        if label == "Alpha ranged weapon":
+            return "Ranged weapon"
+        if label in ("Alpha melee weapon", "Coilmaster melee weapon"):
+            return "Melee weapon"
+        if label != "Alpha weapon":
+            return label
+        kinds = {ranged for option in spec["options"] for part in split_option(option)
+                 for kind, *found in [self.resolve(ds, part)] if kind == "weapon" for _, ranged in found[0]}
+        return {frozenset([True]): "Ranged weapon", frozenset([False]): "Melee weapon"}.get(frozenset(kinds), "Weapon")
+
     def choice_group(self, owner, spec, ds):
         gid = nid(owner + ":choice:" + spec["label"])
         options = [self.gear_entry(gid, o, ds, cost=spec["costs"].get(o, 0)) for o in spec["options"]]
-        group = dict(name=spec["label"], id=gid, hidden=False, selectionEntries=options,
+        group = dict(name=self.group_label(spec, ds), id=gid, hidden=False, selectionEntries=options,
                      constraints=[constraint(nid(gid + ":min"), "min", spec["min"]),
                                   constraint(nid(gid + ":max"), "max", spec["max"])])
         if spec["min"]:
@@ -482,10 +505,9 @@ class Builder:
             if p["lore"]:  # picked with the model's lore
                 continue
             pname = psychic_name(p["name"], p["level"])
-            if ds["psychic_note"]:
-                pname += f" ({ds['psychic_note']})"
+            text = (f"*{ds['psychic_note']} only*<br>" if ds["psychic_note"] else "") + p["text"]
             node.setdefault("profiles", []).append(self.spell_profile(nid(node["id"] + ":psychic:" + p["name"]), pname,
-                                                                      p["text"]))
+                                                                      text))
         for lore in (ds.get("lores") or {}).get("known", []):
             node.setdefault("profiles", []).extend(self.lore_profiles(node["id"], lore))
         if ds["leader"]:

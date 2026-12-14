@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 13, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 14, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -75,6 +75,26 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   Kroxigor's.
 - **Ripperdactyl beak and claws** (revision 10): Damage 3 (was D3) on the Skink Chief on Ripperdactyl and the
   Ripperdactyl Riders. No weapon has a plain D3 Damage any more.
+- **Weapon options** (revision 14), so each choice is a real trade-off and the tiers match 11e Space Marines
+  (trooper, sergeant, Support, Leader):
+  - Sunstone great-axe A3 (was 2): it now out-hits the Ancient celestite blade, which keeps the jade shield.
+  - Moonstone glaive A5 on the Saurus Scar-Veteran and A6 on the Albino Scar-Veteran (were 4 and 5); Sunstone lance
+    A4 on the Scar-Veteran on Cold One (was 3); Moon-hammer A5 on the Kroxigor Poolwarden (was 4). These two-handed
+    weapons now out-hit the one-handed weapon that can take a star-buckler.
+  - Saurus Sunblood: Sunstone war-mace A6 (was 5), Leader-level like a Captain; Celestite warblade AP-3 (was -2), the
+    armour-piercing pick against the mace's Strength.
+  - Saurus Alpha and Blessed Alpha: Sunstone maul A3 (was 2) and Celestite warblade A4 (was 3), as a Marine Sergeant's
+    power fist and power weapon. Albino Alpha's Moonstone warblade A3 WS3+ (was A4 WS2+), a sergeant, not a Captain.
+  - The Sunbolt gauntlet is gone from Saurus Warriors, Albino Saurus and Blessed Saurus Warriors; characters keep it.
+  - No random Attacks: D3 is 2, D6 is 4, 2D6 and D6+3 are 7, D3+3 is 5, D6+6 is 10 (Starbolt, Azyrite force barrier,
+    Sunbolt gauntlet, Sunflare, Sunburst caster and mortar, Sunleech bolas, Venom gaze, Lesser starbolt, and the
+    Primeval Noxious spittle, Solar engine beam, Spike volley, Rampart sunfire batteries and Starlight bolt).
+  - The Slann's lore option names the Lore of Life.
+- **Weapon selector** (revision 14): weapons show plain names, as in the other armies ("Celestite warblade", not
+  "Celestite warblade (Alpha)"; "Moonstone glaive", not "(two-handed)"); the model says who carries it. The Alphas'
+  picks are "Melee weapon" or "Ranged weapon" boxes instead of "Alpha weapon". Where an Alpha's weapon has its own
+  profile (Temple halberd, Sotek war-maul), both rows share the name, as a Marine Sergeant's does. Sotek's Bite says
+  "Coilmaster only" in its text instead of its name. Entry ids are unchanged, so saved lists keep their picks.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

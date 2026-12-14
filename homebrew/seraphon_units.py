@@ -127,8 +127,7 @@ UNITS = {
                                        "Sunstone maul (Alpha)"]),
         M("Saurus Warrior", (9, 19), ["Celestite club", JAWS], variants=[
             V("Saurus Warrior with Celestite spear", ["Celestite spear", JAWS]),
-            V("Saurus Warrior with Sunstone halberd", ["Sunstone halberd", JAWS], per=10, count=2, key="special"),
-            V("Saurus Warrior with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], per=10, count=2, key="special")])],
+            V("Saurus Warrior with Sunstone halberd", ["Sunstone halberd", JAWS], per=10, count=2, key="special")])],
         unit_options=[("Stardrake icon", "Saurus Warrior"), ("War-drum", "Saurus Warrior")], unit_gear=["Jade shields"]),
     "Skink Cohort": U([
         M("Skink Alpha", (1, 1), [], choices=[
@@ -238,8 +237,7 @@ UNITS = {
     "Albino Saurus": U([
         M("Albino Alpha", (1, 1), ["Moonstone warblade (Alpha)", JAWS]),
         M("Albino Saurus", (9, 9), ["Pale celestite club", JAWS], plural="Albino Saurus", variants=[
-            V("Albino Saurus with Pale celestite spear", ["Pale celestite spear", JAWS]),
-            V("Albino Saurus with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], count=2)])],
+            V("Albino Saurus with Pale celestite spear", ["Pale celestite spear", JAWS])])],
         unit_options=[("Stardrake icon", "Albino Saurus")], unit_gear=["Jade shields"]),
     "Temple Guard": U([M("Temple Guard Alpha", (1, 1), ["Temple halberd (Alpha)", JAWS]),
                        M("Temple Guard", (4, 4), ["Temple halberd", JAWS], plural="Temple Guard")],
@@ -259,8 +257,7 @@ UNITS = {
                                         "Celestite warblade (Alpha)", "Sunstone maul (Alpha)"]),
         M("Blessed Saurus", (9, 19), ["Blessed celestite club", JAWS], plural="Blessed Saurus", variants=[
             V("Blessed Saurus with Blessed celestite spear", ["Blessed celestite spear", JAWS]),
-            V("Blessed Saurus with Sunstone halberd", ["Sunstone halberd", JAWS], per=10, count=2, key="special"),
-            V("Blessed Saurus with Sunbolt gauntlet", ["Sunbolt gauntlet", JAWS], per=10, count=2, key="special")])],
+            V("Blessed Saurus with Sunstone halberd", ["Sunstone halberd", JAWS], per=10, count=2, key="special")])],
         unit_options=[("Stardrake icon", "Blessed Saurus"), ("War-drum", "Blessed Saurus")],
         unit_gear=["Jade shields"]),
     "Blessed Skink Cohort": U([

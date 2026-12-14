@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "homebrew"))
-from seraphon_build import POINTS, UNITS, psychic_name, walk  # noqa: E402
+from seraphon_build import CARRIER_TAG, POINTS, UNITS, display_name, psychic_name, walk  # noqa: E402
 
 problems = []
 checks = 0
@@ -53,18 +53,23 @@ for name, ds in data.items():
     names = {p["name"] for p in profiles}
     # weapons: every printed weapon is offered somewhere on the unit
     for w in ds["ranged_weapons"] + ds["melee_weapons"]:
-        check(w["name"] in names, f"{name}: weapon {w['name']} missing")
+        check(display_name(w["name"]) in names, f"{name}: weapon {w['name']} missing")
     for w in profiles:
         if w["typeName"].endswith("Weapons"):
-            src = next((x for x in ds["ranged_weapons"] + ds["melee_weapons"] +
-                        [lo["weapon"] for lo in (ds.get("lores") or {}).get("lores", [])] if x["name"] == w["name"]),
-                       None)
-            check(src is not None, f"{name}: unknown weapon profile {w['name']}")
-            if src:
-                vals = [c["$text"] for c in w["characteristics"]]
-                want = [src["range"], src["A"], src["BS_WS"], src["S"], src["AP"], src["D"],
-                        ", ".join(src["keywords"]) or "-"]
-                check(vals == want, f"{name}: {w['name']} {vals} != {want}")
+            # the Alpha's profile can share its shown name with the troopers' (Temple halberd), as in other armies
+            srcs = [x for x in ds["ranged_weapons"] + ds["melee_weapons"] +
+                    [lo["weapon"] for lo in (ds.get("lores") or {}).get("lores", [])]
+                    if display_name(x["name"]) == w["name"]]
+            check(bool(srcs), f"{name}: unknown weapon profile {w['name']}")
+            vals = [c["$text"] for c in w["characteristics"]]
+            wants = [[src["range"], src["A"], src["BS_WS"], src["S"], src["AP"], src["D"],
+                      ", ".join(src["keywords"]) or "-"] for src in srcs]
+            check(not srcs or vals in wants, f"{name}: {w['name']} {vals} not in {wants}")
+            check("D" not in vals[1], f"{name}: {w['name']} has random Attacks {vals[1]}")
+    check(not any(CARRIER_TAG.search(n.get("name", "")) for n in walk(unit) if isinstance(n, dict)),
+          f"{name}: a carrier tag such as (Alpha) is still shown")
+    if "Character" not in ds["keywords"]:
+        check("Sunbolt gauntlet" not in names, f"{name}: non-character unit still has a Sunbolt gauntlet")
     # abilities
     for a in ds["abilities"]:
         shown = re.sub(r"\(psyker level (\d)\)", r"(Psyker Level \1)", a["name"])
