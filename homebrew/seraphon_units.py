@@ -72,6 +72,7 @@ UNITS = {
     "Oxyotl": S(),
     "Tehenhauin on Ancient Stegadon": S(),
     "Tiktaq'to on Zwup": S(),
+    "Blessed Tetaxi on Ma'toq": S(),
 
     # ------------------------------------------------------------------ Characters
     # lores=True: the model picks the Lore of the Heavens or the Lore of Beasts (spells in army_rules.md)
@@ -223,6 +224,9 @@ UNITS = {
         "Starforge cannon", "Sunstone bastion (Aura)", "Ley-engine"])], keyword={"Ley-engine": "Geomantic"}),
     "Troglodon": S(),
     "Coatl": S(),
+    "Pliodon": S(),
+    "Pliodon Void-Ferry": S(),
+    "Ancient Pliodon": S(),
     "Dread Saurian": S(["Gargantuan jaws", "Thrashing tail"]),
     "Ancient Dread Saurian": S(["Rampart sunfire batteries", "Skystreak ballistae", "Ancient jaws", "Thrashing tail"]),
     "Brontadon": S(),
@@ -437,6 +441,9 @@ REPEAT_COST = {
     "Tortugon Bastiladon": (25, 2),
     "Troglodon": (15, 3),
     "Coatl": (15, 3),
+    "Pliodon": (15, 3),
+    "Pliodon Void-Ferry": (15, 3),
+    "Ancient Pliodon": (25, 2),
     "Dread Saurian": (30, 2),
     "Ancient Dread Saurian": (50, 2),
     "Brontadon": (25, 2),

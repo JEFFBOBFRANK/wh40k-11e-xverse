@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 14, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 15, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -8,7 +8,7 @@ The rules document itself is not kept in this repository.
 | File | What it is |
 |---|---|
 | `seraphon-tools/extract.py` | Turns the document's text (`pdftotext -layout`) into the source files below |
-| `seraphon-source/datasheets.json` | 75 datasheets: statlines, weapons, psychic abilities, abilities, wargear, Leader/Support, keywords, points |
+| `seraphon-source/datasheets.json` | 79 datasheets (75 from the document, 4 added): statlines, weapons, psychic abilities, abilities, wargear, Leader/Support, keywords, points |
 | `seraphon-source/detachments.json` | 23 detachments: DP, Force Dispositions, rules, Designs, enhancements/upgrades, stratagems |
 | `seraphon-source/army_rules.md` | The Great Plan, Astromancy, the Great Designs, the Geomantic Web, Reptilian Construct, Celestial Sorcery, the three lores, Spawnings, species abilities |
 | `seraphon_units.py` | How each datasheet's wargear options become New Recruit models and choices |
@@ -95,6 +95,18 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   picks are "Melee weapon" or "Ranged weapon" boxes instead of "Alpha weapon". Where an Alpha's weapon has its own
   profile (Temple halberd, Sotek war-maul), both rows share the name, as a Marine Sergeant's does. Sotek's Bite says
   "Coilmaster only" in its text instead of its name. Entry ids are unchanged, so saved lists keep their picks.
+- **New datasheets** (revision 15), not in the document:
+  - **Blessed Tetaxi on Ma'toq** (Epic Hero, 200 pts): the Prophet of Tepok on an enormous Terradon. M14" T7 Sv4+ W10,
+    4+ invulnerable save (Stone of Tehemundi). Psyker Level 3 with the Lore of the Heavens and Revelation of Tepok
+    (Psychic Level 2: reveal an Unrevealed Design and use its base effect within 12" until your next Command phase).
+    Prophet of Tepok: +2 to Readings, the next Design is Foreseen each round, once per battle swap two Unrevealed
+    Designs. Shared Visions (Aura): Skink units within 9" have Ignores Cover and can target Hidden units.
+  - **Pliodons**, void-swimming reptiles that work only with Skinks (Monster, Primeval, Fly, Deep Strike, Spawn-Kin
+    (Skinks)): **Pliodon** (150 pts, combat; Void Ambush sets it up more than 6" from enemies when it Deep Strikes),
+    **Pliodon Void-Ferry** (140 pts; transports 15 Skink Infantry, Firing Deck 15; Void Dive once per battle) and
+    **Ancient Pliodon** (260 pts; transports 10 Skink Infantry, Firing Deck 10; Old Beyond Reckoning, Death Roll, and
+    Void Leviathan: Skink units within 6" have a 5+ invulnerable save). Points steps: +15 from the 3rd Pliodon or
+    Void-Ferry, +25 from the 2nd Ancient Pliodon.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

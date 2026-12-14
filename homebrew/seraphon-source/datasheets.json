@@ -873,6 +873,130 @@
   "role": "Epic Hero"
  },
  {
+  "name": "Blessed Tetaxi on Ma'toq",
+  "spawning": null,
+  "flavour": "The Prophet of Tepok, a Skink seer bearing the Stone of Tehemundi, carried to war by Ma'toq, an enormous Terradon.",
+  "lore": null,
+  "points": [
+   {
+    "models": null,
+    "points": 200
+   }
+  ],
+  "profiles": [
+   {
+    "name": "Blessed Tetaxi on Ma'toq",
+    "M": "14\"",
+    "T": "7",
+    "SV": "4+",
+    "W": "10",
+    "LD": "6+",
+    "OC": "3",
+    "INV": "4+"
+   }
+  ],
+  "ranged_weapons": [
+   {
+    "name": "Starbolt of Tepok",
+    "range": "24\"",
+    "A": "3",
+    "BS_WS": "3+",
+    "S": "7",
+    "AP": "-2",
+    "D": "2",
+    "keywords": [
+     "Psychic"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Starstaff of Tepok",
+    "range": "Melee",
+    "A": "3",
+    "BS_WS": "3+",
+    "S": "6",
+    "AP": "-1",
+    "D": "2",
+    "keywords": [
+     "Psychic"
+    ]
+   },
+   {
+    "name": "Ma'toq's beak and talons",
+    "range": "Melee",
+    "A": "5",
+    "BS_WS": "3+",
+    "S": "7",
+    "AP": "-1",
+    "D": "2",
+    "keywords": [
+     "Extra Attacks"
+    ]
+   }
+  ],
+  "psychic": [
+   {
+    "lore": null,
+    "name": "Revelation of Tepok",
+    "level": 2,
+    "text": "**WHEN:** Your Command phase.<br>**TARGET:** This model.<br>**EFFECT:** Pick one Unrevealed Design on the Path and reveal it. Until the start of your next Command phase, friendly SERAPHON units within 12\" of this model also use that Design's base effect. The Design stays on the Path and applies as normal in its own battle round."
+   }
+  ],
+  "psychic_note": null,
+  "core": [],
+  "army_rules": [
+   "Reptilian Construct",
+   "Celestial Sorcery"
+  ],
+  "abilities": [
+   {
+    "name": "Blessed Tetaxi (psyker level 3)",
+    "text": "This model has the psychic abilities listed in the Psychic Abilities section. It also knows the Lore of the Heavens."
+   },
+   {
+    "name": "Stone of Tehemundi",
+    "text": "This model has a 4+ invulnerable save."
+   },
+   {
+    "name": "Prophet of Tepok",
+    "text": "This model adds 2 to its Readings. At the start of each battle round, before Designs are revealed, the next Unrevealed Design on the Path becomes Foreseen to you. Once per battle, at the start of a battle round, before Designs are revealed, you can swap the places of two Unrevealed Designs on the Path."
+   },
+   {
+    "name": "Shared Visions (Aura)",
+    "text": "While a friendly SKINK unit is within 9\" of this model, ranged weapons equipped by models in that unit have [IGNORES COVER], and models in that unit can target Hidden units."
+   },
+   {
+    "name": "Damaged: 1–4 wounds remaining",
+    "text": "While this model has 1–4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+   }
+  ],
+  "leader": null,
+  "wargear_options": [],
+  "wargear": [],
+  "lores": {
+   "known": [
+    "Lore of the Heavens"
+   ]
+  },
+  "ward_devices": [],
+  "composition": "",
+  "transport": "",
+  "keywords": [
+   "Monster",
+   "Character",
+   "Epic Hero",
+   "Fly",
+   "Psyker",
+   "Astromancer",
+   "Skink",
+   "Terradon",
+   "Tetaxi"
+  ],
+  "keyword_note": null,
+  "role": "Epic Hero"
+ },
+ {
   "name": "Slann Mage-Priest",
   "spawning": null,
   "flavour": "An ancient, near-immortal mage who reads the Great Plan and bends the battlefield to it.",
@@ -6074,6 +6198,281 @@
    "Psyker",
    "Primeval",
    "Coatl"
+  ],
+  "keyword_note": null,
+  "role": "Monster"
+ },
+ {
+  "name": "Pliodon",
+  "spawning": null,
+  "flavour": "A void-swimming reptile that hunts the currents between the stars alongside the Skinks.",
+  "lore": null,
+  "points": [
+   {
+    "models": null,
+    "points": 150
+   }
+  ],
+  "profiles": [
+   {
+    "name": "Pliodon",
+    "M": "10\"",
+    "T": "9",
+    "SV": "3+",
+    "W": "12",
+    "LD": "7+",
+    "OC": "4",
+    "INV": "-"
+   }
+  ],
+  "ranged_weapons": [],
+  "melee_weapons": [
+   {
+    "name": "Pliodon jaws",
+    "range": "Melee",
+    "A": "4",
+    "BS_WS": "4+",
+    "S": "9",
+    "AP": "-2",
+    "D": "3",
+    "keywords": []
+   },
+   {
+    "name": "Lashing tail",
+    "range": "Melee",
+    "A": "4",
+    "BS_WS": "4+",
+    "S": "6",
+    "AP": "-1",
+    "D": "1",
+    "keywords": [
+     "Extra Attacks"
+    ]
+   }
+  ],
+  "psychic": [],
+  "psychic_note": null,
+  "core": [
+   "Deep Strike"
+  ],
+  "army_rules": [
+   "Reptilian Construct"
+  ],
+  "abilities": [
+   {
+    "name": "Spawn-Kin (Skinks)",
+    "text": "While this unit is within 6\" of one or more friendly non-MONSTER SKINK units, improve the Weapon Skill of this unit's melee weapons by 1, and you can re-roll battle-shock rolls for this unit."
+   },
+   {
+    "name": "Void Ambush",
+    "text": "When this model is set up on the battlefield using the Deep Strike ability, it can be set up more than 6\" horizontally away from all enemy models, instead of more than 8\"."
+   },
+   {
+    "name": "Damaged: 1–4 wounds remaining",
+    "text": "While this model has 1–4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+   }
+  ],
+  "leader": null,
+  "wargear_options": [],
+  "wargear": [],
+  "lores": null,
+  "ward_devices": [],
+  "composition": "",
+  "transport": "",
+  "keywords": [
+   "Monster",
+   "Primeval",
+   "Fly",
+   "Pliodon"
+  ],
+  "keyword_note": null,
+  "role": "Monster"
+ },
+ {
+  "name": "Pliodon Void-Ferry",
+  "spawning": null,
+  "flavour": "A Pliodon broken to carry Skink warbands through the void and onto the battlefield.",
+  "lore": null,
+  "points": [
+   {
+    "models": null,
+    "points": 140
+   }
+  ],
+  "profiles": [
+   {
+    "name": "Pliodon Void-Ferry",
+    "M": "10\"",
+    "T": "9",
+    "SV": "3+",
+    "W": "14",
+    "LD": "7+",
+    "OC": "4",
+    "INV": "-"
+   }
+  ],
+  "ranged_weapons": [
+   {
+    "name": "Crew javelins",
+    "range": "12\"",
+    "A": "4",
+    "BS_WS": "3+",
+    "S": "4",
+    "AP": "0",
+    "D": "1",
+    "keywords": [
+     "Assault",
+     "Pistol"
+    ]
+   }
+  ],
+  "melee_weapons": [
+   {
+    "name": "Pliodon jaws",
+    "range": "Melee",
+    "A": "3",
+    "BS_WS": "4+",
+    "S": "8",
+    "AP": "-1",
+    "D": "2",
+    "keywords": []
+   }
+  ],
+  "psychic": [],
+  "psychic_note": null,
+  "core": [
+   "Deep Strike",
+   "Firing Deck 15"
+  ],
+  "army_rules": [
+   "Reptilian Construct"
+  ],
+  "abilities": [
+   {
+    "name": "Spawn-Kin (Skinks)",
+    "text": "While this unit is within 6\" of one or more friendly non-MONSTER SKINK units, improve the Weapon Skill of this unit's melee weapons by 1, and you can re-roll battle-shock rolls for this unit."
+   },
+   {
+    "name": "Void Dive",
+    "text": "Once per battle, in your Movement phase, instead of making a Normal move with this model, you can remove it from the battlefield and set it up again anywhere on the battlefield more than 8\" horizontally away from all enemy models. Units embarked within it stay embarked."
+   },
+   {
+    "name": "Damaged: 1–5 wounds remaining",
+    "text": "While this model has 1–5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+   }
+  ],
+  "leader": null,
+  "wargear_options": [],
+  "wargear": [],
+  "lores": null,
+  "ward_devices": [],
+  "composition": "",
+  "transport": "This model has a transport capacity of 15 SKINK INFANTRY models.",
+  "keywords": [
+   "Monster",
+   "Primeval",
+   "Fly",
+   "Transport",
+   "Pliodon",
+   "Pliodon Void-Ferry"
+  ],
+  "keyword_note": null,
+  "role": "Monster"
+ },
+ {
+  "name": "Ancient Pliodon",
+  "spawning": null,
+  "flavour": "A leviathan of the void, older than the oldest temple-cities, with a Skink warband riding its back.",
+  "lore": null,
+  "points": [
+   {
+    "models": null,
+    "points": 260
+   }
+  ],
+  "profiles": [
+   {
+    "name": "Ancient Pliodon",
+    "M": "10\"",
+    "T": "11",
+    "SV": "3+",
+    "W": "20",
+    "LD": "7+",
+    "OC": "5",
+    "INV": "-"
+   }
+  ],
+  "ranged_weapons": [],
+  "melee_weapons": [
+   {
+    "name": "Ancient Pliodon jaws",
+    "range": "Melee",
+    "A": "5",
+    "BS_WS": "3+",
+    "S": "12",
+    "AP": "-3",
+    "D": "D3+3",
+    "keywords": []
+   },
+   {
+    "name": "Lashing tail",
+    "range": "Melee",
+    "A": "6",
+    "BS_WS": "4+",
+    "S": "7",
+    "AP": "-1",
+    "D": "2",
+    "keywords": [
+     "Extra Attacks"
+    ]
+   }
+  ],
+  "psychic": [],
+  "psychic_note": null,
+  "core": [
+   "Deep Strike",
+   "Firing Deck 10"
+  ],
+  "army_rules": [
+   "Reptilian Construct"
+  ],
+  "abilities": [
+   {
+    "name": "Spawn-Kin (Skinks)",
+    "text": "While this unit is within 6\" of one or more friendly non-MONSTER SKINK units, improve the Weapon Skill of this unit's melee weapons by 1, and you can re-roll battle-shock rolls for this unit."
+   },
+   {
+    "name": "Old Beyond Reckoning",
+    "text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack."
+   },
+   {
+    "name": "Death Roll",
+    "text": "At the end of the Fight phase, pick one enemy unit hit by one or more attacks made with this model's Ancient Pliodon jaws this phase. That unit suffers D3+1 mortal wounds."
+   },
+   {
+    "name": "Void Leviathan (Aura)",
+    "text": "While a friendly SKINK unit is within 6\" of this model, models in that unit have a 5+ invulnerable save."
+   },
+   {
+    "name": "Damaged: 1–6 wounds remaining",
+    "text": "While this model has 1–6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+   }
+  ],
+  "leader": null,
+  "wargear_options": [],
+  "wargear": [],
+  "lores": null,
+  "ward_devices": [],
+  "composition": "",
+  "transport": "This model has a transport capacity of 10 SKINK INFANTRY models.",
+  "keywords": [
+   "Monster",
+   "Primeval",
+   "Ancient",
+   "Fly",
+   "Transport",
+   "Pliodon",
+   "Ancient Pliodon"
   ],
   "keyword_note": null,
   "role": "Monster"
