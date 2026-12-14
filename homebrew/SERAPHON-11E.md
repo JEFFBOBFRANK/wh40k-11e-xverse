@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 15, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 16, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -107,6 +107,10 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
     **Ancient Pliodon** (260 pts; transports 10 Skink Infantry, Firing Deck 10; Old Beyond Reckoning, Death Roll, and
     Void Leviathan: Skink units within 6" have a 5+ invulnerable save). Points steps: +15 from the 3rd Pliodon or
     Void-Ferry, +25 from the 2nd Ancient Pliodon.
+- **Great Designs** (revision 16): Wrath of the Ancients' Empowered effect is +2 Attacks only (no -1 Damage); The Great
+  Spawning's Empowered effect returns up to D3 models (was 3); Comet's Fall picks up to 3 enemy units within 6" of the
+  point, hits on a 3+ (was 2+) for D3 mortal wounds or D3+3 against a MONSTER or VEHICLE (was D6), with no 6-wound
+  cap.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
