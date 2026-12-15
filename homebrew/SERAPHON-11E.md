@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 17, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 18, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -121,6 +121,10 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   - Celestial Discord: on an unmodified 1, your opponent picks one Unrevealed Design on the Path without looking and
     swaps it with a random Unwritten Design, which becomes Foreseen to them.
   - Cold One Riders' Celestite war-spear is S7 (was S6); their 5+ invulnerable save is unchanged.
+- **Living Fortresses names** (revision 18): no "herd" wording. The rule is Walking Bastions (was The Herd), with
+  Interlocking Bastions (was Herd Instinct); the Design is Shelter of the Bastions; the Stratagems are Brace the Bastion
+  and Shield the Faithful; the enhancement is Temple Warbell (was Herd-Leader's Bell). Rules text is unchanged. A list
+  that had Herd-Leader's Bell needs Temple Warbell picked again.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

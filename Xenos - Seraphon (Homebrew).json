@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 17,
+    "revision": 18,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -1769,14 +1769,14 @@
                 ],
                 "rules": [
                   {
-                    "name": "The Herd",
+                    "name": "Walking Bastions",
                     "id": "ffa3-c429-63dc-5aa7",
                     "hidden": false,
-                    "description": "\n\n_Stegadons, Bastiladons, Brontadons_\n\n**Living Bastions:**<br>Add 3 to the Objective Control characteristic of models in STEGADON, BASTILADON and BRONTADON units from your army. While a friendly SERAPHON INFANTRY unit is within 3\" of one or more of those units, it has the Benefit of Cover.\n\n**Herd Instinct:**<br>While a STEGADON, BASTILADON or BRONTADON unit from your army is within 6\" of another friendly STEGADON, BASTILADON or BRONTADON unit, each time a model in it makes an attack, add 1 to the Hit roll."
+                    "description": "\n\n_Stegadons, Bastiladons, Brontadons_\n\n**Living Bastions:**<br>Add 3 to the Objective Control characteristic of models in STEGADON, BASTILADON and BRONTADON units from your army. While a friendly SERAPHON INFANTRY unit is within 3\" of one or more of those units, it has the Benefit of Cover.\n\n**Interlocking Bastions:**<br>While a STEGADON, BASTILADON or BRONTADON unit from your army is within 6\" of another friendly STEGADON, BASTILADON or BRONTADON unit, each time a model in it makes an attack, add 1 to the Hit roll."
                   },
                   {
-                    "name": "Design: Shelter of the Herd",
-                    "id": "34de-aa1a-c5ba-c991",
+                    "name": "Design: Shelter of the Bastions",
+                    "id": "3c84-b1c3-8e08-7105",
                     "hidden": false,
                     "description": "\n\n_Added to the Plan pool._\n\nWhile a SERAPHON INFANTRY unit from your army is within 6\" of a friendly STEGADON, BASTILADON or BRONTADON unit, add 1 to the Objective Control characteristic of models in it.\n\n**Empowered:**<br>Those models also have Feel No Pain 6+."
                   }
@@ -3797,9 +3797,9 @@
             ]
           },
           {
-            "id": "b75d-8552-ae0c-f1bd",
-            "name": "Shelter of the Herd (Living Fortresses)",
-            "targetId": "40d9-6c6b-bfcf-d9f4",
+            "id": "b86a-28a8-77b3-07cc",
+            "name": "Shelter of the Bastions (Living Fortresses)",
+            "targetId": "f109-10ea-c861-d30a",
             "type": "rule",
             "hidden": true,
             "modifiers": [
@@ -5560,9 +5560,9 @@
             ]
           },
           {
-            "name": "Living Fortresses — Brace the Herd / 1 CP",
-            "id": "f49e-2043-8dcb-8022",
-            "targetId": "64f9-7bcf-e9b9-0b2a",
+            "name": "Living Fortresses — Brace the Bastion / 1 CP",
+            "id": "b0c6-f414-5a5f-ec18",
+            "targetId": "d4cd-da85-de09-42ba",
             "type": "rule",
             "hidden": true,
             "modifiers": [
@@ -5635,9 +5635,9 @@
             ]
           },
           {
-            "name": "Living Fortresses — Shield the Herd / 1 CP",
-            "id": "b8de-d060-1166-45a2",
-            "targetId": "ac6e-ec61-cefa-983f",
+            "name": "Living Fortresses — Shield the Faithful / 1 CP",
+            "id": "2cb9-4552-3493-fc73",
+            "targetId": "f1dd-d8ad-36fb-db4f",
             "type": "rule",
             "hidden": true,
             "modifiers": [
@@ -30541,9 +30541,9 @@
                 "import": true
               },
               {
-                "name": "Herd-Leader's Bell",
-                "id": "cfab-c458-8662-ee71",
-                "targetId": "babb-3426-51b2-8e55",
+                "name": "Temple Warbell",
+                "id": "ed52-1471-665b-2298",
+                "targetId": "4858-cc81-6ff1-a984",
                 "type": "selectionEntry",
                 "hidden": true,
                 "modifiers": [
@@ -30566,7 +30566,7 @@
                 ],
                 "constraints": [
                   {
-                    "id": "0cb4-2d99-c146-18da",
+                    "id": "75ed-0f2d-0cc3-a5a0",
                     "type": "max",
                     "value": 1,
                     "scope": "parent",
@@ -116423,8 +116423,8 @@
         ]
       },
       {
-        "name": "Herd-Leader's Bell",
-        "id": "babb-3426-51b2-8e55",
+        "name": "Temple Warbell",
+        "id": "4858-cc81-6ff1-a984",
         "type": "upgrade",
         "hidden": false,
         "import": true,
@@ -116447,7 +116447,7 @@
         ],
         "constraints": [
           {
-            "id": "9be9-7f25-709b-d01f",
+            "id": "ec8d-9cc6-deab-8f59",
             "type": "max",
             "value": 1,
             "scope": "roster",
@@ -116458,8 +116458,8 @@
         ],
         "rules": [
           {
-            "name": "Herd-Leader's Bell",
-            "id": "ea9d-f070-a53b-9186",
+            "name": "Temple Warbell",
+            "id": "595d-f0f4-1202-dae9",
             "hidden": false,
             "description": "STEGADON CHARACTER.\n\nWhile a friendly STEGADON, BASTILADON or BRONTADON unit is within 9\" of the bearer, it can't Rampage."
           }
@@ -118705,8 +118705,8 @@
         "description": "\n\n*Battle Tactic Stratagem*\n\n**When**<br>Your Charge phase.\n\n**Target**<br>One STEGADON, BASTILADON or BRONTADON unit from your army.\n\n**Effect**<br>Add 2 to charge rolls made for your unit, and it can move over enemy INFANTRY models while making a Charge move this phase."
       },
       {
-        "name": "Living Fortresses — Brace the Herd / 1 CP",
-        "id": "64f9-7bcf-e9b9-0b2a",
+        "name": "Living Fortresses — Brace the Bastion / 1 CP",
+        "id": "d4cd-da85-de09-42ba",
         "hidden": false,
         "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Your opponent's Shooting phase, when an enemy unit is selected to shoot.\n\n**Target**<br>One STEGADON, BASTILADON or BRONTADON unit from your army.\n\n**Effect**<br>Until the end of the phase, models in your unit have Feel No Pain 5+."
       },
@@ -118723,8 +118723,8 @@
         "description": "\n\n*Battle Tactic Stratagem*\n\n**When**<br>Your Shooting phase.\n\n**Target**<br>One STEGADON, BASTILADON or BRONTADON unit from your army that hasn't shot this phase.\n\n**Effect**<br>Until the end of the phase, each time a model in your unit makes a ranged attack, add 1 to the Hit roll."
       },
       {
-        "name": "Living Fortresses — Shield the Herd / 1 CP",
-        "id": "ac6e-ec61-cefa-983f",
+        "name": "Living Fortresses — Shield the Faithful / 1 CP",
+        "id": "f1dd-d8ad-36fb-db4f",
         "hidden": false,
         "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>Your opponent's Shooting phase, when an enemy unit is selected to shoot.\n\n**Target**<br>One STEGADON, BASTILADON or BRONTADON unit from your army.\n\n**Effect**<br>Until the end of the phase, each time an attack targets a friendly SERAPHON INFANTRY unit within 3\" of your unit, subtract 1 from the Wound roll."
       },
@@ -119095,8 +119095,8 @@
         "description": "\n\n_Added by Primeval Hunt._\n\nEach time a model in a PRIMEVAL unit from your army makes a melee attack that targets a unit that is Below Half-strength, add 1 to the Hit roll.\n\n**Empowered:**<br>Each time an Attuned CARNOSAUR, TROGLODON or DREAD SAURIAN unit from your army destroys an enemy unit, it heals D3."
       },
       {
-        "name": "Shelter of the Herd (Living Fortresses)",
-        "id": "40d9-6c6b-bfcf-d9f4",
+        "name": "Shelter of the Bastions (Living Fortresses)",
+        "id": "f109-10ea-c861-d30a",
         "hidden": false,
         "description": "\n\n_Added by Living Fortresses._\n\nWhile a SERAPHON INFANTRY unit from your army is within 6\" of a friendly STEGADON, BASTILADON or BRONTADON unit, add 1 to the Objective Control characteristic of models in it.\n\n**Empowered:**<br>Those models also have Feel No Pain 6+."
       },
