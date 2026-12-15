@@ -203,12 +203,17 @@ if pool:
     always = [link for link in links if not link["hidden"]]
     check(len(always) == 10, f"{len(always)} Great Designs always shown")
     extra = sum(len(d["designs"]) for d in dets)
-    check(len(links) == 10 + extra, f"{len(links)} Designs in the pool, expected {10 + extra}")
+    patron_ids = {o["id"] for o in patrons["selectionEntries"]}
+    check(len(links) == 10 + extra + len(patron_ids),
+          f"{len(links)} Designs in the pool, expected {10 + extra + len(patron_ids)}")
     det_ids = {d["id"] for d in det_group}
     for link in links:
         if link["hidden"]:
             cond = link["modifiers"][0]["conditions"][0]["childId"]
-            check(cond in det_ids, f"{link['name']}: not tied to a detachment")
+            if link["name"].startswith("Patron Design: "):  # shown only for the god picked as Patron
+                check(cond in patron_ids, f"{link['name']}: not tied to a Patron")
+            else:
+                check(cond in det_ids, f"{link['name']}: not tied to a detachment")
 # optional wargear is carried by a model
 for name, unit in shared.items():
     for e in unit.get("selectionEntries", []) if name in data else []:

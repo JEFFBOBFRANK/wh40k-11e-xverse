@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 19,
+    "revision": 20,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -3421,6 +3421,131 @@
           }
         ],
         "infoLinks": [
+          {
+            "id": "d21f-d197-6699-9953",
+            "name": "Patron Design: 1. The Great Sun (Chotec)",
+            "targetId": "0491-8f91-4100-8d43",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "993a-2672-d162-7b23",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ec96-7794-a2e5-94a3",
+            "name": "Patron Design: 2. The Primal Stampede (Itzl)",
+            "targetId": "43c3-026d-32c5-e757",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "2b5c-9237-98bc-f2c6",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "98bc-8d38-140d-a86c",
+            "name": "Patron Design: 3. The Shield of Quetzl",
+            "targetId": "e324-2311-ef61-2972",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "22c3-a2e1-47c7-9ebf",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "3292-a80f-8dfb-4add",
+            "name": "Patron Design: 5. The Serpent's Coil (Sotek)",
+            "targetId": "bfe0-bb65-769f-52e9",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "1e67-e875-e406-7b81",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "8e14-b0fc-fe98-5ffe",
+            "name": "Patron Design: 7. Comet's Fall (Tepok)",
+            "targetId": "9632-bf15-f09c-6ab4",
+            "type": "rule",
+            "hidden": true,
+            "modifiers": [
+              {
+                "field": "hidden",
+                "value": false,
+                "type": "set",
+                "conditions": [
+                  {
+                    "childId": "3cf0-7c15-be34-f354",
+                    "field": "selections",
+                    "scope": "force",
+                    "type": "atLeast",
+                    "value": 1,
+                    "shared": true,
+                    "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
           {
             "id": "82b0-2b12-47ab-516e",
             "name": "1. The Great Sun (Chotec)",
@@ -6916,7 +7041,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Psychic, Pistol"
+                    "$text": "Psychic, Close-Quarters"
                   }
                 ]
               }
@@ -6946,6 +7071,13 @@
                 "id": "46be-f360-dffc-835a",
                 "name": "Psychic",
                 "targetId": "e9c4-2bb8-12ee-cd1b",
+                "type": "rule",
+                "hidden": false
+              },
+              {
+                "id": "1741-5ee4-3f86-121b",
+                "name": "Close-quarters",
+                "targetId": "5238-5ad4-52f7-6eb4",
                 "type": "rule",
                 "hidden": false
               }
@@ -10162,7 +10294,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Assault, Pistol"
+                    "$text": "Assault"
                   }
                 ]
               }
@@ -13416,7 +13548,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Pistol"
+                    "$text": "Close-Quarters"
                   }
                 ]
               }
@@ -13439,6 +13571,15 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "81e1-8475-cbd1-3bb1",
+                "name": "Close-quarters",
+                "targetId": "5238-5ad4-52f7-6eb4",
+                "type": "rule",
+                "hidden": false
               }
             ]
           },
@@ -14757,7 +14898,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Pistol"
+                    "$text": "Close-Quarters"
                   }
                 ]
               }
@@ -14780,6 +14921,15 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "1b5c-e5c7-cf91-fa9a",
+                "name": "Close-quarters",
+                "targetId": "5238-5ad4-52f7-6eb4",
+                "type": "rule",
+                "hidden": false
               }
             ]
           },
@@ -22627,14 +22777,14 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol"
+                        "$text": "Close-Quarters"
                       }
                     ],
                     "modifiers": [
                       {
                         "field": "7f1b-8591-2fcf-d01c",
                         "type": "set",
-                        "value": "Pistol, Lethal Hits",
+                        "value": "Close-Quarters, Lethal Hits",
                         "conditions": [
                           {
                             "childId": "f9e4-c351-48e7-db01",
@@ -22659,6 +22809,15 @@
                     "field": "selections",
                     "shared": true,
                     "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "650c-3790-df9d-747f",
+                    "name": "Close-quarters",
+                    "targetId": "5238-5ad4-52f7-6eb4",
+                    "type": "rule",
+                    "hidden": false
                   }
                 ]
               },
@@ -24214,14 +24373,14 @@
                       {
                         "name": "Keywords",
                         "typeId": "7f1b-8591-2fcf-d01c",
-                        "$text": "Pistol"
+                        "$text": "Close-Quarters"
                       }
                     ],
                     "modifiers": [
                       {
                         "field": "7f1b-8591-2fcf-d01c",
                         "type": "set",
-                        "value": "Pistol, Lethal Hits",
+                        "value": "Close-Quarters, Lethal Hits",
                         "conditions": [
                           {
                             "childId": "f9e4-c351-48e7-db01",
@@ -24246,6 +24405,15 @@
                     "field": "selections",
                     "shared": true,
                     "includeChildSelections": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "id": "8b08-0d9f-94db-5fc8",
+                    "name": "Close-quarters",
+                    "targetId": "5238-5ad4-52f7-6eb4",
+                    "type": "rule",
+                    "hidden": false
                   }
                 ]
               },
@@ -29358,7 +29526,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Assault, Pistol"
+                    "$text": "Assault"
                   }
                 ],
                 "modifiers": [
@@ -29381,7 +29549,7 @@
                   {
                     "field": "7f1b-8591-2fcf-d01c",
                     "type": "set",
-                    "value": "Assault, Pistol, Ignores Cover",
+                    "value": "Assault, Ignores Cover",
                     "conditions": [
                       {
                         "childId": "0801-f4c2-b7fe-cfad",
@@ -41859,14 +42027,14 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Pistol, Anti-Infantry 2+"
+                            "$text": "Close-Quarters, Anti-Infantry 2+"
                           }
                         ],
                         "modifiers": [
                           {
                             "field": "7f1b-8591-2fcf-d01c",
                             "type": "set",
-                            "value": "Pistol, Anti-Infantry 2+, Lethal Hits",
+                            "value": "Close-Quarters, Anti-Infantry 2+, Lethal Hits",
                             "conditions": [
                               {
                                 "childId": "f9e4-c351-48e7-db01",
@@ -41907,6 +42075,13 @@
                         "id": "9761-800a-e2a7-f4e6",
                         "name": "Anti",
                         "targetId": "4111-82e3-9444-e942",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "d50f-ecd8-5797-4d3e",
+                        "name": "Close-quarters",
+                        "targetId": "5238-5ad4-52f7-6eb4",
                         "type": "rule",
                         "hidden": false
                       }
@@ -61328,7 +61503,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Assault, Pistol"
+                    "$text": "Assault"
                   }
                 ]
               }
@@ -62127,7 +62302,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Assault, Pistol"
+                    "$text": "Assault"
                   }
                 ]
               }
@@ -62678,7 +62853,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Assault, Pistol"
+                    "$text": "Assault"
                   }
                 ],
                 "modifiers": [
@@ -65534,7 +65709,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Assault, Pistol"
+                    "$text": "Assault"
                   }
                 ]
               }
@@ -68590,7 +68765,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Assault, Pistol"
+                    "$text": "Assault"
                   }
                 ]
               }
@@ -78931,7 +79106,7 @@
                   {
                     "name": "Keywords",
                     "typeId": "7f1b-8591-2fcf-d01c",
-                    "$text": "Pistol"
+                    "$text": "Close-Quarters"
                   }
                 ]
               }
@@ -78954,6 +79129,15 @@
                 "field": "selections",
                 "shared": true,
                 "includeChildSelections": false
+              }
+            ],
+            "infoLinks": [
+              {
+                "id": "cc4c-2c36-45d1-3a64",
+                "name": "Close-quarters",
+                "targetId": "5238-5ad4-52f7-6eb4",
+                "type": "rule",
+                "hidden": false
               }
             ]
           },
@@ -98884,7 +99068,7 @@
                           {
                             "name": "Keywords",
                             "typeId": "7f1b-8591-2fcf-d01c",
-                            "$text": "Pistol, Lethal Hits, One Shot"
+                            "$text": "Close-Quarters, Lethal Hits, One Shot"
                           }
                         ],
                         "modifiers": [
@@ -98939,6 +99123,13 @@
                         "id": "b827-b671-b409-85d9",
                         "name": "One Shot",
                         "targetId": "cd26-1611-860a-91e4",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "id": "63c1-c01a-812a-9958",
+                        "name": "Close-quarters",
+                        "targetId": "5238-5ad4-52f7-6eb4",
                         "type": "rule",
                         "hidden": false
                       }
@@ -118994,6 +119185,36 @@
         "id": "9f39-9be5-d99b-0573",
         "hidden": false,
         "description": "\n\n*Strategic Ploy Stratagem*\n\n**When**<br>The end of your opponent's turn.\n\n**Target**<br>One unit from your army that is being led by a KROXIGOR CHARACTER and isn't within Engagement Range of any enemy units.\n\n**Effect**<br>Your unit can make a Normal move of up to 6\"."
+      },
+      {
+        "name": "Patron Design: 1. The Great Sun (Chotec)",
+        "id": "0491-8f91-4100-8d43",
+        "hidden": false,
+        "description": "\n\n_Your Patron Design (Blessed Spawnings). It's always Foreseen to you, Celestial Discord can't move it, and while it's revealed every unit from your army uses its Empowered effect._\n\nRanged weapons equipped by friendly SERAPHON models have [IGNORES COVER].\n\n**Empowered:**<br>They also have [LETHAL HITS]."
+      },
+      {
+        "name": "Patron Design: 2. The Primal Stampede (Itzl)",
+        "id": "43c3-026d-32c5-e757",
+        "hidden": false,
+        "description": "\n\n_Your Patron Design (Blessed Spawnings). It's always Foreseen to you, Celestial Discord can't move it, and while it's revealed every unit from your army uses its Empowered effect._\n\nFriendly SERAPHON units can charge in a turn they Advanced.\n\n**Empowered:**  \n+1 to charge rolls. When an Attuned PRIMEVAL unit ends a Charge move, roll 6 D6 against one enemy unit in Engagement Range, and each 4+ deals 1 mortal wound."
+      },
+      {
+        "name": "Patron Design: 3. The Shield of Quetzl",
+        "id": "e324-2311-ef61-2972",
+        "hidden": false,
+        "description": "\n\n_Your Patron Design (Blessed Spawnings). It's always Foreseen to you, Celestial Discord can't move it, and while it's revealed every unit from your army uses its Empowered effect._\n\nFriendly SERAPHON units have Feel No Pain 6+.\n\n**Empowered:**<br>Feel No Pain 5+ and the Benefit of Cover."
+      },
+      {
+        "name": "Patron Design: 5. The Serpent's Coil (Sotek)",
+        "id": "bfe0-bb65-769f-52e9",
+        "hidden": false,
+        "description": "\n\n_Your Patron Design (Blessed Spawnings). It's always Foreseen to you, Celestial Discord can't move it, and while it's revealed every unit from your army uses its Empowered effect._\n\nAdd 2\" to the Move of friendly SERAPHON units.\n\n**Empowered:**<br>When an Attuned unit ends a move on an objective you control, that objective becomes Objective Secured."
+      },
+      {
+        "name": "Patron Design: 7. Comet's Fall (Tepok)",
+        "id": "9632-bf15-f09c-6ab4",
+        "hidden": false,
+        "description": "\n\n_Your Patron Design (Blessed Spawnings). It's always Foreseen to you, Celestial Discord can't move it, and while it's revealed every unit from your army uses its Empowered effect._\n\nAt the start of the round, mark a point. At the end of the round, select up to 3 enemy units within 6\" of it and roll a D6 for each. On a 3+, it suffers D3 mortal wounds, or D3+3 if it's a MONSTER or VEHICLE.\n\n**Empowered:**<br>Ranged weapons equipped by Attuned models have [INDIRECT FIRE]."
       },
       {
         "name": "1. The Great Sun (Chotec)",

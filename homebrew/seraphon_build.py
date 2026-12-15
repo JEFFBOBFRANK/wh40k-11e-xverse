@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import EFFECTS_DET, EFFECTS_ENH, ENH_ELIGIBLE, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 19
+REVISION = 20
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -839,11 +839,24 @@ class Builder:
         """The Designs the army can draw: the ten Great Designs, plus those its detachments add (each shown only
         while its detachment is taken)."""
         links = []
-        for name, base, empowered in self.great_designs():
+        # Blessed Spawnings: the god picked as Patron shows its Design at the top of the pool, marked as the Patron
+        patron_group = nid(self.det_ids[BLESSED_DET] + ":patron")
+        great = self.great_designs()
+        for p in PATRONS:
+            design = p.split(" (", 1)[1].rstrip(")")
+            name, base, empowered = next(g for g in great if g[0].split(". ", 1)[1].startswith(design))
+            rule = self.rule(f"Patron Design: {name}", (
+                "_Your Patron Design (Blessed Spawnings). It's always Foreseen to you, Celestial Discord can't move it, "
+                f"and while it's revealed every unit from your army uses its Empowered effect._\n\n{base}\n\n"
+                f"**Empowered:** {empowered}"))
+            links.append(dict(id=nid("design-pool:patron:" + p), name=rule["name"], targetId=rule["id"], type="rule",
+                              hidden=True, modifiers=[dict(field="hidden", value=False, type="set", conditions=[
+                                  selected(nid(patron_group + ":" + p))])]))
+        for name, base, empowered in great:
             rule = self.rule(name, f"{base}\n\n**Empowered:** {empowered}")
             links.append(dict(id=nid("design-pool:" + name), name=name, targetId=rule["id"], type="rule",
                               hidden=False))
-        assert len(links) == 10, len(links)
+        assert len(links) == 10 + len(PATRONS), len(links)
         for det in self.dets:
             for d in det["designs"]:
                 name = f"{d['name']} ({det['name']})"

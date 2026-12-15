@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 19, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 20, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -127,6 +127,9 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   that had Herd-Leader's Bell needs Temple Warbell picked again.
 - **Blessed Spawnings Patron** (revision 19): your Patron Design is always Foreseen to you, wherever it is (on the
   Path or among the Unwritten Designs). In New Recruit, each god in the Patron pick shows its Great Design.
+- **Revision 20:** the Design Pool shows your Patron Design first, as "Patron Design: ...", with the Patron rules, only
+  for the god you picked. [PISTOL] is now the 11e [CLOSE-QUARTERS] (Gaze of Kroak, Sunbolt gauntlets, Boltspitters,
+  Venom dart, Sunstalker precursor), and Crew javelins lose it (Assault only).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
