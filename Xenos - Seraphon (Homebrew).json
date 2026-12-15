@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 18,
+    "revision": 19,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -1916,7 +1916,7 @@
                     "name": "The Patron God",
                     "id": "8928-982c-f009-aee3",
                     "hidden": false,
-                    "description": "​<br><br>**Patron:**<br>When you muster your army, pick Chotec, Itzl, Quetzl, Sotek or Tepok. That god's Design is your Patron Design: Chotec, The Great Sun; Itzl, The Primal Stampede; Quetzl, The Shield of Quetzl; Sotek, The Serpent's Coil; Tepok, Comet's Fall. The Patron Design can't be moved by Celestial Discord, and while it's revealed, every unit from your army uses its Empowered effect, whether or not it's Attuned.\n\n**Blessed Spawnings:**<br>When you muster your army, you can make up to three SAURUS WARRIORS, SKINK COHORT and/or KROXIGOR units from your army Blessed. A Blessed unit uses its Blessed datasheet instead of its original one."
+                    "description": "​<br><br>**Patron:**<br>When you muster your army, pick Chotec, Itzl, Quetzl, Sotek or Tepok. That god's Design is your Patron Design: Chotec, The Great Sun; Itzl, The Primal Stampede; Quetzl, The Shield of Quetzl; Sotek, The Serpent's Coil; Tepok, Comet's Fall. The Patron Design can't be moved by Celestial Discord, and while it's revealed, every unit from your army uses its Empowered effect, whether or not it's Attuned. Your Patron Design is always Foreseen to you, wherever it is: on the Path or among the Unwritten Designs.\n\n**Blessed Spawnings:**<br>When you muster your army, you can make up to three SAURUS WARRIORS, SKINK COHORT and/or KROXIGOR units from your army Blessed. A Blessed unit uses its Blessed datasheet instead of its original one."
                   },
                   {
                     "name": "Design: The Patron Descends",
@@ -1956,6 +1956,15 @@
                             "shared": true,
                             "includeChildSelections": false
                           }
+                        ],
+                        "infoLinks": [
+                          {
+                            "id": "bc91-71ed-7a53-8f85",
+                            "name": "1. The Great Sun (Chotec)",
+                            "targetId": "8ecb-a5e7-0535-10ce",
+                            "type": "rule",
+                            "hidden": false
+                          }
                         ]
                       },
                       {
@@ -1973,6 +1982,15 @@
                             "field": "selections",
                             "shared": true,
                             "includeChildSelections": false
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "id": "d7b1-e89a-af5d-ff40",
+                            "name": "2. The Primal Stampede (Itzl)",
+                            "targetId": "5aad-1b6b-3ccb-7660",
+                            "type": "rule",
+                            "hidden": false
                           }
                         ]
                       },
@@ -1992,6 +2010,15 @@
                             "shared": true,
                             "includeChildSelections": false
                           }
+                        ],
+                        "infoLinks": [
+                          {
+                            "id": "d1bb-9406-d6e7-74c4",
+                            "name": "3. The Shield of Quetzl",
+                            "targetId": "0e2c-542d-3973-9d7e",
+                            "type": "rule",
+                            "hidden": false
+                          }
                         ]
                       },
                       {
@@ -2010,6 +2037,15 @@
                             "shared": true,
                             "includeChildSelections": false
                           }
+                        ],
+                        "infoLinks": [
+                          {
+                            "id": "00a6-0508-44d9-8648",
+                            "name": "5. The Serpent's Coil (Sotek)",
+                            "targetId": "6f94-8531-08f0-7f44",
+                            "type": "rule",
+                            "hidden": false
+                          }
                         ]
                       },
                       {
@@ -2027,6 +2063,15 @@
                             "field": "selections",
                             "shared": true,
                             "includeChildSelections": false
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "id": "5114-a825-6145-bbbc",
+                            "name": "7. Comet's Fall (Tepok)",
+                            "targetId": "3ecf-5a84-16db-2049",
+                            "type": "rule",
+                            "hidden": false
                           }
                         ]
                       }

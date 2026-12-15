@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import EFFECTS_DET, EFFECTS_ENH, ENH_ELIGIBLE, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 18
+REVISION = 19
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -828,15 +828,19 @@ class Builder:
                 dict(type="and", localConditionGroups=[group])]))
 
     # ------------------------------------------------------------ design pool
+    def great_designs(self):
+        """The ten Great Designs: [(rule name "N. Name", base effect, Empowered effect)]."""
+        text = (self.source / "army_rules.md").read_text()
+        body = dict((n, "\n".join(lines)) for n, lines in sections(text) if n)["The Great Designs"]
+        return [(f"{m.group(1)}. {m.group(2)}", m.group(3), m.group(4)) for m in
+                re.finditer(r"^■ \*\*(\d+)\. (.+?):\*\* (.+?) \*\*Empowered:\*\* (.+)$", body, flags=re.M)]
+
     def design_pool(self):
         """The Designs the army can draw: the ten Great Designs, plus those its detachments add (each shown only
         while its detachment is taken)."""
-        text = (self.source / "army_rules.md").read_text()
-        body = dict((n, "\n".join(lines)) for n, lines in sections(text) if n)["The Great Designs"]
         links = []
-        for m in re.finditer(r"^■ \*\*(\d+)\. (.+?):\*\* (.+?) \*\*Empowered:\*\* (.+)$", body, flags=re.M):
-            name = f"{m.group(1)}. {m.group(2)}"
-            rule = self.rule(name, f"{m.group(3)}\n\n**Empowered:** {m.group(4)}")
+        for name, base, empowered in self.great_designs():
+            rule = self.rule(name, f"{base}\n\n**Empowered:** {empowered}")
             links.append(dict(id=nid("design-pool:" + name), name=name, targetId=rule["id"], type="rule",
                               hidden=False))
         assert len(links) == 10, len(links)
@@ -909,10 +913,16 @@ class Builder:
                                           hidden=False, description="\n\n_Added to the Plan pool._\n\n" + text))
             if det["name"] == BLESSED_DET:  # the Patron, picked when you muster your army
                 pid = nid(det_id + ":patron")
+                designs = [name for name, _, _ in self.great_designs()]
+
+                def patron(p):  # each god shows its Design, so the pick says what the Patron Design does
+                    design = p.split(" (", 1)[1].rstrip(")")
+                    rule_name = next(n for n in designs if n.split(". ", 1)[1].startswith(design))
+                    return entry(nid(pid + ":" + p), p, constraints=[constraint(nid(pid + ":" + p + ":max"), "max", 1)],
+                                 infoLinks=[dict(id=nid(pid + ":" + p + ":design"), name=rule_name,
+                                                 targetId=nid("rule:" + rule_name), type="rule", hidden=False)])
                 node["selectionEntryGroups"] = [dict(
-                    name="Patron", id=pid, hidden=False, selectionEntries=[
-                        entry(nid(pid + ":" + p), p, constraints=[constraint(nid(pid + ":" + p + ":max"), "max", 1)])
-                        for p in PATRONS],
+                    name="Patron", id=pid, hidden=False, selectionEntries=[patron(p) for p in PATRONS],
                     constraints=[constraint(nid(pid + ":min"), "min", 1), constraint(nid(pid + ":max"), "max", 1)])]
             group["selectionEntries"].append(node)
             for e in det["enhancements"]:

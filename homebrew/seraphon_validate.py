@@ -179,6 +179,11 @@ check(not any(isinstance(p, dict) and p.get("typeName") == "Spells" and "EMPOWER
               for p in walk(cat)), "a spell still has an EMPOWERED effect")
 check("Lore of Life" not in data["Skink Priest"]["lores"]["choice"], "Skink Priest can pick the Lore of Life")
 check(any(r["name"] == "Lore of Life" for r in cat["sharedRules"]), "Lore of Life not in the army rules")
+patrons = next(g for n in walk(cat) if isinstance(n, dict) and n.get("name") == "Blessed Spawnings"
+               for g in n.get("selectionEntryGroups", []) if g["name"] == "Patron")
+rule_ids = {r["id"] for r in cat["sharedRules"]}
+for option in patrons["selectionEntries"]:  # each god shows its Design
+    check(any(link["targetId"] in rule_ids for link in option.get("infoLinks", [])), f"Patron {option['name']}: no Design")
 third = next(e["id"] for e in cat["sharedSelectionEntries"] if e["name"] == "Third Generation")
 for name, ds in data.items():  # Third Generation: a second lore in the Lore pick
     unit = shared.get(name)
