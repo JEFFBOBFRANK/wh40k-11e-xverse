@@ -374,7 +374,7 @@ EFFECTS_DET = {
     "Warspawned Host": [(dict(all=["Kroxigor"]), [("Melee Weapons", "Keywords", "Sustained Hits 1")])],
     "Starborne Host": [(dict(any=["Infantry", "Mounted"]), [("ability", "Deep Strike")])],
     "Firelance Starhost": [(dict(any=["Mounted", "Beast"]), [("Unit", "M", 2)])],
-    "Spawn-Kin Cohort": [(dict(names=["Kroxigor", "Sacred Kroxigor", "Ancient Kroxigor"]), [("keyword", "Transport")])],
+    # Spawn-Kin Cohort: Kroxigor carry Skinks on their datasheets (revision 17); its rule is conditional text.
     "Sacred Host": [(dict(all=["Sacred"]), [("Unit", "OC", 1)])],
     "Living Fortresses": [(dict(any=["Stegadon", "Bastiladon", "Brontadon"]), [("Unit", "OC", 3)])],
     "Ancient Behemoths": [(dict(all=["Monster"], any=["Ancient", "Titanic"]), [

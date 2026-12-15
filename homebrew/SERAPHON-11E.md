@@ -1,6 +1,6 @@
 # Seraphon 11th-edition homebrew catalogue
 
-**Xenos - Seraphon (Homebrew)**, revision 16, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
+**Xenos - Seraphon (Homebrew)**, revision 17, built from "Seraphon for 40K 11e — Homebrew Rules" (Dec 1, 2026).
 The rules document itself is not kept in this repository.
 
 ## Files
@@ -111,6 +111,16 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   Spawning's Empowered effect returns up to D3 models (was 3); Comet's Fall picks up to 3 enemy units within 6" of the
   point, hits on a 3+ (was 2+) for D3 mortal wounds or D3+3 against a MONSTER or VEHICLE (was D6), with no 6-wound
   cap.
+- **Playtest changes** (revision 17):
+  - Kroxigor carry Skinks without a detachment: every KROXIGOR datasheet (Kroxigor, Sacred, Blessed and Ancient Kroxigor,
+    the Poolwarden and Nakai) has TRANSPORT, and its Spawn-Kin (Skinks) is now a transport capacity and Firing Deck of
+    5 per KROXIGOR model (8 per ANCIENT KROXIGOR model). The old Kroxigor Spawn-Kin effect (+1 WS and battle-shock
+    re-rolls near Skinks) moved into Spawn-Kin Cohort. The Skinks' Spawn-Kin and the Pliodons' are unchanged.
+  - Spawn-Kin Cohort's rule (Riding the Brutes): Skinks firing from a Kroxigor or Pliodon's Firing Deck get +1
+    Strength, and a Kroxigor unit with Skinks embarked gets +1 WS and battle-shock re-rolls.
+  - Celestial Discord: on an unmodified 1, your opponent picks one Unrevealed Design on the Path without looking and
+    swaps it with a random Unwritten Design, which becomes Foreseen to them.
+  - Cold One Riders' Celestite war-spear is S7 (was S6); their 5+ invulnerable save is unchanged.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

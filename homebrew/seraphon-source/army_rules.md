@@ -31,7 +31,7 @@ Each ASTROMANCER model can attempt one Reading in your Command phase. Pick a Rea
 ■ **Convergence (5+):** Without looking, put an Unwritten Design face down on the Path for the next battle round. You can't attempt this Reading if the next battle round already has two Designs.
 ■ **Hasten the Stars (5+):** Reveal the Design for the next battle round. Its effect applies until the end of your turn, and applies again in its own battle round.
 
-**Celestial Discord:** If you roll an unmodified 1 on a Reading, it fails. Your opponent picks two Unrevealed Designs on the Path and swaps them, without looking.
+**Celestial Discord:** If you roll an unmodified 1 on a Reading, it fails. Your opponent picks one Unrevealed Design on the Path, without looking at it, and swaps it with a random Unwritten Design. The Design that goes onto the Path becomes Foreseen to your opponent.
 
 ## The Great Designs
 
@@ -202,7 +202,7 @@ _Known by: a Slann Mage-Priest that picks it. Skink Priests can't pick it._
 Each datasheet carries its species ability in full; they are not army rules.
 
 ■ **Skink — Spawn-Kin (Kroxigor):** While this unit is within 6" of one or more friendly KROXIGOR units, each time a ranged attack targets this unit, subtract 1 from the Hit roll. In addition, this unit can shoot in a turn in which it Fell Back.
-■ **Kroxigor — Spawn-Kin (Skinks):** While this unit is within 6" of one or more friendly non-MONSTER SKINK units, improve the Weapon Skill of this unit's melee weapons by 1, and you can re-roll battle-shock rolls for this unit.
+■ **Kroxigor — Spawn-Kin (Skinks):** This unit has a transport capacity of 5 SKINK INFANTRY models for each KROXIGOR model in it (8 for each ANCIENT KROXIGOR model), and Firing Deck 5 for each KROXIGOR model in it (8 for each ANCIENT KROXIGOR model). If this unit is destroyed, units embarked within it must make an emergency disembark.
 ■ **Saurus — Unyielding Cohort:** Each time a model in this unit is destroyed by a melee attack, if that model hasn't fought this phase, roll one D6. On a 5+, don't remove it from play. It can fight after the attacking unit has finished making its attacks, and is then removed from play.
 ■ **Sotekai — Whispers of Sotek:** While a friendly ASTROMANCER model is within 6" of this unit, you can re-roll a Reading roll of 1 for that model.
 ■ **Tortugon — Shellwrights:** In your Shooting phase, pick one friendly SERAPHON MONSTER, VEHICLE or TORTUGON unit within 6" of this unit. Until the end of the phase, improve the Armour Penetration of that unit's ranged weapons by 1, and you can re-roll Hit rolls of 1 for them.
