@@ -143,6 +143,7 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Revision 28:** Oldblood on Carnosaur has the SAURUS keyword (its rider is a Saurus, as Kroq-Gar on Grymloq), so
   SAURUS rules such as Jaws of the Sun, The Sunclaw Rises and SAURUS CHARACTER Enhancements apply to it (not Ancient
   Discipline, which needs Unyielding Cohort).
+- **Revision 29:** Lord Kroak's invulnerable save is 4+ (was 3+).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
