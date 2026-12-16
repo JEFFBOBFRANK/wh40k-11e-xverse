@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 24,
+    "revision": 25,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -102970,43 +102970,6 @@
                   }
                 ],
                 "import": true
-              },
-              {
-                "name": "Pool-Blessed [Upgrade]",
-                "id": "b41d-3991-0fac-8207",
-                "targetId": "f115-56d8-186d-f63b",
-                "type": "selectionEntry",
-                "hidden": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "value": false,
-                    "type": "set",
-                    "conditions": [
-                      {
-                        "childId": "38cc-cd94-a48b-8e77",
-                        "field": "selections",
-                        "scope": "force",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  }
-                ],
-                "constraints": [
-                  {
-                    "id": "c2b8-4284-6ade-c823",
-                    "type": "max",
-                    "value": 1,
-                    "scope": "parent",
-                    "field": "selections",
-                    "shared": true,
-                    "includeChildSelections": false
-                  }
-                ],
-                "import": true
               }
             ],
             "constraints": [
@@ -116398,7 +116361,7 @@
             "name": "Pool-Blessed",
             "id": "50f8-235d-ff4e-1ff5",
             "hidden": false,
-            "description": "Upgrade: any SACRED unit.\n\nThe first time this unit would be destroyed, roll one D6. On a 4+, it isn't destroyed; instead, return up to D3 destroyed non-CHARACTER models to it."
+            "description": "Upgrade: any SACRED unit, excluding KROXIGOR units.\n\nThe first time this unit would be destroyed, roll one D6. On a 4+, it isn't destroyed; instead, return up to D3 destroyed non-CHARACTER models to it."
           }
         ],
         "modifiers": [

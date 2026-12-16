@@ -317,6 +317,7 @@ ENH_ELIGIBLE = {
     "Spiked Armour Plates": dict(any=["Stegadon", "Bastiladon", "Brontadon"]),
     "Serpent-Tooth Necklace": dict(any=["Skink", "Sotekai"]),
     "Mark of Sotek": dict(any=["Skink", "Sotekai"]),
+    "Pool-Blessed": dict(all=["Sacred"], none=["Kroxigor"]),
 }
 
 # Changes shown on the datasheet while an Enhancement or Upgrade is taken (EFFECTS_ENH) or while a detachment is in the
