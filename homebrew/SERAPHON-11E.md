@@ -131,6 +131,8 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   for the god you picked. [PISTOL] is now the 11e [CLOSE-QUARTERS] (Gaze of Kroak, Sunbolt gauntlets, Boltspitters,
   Venom dart, Sunstalker precursor), and Crew javelins lose it (Assault only).
 - **Revision 21:** Ripperdactyl Riders' beak and claws are S6 (was S5), as on the Skink Chief on Ripperdactyl.
+- **Revision 22:** Anchored (Geomantic Web) is +1 Strength to Attuned units' melee weapons only; its melee
+  Hit re-rolls are gone. Rampaging units re-roll melee Hit rolls of 1 instead of getting +1 Attacks.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

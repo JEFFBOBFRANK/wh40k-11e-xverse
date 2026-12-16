@@ -64,7 +64,7 @@ If your Army Faction is SERAPHON, the following are Nodes:
 
 ■ **Conduit:** Your Attuned Astromancers add 1 to their Readings.
 ■ **Web-Walk:** Once per turn, in your Movement phase, remove one Attuned unit that isn't in Engagement Range. Set it up wholly within 3" of another point on the Web, more than 8" from enemy units. That unit can't make a charge this turn.
-■ **Anchored:** Attuned units add 1 to the Strength of their melee weapons, and you can re-roll Hit rolls for their melee attacks.
+■ **Anchored:** Attuned units add 1 to the Strength of their melee weapons.
 
 ## Reptilian Construct
 
@@ -74,7 +74,7 @@ If your Army Faction is SERAPHON:
 
 **Primal Rampage:** If one of your units fails a battle-shock roll, or would become battle-shocked for any other reason, it doesn't become battle-shocked. Instead, it Rampages. A Rampaging unit stays Rampaging until it passes a battle-shock roll in your Command phase, the same way a battle-shocked unit recovers. While Rampaging:
 
-■ Add 1 to the Attacks of its melee weapons.
+■ Each time a model in this unit makes a melee attack, you can re-roll a Hit roll of 1.
 ■ Its OC is 0, and it can't perform Actions.
 ■ You can't target it with Stratagems.
 ■ If it makes a Normal or Advance move, it must end closer to the nearest enemy unit.
