@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 108,
+    "revision": 109,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -935,7 +935,7 @@
                     "name": "Shields of the Sangheili",
                     "id": "fcbc-969b-9bf7-419a",
                     "hidden": false,
-                    "description": "\n\nEach time a SANGHEILI model from your army makes a Shield Save, re-roll a result of 1.\n\nWhile a unit from your army contains one or more SANGHEILI models, add 1 to battle-shock rolls made for that unit.\n\nUnbroken Discipline: While a unit from your army is affected by a Caste Doctrine issued by a SANGHEILI Sergeant model, each time a model in that unit makes an attack that targets your Worthy Foe, re-roll a hit roll of 1."
+                    "description": "\n\nAdd 1 to the starting SP of SANGHEILI models from your army that have Shields.\n\nWhile a unit from your army contains one or more SANGHEILI models, add 1 to battle-shock rolls made for that unit.\n\nUnbroken Discipline: While a unit from your army is affected by a Caste Doctrine issued by a SANGHEILI Sergeant model, each time a model in that unit makes an attack that targets your Worthy Foe, re-roll a hit roll of 1."
                   }
                 ],
                 "categoryLinks": [
@@ -15234,7 +15234,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
+                    "$text": "The bearer has a starting SP value of 6. Against attacks made by models within 12\", the InSv from its SP is 4+ instead of 2+."
                   }
                 ]
               },
@@ -22952,7 +22952,7 @@
                   {
                     "name": "Description",
                     "typeId": "9b8f-694b-e5e-b573",
-                    "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
+                    "$text": "The bearer has a starting SP value of 6. Against attacks made by models within 12\", the InSv from its SP is 4+ instead of 2+."
                   }
                 ]
               },
@@ -49526,7 +49526,7 @@
                           {
                             "name": "Description",
                             "typeId": "9b8f-694b-e5e-b573",
-                            "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
+                            "$text": "The bearer has a starting SP value of 6. Against attacks made by models within 12\", the InSv from its SP is 4+ instead of 2+."
                           }
                         ]
                       },
@@ -74357,7 +74357,7 @@
               {
                 "name": "Description",
                 "typeId": "2eac-1f1c-7490-94b9",
-                "$text": "At the start of your opponent's Shooting phase, until the end of the phase, this unit has Stealth and improve the Shield Save of models in it by 1, to a maximum of 2+."
+                "$text": "At the start of your opponent's Shooting phase, until the end of the phase, this unit has Stealth, and the Wrist Shields of models in it keep their 2+ InSv against attacks made by models within 12\"."
               }
             ]
           }
@@ -75107,7 +75107,7 @@
                       {
                         "name": "Description",
                         "typeId": "9b8f-694b-e5e-b573",
-                        "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
+                        "$text": "The bearer has a starting SP value of 6. Against attacks made by models within 12\", the InSv from its SP is 4+ instead of 2+."
                       }
                     ]
                   },
@@ -80056,7 +80056,7 @@
                       {
                         "name": "Description",
                         "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
+                        "$text": "The bearer has a starting SP value of 6. Against attacks made by models within 12\", the InSv from its SP is 4+ instead of 2+."
                       }
                     ]
                   },
@@ -82365,7 +82365,7 @@
                       {
                         "name": "Description",
                         "typeId": "e2d4-dc8c-d7b0-19ec",
-                        "$text": "The bearer has a starting SP value of 6 and a Shield Save of 2+. Against attacks made by models within 12\", its Shield Save is 4+ instead."
+                        "$text": "The bearer has a starting SP value of 6. Against attacks made by models within 12\", the InSv from its SP is 4+ instead of 2+."
                       }
                     ]
                   },
@@ -90885,7 +90885,7 @@
         "name": "Shielding Trait",
         "id": "153e-b7c9-85fc-5c90",
         "hidden": false,
-        "description": "\n\nA model with an SP characteristic has Shields and starts the battle with that many Shield Points (SP).\n\n**Shield Save:**<br>Each time a model with 1 or more SP fails a save roll, determine the attack's Damage, then roll one D6.\n\n■ 3+: the shield absorbs the attack. Subtract its Damage from the model's SP instead of its wounds; any excess is inflicted on its wounds.\n■ 1–2: the shield is bypassed. All of the attack's Damage is inflicted on the model's wounds and its SP are not reduced.\n\n**Regenerating Shields:**<br>At the start of your Command phase, each unit with Shields regains D3 lost SP (D3+1 for VEHICLE and MOUNTED units, unless its datasheet says otherwise), split between its models as you choose. No model can exceed its starting SP.\n\n**Damage That Ignores Shields:**<br>Damage from [DEVASTATING WOUNDS] and psychic attacks ignores SP."
+        "description": "\n\nA model with an SP characteristic has Shields and starts the battle with that many Shield Points (SP).\n\n**Shield Save:**<br>While a model has 1 or more SP, it has an InSv characteristic of 2+. When that InSv stops an attack that the model's Sv wouldn't have, the shield absorbs it: subtract the attack's Damage from the model's SP, and inflict any excess on its wounds.\n\n**Regenerating Shields:**<br>At the start of your Command phase, each unit with Shields regains D3 lost SP (D3+1 for VEHICLE and MOUNTED units, unless its datasheet says otherwise), split between its models as you choose. No model can exceed its starting SP.\n\n**Damage That Ignores Shields:**<br>Mortal wounds (including those from [DEVASTATING WOUNDS]) and psychic attacks ignore Shields: against them, a model doesn't have the InSv from its SP, and its SP aren't reduced."
       },
       {
         "name": "Chosen of the Hierarchs",
@@ -90921,7 +90921,7 @@
         "name": "Yig-Yar Doctrines",
         "id": "eb4d-4c33-aa64-2960",
         "hidden": false,
-        "description": "​<br><br>**Pick Apart the Weak:**<br>At the start of your Shooting phase, until the end of the phase, add 1 to wound rolls for ranged attacks made by models in this unit that target a unit below starting strength or within range of an objective marker.\n\n**Fire and Scuttle:**<br>At the start of your Shooting phase, until the end of the phase, after this unit has shot it can make a normal move of up to 6\". If it does, it cannot declare a charge this turn.\n\n**Survival Above Honour:**<br>At the start of your opponent's Shooting phase, until the end of the phase, this unit has Stealth and improve the Shield Save of models in it by 1, to a maximum of 2+."
+        "description": "​<br><br>**Pick Apart the Weak:**<br>At the start of your Shooting phase, until the end of the phase, add 1 to wound rolls for ranged attacks made by models in this unit that target a unit below starting strength or within range of an objective marker.\n\n**Fire and Scuttle:**<br>At the start of your Shooting phase, until the end of the phase, after this unit has shot it can make a normal move of up to 6\". If it does, it cannot declare a charge this turn.\n\n**Survival Above Honour:**<br>At the start of your opponent's Shooting phase, until the end of the phase, this unit has Stealth, and the Wrist Shields of models in it keep their 2+ InSv against attacks made by models within 12\"."
       },
       {
         "name": "Unggoy Doctrines",
@@ -91059,7 +91059,7 @@
         "name": "Sangheili Warhost — Shields Unbroken / 1 CP",
         "id": "d38f-cb22-8afb-0b5a",
         "hidden": false,
-        "description": "\n\n*Wargear Stratagem*\n\n**When**<br>Your opponent's Shooting phase or the Fight phase, just after an enemy unit selects a unit from your army that contains one or more SANGHEILI models as the target of one or more attacks.\n\n**Target**<br>That unit.\n\n**Effect**<br>Until the attacking unit has finished making its attacks, Shield Saves made for SANGHEILI models in your unit succeed on a 2+."
+        "description": "\n\n*Wargear Stratagem*\n\n**When**<br>Your opponent's Shooting phase or the Fight phase, just after an enemy unit selects a unit from your army that contains one or more SANGHEILI models as the target of one or more attacks.\n\n**Target**<br>That unit.\n\n**Effect**<br>Until the attacking unit has finished making its attacks, each time a shield absorbs an attack allocated to a SANGHEILI model in your unit, that model loses 1 SP instead of SP equal to the attack's Damage."
       },
       {
         "name": "Sangheili Warhost — Relentless Pursuit / 1 CP",
@@ -91293,7 +91293,7 @@
         "name": "Engineer Reclamation Detail — Harmonised Shields / 1 CP",
         "id": "6950-75b4-9083-c4de",
         "hidden": false,
-        "description": "\n\n*Wargear Stratagem*\n\n**When**<br>Your opponent's Shooting phase, just after an enemy unit selects a COVENANT unit from your army within 6\" of an ENGINEER model from your army as the target of one or more attacks.\n\n**Target**<br>That COVENANT unit.\n\n**Effect**<br>Until the attacking unit has finished making its attacks, Shield Saves made for models in your unit succeed on a 2+."
+        "description": "\n\n*Wargear Stratagem*\n\n**When**<br>Your opponent's Shooting phase, just after an enemy unit selects a COVENANT unit from your army within 6\" of an ENGINEER model from your army as the target of one or more attacks.\n\n**Target**<br>That COVENANT unit.\n\n**Effect**<br>Until the attacking unit has finished making its attacks, each time a shield absorbs an attack allocated to a model in your unit, that model loses 1 SP instead of SP equal to the attack's Damage."
       },
       {
         "name": "Engineer Reclamation Detail — Overcharged Systems / 1 CP",

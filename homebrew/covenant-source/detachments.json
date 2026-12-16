@@ -253,7 +253,7 @@
    {
     "name": "Shields of the Sangheili",
     "text": [
-     "Each time a SANGHEILI model from your army makes a Shield Save, re-roll a result of 1.",
+     "Add 1 to the starting SP of SANGHEILI models from your army that have Shields.",
      "While a unit from your army contains one or more SANGHEILI models, add 1 to battle-shock rolls made for that unit.",
      "Unbroken Discipline: While a unit from your army is affected by a Caste Doctrine issued by a SANGHEILI Sergeant model, each time a model in that unit makes an attack that targets your Worthy Foe, re-roll a hit roll of 1."
     ]
@@ -312,7 +312,7 @@
     "type": "Wargear Stratagem",
     "when": "Your opponent's Shooting phase or the Fight phase, just after an enemy unit selects a unit from your army that contains one or more SANGHEILI models as the target of one or more attacks.",
     "target": "That unit.",
-    "effect": "Until the attacking unit has finished making its attacks, Shield Saves made for SANGHEILI models in your unit succeed on a 2+."
+    "effect": "Until the attacking unit has finished making its attacks, each time a shield absorbs an attack allocated to a SANGHEILI model in your unit, that model loses 1 SP instead of SP equal to the attack's Damage."
    },
    {
     "name": "Relentless Pursuit",
@@ -1071,7 +1071,7 @@
     "type": "Wargear Stratagem",
     "when": "Your opponent's Shooting phase, just after an enemy unit selects a COVENANT unit from your army within 6\" of an ENGINEER model from your army as the target of one or more attacks.",
     "target": "That COVENANT unit.",
-    "effect": "Until the attacking unit has finished making its attacks, Shield Saves made for models in your unit succeed on a 2+."
+    "effect": "Until the attacking unit has finished making its attacks, each time a shield absorbs an attack allocated to a model in your unit, that model loses 1 SP instead of SP equal to the attack's Damage."
    },
    {
     "name": "Overcharged Systems",

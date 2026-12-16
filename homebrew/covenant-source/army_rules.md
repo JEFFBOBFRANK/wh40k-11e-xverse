@@ -23,14 +23,11 @@ _Source: Codex: Covenant v5.5.0 in 11th-edition wording. Caste Hierarchy is the 
 
 A model with an SP characteristic has Shields and starts the battle with that many Shield Points (SP).
 
-**Shield Save:** Each time a model with 1 or more SP fails a save roll, determine the attack's Damage, then roll one D6.
-
-■ 3+: the shield absorbs the attack. Subtract its Damage from the model's SP instead of its wounds; any excess is inflicted on its wounds.
-■ 1–2: the shield is bypassed. All of the attack's Damage is inflicted on the model's wounds and its SP are not reduced.
+**Shield Save:** While a model has 1 or more SP, it has an InSv characteristic of 2+. When that InSv stops an attack that the model's Sv wouldn't have, the shield absorbs it: subtract the attack's Damage from the model's SP, and inflict any excess on its wounds.
 
 **Regenerating Shields:** At the start of your Command phase, each unit with Shields regains D3 lost SP (D3+1 for VEHICLE and MOUNTED units, unless its datasheet says otherwise), split between its models as you choose. No model can exceed its starting SP.
 
-**Damage That Ignores Shields:** Damage from [DEVASTATING WOUNDS] and psychic attacks ignores SP.
+**Damage That Ignores Shields:** Mortal wounds (including those from [DEVASTATING WOUNDS]) and psychic attacks ignore Shields: against them, a model doesn't have the InSv from its SP, and its SP aren't reduced.
 
 ## Chosen of the Hierarchs
 
@@ -72,7 +69,7 @@ Each Sergeant's entry shows the Caste Doctrines it can issue. The Doctrines of e
 
 **Fire and Scuttle:** At the start of your Shooting phase, until the end of the phase, after this unit has shot it can make a normal move of up to 6". If it does, it cannot declare a charge this turn.
 
-**Survival Above Honour:** At the start of your opponent's Shooting phase, until the end of the phase, this unit has Stealth and improve the Shield Save of models in it by 1, to a maximum of 2+.
+**Survival Above Honour:** At the start of your opponent's Shooting phase, until the end of the phase, this unit has Stealth, and the Wrist Shields of models in it keep their 2+ InSv against attacks made by models within 12".
 
 ## Unggoy Doctrines
 

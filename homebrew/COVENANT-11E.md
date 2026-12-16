@@ -1,8 +1,8 @@
 # Covenant 11th-edition homebrew
 
 `Xenos - Covenant (Homebrew).json` is built from Codex: Covenant v5.5.0. Caste Hierarchy is the revised
-version in `homebrew/covenant-source/army_rules.md`. Shielding Trait is as printed (SP on each model, a 3+
-Shield Save after a failed saving throw), except that Regenerating Shields gives each unit D3 lost SP (D3+1 for
+version in `homebrew/covenant-source/army_rules.md`. Shielding Trait keeps SP on each model, but the Shield
+Save is a 2+ InSv that costs SP (revision 109), and Regenerating Shields gives each unit D3 lost SP (D3+1 for
 Vehicle and Mounted units) to split between its models, instead of D3 for every model. Everything else is as
 printed in the codex. The layout follows the Emperor's Children and Skaven catalogues.
 
@@ -209,6 +209,12 @@ other units; where the species has Sergeants, that rule changes how they issue D
 | 1 | Fleet Aviation | Purge the Foe | Banshees, Vampires and Seraphs re-roll hit rolls of 1 (all hit rolls against FLY) and move 6" after shooting |
 | 1 | Ghost Lances | Reconnaissance | MOUNTED units shoot and charge after advancing or falling back; mortal wounds after a charge |
 
+- **Shield Save is a 2+ InSv** (revision 109). While a model has 1 or more SP it has InSv 2+; when that InSv stops an
+  attack its Sv wouldn't have, the attack's Damage comes off its SP (excess to wounds). One save roll per attack instead
+  of a save then a Shield Save. Mortal wounds and psychic attacks ignore Shields; Siegebreaker, which ignores InSv,
+  ignores them too. Knock-on changes: Wrist Shield is SP 6 with the shield's InSv 4+ against attacks from within 12";
+  Shields of the Sangheili is +1 starting SP for SANGHEILI models with Shields; Shields Unbroken and Harmonised Shields
+  make an absorbed attack cost 1 SP instead of its Damage; Survival Above Honour keeps Wrist Shields at 2+ within 12".
 - **Special Operations Auxiliary list** (revision 108). The codex's covert auxiliaries, which revision 3 had folded into
   species Specialist abilities, are one list again; every entry has the SPECIAL OPERATIONS keyword:
 
@@ -290,7 +296,7 @@ Sergeants and Auxiliaries in other units, including a change to how that species
   Rapid Aerial Insertion already does it), Launch the Second Wave, Renewed Glassing Authorisation, Fleet Command
   Network, and three of the seven Enhancements.
 - **Sangheili Warhost (2DP, ELITE, Priority Assets).** Worthy Foe: one enemy unit each battle round, +1 to wound for
-  ELITE units against it. Shields of the Sangheili: SANGHEILI models re-roll a Shield Save of 1, units with SANGHEILI
+  ELITE units against it. Shields of the Sangheili: SANGHEILI models with Shields get +1 starting SP, units with SANGHEILI
   models add 1 to battle-shock rolls, and Doctrines issued by SANGHEILI Sergeants last until the end of the turn.
   Exultant and Honour-Bound Veterans are gone. Enhancements: Blade of the Kaidon, Mark of Glory (1CP when the
   bearer's unit destroys the Worthy Foe), Kaidon's Shield Generator, Hunter's Eye.
