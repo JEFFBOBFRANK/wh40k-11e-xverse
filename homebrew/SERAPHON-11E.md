@@ -147,6 +147,7 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Revision 30:** Blade of Realities (Sunclaw Temple-Host) and Ancestral Maul (Defenders of the Great Plan) add 1 to
   the Damage of one melee weapon the bearer selects when the army is mustered, not all of its melee weapons. The
   datasheet no longer shows +1 Damage on every weapon; the Enhancement's text says which.
+- **Revision 31:** Terradon Riders' Sunstone Bombardment deals its D3 mortal wounds on each 3+ (was 2+).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
