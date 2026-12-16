@@ -135,6 +135,7 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   Hit re-rolls are gone. Rampaging units re-roll melee Hit rolls of 1 instead of getting +1 Attacks.
 - **Revision 23:** the Ancient Carnosaur's Swallow Whole can't pick CHARACTER models. It now succeeds on a 4+, the
   same odds it had against non-characters (5+ with the old +1).
+- **Revision 24:** Pool-Blessed [Upgrade] returns non-CHARACTER models only, so it can't bring back a Leader.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
