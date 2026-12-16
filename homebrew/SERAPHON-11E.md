@@ -137,6 +137,7 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   same odds it had against non-characters (5+ with the old +1).
 - **Revision 24:** Pool-Blessed [Upgrade] returns non-CHARACTER models only, so it can't bring back a Leader.
 - **Revision 25:** Pool-Blessed [Upgrade] can't be taken by KROXIGOR units (Sacred Kroxigor).
+- **Revision 26:** the three Pliodons no longer have Spawn-Kin (Skinks).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
