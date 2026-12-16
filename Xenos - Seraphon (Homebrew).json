@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 29,
+    "revision": 30,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -13635,22 +13635,6 @@
                 ],
                 "modifiers": [
                   {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "2",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "5fed-c9a0-38a3-e107",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
                     "value": "2",
@@ -13815,22 +13799,6 @@
                     ],
                     "modifiers": [
                       {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "4",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "5fed-c9a0-38a3-e107",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
-                      {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
                         "value": "5",
@@ -13912,22 +13880,6 @@
                       }
                     ],
                     "modifiers": [
-                      {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "5fed-c9a0-38a3-e107",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
                       {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
@@ -15042,63 +14994,6 @@
                 ],
                 "modifiers": [
                   {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "D3+5",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "f967-3c75-f1a1-d298",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "D3+5",
-                    "conditions": [
-                      {
-                        "childId": "43f1-b325-a1e9-a3c1",
-                        "field": "selections",
-                        "scope": "f967-3c75-f1a1-d298",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "D3+6",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "f967-3c75-f1a1-d298",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "childId": "43f1-b325-a1e9-a3c1",
-                        "field": "selections",
-                        "scope": "f967-3c75-f1a1-d298",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
                     "value": "6",
@@ -15508,6 +15403,22 @@
                     ]
                   },
                   {
+                    "field": "3254-9fe6-d824-513e",
+                    "type": "set",
+                    "value": "D3+5",
+                    "conditions": [
+                      {
+                        "childId": "43f1-b325-a1e9-a3c1",
+                        "field": "selections",
+                        "scope": "f967-3c75-f1a1-d298",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
                     "field": "41a0-1301-112a-e2f2",
                     "type": "set",
                     "value": "-4",
@@ -15607,22 +15518,6 @@
                   }
                 ],
                 "modifiers": [
-                  {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "3",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "f967-3c75-f1a1-d298",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
                   {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
@@ -15788,22 +15683,6 @@
                     ],
                     "modifiers": [
                       {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "f967-3c75-f1a1-d298",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
-                      {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
                         "value": "5",
@@ -15885,22 +15764,6 @@
                       }
                     ],
                     "modifiers": [
-                      {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "4",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "f967-3c75-f1a1-d298",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
                       {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
@@ -16863,22 +16726,6 @@
                 ],
                 "modifiers": [
                   {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "2",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "d014-d244-849c-82dc",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
                     "value": "2",
@@ -17043,22 +16890,6 @@
                     ],
                     "modifiers": [
                       {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "d014-d244-849c-82dc",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
-                      {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
                         "value": "6",
@@ -17140,22 +16971,6 @@
                       }
                     ],
                     "modifiers": [
-                      {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "d014-d244-849c-82dc",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
                       {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
@@ -18249,22 +18064,6 @@
                 ],
                 "modifiers": [
                   {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "2",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "88bb-5c64-009e-429f",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
                     "value": "4",
@@ -18429,22 +18228,6 @@
                     ],
                     "modifiers": [
                       {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "88bb-5c64-009e-429f",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
-                      {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
                         "value": "5",
@@ -18535,22 +18318,6 @@
                       }
                     ],
                     "modifiers": [
-                      {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "4",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "88bb-5c64-009e-429f",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
                       {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
@@ -19677,22 +19444,6 @@
                 ],
                 "modifiers": [
                   {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "2",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "ec86-e023-0937-e5a8",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
                     "value": "2",
@@ -19857,22 +19608,6 @@
                     ],
                     "modifiers": [
                       {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "ec86-e023-0937-e5a8",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
-                      {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
                         "value": "7",
@@ -19963,22 +19698,6 @@
                       }
                     ],
                     "modifiers": [
-                      {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "ec86-e023-0937-e5a8",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
                       {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
@@ -20986,22 +20705,6 @@
                   }
                 ],
                 "modifiers": [
-                  {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "3",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "4d79-44c6-7576-06eb",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
                   {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
@@ -22033,47 +21736,6 @@
                     ]
                   },
                   {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "3",
-                    "conditions": [
-                      {
-                        "childId": "78ec-b09a-9c2d-5681",
-                        "field": "selections",
-                        "scope": "2015-0d76-7b94-de3a",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "4",
-                    "conditions": [
-                      {
-                        "childId": "f9a9-bfeb-ee0b-2a2b",
-                        "field": "selections",
-                        "scope": "2015-0d76-7b94-de3a",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      },
-                      {
-                        "childId": "78ec-b09a-9c2d-5681",
-                        "field": "selections",
-                        "scope": "2015-0d76-7b94-de3a",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
                     "field": "893f-9000-ccf7-648e",
                     "type": "set",
                     "value": "Extra Attacks, Sustained Hits 1",
@@ -22181,22 +21843,6 @@
                     ],
                     "modifiers": [
                       {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "4",
-                        "conditions": [
-                          {
-                            "childId": "78ec-b09a-9c2d-5681",
-                            "field": "selections",
-                            "scope": "2015-0d76-7b94-de3a",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
-                      {
                         "field": "893f-9000-ccf7-648e",
                         "type": "set",
                         "value": "Sustained Hits 1",
@@ -22258,22 +21904,6 @@
                       }
                     ],
                     "modifiers": [
-                      {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "2",
-                        "conditions": [
-                          {
-                            "childId": "78ec-b09a-9c2d-5681",
-                            "field": "selections",
-                            "scope": "2015-0d76-7b94-de3a",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
                       {
                         "field": "893f-9000-ccf7-648e",
                         "type": "set",
@@ -22356,22 +21986,6 @@
                       }
                     ],
                     "modifiers": [
-                      {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "D3+4",
-                        "conditions": [
-                          {
-                            "childId": "78ec-b09a-9c2d-5681",
-                            "field": "selections",
-                            "scope": "2015-0d76-7b94-de3a",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
                       {
                         "field": "893f-9000-ccf7-648e",
                         "type": "set",
@@ -79915,22 +79529,6 @@
                 ],
                 "modifiers": [
                   {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "3",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "e098-25ba-c643-4661",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
                     "value": "6",
@@ -80021,22 +79619,6 @@
                   }
                 ],
                 "modifiers": [
-                  {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "2",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "e098-25ba-c643-4661",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
                   {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
@@ -83948,22 +83530,6 @@
                 ],
                 "modifiers": [
                   {
-                    "field": "3254-9fe6-d824-513e",
-                    "type": "set",
-                    "value": "2",
-                    "conditions": [
-                      {
-                        "childId": "3e71-c659-87dc-9a28",
-                        "field": "selections",
-                        "scope": "def2-04d8-1d9c-516d",
-                        "type": "atLeast",
-                        "value": 1,
-                        "shared": true,
-                        "includeChildSelections": true
-                      }
-                    ]
-                  },
-                  {
                     "field": "2337-daa1-6682-b110",
                     "type": "set",
                     "value": "2",
@@ -84128,22 +83694,6 @@
                     ],
                     "modifiers": [
                       {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "def2-04d8-1d9c-516d",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
-                      {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
                         "value": "7",
@@ -84225,22 +83775,6 @@
                       }
                     ],
                     "modifiers": [
-                      {
-                        "field": "3254-9fe6-d824-513e",
-                        "type": "set",
-                        "value": "3",
-                        "conditions": [
-                          {
-                            "childId": "3e71-c659-87dc-9a28",
-                            "field": "selections",
-                            "scope": "def2-04d8-1d9c-516d",
-                            "type": "atLeast",
-                            "value": 1,
-                            "shared": true,
-                            "includeChildSelections": true
-                          }
-                        ]
-                      },
                       {
                         "field": "2337-daa1-6682-b110",
                         "type": "set",
@@ -115538,7 +115072,7 @@
             "name": "Blade of Realities",
             "id": "1239-4c5d-c582-e6fa",
             "hidden": false,
-            "description": "SAURUS CHARACTER.\n\nAdd 1 to the Damage characteristic of the bearer's melee weapons."
+            "description": "SAURUS CHARACTER.\n\nWhen you muster your army, select one melee weapon the bearer is equipped with. Add 1 to that weapon's Damage characteristic."
           }
         ]
       },
@@ -118533,7 +118067,7 @@
             "name": "Ancestral Maul",
             "id": "dde7-d878-4c61-4a70",
             "hidden": false,
-            "description": "KROXIGOR CHARACTER.\n\nAdd 1 to the Damage characteristic of the bearer's melee weapons."
+            "description": "KROXIGOR CHARACTER.\n\nWhen you muster your army, select one melee weapon the bearer is equipped with. Add 1 to that weapon's Damage characteristic."
           }
         ]
       },

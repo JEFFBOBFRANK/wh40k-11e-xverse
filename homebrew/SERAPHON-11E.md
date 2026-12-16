@@ -144,6 +144,9 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   SAURUS rules such as Jaws of the Sun, The Sunclaw Rises and SAURUS CHARACTER Enhancements apply to it (not Ancient
   Discipline, which needs Unyielding Cohort).
 - **Revision 29:** Lord Kroak's invulnerable save is 4+ (was 3+).
+- **Revision 30:** Blade of Realities (Sunclaw Temple-Host) and Ancestral Maul (Defenders of the Great Plan) add 1 to
+  the Damage of one melee weapon the bearer selects when the army is mustered, not all of its melee weapons. The
+  datasheet no longer shows +1 Damage on every weapon; the Enhancement's text says which.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

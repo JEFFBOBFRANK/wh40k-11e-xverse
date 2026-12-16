@@ -333,7 +333,6 @@ ENH_ELIGIBLE = {
 PSYCHIC = "kw:Psychic"
 EFFECTS_ENH = {
     "Spawned Veterans": [("Unit", "OC", 1)],
-    "Blade of Realities": [("Melee Weapons", "D", 1)],
     "Glyph-Scribe": [("keyword", "Astromancer")],
     "Mantle of the Deep Pools": [("Unit", "W", 2), ("Unit", "InSv", "4+")],
     "Jaws of the Abyss": [("Melee Weapons", "A", 2, "Crushing jaws"), ("Melee Weapons", "D", "3", "Crushing jaws")],
@@ -364,7 +363,6 @@ EFFECTS_ENH = {
                           ("Melee Weapons", "D", 1, "Terradon jaws|Ripperdactyl beak and claws")],
     "Ghost-Scale Cloak": [("ability", "Infiltrators"), ("ability", "Stealth")],
     "Pahuax Veterans": [("Ranged Weapons", "Keywords", "Sustained Hits 1")],
-    "Ancestral Maul": [("Melee Weapons", "D", 1)],
 }
 # {detachment: [(which units, effects)]}; which units: all / any keywords, or names
 EFFECTS_DET = {
