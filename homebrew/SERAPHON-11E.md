@@ -140,6 +140,9 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Revision 26:** the three Pliodons no longer have Spawn-Kin (Skinks).
 - **Revision 27:** Pool-Blessed [Upgrade] returns destroyed non-CHARACTER models with a combined Wounds characteristic
   of 6 or less instead of D3 models, so it's worth about the same on any unit; Sacred Kroxigor can take it again.
+- **Revision 28:** Oldblood on Carnosaur has the SAURUS keyword (its rider is a Saurus, as Kroq-Gar on Grymloq), so
+  SAURUS rules such as Jaws of the Sun, The Sunclaw Rises and SAURUS CHARACTER Enhancements apply to it (not Ancient
+  Discipline, which needs Unyielding Cohort).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
