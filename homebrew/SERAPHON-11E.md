@@ -151,6 +151,8 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
 - **Revision 32:** every KROXIGOR datasheet (Kroxigor, Sacred, Blessed and Ancient Kroxigor, the Poolwarden and
   Nakai) has M8". Spawn-Kin (Skinks) is its original rule again (+1 Weapon Skill and battle-shock re-rolls within 6"
   of non-MONSTER SKINK units), and the transport capacity and Firing Deck are a separate ability, Skink Bearers.
+- **Revision 33:** Skink Bearers no longer says that embarked units make an emergency disembark when the unit is
+  destroyed (the core transport rules cover it).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
