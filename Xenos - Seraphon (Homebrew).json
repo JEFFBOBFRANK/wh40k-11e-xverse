@@ -7,7 +7,7 @@
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "library": false,
     "type": "catalogue",
-    "revision": 35,
+    "revision": 36,
     "gameSystemRevision": 26,
     "authorName": "Xverse homebrew",
     "authorContact": "",
@@ -41033,6 +41033,39 @@
                 "typeId": "9b8f-694b-e5e-b573",
                 "$text": "Models in the bearer's unit have a 5+ invulnerable save."
               }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "hidden",
+                "value": true,
+                "conditions": [],
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "89a5-aa5f-306b-36d7",
+                        "field": "selections",
+                        "scope": "2bb4-2e43-9897-dd08",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "da3c-660c-6dd7-627a",
+                        "field": "selections",
+                        "scope": "2bb4-2e43-9897-dd08",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  }
+                ]
+              }
             ]
           },
           {
@@ -42178,6 +42211,64 @@
                     "value": 10,
                     "shared": true,
                     "includeChildSelections": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "add",
+            "field": "error",
+            "value": "All models in this unit must have the same weapon: Ancient celestite blade or Sunstone great-axe.",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0a18-f413-11ee-9c43",
+                        "field": "selections",
+                        "scope": "2bb4-2e43-9897-dd08",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "22f4-8051-3337-de36",
+                        "field": "selections",
+                        "scope": "2bb4-2e43-9897-dd08",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "89a5-aa5f-306b-36d7",
+                        "field": "selections",
+                        "scope": "2bb4-2e43-9897-dd08",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      },
+                      {
+                        "childId": "da3c-660c-6dd7-627a",
+                        "field": "selections",
+                        "scope": "2bb4-2e43-9897-dd08",
+                        "type": "atLeast",
+                        "value": 1,
+                        "shared": true,
+                        "includeChildSelections": true
+                      }
+                    ]
                   }
                 ]
               }

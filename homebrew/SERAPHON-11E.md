@@ -171,6 +171,12 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
     old text said a 1 cancelled the spell). Effects are unchanged, except that Venom Hex is used just after the Skink
     Oracle shoots in your Shooting phase and targets a unit its Noxious spittle hit that phase (it was used at the start
     of the phase, before the spittle could hit anything).
+- **Revision 36:** Ancient Saurus with Sunstone great-axes lose their Jade shields in the catalogue: the Jade shields
+  ability is hidden once any model has a great-axe (their statlines already showed no invulnerable save). The swap is
+  "All models", so a unit with both great-axes and Ancient celestite blades shows an error. The other shields (Jade
+  shields on Saurus Warriors, Cold One Riders, Albino Saurus and Blessed Saurus Warriors; Celestite shields on Skink
+  Cohorts, Blessed Skink Cohorts, Ripperdactyl Riders and Raptadon Chargers) can't be swapped away and are unchanged;
+  every Star-buckler sets its bearer's invulnerable save to 4+.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

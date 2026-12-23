@@ -22,7 +22,10 @@ C(label, options, minimum, maximum, costs)
                    a choice group. Options are "A + B" strings; "Label = A + B" names a package by its label.
 exclude=[(option, [options])]: the first option cannot be taken with any of the others.
 inv={option: value}: taking the option sets the model's invulnerable save (a Sunstone great-axe replaces the jade
-                   shield); a Star-buckler's 4+ is read from its wargear text.
+                   shield); a Star-buckler's 4+ is read from its wargear text. An option set to "-" also hides the
+                   unit_gear abilities that give an invulnerable save once any model in the unit takes it.
+same=(option, option): every model in the unit takes the same one of these weapons ("All models in this unit can
+                   replace..."): a unit with both is an error.
 keyword={option: KEYWORD}: taking the option gives the unit a keyword (Ley anchor: GEOMANTIC).
 """
 
@@ -33,10 +36,10 @@ def S(fixed=None, choices=(), exclude=(), inv=None, keyword=None, lores=False):
 
 
 def U(models, by=None, unit_options=(), unit_choices=(), unit_gear=(), ratio=None, exclude=(), inv=None,
-      keyword=None):
+      keyword=None, same=()):
     return dict(single=False, models=list(models), by=by, unit_options=list(unit_options),
                 unit_choices=list(unit_choices), unit_gear=list(unit_gear), ratio=ratio, exclude=list(exclude),
-                inv=dict(inv or {}), keyword=dict(keyword or {}))
+                inv=dict(inv or {}), keyword=dict(keyword or {}), same=tuple(same))
 
 
 def M(name, count, fixed, variants=(), choices=(), profile=None, plural=None):
@@ -155,7 +158,8 @@ UNITS = {
         M("Ancient Saurus", (4, 9), ["Ancient celestite blade", JAWS], plural="Ancient Saurus", variants=[
             V("Ancient Saurus with Sunstone great-axe", ["Sunstone great-axe (two-handed)", JAWS])])],
         unit_options=[("Ancient icon", None)], unit_gear=["Jade shields"],
-        inv={"Sunstone great-axe (two-handed)": "-"}),  # the great-axe replaces the blade and jade shield
+        inv={"Sunstone great-axe (two-handed)": "-"},  # the great-axe replaces the blade and jade shield
+        same=("Ancient celestite blade", "Sunstone great-axe (two-handed)")),  # all models swap, or none
     "Skink Assassins": U([M("Skink Assassin", (5, 10), ["Venom dart", "Venom blades"])]),
     "Skink Starstrikers": U([
         alpha("Starstriker Alpha", ["Moonstone club"], ["Starstrike launcher", "Sunlance longpipe",

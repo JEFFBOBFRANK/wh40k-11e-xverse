@@ -21,7 +21,7 @@ from datasheet_format import add_ability, core_rules, detachment_point_counter, 
 from seraphon_units import EFFECTS_DET, EFFECTS_ENH, ENH_ELIGIBLE, REPEAT_COST, SPAWNING_PARENT, UNITS  # noqa: E402
 from skaven_build import format_subrules  # noqa: E402
 
-REVISION = 35
+REVISION = 36
 NAME = "Xenos - Seraphon (Homebrew)"
 POINTS = "51b2-306e-1021-d207"
 ENHANCEMENT_SLOT = "f759-1bc4-cb3a-f0d2"
@@ -568,11 +568,40 @@ class Builder:
         node.setdefault("constraints", []).append(constraint(nid(unit_id + ":copies"), "max", copies, scope="roster",
                                                              child=True, forces=True))
         self.add_abilities(node, ds, spec)
+        if not spec["single"]:
+            self.shield_swaps(node, ds, spec)
         self.link_weapon_rules(node)
         for key in ("selectionEntries", "selectionEntryGroups", "modifiers", "infoLinks", "profiles"):
             if key in node and not node[key]:
                 del node[key]
         return node
+
+    def shield_swaps(self, node, ds, spec):
+        """A weapon that replaces the unit's shield (inv "-"): the shield's invulnerable-save ability hides once a
+        model takes it; with `same`, every model takes the same weapon (Ancient Saurus' Sunstone great-axes)."""
+        unit_id = node["id"]
+
+        def carrying(option):  # the Alpha's pick and each model type's fixed weapon
+            return [e["id"] for e in walk(node.get("selectionEntries", []) + node.get("selectionEntryGroups", []))
+                    if isinstance(e, dict) and e.get("type") == "upgrade" and e.get("name") == option_name(option)]
+
+        removing = [i for o, v in spec["inv"].items() if v == "-" for i in carrying(o)]
+        if removing:
+            shields = {self.resolve(ds, g)[1] for g in spec["unit_gear"]}
+            for p in node.get("profiles", []):
+                text = next((c.get("$text", "") for c in p.get("characteristics", [])), "")
+                if p.get("typeName") == "Abilities" and p["name"] in shields and "invulnerable save" in text:
+                    p["modifiers"] = [dict(type="set", field="hidden", value=True, conditions=[],
+                                           conditionGroups=[dict(type="or", conditions=[
+                                               selected(i, scope=unit_id) for i in removing])])]
+        if spec.get("same"):
+            groups = [carrying(o) for o in spec["same"]]
+            assert all(groups), (ds["name"], spec["same"])
+            names = " or ".join(option_name(o) for o in spec["same"])
+            node.setdefault("modifiers", []).append(dict(
+                type="add", field="error", value=f"All models in this unit must have the same weapon: {names}.",
+                conditionGroups=[dict(type="and", conditionGroups=[
+                    dict(type="or", conditions=[selected(i, scope=unit_id) for i in ids]) for ids in groups])]))
 
     def squad(self, node, ds, spec):
         unit_id = node["id"]
