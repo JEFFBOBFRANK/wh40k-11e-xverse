@@ -153,6 +153,15 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
   of non-MONSTER SKINK units), and the transport capacity and Firing Deck are a separate ability, Skink Bearers.
 - **Revision 33:** Skink Bearers no longer says that embarked units make an emergency disembark when the unit is
   destroyed (the core transport rules cover it).
+- **Revision 34:**
+  - Spawn-Kin Cohort's Riding the Brutes: a KROXIGOR unit with SKINK models embarked counts as being within 6" of a
+    non-MONSTER SKINK unit for Spawn-Kin (Skinks), and when it ends a Charge move it rolls one D6 per embarked SKINK
+    model (up to 6) against one enemy unit in Engagement Range: each 5+ is 1 mortal wound. Skinks firing from a
+    Kroxigor or Pliodon's Firing Deck still get +1 Strength.
+  - Spell hits are gone: Seraphon damage spells inflict mortal wounds. Urannon's Thunderbolt rolls six D6 (1 mortal
+    wound per 4+); The Amber Spear deals D3 mortal wounds, or D3+3 to a MONSTER or VEHICLE; The Dwellers Below rolls
+    one D6 per model in the target (up to 8) and deals 1 mortal wound per 3+. Celestial Sorcery no longer has the
+    Spell Hits rule.
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem

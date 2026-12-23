@@ -90,8 +90,6 @@ If your Army Faction is SERAPHON:
 
 **Using Spells:** A PSYKER can use a spell when that spell's WHEN condition is met, if it is on the battlefield and its unit isn't battle-shocked. Each PSYKER can use each spell once per phase, unless a rule says otherwise. Select the spell's targets, then make a psychic roll by rolling one D6. The spell resolves whatever the result. If the unmodified result is 1, after the spell resolves, that PSYKER's unit becomes battle-shocked (a unit with Reptilian Construct Rampages instead).
 
-**Spell Hits:** When a spell says a unit takes a number of spell hits with a profile (Strength, AP, Damage and any abilities), no Hit roll is made: each one is a hit. Make a Wound roll for each, then allocate them and make saving throws (including invulnerable saves) and Feel No Pain rolls as for ranged attacks. They are Psychic attacks made by the model using the spell, but they aren't made with a weapon, and modifiers to Hit rolls (including the Benefit of Cover) don't affect them.
-
 **Psychic Weapons:** Weapons with [PSYCHIC] (for example Starbolt, Venom gaze and Lesser starbolt) aren't spells. They use the normal attack rules, cost no Psychic Level and make no psychic roll.
 
 ## Lore of the Heavens
@@ -112,7 +110,7 @@ _Known by: Lord Mazdamundi, Skink Starseer, and a Slann Mage-Priest or Skink Pri
 
 - **TARGET:** One enemy unit within 24" of and visible to this PSYKER.
 
-- **EFFECT:** That unit takes 6 spell hits: S7, AP-2, D2.
+- **EFFECT:** Roll six D6. For each 4+, that unit suffers 1 mortal wound.
 
 #### Curse of the Midnight Wind (Psychic Level 2)
 
@@ -140,7 +138,7 @@ _Known by: Skink Oracle on Troglodon, and a Slann Mage-Priest or Skink Priest th
 
 - **TARGET:** One enemy unit within 24" of and visible to this PSYKER.
 
-- **EFFECT:** That unit takes 2 spell hits: S12, AP-3, D3+3.
+- **EFFECT:** That unit suffers D3 mortal wounds, or D3+3 mortal wounds if it's a MONSTER or VEHICLE.
 
 #### Savage Beast of Horros (Psychic Level 2)
 
@@ -176,7 +174,7 @@ _Known by: a Slann Mage-Priest that picks it. Skink Priests can't pick it._
 
 - **TARGET:** One enemy unit within 18" of and visible to this PSYKER.
 
-- **EFFECT:** That unit takes 8 spell hits: S5, AP-1, D1, [IGNORES COVER].
+- **EFFECT:** Roll one D6 for each model in that unit, to a maximum of 8. For each 3+, that unit suffers 1 mortal wound.
 
 ## Spawnings
 
