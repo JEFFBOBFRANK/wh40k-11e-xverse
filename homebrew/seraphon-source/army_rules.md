@@ -158,7 +158,7 @@ _Known by: a Slann Mage-Priest that picks it. Skink Priests can't pick it._
 
 - **TARGET:** One friendly SERAPHON unit within 12" of this PSYKER.
 
-- **EFFECT:** One model in that unit heals up to 3 lost wounds, or 1 destroyed model returns to that unit with its full wounds.
+- **EFFECT:** One model in that unit heals up to 3 lost wounds, or 1 destroyed non-CHARACTER model returns to that unit with its full wounds.
 
 #### Flesh to Stone (Psychic Level 1)
 

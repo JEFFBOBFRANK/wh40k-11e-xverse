@@ -162,6 +162,15 @@ python3 homebrew/seraphon_validate.py            # --verbose lists every enhance
     wound per 4+); The Amber Spear deals D3 mortal wounds, or D3+3 to a MONSTER or VEHICLE; The Dwellers Below rolls
     one D6 per model in the target (up to 8) and deals 1 mortal wound per 3+. Celestial Sorcery no longer has the
     Spell Hits rule.
+- **Revision 35:**
+  - Rules that return destroyed models now return only non-CHARACTER models: the Temple-Ship's Starlight Healing,
+    Mazdamundi's Apotheosis, the Cosmic Engine (Engine of the Gods and Tehenhauin), the Bastiladon's Revivification
+    Crystal, Regrowth, and Starborne Host's Starfall Conjuration and Starlight Reforging.
+  - The 15 datasheet spells use the WHEN / TARGET / EFFECT layout of the lore spells, so they follow Celestial Sorcery:
+    the spell resolves whatever the psychic roll, and an unmodified 1 battle-shocks the PSYKER's unit afterwards (the
+    old text said a 1 cancelled the spell). Effects are unchanged, except that Venom Hex is used just after the Skink
+    Oracle shoots in your Shooting phase and targets a unit its Noxious spittle hit that phase (it was used at the start
+    of the phase, before the spittle could hit anything).
 - **Blessed Spawnings** datasheets are hidden unless the Blessed Spawnings detachment is taken, which also asks for
   the Patron; more than three Blessed units is an error.
 - **Detachments** list their rule, their Designs ("Added to the Plan pool") and their stratagems (in Stratagem
